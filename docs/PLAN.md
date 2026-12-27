@@ -196,6 +196,12 @@ Each one ends with something you can look at, and stops for your "Ship it".
 **Session 2 was built on 27 December 2026:** the game stays 3D. It found one wrong number: the first stage's gas speed in space did not fit its thrust
 (311 s, now 304.3 s in `phys.js`; no text used it).
 
+**Session 3 was built on 27 December 2026:** four lessons (engine, nozzle, rocket equation, stages) and the Rocket builder at `#build`. First visit 121 kB; the new lessons 12 to 15 kB each.
+- **One set of formulas:** lessons, builder and launch all use `phys.js`. The builder's own setting is exactly our rocket (11.6 km/s in the builder, the same within 1% in the simulated flight).
+- **What orbit needs:** 9.3 km/s. Many simulated flights at a thrust of 1.3 to 1.8 times the weight needed 9.2 to 9.4. The tests fly 24 designs: the builder's verdict was right each time.
+- **Estimates of ours:** tank weights follow the volume; steel tanks 1.4 times and carbon fibre 0.7 times as heavy as aluminium; engines lift 150 times their weight; the fuel is shared between stages in a fixed way. The page says that these are estimates.
+- **For session 6 ("Fly it"):** the best tip-over depends on the design: about 4° at 1.3 times the weight, 7° at 1.45, 14° at 1.6, 23° at 1.8. The green mark is fixed at 7°, so it must adapt. The launch knows only two stages; one and three must be added.
+
 Session 1 decides the look and the method; session 2 decides whether the game is possible as described. If session 2 disappoints, the game
 becomes a side view with the same physics, and the rest of the plan stays as it is.
 

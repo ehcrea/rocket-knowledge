@@ -8,6 +8,7 @@ rmubod	Rocket Knowledge
 1gbigxc	Take a rocket apart, find out what each part does, and learn step by step what it takes to reach space.
 ec049h	Explore the rocket
 o3cv2k	Start with the first lesson
+rccxzi	Build your own rocket
 ibtt44	Loading the drawing…
 wiwy1x	Drawing
 17718	Swipe the drawing sideways to see all of it.
@@ -26,15 +27,29 @@ icvydn	Peel away
 1prywzy	All parts
 1lrzbkg	How it works
 54d9i6	Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.
-1ecypsl	More lessons are on the way: inside the engine, fuels, stages, materials and orbits.
+1kfsuk6	Rocket builder
+1k8x9z9	Choose fuel, engines, stages and material, and find out whether your rocket reaches orbit.
+16ifnr	More lessons are on the way: fuels, materials and orbits.
+e93scv	Choose the parts and see whether your rocket can reach a low orbit. Every number is worked out as you move a slider.
+v6t3hy	Your rocket
+r8vxvb	Back to our rocket
+t0e52r	How fast can it go?
+dkdlq2	Can you do this?
+1jbwvbz	How the builder works
+r6dpky	It uses the same formulas as the lessons and our own rocket. All engines of the first stage are equally strong, the fuel is divided between the stages in a fixed way, and the engines higher up are made to fit. The weights of tanks are estimates, so a real design would come out a little different. The most payload is a limit: real rockets keep some fuel in reserve, and a stage that lands needs some too.
+uam7z6	The rocket equation
+odh7wd	Why rockets have stages
+17deoam	Why the nozzle has that shape
+195ydw1	Sources
+1udyd6x	National Space Society: Liquid fuels compared
+21iemf	NASA: Tests of a tank of carbon fibre
 cocq5o	Check yourself
 158puyo	Go deeper
 v5h1ma	What the letters mean
-j6t7q3	Worked example: our rocket at launch
 9tpfwc	Try it yourself
 oj38q	Words
-195ydw1	Sources
 18njoeb	Our rocket is our own design. Its numbers are worked out from the values shown on its page.
+sh2icp	All lessons
 mbtrw5	Glossary
 1ntxvs7	The words used on this site, in plain language.
 q2wcam	Search a word
@@ -53,9 +68,43 @@ e7hy47	Aircraft Knowledge
 mnjsg3	Weight: {m} kg × 9.81 m/s² = {W} kN
 mt4l53	Gain in speed: {F} kN ÷ {m} t − 9.81 = {a} m/s every second
 11r8rcc	100 km/h (27.8 m/s) after {s} seconds
+j6t7q3	Worked example: our rocket at launch
 6y61e9	It lifts off and gains {a} m/s every second.
 d7vtac	Too heavy: it stays on the pad.
 184x0wx	Thrust {F} kN, which is {w} times the weight.
+5uezmt	Worked example: one of our engines
+owj35r	Every second {q} kg, and 1 m³ weighs {r} kg: that is {v} m³
+dcxsdr	The pumps add {p} bar, more than the 125 bar in the chamber, because pipes, channels and injector cost pressure too
+puhgq0	Power into the liquid: {v} m³/s × {p} bar = {P} kW
+dui6p6	Only {e}% of the power reaches the liquid, so the turbine must give {P} kW
+10wsxan	The pumps need {P} kW.
+an7r3o	That is as much as {n} small cars of 75 kW.
+1bjs5qo	Worked example: our first-stage nozzle
+103ogv3	In the throat: {T} K, so the speed of sound is {v} m/s
+sawewf	The end is {r} times as large in area as the throat
+1hkqhh5	There the gas is {T} K and does {v} m/s
+duejga	In space, with the pressure at the end added, that would give {a} m/s. Our engine reaches {b}, which is {p}%: a real nozzle always loses a little
+10dzy24	Far too wide for this height: the gas breaks away from the wall.
+1x2y7yt	A little too wide for this height: the air squeezes the gas.
+1m9lbrp	Just right for this height.
+qheswj	Too narrow for this height: a wider nozzle would give more push.
+3q1ami	The gas leaves at {v} m/s with {p} bar. The air outside has {a} bar.
+1pngv6g	Worked example: our rocket in one piece
+1054nrt	Full: {a} t. Without its {p} t of fuel and oxygen: {b} t
+14aaf34	So it is {r} times as heavy when full, and ln {r} = {l}
+utckqz	Times the speed of the gas, {v} m/s: {d} km/s
+e12ye9	That is less than the {n} km/s it needs. The answer is to use stages.
+gblw0f	It can gain {d} km/s.
+1iq8tz3	Enough for a low orbit.
+w1zry2	Not enough for a low orbit.
+105xcvp	Full, it is {r} times as heavy as empty.
+jktw1e	Worked example: our two stages
+c5evdd	First stage: from {a} t to {b} t gives {v} km/s
+157p180	Then the first stage goes ({a} t), and a little later the nose ({b} t)
+11tkbx1	Second stage: from {a} t to {b} t gives {v} km/s
+1pdubi3	Together {v} km/s
+1odgn26	Together the two stages give {v} km/s.
+1h3gd1j	With this payload the best share is about {b}%.
 1iuct1j	The drawing could not be loaded. Check your connection and reload the page.
 1dtx3x9	Being made
 n6hn1l	Open
@@ -69,6 +118,31 @@ bk85tv	Play
 v0dd22	Not quite.
 1bucdhs	Hide the numbers
 shl6nd	Show the numbers
+u8rzrk	The engines push less than the rocket weighs. Add engines, or take less fuel.
+13rt23q	It would rise so slowly that much of its fuel only holds it up. Add engines, or take less fuel.
+14ko7e2	It lacks {v} km/s.
+ze0ypg	Add a stage, so that it can drop its empty tanks.
+1ddv05q	With at most {p} t of payload it would get there.
+4lg1vn	Try a lighter material.
+1o9po5p	Try more fuel, or a fuel with faster gas.
+ptafa6	With {v} km/s to spare. It has more engines than it needs, and engines are heavy.
+g2pe5t	With {v} km/s to spare.
+shc09s	Too heavy to leave the pad.
+10j2gv0	It leaves the pad too slowly.
+vpp1fh	It falls back: too little speed for orbit.
+3dl2h2	It reaches orbit!
+1vibaxc	Done!
+n9vpku	Your rocket, lying down. It is {m} m long.
+cp3p8r	{m} m long
+1tfbxa3	White line: a low orbit needs about {v} km/s.
+irb6fj	Together
+13c6sb1	Weight at launch
+5r4w13	Thrust at launch
+13cheuh	{x} × the weight
+138rcd1	Empty stages
+ub9ypb	Most payload to low orbit
+1c6lasb	none
+1cyzehs	Next lesson: {x}
 1pob5wr	Play again
 30xvgf	Start
 128cw1p	{n} of {all} right.
@@ -79,6 +153,31 @@ yjb5g9	Question {n} of {all}
 1vvujl4	An interactive guide to rockets: explore a rocket part by part in drawings and in 3D, and learn step by step why it goes up. Free, in four languages.
 cegybp	Parts
 clteou	The drawings, lessons and 3D model need JavaScript. The texts are below.
+# builder
+kq7h22	Stages
+7ym8b3	One
+92gzwp	Two
+cu3hb7	Three
+14td1vd	Fuel of the first stage
+vmiljz	Kerosene
+by348n	Methane
+jn8ohh	Hydrogen
+w25pbp	Fuel higher up
+12nk96q	Tanks and structure
+1pimbfq	Aluminium
+1ea4gpw	Steel
+1mq800w	Carbon fibre
+18i2xc5	Payload
+1kc0vyo	Fuel and oxygen
+9d6mam	Engines of the first stage
+1w1n4dq	Bring 20 t to orbit.
+jcaicf	Bring 8 t to orbit with a rocket of at most 160 t.
+1ea38ko	Reach orbit with a single stage. No real rocket has done this from Earth.
+5lwa9c	The only stage: {v} km/s
+1g4cs4r	First stage: {v} km/s
+1sv4iin	Second stage: {v} km/s
+7s2uf4	Third stage: {v} km/s
+# ui
 17587z8	Outside
 obgkh1	Cut open
 175yhe5	Engines from below
@@ -108,21 +207,16 @@ zfxj9a	A rocket with two stages that carries satellites to orbit. The first stag
 yixol2	57 m
 gfxz9b	Width
 1aajp1e	4.4 m
-13c6sb1	Weight at launch
 17t9bok	544 t
-1kc0vyo	Fuel and oxygen
 11avrs5	508 t, 93% of the weight
 1jm2my4	Payload to low orbit
 1x7v4ar	8 t
-5r4w13	Thrust at launch
 wnz1et	7,600 kN
-kq7h22	Stages
 y2rnvc	2, the first one lands again
 112axt9	Fuel
 10bnx8q	Kerosene and liquid oxygen
 1wkvy85	Fairing
 124r6uq	A light shell that protects the payload from the wind and the heat on the way up. Above about 110 km there is almost no air left, so it splits in two and falls away: carrying it further would waste fuel.
-18i2xc5	Payload
 11auxwk	What the whole rocket is for. Here it is a satellite of 8 tonnes, with its solar panels folded to fit. That is only about 1.5% of the weight on the launch pad.
 7ijdt2	Payload adapter
 1dytox5	The ring that holds the payload during the shaking launch. In orbit it lets go, and springs push the payload gently away.
@@ -221,6 +315,190 @@ pmr3l3	mass of the whole rocket at that moment, in kg
 72z1p3	Gas per second
 1n5tlor	Speed of the gas
 l5n4pf	Weight of the rocket
+# lesson engine
+1j6zgg0	Inside a rocket engine
+pipeyp	A small room with a fierce fire, and pumps strong enough to keep feeding it.
+11binhq	A fire that eats 393 kg a second
+1oi8fh	Every second, each engine of our first stage burns 393 kg of fuel and oxygen: as heavy as five adults. All of it burns in a room smaller than a bathtub, the combustion chamber.
+689ldm	Pushing against the pressure
+1nfuc18	In the chamber the pressure is 125 bar, about fifty times that in a car tyre. Tanks that strong would be far too heavy. So the tanks hold only about 3 bar, and pumps force the fuel and the oxygen into the chamber.
+1am3ale	A small fire drives the pumps
+1trgx7z	A little of the fuel burns in a separate small chamber. Its gas spins a turbine, and the turbine turns the pumps. In our engine they need 9,800 kW, as much as about 130 small cars. Together they are called a turbopump.
+43csj5	Mixing well
+2itw0p	Fuel and oxygen enter through the injector, a metal plate full of small holes. It breaks them into fine jets that meet and mix. If they mix badly, the fire burns unevenly and can start to shake the engine.
+a4ovsc	Hotter than the metal can stand
+1hzamrp	The fire is about 3,400 °C, while steel melts at about 1,500 °C. The wall survives because cool fuel first flows through narrow channels inside it and carries the heat away. Then that same fuel is burned.
+1nqvwss	First run, then let go
+2gzi8j	The engines start while strong arms still hold the rocket down. Computers check all seven for a moment. If one does not run well, they are all switched off and the rocket stays on the ground. If all is well, the arms let go.
+o0otwh	Bombs inside an engine
+pc73tr	In June 1962 the fire in an F-1 engine, made for the Moon rocket Saturn V, began to shake and destroyed the engine. To find a cure, the engineers set off small bombs inside running engines on purpose, to see whether the fire would calm down again. With a better injector, divided by copper walls, it did.
+1xllsgs	Why does a large rocket engine need pumps?
+a6td5p	To push fuel and oxygen into the high pressure of the chamber
+12vtuh9	To pump the hot gas out of the nozzle
+1ni9ck5	To fill the tanks before launch
+or896u	The pressure in the chamber is far higher than in the tanks. Without pumps the hot gas would push the fuel back.
+s9axtx	What keeps the wall of the chamber from melting?
+1fy9vql	It is made of metal that cannot melt
+mmyuqw	Cool fuel flows through channels in the wall
+hr5ui	Cold air blows past the outside
+ds0xvv	The fuel takes up the heat on its way to the injector. The fire is more than twice as hot as melting steel.
+12xzhw1	What turns the pumps of our engine?
+1pnrfci	A large battery
+ogb95m	The wind during the flight
+1re1jql	A turbine, spun by the gas of a small fire
+1oe4la5	A little fuel burns in a small chamber of its own. Its gas spins the turbine. Some small rockets do use batteries.
+4n0er2	Why is the rocket held down for a moment after the engines start?
+1hqxeih	To warm up the launch pad
+1acxcug	To check that all engines run well
+kgterx	To burn some fuel, so that it is light enough
+x8c532	Until the arms let go, everything can still be switched off safely.
+12k3hu6	The power a pump needs: how much it moves, times how much pressure it adds. Part of the power is lost, and η says how much is left.
+gqjqfv	power for the pumps, in watts (W); 1 kW is 1,000 W
+sfz2tj	mass of fuel and oxygen per second, in kg/s
+lznkr1	pressure that the pump adds, in Pa; 1 bar is 100,000 Pa
+1aa9s26	mass of 1 m³ of fuel and oxygen together, in kg
+1ie9hp4	share of the power that reaches the liquid
+suh219	Fuel and oxygen per second
+wz8d98	Pressure added
+w19hxj	Share that reaches the liquid
+# lesson nozzle
+5d596o	First narrow, then wide: that odd shape turns heat into speed.
+108unug	One way out
+1vstasc	Hot gas presses in every direction. In a closed ball all those pushes cancel out. Make a hole at the bottom, and nothing pushes down there any more, while the gas still pushes against the top. So the ball goes up.
+f6llzm	Narrower: faster
+jfzol	Squeeze a garden hose and the water comes out faster. Gas does the same on its way to the narrowest place, the throat. There it reaches the speed of sound, which in this hot gas is 1.2 km/s. Making the throat narrower does not make the gas any faster.
+jhx4mx	Wider: faster still
+w4tdhc	Now something surprising happens. Gas that moves faster than sound speeds up when the way gets wider. It spreads out and pushes itself forward. At the end of the nozzle it does 3.0 km/s, almost nine times as fast as sound in the air around us.
+oil842	Heat becomes speed
+14rpce6	That speed is not free. On the way through the nozzle the gas cools from 3,400 to about 1,300 °C, and its pressure falls from 125 bar to less than 1. The nozzle has turned heat and pressure into speed.
+1i6g4zv	One size does not fit everywhere
+ru74j6	The pressure at the end of the nozzle should match the air outside. Every nozzle is exactly right at one height only. Lower down the air squeezes the gas, and higher up the gas spreads out after the nozzle, where it no longer pushes.
+4yakmr	Two stages, two nozzles
+do8av5	The first stage starts in thick air, so its nozzles are 1.0 m wide. The second stage works where there is almost no air: its nozzle is 2.1 m wide. The gas has more room to spread, leaves faster, and gives 14% more push from each kilogram.
+1pquv12	Borrowed from a steam engine
+nak87q	The shape is older than space rockets. The Swedish engineer Gustaf de Laval used it around 1890 to drive a turbine with fast jets of steam. In 1915 the American Robert Goddard measured ordinary rockets and found that they turned only about 2% of their energy into speed. With a nozzle like De Laval’s he reached up to 63%.
+1j7n3oy	What happens to the gas in the throat of the nozzle?
+fn96aj	It stops for a moment
+yfyusz	It reaches the speed of sound
+17ij8sw	It cools down to the temperature of the air
+13e49tx	In this hot gas the speed of sound is about 1.2 km/s, more than three times as fast as in air.
+1fihv58	What happens after the throat, where the nozzle gets wider?
+awno54	The gas goes even faster
+118w3kw	The gas slows down, like water in a wide river
+udgu8c	The speed stays the same
+14qvtnv	Below the speed of sound a wider way slows the gas down. Above it, a wider way speeds the gas up.
+1smhx3d	Where does the speed of the gas come from?
+1a8zr0u	From the pumps alone
+97xsl8	From the air around the nozzle
+9r96kj	From the heat and pressure of the gas
+19i2nav	The gas leaves much cooler than it came in. The heat it lost has become speed.
+16mkh7d	Why does the second stage have a much wider nozzle?
+v8dja4	Because it carries less weight
+199g23s	Because it works where there is almost no air
+1f09chn	Because it burns another fuel
+uqztai	Without air pressing back, the gas can spread further inside the nozzle. In thick air the gas would break away from the wall of such a wide nozzle.
+o09ki	The speed of sound in a gas. The gas in the throat moves at this speed.
+1ndq2ay	The speed at the end of the nozzle. The further the pressure falls from p_c to p_e, the faster the gas.
+78w1xg	speed of sound, in m/s
+dh1p4s	speed of the gas at the end, in m/s
+12kdx8w	how the gas stores heat; about 1.2 here
+1wgacyi	gas constant of this gas, 370 J/(kg·K)
+8ysitv	temperature at that place, in kelvin (K); 0 °C is 273 K
+1u7tg2j	temperature in the chamber, in K
+fbfa9o	pressure in the chamber
+1b2rub	pressure at the end of the nozzle
+1rpgqzk	End, compared with the throat
+7puwki	Height
+# lesson equation
+1sivvfz	Design
+11iid8x	Why a rocket is almost all fuel, and why so little of it reaches space.
+pst5yp	It is all about speed
+q3y111	To stay in a low orbit you need 7.8 km/s. Climbing against gravity and pushing through the air cost about 1.5 km/s more. So a rocket must be able to reach about 9.3 km/s. An airliner flies at 0.25.
+3wmnnz	Fuel must carry fuel
+168c0dh	Burning one tonne of fuel gives our full rocket only 5 m/s more. When the first stage is almost empty, the same tonne gives 21 m/s. The first fuel you burn is mostly used to lift the fuel you will burn later.
+1utq3wd	Doubling the weight, adding the speed
+8k28hu	What counts is how much heavier the rocket is full than empty. Twice as heavy gives 2.1 km/s. For another 2.1 it must be four times as heavy, then eight times. The speed goes up in equal steps, but the weight doubles every time.
+ib4gh	Faster gas helps
+t998qq	The faster the gas leaves, the more speed you get from the same weight. Hydrogen gives the fastest gas, but it is so light that it needs almost three times the room of kerosene. Larger tanks are heavier tanks, so there is always a price.
+7zz610	Almost everything is fuel
+16qsk1c	On the launch pad, 93% of our rocket is fuel and oxygen and 5% is the rocket itself. Only 1.5% is payload. A full can of soda is about 94% soda, so a rocket is about as light for its contents as a can.
+166jv2u	Every kilogram counts
+17tury9	Save 1 kg on the second stage, and you can carry 1 kg more payload. On the first stage you must save 17 kg for that, because it drops away early. That is why the lightest and most expensive materials go to the top.
+1w7fbkb	A teacher who worked it out
+ql463v	Konstantin Tsiolkovsky lost his hearing when he was ten and had to leave school, so he taught himself. He became a mathematics teacher in Russia, and in 1903, months before the first aeroplane flew, he published the equation that every rocket still obeys. He never built a rocket himself.
+19vvmfd	What decides how much speed a rocket can gain?
+ial1kp	Only the size of its tanks
+x4guv8	How fast its gas leaves, and how much heavier it is full than empty
+89lodr	How strong its engines are
+1f4zpbh	A small and a large rocket with the same gas and the same share of fuel reach the same speed.
+1urxwco	A rocket is twice as heavy full as empty and gains 2 km/s. How heavy must it be when full to gain 4 km/s?
+o7gbtd	Three times as heavy as empty
+uh557n	Four times as heavy as empty
+1nwg8xm	Ten times as heavy as empty
+n07hzx	Every doubling adds the same speed. Twice doubled is four times.
+swx1mp	Hydrogen gives the fastest gas. What is its drawback?
+fqywnb	It is heavy
+h5macy	It burns too slowly
+81872w	It takes a lot of room
+tfbilv	Hydrogen is very light, so its tanks have to be large, and large tanks weigh more.
+14xr5gc	Where does saving one kilogram help most?
+1i2eb3r	On the second stage
+1bswm8b	On the first stage
+1o2ypft	It makes no difference
+ru8qs0	What travels all the way to orbit costs the most fuel. The first stage drops away early.
+ijj43n	The rocket equation: the speed gained is the speed of the gas, times the natural logarithm of full weight over empty weight.
+1hdurqk	The same, turned around: how much heavier the full rocket must be for the speed you need.
+1of24li	speed the rocket can gain, in m/s; say “delta-v”
+1jj97is	mass when full
+gogbwy	mass when the fuel is used up
+d8eugh	natural logarithm; ln 2 is 0.69
+1lmqetx	the number 2.718
+cj0hek	Weight when full
+dkiq1a	Weight when empty
+# lesson stages
+6xbb7i	An empty tank is dead weight. The trick is to leave it behind.
+1walj3s	Empty, but still heavy
+d68tl6	After two and a half minutes the first stage is empty. Its tanks and engines still weigh 22 t, almost three times as much as the payload. All further fuel would be spent on pushing empty metal.
+1ab6jyt	One stage falls short
+1ch4q4n	Suppose our rocket kept everything until the end. With the same fuel, metal and payload it would reach 7.9 km/s. Orbit needs about 9.3. With two stages it can reach 11.6. So far no rocket has reached orbit from Earth in one stage.
+1xhyddb	Let it go
+157yvz5	When the first stage is empty, it is unlocked and pushed away. A few seconds later the second stage lights its engine. What is left is less than a quarter of the weight at launch, and it can speed up quickly.
+og8c8i	Small stage, most of the speed
+133mw0r	The first stage weighs 422 t and gives 3.9 km/s. The second weighs only 112 t and gives 7.7 km/s. The first stage has the hard job of lifting everything through the thick air. The second is light, and its gas leaves faster.
+vwjzwr	Why not ten stages?
+gloxa1	A second stage adds 3.7 km/s, a third only 0.9. Every stage also needs its own engine and must separate at the right moment, so more can go wrong. That is why most rockets have two or three.
+nyscnc	Three ways to do it
+1wbsqzz	Stages can stand one above the other, or side by side, with boosters that burn from the start. And the first stage does not have to be lost: ours turns around, flies back and lands, so that it can fly again. For that it must save some fuel.
+fywz8o	Drawn almost five centuries ago
+1lrg4ja	In the sixteenth century Conrad Haas, head of an arsenal in Transylvania, described rockets with several stages. His manuscript was found in the archives of Sibiu, in Romania, only in 1961. He worked with weapons all his life, but wrote: “My advice is for more peace and no war.”
+gzy7cv	Why does a rocket drop its first stage?
+cpmwvq	To warn people below
+sc0jdf	To stop carrying empty tanks and engines
+1m2rhkm	Because the engines get too hot
+o43il0	The empty metal weighs almost three times as much as the payload. Without it, the rest of the fuel gives far more speed.
+1asif16	Which stage gives our rocket the most speed?
+fnjzem	The second stage
+zne3s8	The first stage
+1vjq47m	Both give the same
+1sayde2	The second stage gives 7.7 km/s and the first 3.9. The first stage has to lift everything.
+ecilxf	Why do rockets not have ten stages?
+1io8135	It is forbidden
+17kistl	They would be too light
+17xdzyk	Each further stage helps less, and more can go wrong
+1map519	A third stage adds far less than the second, while every stage needs its own engine and has to separate.
+1amroa7	What must a first stage do to land again?
+67r5ea	Save some fuel for the way back
+15tdom8	Carry the payload back down
+nelhfy	Reach orbit first
+yycqjz	It needs fuel to slow down and land. So it can give the payload a little less speed.
+105voiu	Every stage has a rocket equation of its own, and the speeds add up.
+yih74b	speed of all stages together, in m/s
+1ep12sz	speed of the gas of the first and the second stage
+1746jqs	whole rocket at launch
+d4vses	whole rocket when the first stage is empty
+xmj3ie	what is left after the first stage and the nose have dropped away
+8bw5ty	the same when the second stage is empty
+117ot9i	Share of the fuel in the first stage
 # glossary
 e7bk5a	The push of an engine. It is measured in newtons.
 16i5exl	Weight
@@ -256,6 +534,121 @@ o2gse1	What the rocket carries to space, such as a satellite.
 dyalcz	The place a rocket takes off from.
 i2gam0	Tonne (t)
 1huz707	1,000 kilograms.
+lvejsp	Turbopump
+ckftnr	The pumps of an engine together with the turbine that drives them.
+115tv5g	Turbine
+wrmox	A wheel with blades that is spun by a stream of gas.
+3cytd5	Injector
+143f3gt	The plate full of small holes through which fuel and oxygen enter the combustion chamber.
+cxmrzw	Cooling channels
+1ufngeu	Narrow channels in the wall of an engine. Cool fuel flows through them and carries the heat away.
+1oyvuey	Bar
+u20phe	A unit of pressure. The air around us presses with about 1 bar, and a car tyre holds about 2.5.
+329haq	Speed of sound
+os11as	How fast sound travels: about 0.34 km/s in the air around us, and much faster in hot gas.
+cssi2r	Delta-v (Δv)
+stbfbp	All the speed a rocket can gain with its fuel. For a low orbit it needs about 9.3 km/s.
+eu8rae	Mass ratio
+1mqe1ha	How many times heavier a rocket is full than empty.
+117oj97	Booster
+1isaqqa	A rocket at the side that helps during the first minutes. A first stage is often called a booster too.
+# drawing engine
+pkoww4	393 kg
+18yjicf	every second, in one engine:
+17p61hr	as heavy as five adults
+13mh6zt	Tank
+1y2iphn	Pump
+ppa69q	about 3 bar
+k5obmw	125 bar
+1o2ipjc	Small fire
+10riswh	Oxygen pump
+oryket	Fuel pump
+9h912a	9,800 kW
+1cr59r5	as strong as about 130 small cars
+1g4rm3p	a plate full of holes
+1h7ses4	Mixed well,
+1e55qvk	burns evenly
+448v09	Fire
+8rwse8	about 3,400 °C
+69ni6h	Cool fuel flows
+10nlj9n	through the wall
+b968wc	Steel melts at
+rp2y0v	about 1,500 °C
+1f1lzvd	The wall of the chamber, much enlarged
+ws4x1u	Held down
+10mbhw1	for a moment
+sqbw1r	All seven running well?
+yaqg9u	Then let go!
+# drawing equation
+dmg1p1	Airliner
+1sv0iwg	0.25 km/s
+v44sl8	Rocket to low orbit
+neezye	7.8 km/s
+p11k0c	to stay in orbit
+lao67n	climbing and air
+2yoljr	9.3 km/s
+etxkg1	in all
+zf1lr0	Full
+1pkdnod	1 t of fuel gives
+1661iio	+5 m/s
+zxemie	Almost empty
+bcflt4	144 t
+17hjehy	+21 m/s
+9t4veo	1 t
+zj5vpd	2 t
+1u1mcfr	4 t
+1h5aunc	Speed gained, km/s
+1rf72ju	Empty rocket
+1b3yqoi	Twice as heavy when full: always the same extra speed
+1phouqy	3.0 km/s
+ggru77	97 m³
+11huq4f	3.1 km/s
+15t0pqf	125 m³
+1n9d5k2	3.8 km/s
+1y85wo7	279 m³
+1y2q12z	Room for 100 tonnes
+1xb16fn	The rocket itself
+1f25z9b	First stage
+10z6nnx	17 kg
+8ivt0e	1 kg
+16ksstg	lighter
+1txgg8e	more payload
+jfgfkz	Second stage
+147fooj	What is carried furthest costs most
+yomt0f	Twice as heavy when full:
+14z1762	always the same extra speed
+# drawing nozzle
+1tufrdt	Closed: it presses on all sides
+is9kc2	and goes nowhere
+b0rfg3	Open below: it is pushed up
+1rg35ne	1.2 km/s
+v8jk9b	the speed of sound in this gas
+1pitglx	Narrower:
+azoack	faster
+yi95se	at the end
+1ujnkyd	Temperature
+1iz0z42	Pressure
+2w2xwg	Speed
+13plyo1	Chamber
+ori0sr	3,400 °C
+p77k7	3,000 °C
+y8futc	71 bar
+1llf32i	End
+jvjh4e	1,300 °C
+k9xl3v	0.9 bar
+18oqy14	The air presses the gas in
+1va9hbg	A little higher up
+dywuxu	The gas flows straight out
+1eait4s	It spreads: some push is lost
+rknjrg	1.0 m wide
+1udkgkq	2.1 m wide
+pv0r1a	Speed of the gas in space:
+vysrye	3.4 km/s
+1ntd2i	+14% push
+yfbpw	from each kilogram
+35xhna	Wider:
+18xe8va	faster still
+1exfyvk	Speed of the gas in space
 # drawing push
 axwgke	The ball goes left
 1deyef0	You go right
@@ -283,17 +676,38 @@ wawitx	7.6 MN
 1wwg10u	After 1 minute
 1ny6652	379 t
 1w7a6lo	2.2 × weight
-zxemie	Almost empty
 210uce	146 t
 uk6hm	5.7 × weight
 # drawing reusable
 148g15o	Second stage and payload
-1f25z9b	First stage
-vmiljz	Kerosene
 18mr7jb	Helium
 v70eaj	Which engines burn?
 1rcu2e6	Launch: all seven
 xv2to6	Slowing down: three
 17wekym	Landing: one
 cn1rki	First stage: flies back and lands
-jfgfkz	Second stage
+# drawing stages
+21wyjp	Empty tanks and engines
+u05odt	22 t
+1mud3n9	One stage
+1fvzla3	7.9 km/s
+us2hgc	Two stages
+4ivnzb	11.6 km/s
+1ty0wgz	Needed for orbit:
+1twmizu	The same fuel, metal and payload
+th9138	Second stage: lights its engine
+cj8brx	First stage: falls away
+458ybk	22 t less to carry
+xuvdh7	112 t
+4pjxfm	+7.7 km/s
+enwr3r	422 t
+deegio	+3.9 km/s
+amoasz	12.5 km/s
+1mov74b	Needed for orbit
+fxsjhg	Number of stages
+h120g3	One above the other
+121fgqv	most rockets
+lqjwsm	Beside each other
+vmkb9k	all burn from the start
+10v0t9e	The first flies back
+buix2j	and is used again

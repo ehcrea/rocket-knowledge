@@ -42,3 +42,19 @@ test('nothing shakes: a bolt on the rocket, worked out as the graphics chip does
   }
   console.log(`   shake: ${worst.toFixed(4)} points; without the trick ${naive.toFixed(1)}`); assert.ok(worst < 0.1); assert.ok(naive > 1);
 });
+// The Rocket builder and the launch must agree. The green mark tips every rocket over by 7 degrees, while the best angle depends on the design. So these designs all start with about 1.45 times their weight in thrust, and are flown with 7 and with 5 degrees.
+const A5 = new Function('PHYS', read('game/ascent.js').replace('TIP = 7 *', 'TIP = 5 *') + ';return ASCENT')(P);
+const fly = (R, A0 = A) => { const A = A0, S = A.start(R), gain = [0, 0]; let n = 0; while (!S.seen && S.phase !== 'end' && S.t < 1300 && n++ < 9e4) { A.pilot(S); const k = S.k, on = S.phase === 'up' || S.phase === 'push'; A.step(S); if (on) gain[k] += S.acc * A.DT; } return { S, gain }; };
+test('the builder and the flight give the same rocket the same speed', () => {
+  const R = P.build(P.OURS), { S, gain } = fly(R), s = R.s2, left = P.dv(s.ispv, s.dry + S.prop[1] + R.payload, s.dry + R.payload), sum = P.judge(P.OURS).sum;
+  assert.ok(S.seen); assert.ok(Math.abs((gain[0] + gain[1] + left) / sum - 1) < 0.01, `${gain[0] + gain[1] + left} ${sum}`);
+});
+test('what the builder says about orbit comes true in the simulated flight', () => {
+  let yes = 0, no = 0;
+  for (const low of ['kerosene', 'methane', 'hydrogen']) for (const up of ['kerosene', 'hydrogen']) for (const n of [7, 14]) {
+    const o = { ...P.OURS, low, up, n }, push = (prop) => P.judge({ ...o, prop }).push; let prop = 50; while (push(prop) > 1.45) prop += 5;
+    const top = P.most({ ...o, prop });
+    for (const f of [0.85, 1.35]) { const q = { ...o, prop, pay: top * f }, j = P.judge(q), got = [A, A5].some((a) => fly(j.R, a).S.seen); assert.equal(got, j.say === 'orbit', `${low} ${up} ${n} ${prop} t, payload ${q.pay.toFixed(1)} t: ${j.say}, flight ${got}`); got ? yes++ : no++; }
+  }
+  assert.ok(yes === 12 && no === 12);
+});

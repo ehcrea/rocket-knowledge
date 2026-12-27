@@ -42,6 +42,10 @@ main.wrap{padding-top:30px;padding-bottom:56px}main:focus{outline:none}.lead{fon
 .q{margin-top:12px}.q p.t{font-weight:600;margin-bottom:10px}.ans{display:grid;gap:8px}.ans button{text-align:left;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px}.ans button:hover{border-color:var(--or)}.ans .yes{border-color:var(--ok);background:#1B4032}.ans .no{border-color:var(--no);background:#4A2726}.why{margin-top:10px}
 .eq{font:600 22px/1.4 Archivo,Inter,sans-serif;color:#FFD2A8}.dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:10px 0 0}.dl dt{font-weight:600;color:#FFD2A8}.dl dd{margin:0}
 .calc label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;margin-top:10px}.calc input{grid-column:1/-1;width:100%}.res{margin-top:14px;font-size:18px;font-weight:600}
+.rb svg{display:block;width:100%;height:auto}.rl{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);padding:0 10px;background:#101F36;color:#D5DEE8;font-size:15px}.tile.wide{margin-top:26px;border-color:#6B5334}.tile.wide+.grid{margin-top:16px}
+.verdict{margin-top:14px;border-left:6px solid var(--no)}.verdict.ok{border-left-color:var(--ok)}.verdict p{margin-top:4px;font-size:17px}.rbt{margin-top:16px;align-items:start}.pick{margin-top:16px}.pick p{font-weight:600}.pick .seg{margin:7px 0 0}.pick .seg button{min-height:44px}
+.spd{position:relative;display:flex;height:38px;margin:14px 0 10px;background:var(--card2);border-radius:8px}.spd i{display:block;height:100%}.spd i:first-child{border-radius:8px 0 0 8px}.spd u{position:absolute;top:-7px;bottom:-7px;width:3px;background:#fff}.key{list-style:none;margin:0 0 6px;padding:0}.key i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:9px}
+.nums{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 16px;margin:16px 0 0}.nums dt{color:var(--soft)}.nums dd{margin:0;font-weight:600;text-align:right}.goals{list-style:none;margin:10px 0 0;padding:0}.goals li{display:flex;gap:12px;margin-top:10px}.goals b{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);text-align:center;line-height:24px}.goals .done b{background:#1B4032;border-color:var(--ok)}.goals em{font-style:normal;color:#B9F0C6;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips a{padding:8px 13px;border:1px solid var(--line);border-radius:99px;background:var(--card);text-decoration:none;color:var(--ink);font-size:15px}.chips a:hover{border-color:var(--or)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}.tile{display:block;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}.tile:hover{border-color:var(--or);transform:translateY(-2px)}.tile p{color:var(--soft);margin-top:6px}.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;margin-top:12px;background:#1B4032;color:#B9F0C6}.tag.soon{background:#33415A;color:#D5DEE8}
 .hero{display:grid;gap:22px}.hero .stage .lead{display:none}.hero .row{margin-top:20px}
@@ -52,7 +56,7 @@ main.wrap{padding-top:30px;padding-bottom:56px}main:focus{outline:none}.lead{fon
 .hint{display:none;color:var(--soft);font-size:14px;margin-top:8px}
 @keyframes rk-in{0%{opacity:0;transform:translateY(8px)}}
 @media (max-width:1060px){.menu{display:block}.tabs{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 16px}.tabs.open{display:flex}.tabs a{padding:12px 14px;font-size:17px}}
-@media (max-width:820px){.two,.grid{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){.verdict{position:sticky;top:64px;z-index:5;box-shadow:0 8px 18px #0009;padding:12px 16px}.two,.grid{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.wrap{padding:0 16px}.top .wrap{gap:10px;min-height:58px}.brand{font-size:16px;white-space:normal}.pan .pic{width:820px}.pan.tall .pic{width:760px}.hint{display:block}.plist{columns:1}.m3{height:66vh;min-height:430px}.say p{font-size:17px}.seg a{padding:8px 11px;font-size:14.5px}.card{padding:16px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -68,7 +72,7 @@ main.wrap{padding-top:30px;padding-bottom:56px}main:focus{outline:none}.lead{fon
 
 <sc-if value="{{is.home}}"><div class="hero">
   <div><h1>How do rockets work?</h1><p class="lead">Take a rocket apart, find out what each part does, and learn step by step what it takes to reach space.</p>
-  <div class="row"><a class="btn go" href="#rockets/reusable/out">Explore the rocket</a><a class="btn" href="#learn/push/1">Start with the first lesson</a></div></div>
+  <div class="row"><a class="btn go" href="#rockets/reusable/out">Explore the rocket</a><a class="btn" href="#learn/push/1">Start with the first lesson</a><a class="btn" href="#build">Build your own rocket</a></div></div>
   <a class="stage" href="#rockets/reusable/out" aria-label="Explore the rocket"><div class="pic"><sc-draw name="reusable-out"><div class="wait">Loading the drawing…</div></sc-draw></div></a>
 </div>
 <div class="grid"><sc-for list="{{tiles}}" as="x"><a class="card tile" href="{{x.href}}"><h2>{{x.label}}</h2><p>{{x.text}}</p><span class="{{x.tagCls}}">{{x.tag}}</span></a></sc-for></div></sc-if>
@@ -90,8 +94,24 @@ main.wrap{padding-top:30px;padding-bottom:56px}main:focus{outline:none}.lead{fon
 </sc-if>
 
 <sc-if value="{{is.learn}}"><h1>How it works</h1><p class="lead">Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.</p>
+  <a class="card tile wide" href="#build"><h2>Rocket builder</h2><p>Choose fuel, engines, stages and material, and find out whether your rocket reaches orbit.</p></a>
   <div class="grid"><sc-for list="{{lessons}}" as="l"><a class="card tile" href="{{l.href}}"><p class="kick">{{l.group}}</p><h2>{{l.title}}</h2><p>{{l.lead}}</p></a></sc-for></div>
-  <p class="lead">More lessons are on the way: inside the engine, fuels, stages, materials and orbits.</p></sc-if>
+  <p class="lead">More lessons are on the way: fuels, materials and orbits.</p></sc-if>
+
+<sc-if value="{{is.build}}"><h1>Rocket builder</h1><p class="lead">Choose the parts and see whether your rocket can reach a low orbit. Every number is worked out as you move a slider.</p>
+  <div class="stage rb" style="margin-top:20px"><svg viewBox="{{B.box}}" role="img" aria-label="{{B.alt}}"><defs><linearGradient id="rbs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2233" stop-opacity=".3"></stop><stop offset=".22" stop-color="#fff" stop-opacity=".38"></stop><stop offset=".5" stop-color="#fff" stop-opacity="0"></stop><stop offset="1" stop-color="#0B2233" stop-opacity=".5"></stop></linearGradient></defs><sc-for list="{{B.shapes}}" as="p"><path d="{{p.d}}" fill="{{p.c}}" stroke="#0B2233" stroke-width="1.4"></path></sc-for><sc-for list="{{B.shades}}" as="p"><path d="{{p.d}}" fill="url(#rbs)"></path></sc-for><path d="{{B.man}}" fill="#F5A25A"></path><path d="{{B.ruler}}" stroke="#A9B4BA" stroke-width="1.500" fill="none"></path></svg><p class="rl">{{B.length}}</p></div>
+  <section class="{{B.sayCls}}" aria-live="polite"><h2>{{B.say}}</h2><p>{{B.hint}}</p></section>
+  <div class="two rbt"><section class="card calc"><h2>Your rocket</h2>
+    <sc-for list="{{B.slides}}" as="c"><label><span>{{c.name}}</span><b>{{c.show}}</b><input type="range" min="{{c.min}}" max="{{c.max}}" step="{{c.step}}" value="{{c.v}}" aria-valuetext="{{c.show}}" onInput="{{c.on}}"></label></sc-for>
+    <sc-for list="{{B.picks}}" as="g"><div class="pick" role="group" aria-label="{{g.name}}"><p>{{g.name}}</p><div class="seg"><sc-for list="{{g.list}}" as="x"><button aria-pressed="{{x.on}}" onClick="{{x.pick}}">{{x.name}}</button></sc-for></div></div></sc-for>
+    <button class="btn" style="margin-top:16px" onClick="{{B.reset}}">Back to our rocket</button></section>
+  <div><section class="card"><h2>How fast can it go?</h2><div class="spd"><sc-for list="{{B.bars}}" as="b"><i style="{{b.css}}"></i></sc-for><u style="{{B.needCss}}"></u></div>
+    <ul class="key"><sc-for list="{{B.bars}}" as="b"><li><i style="{{b.dot}}"></i>{{b.text}}</li></sc-for></ul><p class="soft">{{B.needText}}</p>
+    <dl class="nums"><sc-for list="{{B.facts}}" as="f"><dt>{{f.0}}</dt><dd>{{f.1}}</dd></sc-for></dl></section>
+  <section class="card" style="margin-top:16px"><h2>Can you do this?</h2><ul class="goals"><sc-for list="{{B.goals}}" as="g"><li class="{{g.cls}}"><b aria-hidden="true">{{g.mark}}</b><span>{{g.text}} <em>{{g.state}}</em></span></li></sc-for></ul></section></div></div>
+  <section class="sec"><h2>How the builder works</h2><div class="card"><p>It uses the same formulas as the lessons and our own rocket. All engines of the first stage are equally strong, the fuel is divided between the stages in a fixed way, and the engines higher up are made to fit. The weights of tanks are estimates, so a real design would come out a little different. The most payload is a limit: real rockets keep some fuel in reserve, and a stage that lands needs some too.</p>
+    <div class="chips" style="margin-top:14px"><a href="#learn/equation/1">The rocket equation</a><a href="#learn/stages/1">Why rockets have stages</a><a href="#learn/nozzle/1">Why the nozzle has that shape</a></div></div></section>
+  <section class="sec"><h2>Sources</h2><ul><li><a href="https://nss.org/settlement/nasa/Nowicki/SPBI1LF.HTM" rel="noopener">National Space Society: Liquid fuels compared</a></li><li><a href="https://www.nasa.gov/news-release/nasa-tests-game-changing-composite-cryogenic-fuel-tank/" rel="noopener">NASA: Tests of a tank of carbon fibre</a></li></ul></section></sc-if>
 
 <sc-if value="{{is.lesson}}"><p class="kick">{{L.group}}</p><h1>{{L.title}}</h1><p class="lead">{{L.lead}}</p>
   <div class="stage lsn" style="margin-top:20px"><div class="pic"><sc-draw name="{{L.draw}}"><div class="wait" style="{{L.waitBox}}">{{waitText}}</div></sc-draw></div></div>
@@ -101,10 +121,11 @@ main.wrap{padding-top:30px;padding-bottom:56px}main:focus{outline:none}.lead{fon
   <section class="sec"><h2>Check yourself</h2><sc-for list="{{L.qs}}" as="q"><div class="card q"><p class="t">{{q.q}}</p><div class="ans"><sc-for list="{{q.a}}" as="a"><button class="{{a.cls}}" onClick="{{a.pick}}">{{a.text}}</button></sc-for></div><sc-if value="{{q.done}}"><p class="why" aria-live="polite"><b>{{q.verdict}}</b> {{q.why}}</p></sc-if></div></sc-for></section>
   <section class="sec"><h2>Go deeper</h2><button class="btn" aria-expanded="{{L.deepOpen}}" onClick="{{L.toggleDeep}}">{{L.deepText}}</button>
     <sc-if value="{{L.deepOpen}}"><div class="two"><div class="card"><sc-for list="{{L.eqs}}" as="e"><div style="margin-bottom:18px"><p class="eq">{{e.0}}</p><p>{{e.1}}</p></div></sc-for><h3>What the letters mean</h3><dl class="dl"><sc-for list="{{L.syms}}" as="s"><dt>{{s.0}}</dt><dd>{{s.1}}</dd></sc-for></dl></div>
-    <div><div class="card"><h3>Worked example: our rocket at launch</h3><sc-for list="{{L.ex}}" as="x"><p style="margin-top:8px">{{x}}</p></sc-for></div>
+    <div><div class="card"><h3>{{L.exTitle}}</h3><sc-for list="{{L.ex}}" as="x"><p style="margin-top:8px">{{x}}</p></sc-for></div>
     <div class="card calc" style="margin-top:16px"><h3>Try it yourself</h3><sc-for list="{{L.calc}}" as="c"><label><span>{{c.name}}</span><b>{{c.show}}</b><input type="range" min="{{c.min}}" max="{{c.max}}" step="{{c.step}}" value="{{c.v}}" onInput="{{c.on}}"></label></sc-for><p class="res" aria-live="polite">{{L.res}}</p><p class="soft">{{L.res2}}</p></div></div></div></sc-if></section>
   <section class="sec"><h2>Words</h2><div class="chips"><sc-for list="{{L.words}}" as="w"><a href="{{w.href}}">{{w.term}}</a></sc-for></div></section>
   <section class="sec"><h2>Sources</h2><ul><sc-for list="{{L.sources}}" as="s"><li><a href="{{s.1}}" rel="noopener">{{s.0}}</a></li></sc-for></ul><p class="soft">Our rocket is our own design. Its numbers are worked out from the values shown on its page.</p></section>
+  <div class="row" style="margin-top:28px"><a class="btn go" href="{{L.on.href}}">{{L.on.text}}</a><a class="btn" href="#learn">All lessons</a></div>
 </sc-if>
 
 <sc-if value="{{is.soon}}"><h1>{{soon.title}}</h1><p class="lead">{{soon.text}}</p><div class="row" style="margin-top:22px"><a class="btn go" href="#learn/push/1">Start with the first lesson</a><a class="btn" href="#rockets/reusable/out">Explore the rocket</a></div></sc-if>
@@ -139,7 +160,58 @@ const PHYS = (() => {
   const twr = (T, m) => T / (m * G0);
   const accel = (T, m) => T / m - G0;
   const dv = (isp, m0, m1) => isp * G0 * Math.log(m0 / m1);
-  return { G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv };
+
+
+  const GAS = { g: 1.2, Rg: 370, T: 3650, pc: 1.25e7 };
+  function nozzle(ratio) {
+    const { g, Rg, T, pc } = GAS, k = (g - 1) / 2, area = (M) => Math.pow((1 + k * M * M) * 2 / (g + 1), (g + 1) / (2 * (g - 1))) / M;
+    let a = 1, b = 30; for (let i = 0; i < 60; i++) { const m = (a + b) / 2; if (area(m) < ratio) a = m; else b = m; }
+    const M = a, Te = T / (1 + k * M * M), pe = pc * Math.pow(Te / T, g / (g - 1)), v = M * Math.sqrt(g * Rg * Te);
+    const flux = pc * Math.sqrt(g / (Rg * T)) * Math.pow(2 / (g + 1), (g + 1) / (2 * (g - 1)));
+    return { M, T: Te, p: pe, v, push: (pa) => v + (pe - pa) * ratio / flux };
+  }
+
+  const throat = (q) => q / (GAS.pc * Math.sqrt(GAS.g / (GAS.Rg * GAS.T)) * Math.pow(2 / (GAS.g + 1), (GAS.g + 1) / (2 * (GAS.g - 1))));
+  const BELL = { pad: (ROCKET.s1.Tv - ROCKET.s1.T0) / P0 / throat(flow(ROCKET.s1.T0, ROCKET.s1.isp0)), space: 90 };
+  const airp = (h) => P0 * Math.exp(-h / 7000);
+
+  const PUMP = { dp: 1.8e7, eta: 0.7 }, pump = (q, dp, rho, eta) => q * dp / rho / eta;
+
+
+  const FUELS = { kerosene: { rho: 1026, isp: 1 }, methane: { rho: 801, isp: 368.3 / 354.6 }, hydrogen: { rho: 358, isp: 455.9 / 354.6 } };
+  const MATS = { aluminium: 1, steel: 1.4, carbon: 0.7 };
+  const ENG = 150;
+  const NEED = 9300;
+  const SPLIT = { 1: [1], 2: [400 / 508, 108 / 508], 3: [0.74, 0.2, 0.06] };
+
+
+  const s1 = ROCKET.s1, s2 = ROCKET.s2, KT = (s2.dry - s2.Tv / G0 / ENG) / (s2.prop / FUELS.kerosene.rho);
+  const LEGS = (s1.dry - s1.Tv / G0 / ENG - KT * s1.prop / FUELS.kerosene.rho) / s1.prop, R2 = s2.Tv / G0 / (s2.dry + s2.prop + ROCKET.payload + ROCKET.fairing);
+  const OURS = { pay: 8, prop: 508, n: 7, stages: 2, low: 'kerosene', up: 'kerosene', mat: 'aluminium' };
+  function build(o) {
+    const payload = o.pay * 1e3, fairing = 1000 + 0.1 * payload, st = []; let above = payload + fairing;
+    const props = SPLIT[o.stages].map((x) => x * o.prop * 1e3);
+    for (let i = o.stages - 1; i >= 0; i--) {
+      const prop = props[i], F = FUELS[i ? o.up : o.low], vol = prop / F.rho, tank = KT * MATS[o.mat] * vol; let s;
+      if (i) { const Tv = R2 * G0 * (prop + tank + above) / (1 - R2 / ENG); s = { dry: tank + Tv / G0 / ENG, prop, n: 1, Tv, ispv: s2.ispv * F.isp, vol }; }
+      else { const T0 = s1.T0 / s1.n * o.n, Tv = s1.Tv / s1.n * o.n; s = { dry: tank + Tv / G0 / ENG + LEGS * prop, prop, n: o.n, T0, Tv, isp0: s1.isp0 * F.isp, ispv: s1.ispv * F.isp, vol }; }
+      st.unshift(s); above += s.dry + prop;
+    }
+    return { payload, fairing, st, s1: st[0], s2: st[1], m0: above };
+  }
+
+  function speed(R) {
+    const st = R.st || [R.s1, R.s2], out = []; let m = st.reduce((a, s) => a + s.dry + s.prop, R.payload + R.fairing);
+    st.forEach((s, i) => { out.push(dv(i ? s.ispv : (s.isp0 + 3 * s.ispv) / 4, m, m - s.prop)); m -= s.prop + s.dry + (i ? 0 : R.fairing); });
+    return out;
+  }
+  function judge(o) {
+    const R = build(o), by = speed(R), sum = by.reduce((a, b) => a + b, 0), push = twr(R.s1.T0, R.m0);
+    return { R, by, sum, push, spare: sum - NEED, say: push <= 1 ? 'heavy' : push < 1.2 ? 'slow' : sum < NEED ? 'short' : 'orbit' };
+  }
+
+  function most(o) { let a = 0, b = 400; for (let i = 0; i < 40; i++) { const c = (a + b) / 2; if (judge(Object.assign({}, o, { pay: c })).say === 'orbit') a = c; else b = c; } return a; }
+  return { G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv, GAS, nozzle, BELL, throat, airp, PUMP, pump, FUELS, MATS, NEED, OURS, build, speed, judge, most };
 })();
 /*end PHYS*/
 /*H3D*/
@@ -169,7 +241,7 @@ const H3D = (() => {
   };
 })();
 /*end H3D*/
-/*i18n*/const I18N_FILES = {"tr": "lang/tr.js?v=0bd1dcf7a7", "nl": "lang/nl.js?v=258d471e00", "de": "lang/de.js?v=4b082e506e"};/*endi18n*/
+/*i18n*/const I18N_FILES = {"tr": "lang/tr.js?v=3848de0a14", "nl": "lang/nl.js?v=eba9cb7e87", "de": "lang/de.js?v=6e847785b0"};/*endi18n*/
 /*draws*/const DRAW_FILES = {};/*enddraws*/
 let LANG = window.RK_LANG || 'en';
 const LANGS = [['en', 'English'], ['tr', 'Türkçe'], ['nl', 'Nederlands'], ['de', 'Deutsch']];
@@ -178,7 +250,9 @@ function hkey(str){ let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h
 function t(en){ if (!en || LANG === 'en') return en; const d = (window.RK_I18N || {})[LANG]; return (d && d[hkey(en)]) || en; }
 const tf = (en, v) => t(en).replace(/\{(\w+)\}/g, (_, k) => v[k]);
 const nf = (v, d) => Number(v).toLocaleString(LANG === 'en' ? 'en-GB' : LANG, { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
-window.RK_T = t;
+// a bare number in a drawing: 1.5% is 1,5% in Dutch, 1,5 % in German and %1,5 in Turkish
+const bare = (s) => (LANG === 'en' ? s : s.replace('.', ',').replace(/^([-+]?)([\d,]+)%$/, LANG === 'tr' ? '$1%$2' : LANG === 'de' ? '$1$2 %' : '$1$2%'));
+window.RK_T = (s) => (/^[-+]?\d+(\.\d+)?%?$/.test(s) ? bare(s) : t(s));
 // Drawings are files of their own (draw/*.js), fetched when a page first needs one.
 const drawBusy = {}, narrow = window.matchMedia ? matchMedia('(max-width:640px)') : {}; // on a phone a lesson shows its upright pictures
 window.RK_NEED = (name) => {
@@ -221,15 +295,140 @@ const LESSONS = [
   syms: [['F', 'thrust, in newtons (N); 1 MN is a million newtons'], ['ṁ', 'mass of gas per second, in kg/s'], ['v_e', 'effective speed of the gas, in m/s'], ['v', 'real speed of the gas at the end of the nozzle, in m/s'], ['p_e', 'pressure of the gas at the end of the nozzle, in Pa'], ['p_a', 'pressure of the air outside, in Pa'], ['A_e', 'area of the end of the nozzle, in m²'], ['m', 'mass of the whole rocket at that moment, in kg'], ['g', 'gravity, 9.81 m/s²'], ['a', 'gain in speed every second, in m/s²']],
   words: ['thrust', 'weight', 'newton', 'nozzle', 'propellant', 'exhaust-speed', 'thrust-to-weight', 'vacuum'],
   sources: [['NASA: Rocket thrust', 'https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-thrust'], ['NASA: How rockets work (PDF)', 'https://www.nasa.gov/wp-content/uploads/2012/03/rockets-guide-20-how-rockets-work.pdf'], ['Popular Science: the New York Times correction', 'https://www.popsci.com/military-aviation-amp-space/article/2009-07/new-york-times-nasa-youre-right-rockets-do-work-space']] },
+{ id: 'engine', group: 'Thrust', title: 'Inside a rocket engine',
+  lead: 'A small room with a fierce fire, and pumps strong enough to keep feeding it.',
+  steps: [
+    ['A fire that eats 393 kg a second', 'Every second, each engine of our first stage burns 393 kg of fuel and oxygen: as heavy as five adults. All of it burns in a room smaller than a bathtub, the combustion chamber.'],
+    ['Pushing against the pressure', 'In the chamber the pressure is 125 bar, about fifty times that in a car tyre. Tanks that strong would be far too heavy. So the tanks hold only about 3 bar, and pumps force the fuel and the oxygen into the chamber.'],
+    ['A small fire drives the pumps', 'A little of the fuel burns in a separate small chamber. Its gas spins a turbine, and the turbine turns the pumps. In our engine they need 9,800 kW, as much as about 130 small cars. Together they are called a turbopump.'],
+    ['Mixing well', 'Fuel and oxygen enter through the injector, a metal plate full of small holes. It breaks them into fine jets that meet and mix. If they mix badly, the fire burns unevenly and can start to shake the engine.'],
+    ['Hotter than the metal can stand', 'The fire is about 3,400 °C, while steel melts at about 1,500 °C. The wall survives because cool fuel first flows through narrow channels inside it and carries the heat away. Then that same fuel is burned.'],
+    ['First run, then let go', 'The engines start while strong arms still hold the rocket down. Computers check all seven for a moment. If one does not run well, they are all switched off and the rocket stays on the ground. If all is well, the arms let go.'],
+  ],
+  alt: 'Moving picture of the lesson. The text below describes each step.',
+  storyTitle: 'Bombs inside an engine',
+  story: 'In June 1962 the fire in an F-1 engine, made for the Moon rocket Saturn V, began to shake and destroyed the engine. To find a cure, the engineers set off small bombs inside running engines on purpose, to see whether the fire would calm down again. With a better injector, divided by copper walls, it did.',
+  questions: [
+    { q: 'Why does a large rocket engine need pumps?', a: ['To push fuel and oxygen into the high pressure of the chamber', 'To pump the hot gas out of the nozzle', 'To fill the tanks before launch'], c: 0, why: 'The pressure in the chamber is far higher than in the tanks. Without pumps the hot gas would push the fuel back.' },
+    { q: 'What keeps the wall of the chamber from melting?', a: ['It is made of metal that cannot melt', 'Cool fuel flows through channels in the wall', 'Cold air blows past the outside'], c: 1, why: 'The fuel takes up the heat on its way to the injector. The fire is more than twice as hot as melting steel.' },
+    { q: 'What turns the pumps of our engine?', a: ['A large battery', 'The wind during the flight', 'A turbine, spun by the gas of a small fire'], c: 2, why: 'A little fuel burns in a small chamber of its own. Its gas spins the turbine. Some small rockets do use batteries.' },
+    { q: 'Why is the rocket held down for a moment after the engines start?', a: ['To warm up the launch pad', 'To check that all engines run well', 'To burn some fuel, so that it is light enough'], c: 1, why: 'Until the arms let go, everything can still be switched off safely.' },
+  ],
+  eqs: [['P = ṁ · Δp / (ρ · η)', 'The power a pump needs: how much it moves, times how much pressure it adds. Part of the power is lost, and η says how much is left.']],
+  syms: [['P', 'power for the pumps, in watts (W); 1 kW is 1,000 W'], ['ṁ', 'mass of fuel and oxygen per second, in kg/s'], ['Δp', 'pressure that the pump adds, in Pa; 1 bar is 100,000 Pa'], ['ρ', 'mass of 1 m³ of fuel and oxygen together, in kg'], ['η', 'share of the power that reaches the liquid']],
+  words: ['combustion-chamber', 'turbopump', 'turbine', 'injector', 'cooling-channels', 'bar', 'liquid-oxygen', 'propellant'],
+  sources: [['NASA: Liquid rocket engine', 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/liquid-rocket-engine/'], ['NASA: Stages to Saturn, the engines', 'https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch4.htm']] },
+{ id: 'nozzle', group: 'Thrust', title: 'Why the nozzle has that shape',
+  lead: 'First narrow, then wide: that odd shape turns heat into speed.',
+  steps: [
+    ['One way out', 'Hot gas presses in every direction. In a closed ball all those pushes cancel out. Make a hole at the bottom, and nothing pushes down there any more, while the gas still pushes against the top. So the ball goes up.'],
+    ['Narrower: faster', 'Squeeze a garden hose and the water comes out faster. Gas does the same on its way to the narrowest place, the throat. There it reaches the speed of sound, which in this hot gas is 1.2 km/s. Making the throat narrower does not make the gas any faster.'],
+    ['Wider: faster still', 'Now something surprising happens. Gas that moves faster than sound speeds up when the way gets wider. It spreads out and pushes itself forward. At the end of the nozzle it does 3.0 km/s, almost nine times as fast as sound in the air around us.'],
+    ['Heat becomes speed', 'That speed is not free. On the way through the nozzle the gas cools from 3,400 to about 1,300 °C, and its pressure falls from 125 bar to less than 1. The nozzle has turned heat and pressure into speed.'],
+    ['One size does not fit everywhere', 'The pressure at the end of the nozzle should match the air outside. Every nozzle is exactly right at one height only. Lower down the air squeezes the gas, and higher up the gas spreads out after the nozzle, where it no longer pushes.'],
+    ['Two stages, two nozzles', 'The first stage starts in thick air, so its nozzles are 1.0 m wide. The second stage works where there is almost no air: its nozzle is 2.1 m wide. The gas has more room to spread, leaves faster, and gives 14% more push from each kilogram.'],
+  ],
+  alt: 'Moving picture of the lesson. The text below describes each step.',
+  storyTitle: 'Borrowed from a steam engine',
+  story: 'The shape is older than space rockets. The Swedish engineer Gustaf de Laval used it around 1890 to drive a turbine with fast jets of steam. In 1915 the American Robert Goddard measured ordinary rockets and found that they turned only about 2% of their energy into speed. With a nozzle like De Laval’s he reached up to 63%.',
+  questions: [
+    { q: 'What happens to the gas in the throat of the nozzle?', a: ['It stops for a moment', 'It reaches the speed of sound', 'It cools down to the temperature of the air'], c: 1, why: 'In this hot gas the speed of sound is about 1.2 km/s, more than three times as fast as in air.' },
+    { q: 'What happens after the throat, where the nozzle gets wider?', a: ['The gas goes even faster', 'The gas slows down, like water in a wide river', 'The speed stays the same'], c: 0, why: 'Below the speed of sound a wider way slows the gas down. Above it, a wider way speeds the gas up.' },
+    { q: 'Where does the speed of the gas come from?', a: ['From the pumps alone', 'From the air around the nozzle', 'From the heat and pressure of the gas'], c: 2, why: 'The gas leaves much cooler than it came in. The heat it lost has become speed.' },
+    { q: 'Why does the second stage have a much wider nozzle?', a: ['Because it carries less weight', 'Because it works where there is almost no air', 'Because it burns another fuel'], c: 1, why: 'Without air pressing back, the gas can spread further inside the nozzle. In thick air the gas would break away from the wall of such a wide nozzle.' },
+  ],
+  eqs: [['a = √(γ · R · T)', 'The speed of sound in a gas. The gas in the throat moves at this speed.'], ['v = √( 2γ/(γ−1) · R · T_c · (1 − (p_e/p_c)^((γ−1)/γ)) )', 'The speed at the end of the nozzle. The further the pressure falls from p_c to p_e, the faster the gas.']],
+  syms: [['a', 'speed of sound, in m/s'], ['v', 'speed of the gas at the end, in m/s'], ['γ', 'how the gas stores heat; about 1.2 here'], ['R', 'gas constant of this gas, 370 J/(kg·K)'], ['T', 'temperature at that place, in kelvin (K); 0 °C is 273 K'], ['T_c', 'temperature in the chamber, in K'], ['p_c', 'pressure in the chamber'], ['p_e', 'pressure at the end of the nozzle']],
+  words: ['nozzle', 'throat', 'speed-of-sound', 'bar', 'exhaust-speed', 'vacuum'],
+  sources: [['NASA: Nozzle design', 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/nozzle-design'], ['NASA: Robert Goddard and his rockets', 'https://pwg.gsfc.nasa.gov/stargaze/Sgoddard.htm']] },
+{ id: 'equation', group: 'Design', title: 'The rocket equation',
+  lead: 'Why a rocket is almost all fuel, and why so little of it reaches space.',
+  steps: [
+    ['It is all about speed', 'To stay in a low orbit you need 7.8 km/s. Climbing against gravity and pushing through the air cost about 1.5 km/s more. So a rocket must be able to reach about 9.3 km/s. An airliner flies at 0.25.'],
+    ['Fuel must carry fuel', 'Burning one tonne of fuel gives our full rocket only 5 m/s more. When the first stage is almost empty, the same tonne gives 21 m/s. The first fuel you burn is mostly used to lift the fuel you will burn later.'],
+    ['Doubling the weight, adding the speed', 'What counts is how much heavier the rocket is full than empty. Twice as heavy gives 2.1 km/s. For another 2.1 it must be four times as heavy, then eight times. The speed goes up in equal steps, but the weight doubles every time.'],
+    ['Faster gas helps', 'The faster the gas leaves, the more speed you get from the same weight. Hydrogen gives the fastest gas, but it is so light that it needs almost three times the room of kerosene. Larger tanks are heavier tanks, so there is always a price.'],
+    ['Almost everything is fuel', 'On the launch pad, 93% of our rocket is fuel and oxygen and 5% is the rocket itself. Only 1.5% is payload. A full can of soda is about 94% soda, so a rocket is about as light for its contents as a can.'],
+    ['Every kilogram counts', 'Save 1 kg on the second stage, and you can carry 1 kg more payload. On the first stage you must save 17 kg for that, because it drops away early. That is why the lightest and most expensive materials go to the top.'],
+  ],
+  alt: 'Moving picture of the lesson. The text below describes each step.',
+  storyTitle: 'A teacher who worked it out',
+  story: 'Konstantin Tsiolkovsky lost his hearing when he was ten and had to leave school, so he taught himself. He became a mathematics teacher in Russia, and in 1903, months before the first aeroplane flew, he published the equation that every rocket still obeys. He never built a rocket himself.',
+  questions: [
+    { q: 'What decides how much speed a rocket can gain?', a: ['Only the size of its tanks', 'How fast its gas leaves, and how much heavier it is full than empty', 'How strong its engines are'], c: 1, why: 'A small and a large rocket with the same gas and the same share of fuel reach the same speed.' },
+    { q: 'A rocket is twice as heavy full as empty and gains 2 km/s. How heavy must it be when full to gain 4 km/s?', a: ['Three times as heavy as empty', 'Four times as heavy as empty', 'Ten times as heavy as empty'], c: 1, why: 'Every doubling adds the same speed. Twice doubled is four times.' },
+    { q: 'Hydrogen gives the fastest gas. What is its drawback?', a: ['It is heavy', 'It burns too slowly', 'It takes a lot of room'], c: 2, why: 'Hydrogen is very light, so its tanks have to be large, and large tanks weigh more.' },
+    { q: 'Where does saving one kilogram help most?', a: ['On the second stage', 'On the first stage', 'It makes no difference'], c: 0, why: 'What travels all the way to orbit costs the most fuel. The first stage drops away early.' },
+  ],
+  eqs: [['Δv = v_e · ln(m_0 / m_1)', 'The rocket equation: the speed gained is the speed of the gas, times the natural logarithm of full weight over empty weight.'], ['m_0 / m_1 = e^(Δv / v_e)', 'The same, turned around: how much heavier the full rocket must be for the speed you need.']],
+  syms: [['Δv', 'speed the rocket can gain, in m/s; say “delta-v”'], ['v_e', 'effective speed of the gas, in m/s'], ['m_0', 'mass when full'], ['m_1', 'mass when the fuel is used up'], ['ln', 'natural logarithm; ln 2 is 0.69'], ['e', 'the number 2.718']],
+  words: ['delta-v', 'mass-ratio', 'exhaust-speed', 'propellant', 'payload', 'orbit', 'stage'],
+  sources: [['NASA: Ideal rocket equation', 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation'], ['ESA: Konstantin Tsiolkovsky', 'https://www.esa.int/Our_Activities/Human_and_Robotic_Exploration/Exploration/Konstantin_Tsiolkovsky'], ['IIT Madras: It is rocket science (the paper of 1903)', 'https://shaastramag.iitm.ac.in/time-machine/it-rocket-science'], ['National Space Society: Liquid fuels compared', 'https://nss.org/settlement/nasa/Nowicki/SPBI1LF.HTM'], ['The Tyranny of the Rocket Equation (the soda can)', 'https://everything-everywhere.com/the-tyranny-of-the-rocket-equation/']] },
+{ id: 'stages', group: 'Design', title: 'Why rockets have stages',
+  lead: 'An empty tank is dead weight. The trick is to leave it behind.',
+  steps: [
+    ['Empty, but still heavy', 'After two and a half minutes the first stage is empty. Its tanks and engines still weigh 22 t, almost three times as much as the payload. All further fuel would be spent on pushing empty metal.'],
+    ['One stage falls short', 'Suppose our rocket kept everything until the end. With the same fuel, metal and payload it would reach 7.9 km/s. Orbit needs about 9.3. With two stages it can reach 11.6. So far no rocket has reached orbit from Earth in one stage.'],
+    ['Let it go', 'When the first stage is empty, it is unlocked and pushed away. A few seconds later the second stage lights its engine. What is left is less than a quarter of the weight at launch, and it can speed up quickly.'],
+    ['Small stage, most of the speed', 'The first stage weighs 422 t and gives 3.9 km/s. The second weighs only 112 t and gives 7.7 km/s. The first stage has the hard job of lifting everything through the thick air. The second is light, and its gas leaves faster.'],
+    ['Why not ten stages?', 'A second stage adds 3.7 km/s, a third only 0.9. Every stage also needs its own engine and must separate at the right moment, so more can go wrong. That is why most rockets have two or three.'],
+    ['Three ways to do it', 'Stages can stand one above the other, or side by side, with boosters that burn from the start. And the first stage does not have to be lost: ours turns around, flies back and lands, so that it can fly again. For that it must save some fuel.'],
+  ],
+  alt: 'Moving picture of the lesson. The text below describes each step.',
+  storyTitle: 'Drawn almost five centuries ago',
+  story: 'In the sixteenth century Conrad Haas, head of an arsenal in Transylvania, described rockets with several stages. His manuscript was found in the archives of Sibiu, in Romania, only in 1961. He worked with weapons all his life, but wrote: “My advice is for more peace and no war.”',
+  questions: [
+    { q: 'Why does a rocket drop its first stage?', a: ['To warn people below', 'To stop carrying empty tanks and engines', 'Because the engines get too hot'], c: 1, why: 'The empty metal weighs almost three times as much as the payload. Without it, the rest of the fuel gives far more speed.' },
+    { q: 'Which stage gives our rocket the most speed?', a: ['The second stage', 'The first stage', 'Both give the same'], c: 0, why: 'The second stage gives 7.7 km/s and the first 3.9. The first stage has to lift everything.' },
+    { q: 'Why do rockets not have ten stages?', a: ['It is forbidden', 'They would be too light', 'Each further stage helps less, and more can go wrong'], c: 2, why: 'A third stage adds far less than the second, while every stage needs its own engine and has to separate.' },
+    { q: 'What must a first stage do to land again?', a: ['Save some fuel for the way back', 'Carry the payload back down', 'Reach orbit first'], c: 0, why: 'It needs fuel to slow down and land. So it can give the payload a little less speed.' },
+  ],
+  eqs: [['Δv = v_1 · ln(m_0 / m_1) + v_2 · ln(m_2 / m_3)', 'Every stage has a rocket equation of its own, and the speeds add up.']],
+  syms: [['Δv', 'speed of all stages together, in m/s'], ['v_1, v_2', 'speed of the gas of the first and the second stage'], ['m_0', 'whole rocket at launch'], ['m_1', 'whole rocket when the first stage is empty'], ['m_2', 'what is left after the first stage and the nose have dropped away'], ['m_3', 'the same when the second stage is empty']],
+  words: ['stage', 'booster', 'interstage', 'delta-v', 'mass-ratio', 'payload', 'orbit'],
+  sources: [['NASA: Staging', 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/stage/'], ['NASA: Conrad Haas and early rockets in Romania', 'https://ntrs.nasa.gov/citations/19770026087'], ['Open Culture: The manuscript of Conrad Haas', 'https://www.openculture.com/2025/04/a-forgotten-16th-century-manuscript-reveals-the-first-designs-for-modern-rockets.html']] },
 ];
 // What "Go deeper" of a lesson works out: the example, the sliders and their result
 const DEEP = {
   push: {
     ex: () => { const R = PHYS.ROCKET, m = PHYS.launchMass(R), q = PHYS.flow(R.s1.T0, R.s1.isp0), a = PHYS.accel(R.s1.T0, m);
       return [tf('Thrust: {q} kg/s × {v} m/s = {F} kN', { q: nf(q), v: nf(PHYS.ve(R.s1.isp0)), F: nf(R.s1.T0 / 1e3) }), tf('Weight: {m} kg × 9.81 m/s² = {W} kN', { m: nf(m), W: nf(m * PHYS.G0 / 1e3) }).replace('9.81', nf(9.81, 2)), tf('Gain in speed: {F} kN ÷ {m} t − 9.81 = {a} m/s every second', { F: nf(R.s1.T0 / 1e3), m: nf(m / 1e3, 1), a: nf(a, 1) }).replace('9.81', nf(9.81, 2)), tf('100 km/h (27.8 m/s) after {s} seconds', { s: nf(100 / 3.6 / a, 1) }).replace('27.8', nf(27.8, 1))]; },
+    title: () => t('Worked example: our rocket at launch'),
     calc: [['q', 'Gas per second', 0.5, 5, 0.05, 2.75, (v) => nf(v, 2) + ' t'], ['v', 'Speed of the gas', 1.5, 4.5, 0.05, 2.75, (v) => nf(v, 2) + ' km/s'], ['m', 'Weight of the rocket', 100, 1000, 10, 540, (v) => nf(v) + ' t']],
     res: (c) => { const F = PHYS.thrust(c.q * 1e3, c.v * 1e3), a = PHYS.accel(F, c.m * 1e3), w = PHYS.twr(F, c.m * 1e3);
       return [a > 0 ? tf('It lifts off and gains {a} m/s every second.', { a: nf(a, 1) }) : t('Too heavy: it stays on the pad.'), tf('Thrust {F} kN, which is {w} times the weight.', { F: nf(F / 1e3), w: nf(w, 2) })]; },
+  },
+  engine: {
+    title: () => t('Worked example: one of our engines'),
+    ex: () => { const R = PHYS.ROCKET, q = PHYS.flow(R.s1.T0, R.s1.isp0) / R.s1.n, rho = PHYS.FUELS.kerosene.rho, { dp, eta } = PHYS.PUMP;
+      return [tf('Every second {q} kg, and 1 m³ weighs {r} kg: that is {v} m³', { q: nf(q), r: nf(rho), v: nf(q / rho, 3) }), tf('The pumps add {p} bar, more than the 125 bar in the chamber, because pipes, channels and injector cost pressure too', { p: nf(dp / 1e5) }), tf('Power into the liquid: {v} m³/s × {p} bar = {P} kW', { v: nf(q / rho, 3), p: nf(dp / 1e5), P: nf(q * dp / rho / 1e3) }), tf('Only {e}% of the power reaches the liquid, so the turbine must give {P} kW', { e: nf(eta * 100), P: nf(PHYS.pump(q, dp, rho, eta) / 1e3) })]; },
+    calc: [['q', 'Fuel and oxygen per second', 50, 3000, 10, 390, (v) => nf(v) + ' kg'], ['p', 'Pressure added', 20, 400, 5, 180, (v) => nf(v) + ' bar'], ['e', 'Share that reaches the liquid', 50, 85, 1, 70, (v) => nf(v) + '%']],
+    res: (c) => { const P = PHYS.pump(c.q, c.p * 1e5, PHYS.FUELS.kerosene.rho, c.e / 100); return [tf('The pumps need {P} kW.', { P: nf(P / 1e3) }), tf('That is as much as {n} small cars of 75 kW.', { n: nf(P / 75e3) })]; },
+  },
+  nozzle: {
+    title: () => t('Worked example: our first-stage nozzle'),
+    ex: () => { const n = PHYS.nozzle(PHYS.BELL.pad), a = PHYS.nozzle(1), ve = PHYS.ve(PHYS.ROCKET.s1.ispv), id = n.push(0);
+      return [tf('In the throat: {T} K, so the speed of sound is {v} m/s', { T: nf(a.T), v: nf(a.v) }), tf('The end is {r} times as large in area as the throat', { r: nf(PHYS.BELL.pad) }), tf('There the gas is {T} K and does {v} m/s', { T: nf(n.T), v: nf(n.v) }), tf('In space, with the pressure at the end added, that would give {a} m/s. Our engine reaches {b}, which is {p}%: a real nozzle always loses a little', { a: nf(id), b: nf(ve), p: nf(ve / id * 100) })]; },
+    calc: [['r', 'End, compared with the throat', 2, 150, 1, 15, (v) => nf(v) + ' ×'], ['h', 'Height', 0, 60, 1, 0, (v) => nf(v) + ' km']],
+    res: (c) => { const n = PHYS.nozzle(c.r), pa = PHYS.airp(c.h * 1e3), u = n.p / pa;
+      return [u < 0.35 ? t('Far too wide for this height: the gas breaks away from the wall.') : u < 0.75 ? t('A little too wide for this height: the air squeezes the gas.') : u < 1.35 ? t('Just right for this height.') : t('Too narrow for this height: a wider nozzle would give more push.'),
+        tf('The gas leaves at {v} m/s with {p} bar. The air outside has {a} bar.', { v: nf(n.v), p: nf(n.p / 1e5, 2), a: nf(pa / 1e5, 2) })]; },
+  },
+  equation: {
+    title: () => t('Worked example: our rocket in one piece'),
+    ex: () => { const R = PHYS.ROCKET, m = PHYS.launchMass(R), p = R.s1.prop + R.s2.prop, v = PHYS.ve((R.s1.isp0 + 3 * R.s1.ispv) / 4), r = m / (m - p);
+      return [tf('Full: {a} t. Without its {p} t of fuel and oxygen: {b} t', { a: nf(m / 1e3, 1), p: nf(p / 1e3), b: nf((m - p) / 1e3, 1) }), tf('So it is {r} times as heavy when full, and ln {r} = {l}', { r: nf(r, 1), l: nf(Math.log(r), 2) }), tf('Times the speed of the gas, {v} m/s: {d} km/s', { v: nf(v), d: nf(v * Math.log(r) / 1e3, 1) }), tf('That is less than the {n} km/s it needs. The answer is to use stages.', { n: nf(PHYS.NEED / 1e3, 1) })]; },
+    calc: [['v', 'Speed of the gas', 2, 4.6, 0.05, 3, (v) => nf(v, 2) + ' km/s'], ['f', 'Weight when full', 50, 1000, 10, 540, (v) => nf(v) + ' t'], ['e', 'Weight when empty', 5, 200, 1, 36, (v) => nf(v) + ' t']],
+    res: (c) => { const r = Math.max(1, c.f / c.e), d = c.v * Math.log(r); return [tf('It can gain {d} km/s.', { d: nf(d, 1) }) + ' ' + (d * 1e3 >= PHYS.NEED ? t('Enough for a low orbit.') : t('Not enough for a low orbit.')), tf('Full, it is {r} times as heavy as empty.', { r: nf(r, 1) })]; },
+  },
+  stages: {
+    title: () => t('Worked example: our two stages'),
+    ex: () => { const R = PHYS.ROCKET, m = PHYS.launchMass(R), [a, b] = PHYS.speed(R), u = R.s2.dry + R.s2.prop + R.payload, g = (x) => nf(x / 1e3, 1);
+      return [tf('First stage: from {a} t to {b} t gives {v} km/s', { a: g(m), b: g(m - R.s1.prop), v: g(a) }), tf('Then the first stage goes ({a} t), and a little later the nose ({b} t)', { a: g(R.s1.dry), b: g(R.fairing) }), tf('Second stage: from {a} t to {b} t gives {v} km/s', { a: g(u), b: g(u - R.s2.prop), v: g(b) }), tf('Together {v} km/s', { v: g(a + b) })]; },
+    calc: [['s', 'Share of the fuel in the first stage', 30, 96, 1, 79, (v) => nf(v) + '%'], ['p', 'Payload', 1, 30, 1, 8, (v) => nf(v) + ' t']],
+    res: (c) => { const R = PHYS.ROCKET, all = R.s1.prop + R.s2.prop, sum = (x) => { const p = all * x; return PHYS.speed({ payload: c.p * 1e3, fairing: R.fairing, s1: Object.assign({}, R.s1, { prop: p, dry: R.s1.dry / R.s1.prop * p }), s2: Object.assign({}, R.s2, { prop: all - p, dry: R.s2.dry / R.s2.prop * (all - p) }) }).reduce((a, b) => a + b, 0) / 1e3; };
+      let best = 30; for (let i = 30; i <= 96; i++) if (sum(i / 100) > sum(best / 100)) best = i;
+      return [tf('Together the two stages give {v} km/s.', { v: nf(sum(c.s / 100), 1) }), tf('With this payload the best share is about {b}%.', { b: nf(best) })]; },
   },
 };
 const GLOSS = [
@@ -253,33 +452,72 @@ const GLOSS = [
 ['vacuum', 'Vacuum', 'A space with no air in it.'],
 ['launch-pad', 'Launch pad', 'The place a rocket takes off from.'],
 ['tonne', 'Tonne (t)', '1,000 kilograms.'],
+['turbopump', 'Turbopump', 'The pumps of an engine together with the turbine that drives them.'],
+['turbine', 'Turbine', 'A wheel with blades that is spun by a stream of gas.'],
+['injector', 'Injector', 'The plate full of small holes through which fuel and oxygen enter the combustion chamber.'],
+['cooling-channels', 'Cooling channels', 'Narrow channels in the wall of an engine. Cool fuel flows through them and carries the heat away.'],
+['bar', 'Bar', 'A unit of pressure. The air around us presses with about 1 bar, and a car tyre holds about 2.5.'],
+['speed-of-sound', 'Speed of sound', 'How fast sound travels: about 0.34 km/s in the air around us, and much faster in hot gas.'],
+['delta-v', 'Delta-v (Δv)', 'All the speed a rocket can gain with its fuel. For a low orbit it needs about 9.3 km/s.'],
+['mass-ratio', 'Mass ratio', 'How many times heavier a rocket is full than empty.'],
+['booster', 'Booster', 'A rocket at the side that helps during the first minutes. A first stage is often called a booster too.'],
 ];
 const TABS = [['rockets', 'Rockets', 'One rocket, inside and out: five views with 23 parts explained.'], ['learn', 'How it works', 'Lessons with moving pictures, questions and sources.'], ['history', 'History', 'From fire arrows to today, with rockets drawn to one scale.'], ['space', "Let's go to space!", 'Launch our rocket and fly it to orbit yourself.'], ['glossary', 'Glossary', 'The words of rockets in plain language.'], ['quiz', 'Quiz', 'Ten questions about parts and lessons.']];
 const SOON = { history: 'This part is being made. It will tell the story of rockets from fire arrows to today, with the good and the bad, and with rockets drawn to one scale.', space: 'This part is being made. You will launch the rocket of this site, drop the first stage and fly to orbit yourself.' };
+// The rocket builder: what can be chosen, and the goals. The physics is PHYS.judge.
+const PICKS = { stages: ['Stages', [[1, 'One'], [2, 'Two'], [3, 'Three']]], low: ['Fuel of the first stage', [['kerosene', 'Kerosene'], ['methane', 'Methane'], ['hydrogen', 'Hydrogen']]], up: ['Fuel higher up', [['kerosene', 'Kerosene'], ['methane', 'Methane'], ['hydrogen', 'Hydrogen']]], mat: ['Tanks and structure', [['aluminium', 'Aluminium'], ['steel', 'Steel'], ['carbon', 'Carbon fibre']]] };
+const SLIDES = [['pay', 'Payload', 0.5, 100, 0.5], ['prop', 'Fuel and oxygen', 20, 2000, 4], ['n', 'Engines of the first stage', 1, 33, 1]];
+const GOALS = [['Bring 20 t to orbit.', (o, j) => o.pay >= 20], ['Bring 8 t to orbit with a rocket of at most 160 t.', (o, j) => o.pay >= 8 && j.R.m0 <= 160e3], ['Reach orbit with a single stage. No real rocket has done this from Earth.', (o) => o.stages === 1]];
+const BKEYS = ['pay', 'prop', 'n', 'stages', 'low', 'up', 'mat'], buildHash = (o) => BKEYS.map((k) => o[k]).join('-');
+// The rocket in an address, or null if something in it cannot be chosen
+function readBuild(x){
+  const v = (x || '').split('-'), o = {}; if (v.length !== BKEYS.length) return null;
+  for (const [i, k] of BKEYS.entries()) {
+    const S = SLIDES.find((q) => q[0] === k), P = PICKS[k], hit = P && P[1].find((q) => String(q[0]) === v[i]), n = +v[i];
+    if (S ? !(v[i] !== '' && n >= S[2] && n <= S[3] && Number.isInteger((n - S[2]) / S[4])) : !hit) return null; o[k] = S ? n : hit[0];
+  }
+  return o;
+}
+const FCOL = { kerosene: '#E3A95B', methane: '#C9A7E8', hydrogen: '#A9D3E6' }, MCOL = { aluminium: '#EFEDE6', steel: '#A9B4BA', carbon: '#46525C' }, SCOL = ['#7FB2FF', '#7BD88F', '#F5B04A'];
+// The rocket lying down, nose to the right, in metres: tanks as large as their fuel needs, all stages as thick as fits our own rocket.
+function buildShapes(o, R){
+  const vol = R.st.reduce((a, s) => a + s.vol, 0), ours = (PHYS.ROCKET.s1.prop + PHYS.ROCKET.s2.prop) / PHYS.FUELS.kerosene.rho, k = Math.cbrt(vol / ours), D = PHYS.ROCKET.d * k, r = D / 2, out = []; let x = 0;
+  const box = (a, b, h, c) => out.push([[a, -h], [b, -h], [b, h], [a, h], c]);
+  R.st.forEach((s, i) => {
+    const len = s.vol / (Math.PI * r * r) * 1.06 + 0.4 * k, bells = i ? 1 : Math.min(s.n, 7), b = i ? r * 0.5 : Math.min(r * 0.3, r / bells), eng = i ? 0 : 1.4 * k;
+    if (!i) for (let j = 0; j < bells; j++) { const y = bells > 1 ? (j / (bells - 1) * 2 - 1) * (r - b) : 0; out.push([[x, y - b], [x + eng, y - b * 0.4], [x + eng, y + b * 0.4], [x, y + b], '#8D6D52']); }
+    box(x + eng, x + eng + 2.6 * k, r, '#22384A'); x += eng + 2.6 * k;                              // engine bay; higher up inside the ring between two stages
+    box(x, x + len, r, MCOL[o.mat]); box(x + 0.25 * k, x + len - 0.25 * k, r * 0.8, FCOL[i ? o.up : o.low]); x += len;
+    if (i < R.st.length - 1) { box(x, x + 2.8 * k, r, '#22384A'); x += 2.8 * k; }
+  });
+  box(x, x + 0.8 * k, r, '#22384A'); x += 0.8 * k; const f = Math.max(r, 2.55 * Math.cbrt(R.payload / 8000)), fl = f * 4.4; out.push(['nose', x, r, f, fl]); x += fl;
+  return { out, len: x, wide: Math.max(r, f) };
+}
 const HOME = { rockets: '#rockets/reusable/out' };
 
 function parseHash(){
   const [v, a, b, c] = location.hash.slice(1).split('/'), base = { menu: false };
   if (v === 'rockets') { const id = ROCKETS.some((r) => r.id === a) ? a : ROCKETS[0].id, R = ROCKETS.find((r) => r.id === id), n = +c; return Object.assign(base, { view: v, rocket: id, face: VIEWS.some((x) => x[0] === b) ? b : 'out' }, n >= 1 && n <= R.list.length ? { part: n } : {}); }
   if (v === 'learn' && LESSONS.some((l) => l.id === a)) return Object.assign(base, { view: 'lesson', lesson: a, step: Math.min(LESSONS.find((l) => l.id === a).steps.length, Math.max(1, +b || 1)) });
+  if (v === 'build') return Object.assign(base, { view: v, own: readBuild(a) || PHYS.OURS });
   if (v === 'glossary') return Object.assign(base, { view: v, word: a || null, find: '' });
   if (['learn', 'history', 'space', 'quiz', 'about'].includes(v)) return Object.assign(base, { view: v });
   return Object.assign(base, { view: 'home' });
 }
-const hashOf = (s) => s.view === 'home' ? '' : s.view === 'rockets' ? `#rockets/${s.rocket}/${s.face}/${s.part}` : s.view === 'lesson' ? `#learn/${s.lesson}/${s.step}` : '#' + s.view + (s.word ? '/' + s.word : '');
+const hashOf = (s) => s.view === 'home' ? '' : s.view === 'rockets' ? `#rockets/${s.rocket}/${s.face}/${s.part}` : s.view === 'lesson' ? `#learn/${s.lesson}/${s.step}` : s.view === 'build' ? '#build' + (buildHash(s.own) === buildHash(PHYS.OURS) ? '' : '/' + buildHash(s.own)) : '#' + s.view + (s.word ? '/' + s.word : '');
 const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-// Ten questions: seven about parts, three from the lessons. Texts stay English here and are translated when shown.
+// Ten questions: five about parts, five from the lessons. Texts stay English here and are translated when shown.
 function makeQuiz(){
   const parts = ROCKETS.flatMap((R) => R.list.map((n, i) => ({ name: n, text: R.text[i], all: R.list })));
-  const P = shuffle(parts).slice(0, 7).map((p) => ({ head: ASK, q: p.text, a: shuffle([p.name, ...shuffle(p.all.filter((x) => x !== p.name)).slice(0, 3)]), right: p.name, why: '' }));
-  const L = shuffle(LESSONS.flatMap((l) => l.questions.map((q) => ({ head: l.title, q: q.q, a: shuffle(q.a), right: q.a[q.c], why: q.why })))).slice(0, 3);
+  const P = shuffle(parts).slice(0, 5).map((p) => ({ head: ASK, q: p.text, a: shuffle([p.name, ...shuffle(p.all.filter((x) => x !== p.name)).slice(0, 3)]), right: p.name, why: '' }));
+  const L = shuffle(LESSONS.flatMap((l) => l.questions.map((q) => ({ head: l.title, q: q.q, a: shuffle(q.a), right: q.a[q.c], why: q.why })))).slice(0, 5);
   return shuffle([...P, ...L]);
 }
 
 class Component extends DCLogic {
   constructor(p){ super(p); this.state = Object.assign({ rocket: ROCKETS[0].id, face: 'out', part: 1, step: 1, lesson: 'push', numbers: true, peel: 0, spread: false, ans: {}, calc: {}, find: '', word: null }, parseHash()); }
   h3(){ const s = this.state; H3D.sync(s, s.rocket, (n) => t(ROCKETS.find((r) => r.id === s.rocket).list[n - 1]), (n) => this.setState({ part: n }), (id, ok) => this.setState({ h3err: ok ? null : id })); }
-  title(){ const s = this.state, x = s.view === 'lesson' ? LESSONS.find((l) => l.id === s.lesson).title : s.view === 'rockets' ? ROCKETS.find((r) => r.id === s.rocket).title : (TABS.find((y) => y[0] === s.view) || [])[1]; document.title = (x ? t(x) + ' — ' : '') + t('Rocket Knowledge'); }
+  title(){ const s = this.state, x = s.view === 'build' ? 'Rocket builder' : s.view === 'lesson' ? LESSONS.find((l) => l.id === s.lesson).title : s.view === 'rockets' ? ROCKETS.find((r) => r.id === s.rocket).title : (TABS.find((y) => y[0] === s.view) || [])[1]; document.title = (x ? t(x) + ' — ' : '') + t('Rocket Knowledge'); }
   componentDidMount(){
     window.addEventListener('hashchange', () => { if (location.hash !== '#main') { this.stop(); this.setState(parseHash()); } });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && this.state.menu) this.setState({ menu: false }); });
@@ -289,7 +527,7 @@ class Component extends DCLogic {
   componentDidUpdate(_, was){
     const s = this.state, moved = ['view', 'rocket', 'lesson'].some((k) => s[k] !== was[k]);
     if (moved) { window.scrollTo(0, 0); this.title(); }
-    const h = hashOf(s); if (h !== location.hash && (s.view === 'rockets' || s.view === 'lesson')) history.replaceState(null, '', h || location.pathname);
+    const h = hashOf(s); if (h !== location.hash && (s.view === 'rockets' || s.view === 'lesson' || s.view === 'build')) history.replaceState(null, '', h || location.pathname);
     if (s.view === 'rockets' && s.face === '3d') this.h3(); else if (was.face === '3d' && was.view === 'rockets') this.h3();
     if (moved || s.part !== was.part || s.face !== was.face || s.word !== was.word) this.seek();
   }
@@ -309,7 +547,7 @@ class Component extends DCLogic {
   }
   choices(list, right, picked, pick){ return list.map((x) => ({ text: t(x), cls: picked == null ? '' : x === right ? 'yes' : x === picked ? 'no' : '', pick: () => { if (picked == null) pick(x); } })); }
   renderVals(){
-    const s = this.state, v = s.view, set = (o) => this.setState(o), tab = v === 'lesson' ? 'learn' : v;
+    const s = this.state, v = s.view, set = (o) => this.setState(o), tab = v === 'lesson' || v === 'build' ? 'learn' : v;
     const out = { is: { [v === 'history' || v === 'space' ? 'soon' : v]: true }, menuOpen: s.menu ? 'true' : 'false', toggleMenu: () => set({ menu: !s.menu }), tabsCls: 'tabs' + (s.menu ? ' open' : ''),
       skip: (e) => { e.preventDefault(); document.getElementById('main').focus(); },
       tabs: TABS.map(([id, label]) => ({ label: t(label), href: HOME[id] || '#' + id, cur: id === tab ? 'page' : null })),
@@ -320,6 +558,7 @@ class Component extends DCLogic {
     if (v === 'rockets') this.rocketVals(out, s, set);
     if (v === 'learn') out.lessons = LESSONS.map((l) => ({ href: `#learn/${l.id}/1`, group: t(l.group), title: t(l.title), lead: t(l.lead) }));
     if (v === 'lesson') this.lessonVals(out, s, set);
+    if (v === 'build') this.buildVals(out, s, set);
     if (v === 'glossary') {
       const f = s.find.trim().toLocaleLowerCase(LANG); out.find = s.find; out.onFind = (e) => set({ find: e.target.value });
       out.gloss = GLOSS.map(([id, a, b]) => ({ el: 'w-' + id, term: t(a), def: t(b), cls: 'card' + (id === s.word ? ' on' : '') })).filter((g) => !f || g.term.toLocaleLowerCase(LANG).includes(f)).sort((a, b) => a.term.localeCompare(b.term, LANG)); out.noGloss = !out.gloss.length;
@@ -347,10 +586,30 @@ class Component extends DCLogic {
       play: () => this.play(n), playText: s.playing ? t('Pause') : t('Play'), nums: L.steps.map((x, i) => ({ n: i + 1, cur: i + 1 === s.step ? 'step' : null, label: tf('Step {n}', { n: i + 1 }), go: go(i + 1) })), prev: go(Math.max(1, s.step - 1)), next: go(Math.min(n, s.step + 1)), first: s.step === 1 ? '' : null, last: s.step === n ? '' : null,
       storyTitle: t(L.storyTitle), story: t(L.story),
       qs: L.questions.map((q, i) => { const k = L.id + i, a = s.ans[k], right = q.a[q.c]; return { q: t(q.q), a: this.choices(q.a, right, a, (x) => set({ ans: Object.assign({}, this.state.ans, { [k]: x }) })), done: a != null, verdict: a === right ? t('Right.') : t('Not quite.'), why: t(q.why) }; }),
-      deepOpen: !!s.deep, deepText: s.deep ? t('Hide the numbers') : t('Show the numbers'), toggleDeep: () => set({ deep: !s.deep }), eqs: L.eqs.map(([a, b]) => [a, t(b)]), syms: L.syms.map(([a, b]) => [a, t(b)]), ex: D.ex(),
+      deepOpen: !!s.deep, deepText: s.deep ? t('Hide the numbers') : t('Show the numbers'), toggleDeep: () => set({ deep: !s.deep }), eqs: L.eqs.map(([a, b]) => [a, t(b)]), syms: L.syms.map(([a, b]) => [a, t(b)]), ex: D.ex(), exTitle: D.title(),
       calc: D.calc.map(([id, name, min, max, step, , show]) => ({ name: t(name), min, max, step, v: c[id], show: show(c[id]), on: (e) => set({ calc: Object.assign({}, this.state.calc, { [L.id + id]: +e.target.value }) }) })), res: res[0], res2: res[1],
-      words: L.words.map((w) => ({ href: '#glossary/' + w, term: t(GLOSS.find((g) => g[0] === w)[1]) })), sources: L.sources };
+      on: this.onward(L), words: L.words.map((w) => ({ href: '#glossary/' + w, term: t(GLOSS.find((g) => g[0] === w)[1]) })), sources: L.sources };
   }
+  buildVals(out, s, set){
+    const o = s.own, j = PHYS.judge(o), R = j.R, km = (v, d) => nf(v / 1e3, d == null ? 1 : d), put = (k, v) => set({ own: Object.assign({}, this.state.own, { [k]: v }) }), sh = buildShapes(o, R);
+    const z = Math.min(900 / sh.len, 90 / sh.wide), X = (x) => (50 + x * z).toFixed(1), Y = (y) => (112 + y * z).toFixed(1), most = PHYS.most(o), down = Math.floor(most * 2) / 2;
+    const path = (q) => q[0] === 'nose' ? `M${X(q[1])} ${Y(-q[2])} L${X(q[1] + q[3] * 0.4)} ${Y(-q[3])} H${X(q[1] + q[4] * 0.55)} C${X(q[1] + q[4] * 0.8)} ${Y(-q[3])} ${X(q[1] + q[4] * 0.96)} ${Y(-q[3] * 0.5)} ${X(q[1] + q[4])} ${Y(0)} C${X(q[1] + q[4] * 0.96)} ${Y(q[3] * 0.5)} ${X(q[1] + q[4] * 0.8)} ${Y(q[3])} ${X(q[1] + q[4] * 0.55)} ${Y(q[3])} H${X(q[1] + q[3] * 0.4)} L${X(q[1])} ${Y(q[2])} Z` : 'M' + q.slice(0, 4).map((c) => X(c[0]) + ' ' + Y(c[1])).join(' L') + ' Z';
+    const h = Math.max(4, 1.8 * z), mx = 24, my = 232, top = Math.max(12500, j.sum * 1.04), miss = PHYS.NEED - j.sum;
+    const hint = j.say === 'heavy' ? t('The engines push less than the rocket weighs. Add engines, or take less fuel.') : j.say === 'slow' ? t('It would rise so slowly that much of its fuel only holds it up. Add engines, or take less fuel.')
+      : j.say === 'short' ? tf('It lacks {v} km/s.', { v: nf(Math.max(0.1, miss / 1e3), 1) }) + ' ' + (o.stages === 1 ? t('Add a stage, so that it can drop its empty tanks.') : down >= 0.5 ? tf('With at most {p} t of payload it would get there.', { p: nf(down, 1) }) : o.mat === 'steel' ? t('Try a lighter material.') : t('Try more fuel, or a fuel with faster gas.'))
+      : j.push > 2 ? tf('With {v} km/s to spare. It has more engines than it needs, and engines are heavy.', { v: km(j.spare) }) : tf('With {v} km/s to spare.', { v: km(j.spare) });
+    const says = { heavy: t('Too heavy to leave the pad.'), slow: t('It leaves the pad too slowly.'), short: t('It falls back: too little speed for orbit.'), orbit: t('It reaches orbit!') };
+    const names = o.stages === 1 ? ['The only stage: {v} km/s'] : ['First stage: {v} km/s', 'Second stage: {v} km/s', 'Third stage: {v} km/s'];
+    const goal = GOALS.map(([x, ok]) => { const done = j.say === 'orbit' && ok(o, j); return { text: t(x), cls: done ? 'done' : '', mark: done ? '✓' : '', state: done ? t('Done!') : '' }; });
+    out.B = { box: '0 0 1000 250', alt: tf('Your rocket, lying down. It is {m} m long.', { m: nf(sh.len) }), shapes: sh.out.map((q) => ({ d: path(q), c: q[0] === 'nose' ? '#F1EFE8' : q[4] })), length: tf('{m} m long', { m: nf(sh.len) }),
+      shades: sh.out.map((q) => ({ d: path(q) })), man: `M${mx - h * 0.13} ${my} V${my - h * 0.8} H${mx + h * 0.13} V${my} Z M${mx - h * 0.1} ${my - h * 0.9} a${h * 0.1} ${h * 0.1} 0 1 0 ${h * 0.2} 0 a${h * 0.1} ${h * 0.1} 0 1 0 ${-h * 0.2} 0 Z`, ruler: `M50 226 V238 M50 232 H${X(sh.len)} M${X(sh.len)} 226 V238`,
+      say: says[j.say], hint, sayCls: 'card verdict' + (j.say === 'orbit' ? ' ok' : ''), reset: () => set({ own: PHYS.OURS }),
+      slides: SLIDES.map(([k, name, min, max, step]) => ({ name: t(name), min, max, step, v: o[k], show: k === 'n' ? nf(o[k]) : nf(o[k], k === 'pay' && o[k] % 1 ? 1 : 0) + ' t', on: (e) => put(k, +e.target.value) })),
+      picks: Object.entries(PICKS).filter(([k]) => k !== 'up' || o.stages > 1).map(([k, [name, list]]) => ({ name: t(name), list: list.map(([id, x]) => ({ name: t(x), on: o[k] === id ? 'true' : 'false', pick: () => put(k, id) })) })),
+      bars: j.by.map((v, i) => ({ css: `width:${(v / top * 100).toFixed(2)}%;background:${SCOL[i]}`, dot: `background:${SCOL[i]}`, text: tf(names[i], { v: km(v) }) })), needCss: `left:${(PHYS.NEED / top * 100).toFixed(2)}%`, needText: tf('White line: a low orbit needs about {v} km/s.', { v: km(PHYS.NEED) }),
+      facts: [[t('Together'), km(j.sum) + ' km/s'], [t('Weight at launch'), nf(R.m0 / 1e3) + ' t'], [t('Thrust at launch'), tf('{x} × the weight', { x: nf(j.push, 2) })], [t('Empty stages'), nf(R.st.reduce((a, x) => a + x.dry, 0) / 1e3, 1) + ' t'], [t('Most payload to low orbit'), down >= 0.5 ? nf(down, 1) + ' t' : t('none')]], goals: goal };
+  }
+  onward(L){ const x = LESSONS[LESSONS.indexOf(L) + 1]; return x ? { href: `#learn/${x.id}/1`, text: tf('Next lesson: {x}', { x: t(x.title) }) } : { href: '#build', text: t('Build your own rocket') }; }
   quizVals(out, s, set){
     const z = s.quiz, Q = z && z.list[z.i], start = () => set({ quiz: { list: makeQuiz(), i: 0, score: 0, picked: null } });
     if (!Q) { out.Q = { idle: true, start, startText: z ? t('Play again') : t('Start'), intro: z ? tf('{n} of {all} right.', { n: z.score, all: z.list.length }) : t('Ten questions about the parts of the rocket and the lessons.') }; return; }

@@ -25,7 +25,6 @@ icvydn	Schichten abnehmen
 1prywzy	Alle Teile
 1lrzbkg	So funktioniert's
 54d9i6	Kurze Lektionen mit bewegten Bildern. Jede endet mit Fragen und geht tiefer für alle, die Zahlen mögen.
-1ecypsl	Weitere Lektionen folgen: das Innere des Triebwerks, Treibstoffe, Stufen, Werkstoffe und Umlaufbahnen.
 cocq5o	Teste dich selbst
 158puyo	Mehr in die Tiefe
 v5h1ma	Was die Buchstaben bedeuten
@@ -291,3 +290,408 @@ xv2to6	Abbremsen: drei
 cn1rki	Erste Stufe: fliegt zurück und landet
 jfgfkz	Zweite Stufe
 fl4l6g	Welches Teil ist das?
+rccxzi	Bau deine eigene Rakete
+1kfsuk6	Raketenbaukasten
+1k8x9z9	Wähle Brennstoff, Triebwerke, Stufen und Material und finde heraus, ob deine Rakete die Umlaufbahn erreicht.
+16ifnr	Weitere Lektionen folgen: Brennstoffe, Materialien und Umlaufbahnen.
+e93scv	Wähle die Teile und sieh, ob deine Rakete eine niedrige Umlaufbahn erreicht. Jede Zahl wird berechnet, während du einen Regler bewegst.
+v6t3hy	Deine Rakete
+r8vxvb	Zurück zu unserer Rakete
+t0e52r	Wie schnell kann sie werden?
+dkdlq2	Schaffst du das?
+1jbwvbz	Wie der Baukasten funktioniert
+r6dpky	Er benutzt dieselben Formeln wie die Lektionen und unsere eigene Rakete. Alle Triebwerke der ersten Stufe sind gleich stark, der Brennstoff wird nach einem festen Verhältnis auf die Stufen verteilt, und die Triebwerke weiter oben werden passend gemacht. Die Gewichte der Tanks sind Schätzungen, ein echter Entwurf würde also etwas anders ausfallen. Die größte Nutzlast ist eine Grenze: Echte Raketen behalten etwas Brennstoff als Reserve, und eine Stufe, die landet, braucht auch welchen.
+uam7z6	Die Raketengleichung
+odh7wd	Warum Raketen Stufen haben
+17deoam	Warum die Düse diese Form hat
+1udyd6x	National Space Society: Flüssige Brennstoffe im Vergleich
+21iemf	NASA: Tests eines Tanks aus Kohlefaser
+sh2icp	Alle Lektionen
+5uezmt	Rechenbeispiel: eines unserer Triebwerke
+owj35r	Jede Sekunde {q} kg, und 1 m³ wiegt {r} kg: Das sind {v} m³
+dcxsdr	Die Pumpen bringen {p} bar dazu, mehr als die 125 bar in der Kammer, weil auch Rohre, Kanäle und Einspritzkopf Druck kosten
+puhgq0	Leistung in der Flüssigkeit: {v} m³/s × {p} bar = {P} kW
+dui6p6	Nur {e} % der Leistung kommen in der Flüssigkeit an, also muss die Turbine {P} kW liefern
+10wsxan	Die Pumpen brauchen {P} kW.
+an7r3o	Das ist so viel wie {n} Kleinwagen mit 75 kW.
+1bjs5qo	Rechenbeispiel: die Düse unserer ersten Stufe
+103ogv3	Im Hals: {T} K, die Schallgeschwindigkeit ist also {v} m/s
+sawewf	Die Fläche am Ende ist {r}-mal so groß wie die im Hals
+1hkqhh5	Dort hat das Gas {T} K und ist {v} m/s schnell
+duejga	Im All, mit dem Druck am Ende dazugerechnet, ergäbe das {a} m/s. Unser Triebwerk erreicht {b}, das sind {p} %: Eine echte Düse verliert immer etwas
+10dzy24	Viel zu weit für diese Höhe: Das Gas löst sich von der Wand.
+1x2y7yt	Etwas zu weit für diese Höhe: Die Luft drückt das Gas zusammen.
+1m9lbrp	Genau richtig für diese Höhe.
+qheswj	Zu eng für diese Höhe: Eine weitere Düse gäbe mehr Schub.
+3q1ami	Das Gas tritt mit {v} m/s und {p} bar aus. Die Luft draußen hat {a} bar.
+1pngv6g	Rechenbeispiel: unsere Rakete in einem Stück
+1054nrt	Voll: {a} t. Ohne ihre {p} t Brennstoff und Sauerstoff: {b} t
+14aaf34	Voll ist sie also {r}-mal so schwer, und ln {r} = {l}
+utckqz	Mal die Geschwindigkeit des Gases, {v} m/s: {d} km/s
+e12ye9	Das ist weniger als die nötigen {n} km/s. Die Lösung heißt Stufen.
+gblw0f	Sie kann {d} km/s gewinnen.
+1iq8tz3	Genug für eine niedrige Umlaufbahn.
+w1zry2	Nicht genug für eine niedrige Umlaufbahn.
+105xcvp	Voll ist sie {r}-mal so schwer wie leer.
+jktw1e	Rechenbeispiel: unsere zwei Stufen
+c5evdd	Erste Stufe: von {a} t auf {b} t ergibt {v} km/s
+157p180	Dann fällt die erste Stufe weg ({a} t) und etwas später die Spitze ({b} t)
+11tkbx1	Zweite Stufe: von {a} t auf {b} t ergibt {v} km/s
+1pdubi3	Zusammen {v} km/s
+1odgn26	Zusammen ergeben die beiden Stufen {v} km/s.
+1h3gd1j	Mit dieser Nutzlast ist ein Anteil von etwa {b} % am besten.
+u8rzrk	Die Triebwerke schieben weniger, als die Rakete wiegt. Nimm mehr Triebwerke oder weniger Brennstoff.
+13rt23q	Sie würde so langsam steigen, dass viel Brennstoff sie nur in der Luft hält. Nimm mehr Triebwerke oder weniger Brennstoff.
+14ko7e2	Es fehlen {v} km/s.
+ze0ypg	Füge eine Stufe hinzu, damit sie ihre leeren Tanks abwerfen kann.
+1ddv05q	Mit höchstens {p} t Nutzlast würde sie es schaffen.
+4lg1vn	Probier ein leichteres Material.
+1o9po5p	Probier mehr Brennstoff oder einen Brennstoff mit schnellerem Gas.
+ptafa6	Mit {v} km/s Reserve. Sie hat mehr Triebwerke als nötig, und Triebwerke sind schwer.
+g2pe5t	Mit {v} km/s Reserve.
+shc09s	Zu schwer, um vom Startplatz abzuheben.
+10j2gv0	Sie hebt zu langsam vom Startplatz ab.
+vpp1fh	Sie fällt zurück: zu wenig Tempo für die Umlaufbahn.
+3dl2h2	Sie erreicht die Umlaufbahn!
+1vibaxc	Geschafft!
+n9vpku	Deine Rakete, liegend. Sie ist {m} m lang.
+cp3p8r	{m} m lang
+1tfbxa3	Weiße Linie: Eine niedrige Umlaufbahn braucht etwa {v} km/s.
+irb6fj	Zusammen
+13cheuh	{x} × das Gewicht
+138rcd1	Leere Stufen
+ub9ypb	Größte Nutzlast in niedrige Umlaufbahn
+1c6lasb	keine
+1cyzehs	Nächste Lektion: {x}
+7ym8b3	Eine
+92gzwp	Zwei
+cu3hb7	Drei
+14td1vd	Brennstoff der ersten Stufe
+by348n	Methan
+jn8ohh	Wasserstoff
+w25pbp	Brennstoff weiter oben
+12nk96q	Tanks und Struktur
+1pimbfq	Aluminium
+1ea4gpw	Stahl
+1mq800w	Kohlefaser
+9d6mam	Triebwerke der ersten Stufe
+1w1n4dq	Bring 20 t in die Umlaufbahn.
+jcaicf	Bring 8 t in die Umlaufbahn, mit einer Rakete von höchstens 160 t.
+1ea38ko	Erreiche die Umlaufbahn mit einer einzigen Stufe. Von der Erde aus hat das noch keine echte Rakete geschafft.
+5lwa9c	Die einzige Stufe: {v} km/s
+1g4cs4r	Erste Stufe: {v} km/s
+1sv4iin	Zweite Stufe: {v} km/s
+7s2uf4	Dritte Stufe: {v} km/s
+1j6zgg0	Im Inneren eines Raketentriebwerks
+pipeyp	Ein kleiner Raum mit einem gewaltigen Feuer und Pumpen, die stark genug sind, es zu füttern.
+11binhq	Ein Feuer, das 393 kg pro Sekunde frisst
+1oi8fh	Jedes Triebwerk unserer ersten Stufe verbrennt pro Sekunde 393 kg Brennstoff und Sauerstoff: so schwer wie fünf Erwachsene. All das verbrennt in einem Raum, der kleiner ist als eine Badewanne, der Brennkammer.
+689ldm	Gegen den Druck
+1nfuc18	In der Kammer herrschen 125 bar, etwa fünfzigmal so viel wie in einem Autoreifen. Tanks, die das aushalten, wären viel zu schwer. Deshalb stehen die Tanks nur unter etwa 3 bar, und Pumpen drücken Brennstoff und Sauerstoff in die Kammer.
+1am3ale	Ein kleines Feuer treibt die Pumpen an
+1trgx7z	Ein wenig Brennstoff verbrennt in einer eigenen kleinen Kammer. Das Gas dreht eine Turbine, und die Turbine dreht die Pumpen. In unserem Triebwerk brauchen sie 9.800 kW, so viel wie etwa 130 Kleinwagen. Zusammen heißen sie Turbopumpe.
+43csj5	Gut mischen
+2itw0p	Brennstoff und Sauerstoff strömen durch den Einspritzkopf, eine Metallplatte voller kleiner Löcher. Er teilt sie in feine Strahlen, die sich treffen und mischen. Mischen sie sich schlecht, brennt das Feuer ungleichmäßig und kann das Triebwerk zum Rütteln bringen.
+a4ovsc	Heißer, als das Metall verträgt
+1hzamrp	Das Feuer hat etwa 3.400 °C, Stahl schmilzt aber schon bei etwa 1.500 °C. Die Wand übersteht das, weil kühler Brennstoff zuerst durch enge Kanäle in ihr fließt und die Wärme mitnimmt. Danach wird derselbe Brennstoff verbrannt.
+1nqvwss	Erst laufen lassen, dann loslassen
+2gzi8j	Die Triebwerke starten, während starke Arme die Rakete noch festhalten. Computer prüfen kurz alle sieben. Läuft eines nicht gut, werden alle abgeschaltet und die Rakete bleibt am Boden. Ist alles in Ordnung, lassen die Arme los.
+o0otwh	Bomben im Triebwerk
+pc73tr	Im Juni 1962 begann das Feuer in einem F-1-Triebwerk, gebaut für die Mondrakete Saturn V, zu schwingen und zerstörte das Triebwerk. Um Abhilfe zu finden, zündeten die Ingenieure absichtlich kleine Bomben in laufenden Triebwerken und sahen nach, ob sich das Feuer wieder beruhigte. Mit einem besseren Einspritzkopf, unterteilt durch Kupferwände, gelang es.
+1xllsgs	Warum braucht ein großes Raketentriebwerk Pumpen?
+a6td5p	Um Brennstoff und Sauerstoff gegen den hohen Druck in die Kammer zu drücken
+12vtuh9	Um das heiße Gas aus der Düse zu pumpen
+1ni9ck5	Um vor dem Start die Tanks zu füllen
+or896u	Der Druck in der Kammer ist viel höher als in den Tanks. Ohne Pumpen würde das heiße Gas den Brennstoff zurückdrücken.
+s9axtx	Was schützt die Wand der Kammer vor dem Schmelzen?
+1fy9vql	Sie besteht aus Metall, das nicht schmelzen kann
+mmyuqw	Kühler Brennstoff fließt durch Kanäle in der Wand
+hr5ui	Außen strömt kalte Luft vorbei
+ds0xvv	Der Brennstoff nimmt die Wärme auf dem Weg zum Einspritzkopf auf. Das Feuer ist mehr als doppelt so heiß wie schmelzender Stahl.
+12xzhw1	Was dreht die Pumpen unseres Triebwerks?
+1pnrfci	Eine große Batterie
+ogb95m	Der Wind während des Flugs
+1re1jql	Eine Turbine, angetrieben vom Gas eines kleinen Feuers
+1oe4la5	Etwas Brennstoff verbrennt in einer eigenen kleinen Kammer. Dieses Gas dreht die Turbine. Manche kleinen Raketen benutzen tatsächlich Batterien.
+4n0er2	Warum wird die Rakete nach dem Start der Triebwerke noch kurz festgehalten?
+1hqxeih	Um den Startplatz aufzuwärmen
+1acxcug	Um zu prüfen, ob alle Triebwerke gut laufen
+kgterx	Um etwas Brennstoff zu verbrennen, damit sie leicht genug ist
+x8c532	Bis die Arme loslassen, kann alles noch gefahrlos abgeschaltet werden.
+12k3hu6	Die Leistung, die eine Pumpe braucht: wie viel sie bewegt, mal wie viel Druck sie dazugibt. Ein Teil der Leistung geht verloren, und η sagt, wie viel übrig bleibt.
+gqjqfv	Leistung für die Pumpen, in Watt (W); 1 kW sind 1.000 W
+sfz2tj	Masse von Brennstoff und Sauerstoff pro Sekunde, in kg/s
+lznkr1	Druck, den die Pumpe dazugibt, in Pa; 1 bar sind 100.000 Pa
+1aa9s26	Masse von 1 m³ Brennstoff und Sauerstoff zusammen, in kg
+1ie9hp4	Anteil der Leistung, der in der Flüssigkeit ankommt
+suh219	Brennstoff und Sauerstoff pro Sekunde
+wz8d98	Zusätzlicher Druck
+w19hxj	Anteil, der in der Flüssigkeit ankommt
+5d596o	Erst eng, dann weit: Diese seltsame Form macht aus Wärme Geschwindigkeit.
+108unug	Ein einziger Ausgang
+1vstasc	Heißes Gas drückt in alle Richtungen. In einer geschlossenen Kugel heben sich all diese Kräfte auf. Mach unten ein Loch, und dort wird nichts mehr nach unten gedrückt, während das Gas weiter gegen die Oberseite drückt. Also steigt die Kugel.
+f6llzm	Enger: schneller
+jfzol	Drück einen Gartenschlauch zusammen, und das Wasser kommt schneller heraus. Gas macht es genauso auf dem Weg zur engsten Stelle, dem Hals. Dort erreicht es die Schallgeschwindigkeit, in diesem heißen Gas 1,2 km/s. Ein noch engerer Hals macht das Gas nicht schneller.
+jhx4mx	Weiter: noch schneller
+w4tdhc	Jetzt passiert etwas Überraschendes. Gas, das schneller ist als der Schall, wird noch schneller, wenn der Weg weiter wird. Es dehnt sich aus und schiebt sich selbst voran. Am Ende der Düse ist es 3,0 km/s schnell, fast neunmal so schnell wie der Schall in der Luft um uns herum.
+oil842	Wärme wird Geschwindigkeit
+14rpce6	Dieses Tempo gibt es nicht umsonst. Auf dem Weg durch die Düse kühlt das Gas von 3.400 auf etwa 1.300 °C ab, und sein Druck fällt von 125 bar auf weniger als 1. Die Düse hat Wärme und Druck in Geschwindigkeit verwandelt.
+1i6g4zv	Eine Größe passt nicht überall
+ru74j6	Der Druck am Ende der Düse sollte zu dem der Luft draußen passen. Jede Düse ist nur in einer einzigen Höhe genau richtig. Weiter unten drückt die Luft das Gas zusammen, und weiter oben dehnt sich das Gas erst nach der Düse aus, wo es nicht mehr schiebt.
+4yakmr	Zwei Stufen, zwei Düsen
+do8av5	Die erste Stufe startet in dichter Luft, deshalb sind ihre Düsen 1,0 m weit. Die zweite Stufe arbeitet dort, wo es fast keine Luft gibt: Ihre Düse ist 2,1 m weit. Das Gas kann sich weiter ausdehnen, tritt schneller aus und gibt 14 % mehr Schub aus jedem Kilogramm.
+1pquv12	Von einer Dampfmaschine geliehen
+nak87q	Die Form ist älter als Weltraumraketen. Der schwedische Ingenieur Gustaf de Laval benutzte sie um 1890, um eine Turbine mit schnellen Dampfstrahlen anzutreiben. 1915 vermaß der Amerikaner Robert Goddard gewöhnliche Raketen und fand heraus, dass sie nur etwa 2 % ihrer Energie in Geschwindigkeit umsetzten. Mit einer Düse wie der von de Laval erreichte er bis zu 63 %.
+1j7n3oy	Was passiert mit dem Gas im Hals der Düse?
+fn96aj	Es bleibt kurz stehen
+yfyusz	Es erreicht die Schallgeschwindigkeit
+17ij8sw	Es kühlt auf die Temperatur der Luft ab
+13e49tx	In diesem heißen Gas beträgt die Schallgeschwindigkeit etwa 1,2 km/s, mehr als dreimal so viel wie in Luft.
+1fihv58	Was passiert nach dem Hals, wo die Düse weiter wird?
+awno54	Das Gas wird noch schneller
+118w3kw	Das Gas wird langsamer, wie Wasser in einem breiten Fluss
+udgu8c	Die Geschwindigkeit bleibt gleich
+14qvtnv	Unterhalb der Schallgeschwindigkeit bremst ein weiterer Weg das Gas. Oberhalb macht er es schneller.
+1smhx3d	Woher kommt die Geschwindigkeit des Gases?
+1a8zr0u	Allein von den Pumpen
+97xsl8	Von der Luft um die Düse
+9r96kj	Von der Wärme und dem Druck des Gases
+19i2nav	Das Gas kommt viel kühler heraus, als es hineinging. Die verlorene Wärme ist zu Geschwindigkeit geworden.
+16mkh7d	Warum hat die zweite Stufe eine viel weitere Düse?
+v8dja4	Weil sie weniger Gewicht trägt
+199g23s	Weil sie dort arbeitet, wo es fast keine Luft gibt
+1f09chn	Weil sie einen anderen Brennstoff verbrennt
+uqztai	Ohne Luft, die dagegendrückt, kann sich das Gas in der Düse weiter ausdehnen. In dichter Luft würde es sich von der Wand einer so weiten Düse lösen.
+o09ki	Die Schallgeschwindigkeit in einem Gas. Im Hals strömt das Gas mit dieser Geschwindigkeit.
+1ndq2ay	Die Geschwindigkeit am Ende der Düse. Je weiter der Druck von p_c auf p_e fällt, desto schneller das Gas.
+78w1xg	Schallgeschwindigkeit, in m/s
+dh1p4s	Geschwindigkeit des Gases am Ende, in m/s
+12kdx8w	wie das Gas Wärme speichert; hier etwa 1,2
+1wgacyi	Gaskonstante dieses Gases, 370 J/(kg·K)
+8ysitv	Temperatur an dieser Stelle, in Kelvin (K); 0 °C sind 273 K
+1u7tg2j	Temperatur in der Kammer, in K
+fbfa9o	Druck in der Kammer
+1b2rub	Druck am Ende der Düse
+1rpgqzk	Ende, verglichen mit dem Hals
+7puwki	Höhe
+1sivvfz	Entwurf
+11iid8x	Warum eine Rakete fast nur aus Brennstoff besteht und warum so wenig davon im All ankommt.
+pst5yp	Es geht nur um Geschwindigkeit
+q3y111	Um in einer niedrigen Umlaufbahn zu bleiben, brauchst du 7,8 km/s. Gegen die Schwerkraft zu steigen und durch die Luft zu stoßen kostet etwa 1,5 km/s mehr. Eine Rakete muss also etwa 9,3 km/s erreichen können. Ein Verkehrsflugzeug fliegt 0,25.
+3wmnnz	Brennstoff muss Brennstoff tragen
+168c0dh	Eine Tonne Brennstoff zu verbrennen gibt unserer vollen Rakete nur 5 m/s mehr. Ist die erste Stufe fast leer, gibt dieselbe Tonne 21 m/s. Der erste Brennstoff, den du verbrennst, hebt vor allem den Brennstoff, den du später verbrennst.
+1utq3wd	Gewicht verdoppelt sich, Tempo kommt dazu
+8k28hu	Es zählt, wie viel schwerer die Rakete voll ist als leer. Doppelt so schwer gibt 2,1 km/s. Für weitere 2,1 muss sie viermal so schwer sein, dann achtmal. Das Tempo wächst in gleichen Schritten, aber das Gewicht verdoppelt sich jedes Mal.
+ib4gh	Schnelleres Gas hilft
+t998qq	Je schneller das Gas austritt, desto mehr Tempo bekommst du aus demselben Gewicht. Wasserstoff gibt das schnellste Gas, ist aber so leicht, dass er fast dreimal so viel Platz braucht wie Kerosin. Größere Tanks sind schwerere Tanks, es hat also immer seinen Preis.
+7zz610	Fast alles ist Brennstoff
+16qsk1c	Auf dem Startplatz sind 93 % unserer Rakete Brennstoff und Sauerstoff, und 5 % sind die Rakete selbst. Nur 1,5 % sind Nutzlast. Eine volle Getränkedose besteht zu etwa 94 % aus Limonade. Eine Rakete ist also, gemessen am Inhalt, etwa so leicht wie eine Dose.
+166jv2u	Jedes Kilogramm zählt
+17tury9	Spar 1 kg an der zweiten Stufe, und du kannst 1 kg mehr Nutzlast mitnehmen. An der ersten Stufe musst du dafür 17 kg sparen, weil sie früh abfällt. Darum kommen die leichtesten und teuersten Materialien nach oben.
+1w7fbkb	Ein Lehrer rechnete es aus
+ql463v	Konstantin Ziolkowski verlor mit zehn Jahren das Gehör und musste die Schule verlassen, also brachte er sich alles selbst bei. Er wurde Mathematiklehrer in Russland, und 1903, Monate bevor das erste Flugzeug flog, veröffentlichte er die Gleichung, der noch heute jede Rakete gehorcht. Selbst baute er nie eine Rakete.
+19vvmfd	Was bestimmt, wie viel Geschwindigkeit eine Rakete gewinnen kann?
+ial1kp	Nur die Größe ihrer Tanks
+x4guv8	Wie schnell ihr Gas austritt und wie viel schwerer sie voll ist als leer
+89lodr	Wie stark ihre Triebwerke sind
+1f4zpbh	Eine kleine und eine große Rakete mit demselben Gas und demselben Anteil Brennstoff erreichen dieselbe Geschwindigkeit.
+1urxwco	Eine Rakete ist voll doppelt so schwer wie leer und gewinnt 2 km/s. Wie schwer muss sie voll sein, um 4 km/s zu gewinnen?
+o7gbtd	Dreimal so schwer wie leer
+uh557n	Viermal so schwer wie leer
+1nwg8xm	Zehnmal so schwer wie leer
+n07hzx	Jede Verdopplung bringt dieselbe Geschwindigkeit dazu. Zweimal verdoppelt ist das Vierfache.
+swx1mp	Wasserstoff gibt das schnellste Gas. Was ist sein Nachteil?
+fqywnb	Er ist schwer
+h5macy	Er brennt zu langsam
+81872w	Er braucht viel Platz
+tfbilv	Wasserstoff ist sehr leicht, also müssen seine Tanks groß sein, und große Tanks wiegen mehr.
+14xr5gc	Wo hilft es am meisten, ein Kilogramm zu sparen?
+1i2eb3r	An der zweiten Stufe
+1bswm8b	An der ersten Stufe
+1o2ypft	Es ist egal
+ru8qs0	Was bis in die Umlaufbahn mitfliegt, kostet den meisten Brennstoff. Die erste Stufe fällt früh ab.
+ijj43n	Die Raketengleichung: Die gewonnene Geschwindigkeit ist die Geschwindigkeit des Gases mal dem natürlichen Logarithmus von vollem Gewicht durch leeres Gewicht.
+1hdurqk	Dasselbe umgedreht: wie viel schwerer die volle Rakete für die nötige Geschwindigkeit sein muss.
+1of24li	Geschwindigkeit, die die Rakete gewinnen kann, in m/s; sprich „Delta-v“
+1jj97is	Masse, wenn sie voll ist
+gogbwy	Masse, wenn der Brennstoff verbraucht ist
+d8eugh	natürlicher Logarithmus; ln 2 ist 0,69
+1lmqetx	die Zahl 2,718
+cj0hek	Gewicht, wenn sie voll ist
+dkiq1a	Gewicht, wenn sie leer ist
+6xbb7i	Ein leerer Tank ist toter Ballast. Der Trick ist, ihn zurückzulassen.
+1walj3s	Leer, aber immer noch schwer
+d68tl6	Nach zweieinhalb Minuten ist die erste Stufe leer. Ihre Tanks und Triebwerke wiegen immer noch 22 t, fast dreimal so viel wie die Nutzlast. Aller weitere Brennstoff würde nur noch leeres Metall schieben.
+1ab6jyt	Eine Stufe reicht nicht
+1ch4q4n	Angenommen, unsere Rakete behielte alles bis zum Schluss. Mit demselben Brennstoff, Metall und derselben Nutzlast käme sie auf 7,9 km/s. Die Umlaufbahn braucht etwa 9,3. Mit zwei Stufen schafft sie 11,6. Bisher hat keine Rakete von der Erde aus mit nur einer Stufe die Umlaufbahn erreicht.
+1xhyddb	Lass los
+157yvz5	Ist die erste Stufe leer, wird sie entriegelt und weggedrückt. Ein paar Sekunden später zündet die zweite Stufe ihr Triebwerk. Übrig ist weniger als ein Viertel des Startgewichts, und das kann schnell beschleunigen.
+og8c8i	Kleine Stufe, die meiste Geschwindigkeit
+133mw0r	Die erste Stufe wiegt 422 t und gibt 3,9 km/s. Die zweite wiegt nur 112 t und gibt 7,7 km/s. Die erste Stufe hat die schwere Aufgabe, alles durch die dichte Luft zu heben. Die zweite ist leicht, und ihr Gas tritt schneller aus.
+vwjzwr	Warum nicht zehn Stufen?
+gloxa1	Eine zweite Stufe bringt 3,7 km/s, eine dritte nur 0,9. Jede Stufe braucht außerdem ein eigenes Triebwerk und muss sich im richtigen Moment trennen, es kann also mehr schiefgehen. Darum haben die meisten Raketen zwei oder drei.
+nyscnc	Drei Arten
+1wbsqzz	Stufen können übereinander stehen oder nebeneinander, mit Boostern, die von Anfang an brennen. Und die erste Stufe muss nicht verloren gehen: Unsere dreht um, fliegt zurück und landet, damit sie wieder fliegen kann. Dafür muss sie etwas Brennstoff aufsparen.
+fywz8o	Vor fast fünf Jahrhunderten gezeichnet
+1lrg4ja	Im sechzehnten Jahrhundert beschrieb Conrad Haas, Leiter eines Zeughauses in Siebenbürgen, Raketen mit mehreren Stufen. Seine Handschrift wurde erst 1961 im Archiv von Sibiu (Hermannstadt) in Rumänien gefunden. Er arbeitete sein Leben lang mit Waffen, riet aber sinngemäß zu mehr Frieden und keinem Krieg.
+gzy7cv	Warum wirft eine Rakete ihre erste Stufe ab?
+cpmwvq	Um die Menschen unten zu warnen
+sc0jdf	Um keine leeren Tanks und Triebwerke mehr mitzuschleppen
+1m2rhkm	Weil die Triebwerke zu heiß werden
+o43il0	Das leere Metall wiegt fast dreimal so viel wie die Nutzlast. Ohne es gibt der restliche Brennstoff viel mehr Geschwindigkeit.
+1asif16	Welche Stufe gibt unserer Rakete die meiste Geschwindigkeit?
+fnjzem	Die zweite Stufe
+zne3s8	Die erste Stufe
+1vjq47m	Beide gleich viel
+1sayde2	Die zweite Stufe gibt 7,7 km/s und die erste 3,9. Die erste Stufe muss alles heben.
+ecilxf	Warum haben Raketen keine zehn Stufen?
+1io8135	Das ist verboten
+17kistl	Sie wären zu leicht
+17xdzyk	Jede weitere Stufe hilft weniger, und es kann mehr schiefgehen
+1map519	Eine dritte Stufe bringt viel weniger als die zweite, während jede Stufe ein eigenes Triebwerk braucht und sich trennen muss.
+1amroa7	Was muss eine erste Stufe tun, um wieder zu landen?
+67r5ea	Etwas Brennstoff für den Rückweg aufsparen
+15tdom8	Die Nutzlast wieder mit hinunternehmen
+nelhfy	Zuerst die Umlaufbahn erreichen
+yycqjz	Sie braucht Brennstoff zum Bremsen und Landen. Deshalb kann sie der Nutzlast etwas weniger Geschwindigkeit geben.
+105voiu	Jede Stufe hat ihre eigene Raketengleichung, und die Geschwindigkeiten addieren sich.
+yih74b	Geschwindigkeit aller Stufen zusammen, in m/s
+1ep12sz	Geschwindigkeit des Gases der ersten und der zweiten Stufe
+1746jqs	ganze Rakete beim Start
+d4vses	ganze Rakete, wenn die erste Stufe leer ist
+xmj3ie	was übrig ist, wenn erste Stufe und Spitze abgefallen sind
+8bw5ty	dasselbe, wenn die zweite Stufe leer ist
+117ot9i	Anteil des Brennstoffs in der ersten Stufe
+lvejsp	Turbopumpe
+ckftnr	Die Pumpen eines Triebwerks zusammen mit der Turbine, die sie antreibt.
+115tv5g	Turbine
+wrmox	Ein Rad mit Schaufeln, das von einem Gasstrom gedreht wird.
+3cytd5	Einspritzkopf
+143f3gt	Die Platte voller kleiner Löcher, durch die Brennstoff und Sauerstoff in die Brennkammer strömen.
+cxmrzw	Kühlkanäle
+1ufngeu	Enge Kanäle in der Wand eines Triebwerks. Kühler Brennstoff fließt hindurch und nimmt die Wärme mit.
+1oyvuey	Bar
+u20phe	Eine Einheit für Druck. Die Luft um uns drückt mit etwa 1 bar, und in einem Autoreifen sind etwa 2,5.
+329haq	Schallgeschwindigkeit
+os11as	Wie schnell sich Schall bewegt: etwa 0,34 km/s in der Luft um uns und viel schneller in heißem Gas.
+cssi2r	Delta-v (Δv)
+stbfbp	Die gesamte Geschwindigkeit, die eine Rakete mit ihrem Brennstoff gewinnen kann. Für eine niedrige Umlaufbahn braucht sie etwa 9,3 km/s.
+eu8rae	Massenverhältnis
+1mqe1ha	Wie viel Mal so schwer eine Rakete voll ist wie leer.
+117oj97	Booster
+1isaqqa	Eine Rakete an der Seite, die in den ersten Minuten hilft. Auch eine erste Stufe wird oft Booster genannt.
+18yjicf	pro Sekunde, je Triebwerk:
+17p61hr	so schwer wie fünf Erwachsene
+13mh6zt	Tank
+1y2iphn	Pumpe
+ppa69q	etwa 3 bar
+1o2ipjc	Kleines Feuer
+10riswh	Sauerstoffpumpe
+oryket	Brennstoffpumpe
+1cr59r5	so stark wie etwa 130 Kleinwagen
+1g4rm3p	Platte voller Löcher
+1h7ses4	Gut gemischt
+1e55qvk	brennt gleichmäßig
+448v09	Feuer
+8rwse8	etwa 3.400 °C
+69ni6h	Kühler Brennstoff
+10nlj9n	fließt durch die Wand
+b968wc	Stahl schmilzt bei
+rp2y0v	etwa 1.500 °C
+1f1lzvd	Die Wand der Kammer, stark vergrößert
+ws4x1u	Kurz
+10mbhw1	festgehalten
+sqbw1r	Laufen alle sieben gut?
+yaqg9u	Dann loslassen!
+dmg1p1	Verkehrsflugzeug
+v44sl8	Rakete in niedrige Umlaufbahn
+p11k0c	um oben zu bleiben
+lao67n	Steigen und Luft
+etxkg1	insgesamt
+zf1lr0	Voll
+1pkdnod	1 t Brennstoff gibt
+1h5aunc	Tempo, km/s
+1rf72ju	Leere Rakete
+1b3yqoi	Voll doppelt so schwer: immer gleich viel mehr Tempo
+1y2q12z	Platz für 100 Tonnen
+1xb16fn	Die Rakete selbst
+16ksstg	leichter
+1txgg8e	mehr Nutzlast
+147fooj	Was am weitesten mitfliegt, kostet am meisten
+yomt0f	Voll doppelt so schwer:
+14z1762	immer gleich viel mehr Tempo
+1tufrdt	Zu: Es drückt nach allen Seiten
+is9kc2	und kommt nicht vom Fleck
+b0rfg3	Unten offen: Es geht nach oben
+v8jk9b	die Schallgeschwindigkeit hier
+1pitglx	Enger:
+azoack	schneller
+yi95se	am Ende
+1ujnkyd	Temperatur
+1iz0z42	Druck
+2w2xwg	Tempo
+13plyo1	Kammer
+1llf32i	Ende
+18oqy14	Die Luft drückt es zusammen
+1va9hbg	Etwas weiter oben
+dywuxu	Das Gas strömt gerade aus
+1eait4s	Es breitet sich aus: Verlust
+rknjrg	1,0 m weit
+1udkgkq	2,1 m weit
+pv0r1a	Tempo des Gases im All:
+1ntd2i	+14 % Schub
+yfbpw	aus jedem Kilogramm
+35xhna	Weiter:
+18xe8va	noch schneller
+1exfyvk	Tempo des Gases im All
+21wyjp	Leere Tanks und Triebwerke
+1mud3n9	Eine Stufe
+us2hgc	Zwei Stufen
+1ty0wgz	Nötig für den Orbit:
+1twmizu	Gleicher Brennstoff, gleiches Metall, gleiche Last
+th9138	Zweite Stufe: Triebwerk an
+cj8brx	Erste Stufe: fällt weg
+458ybk	22 t weniger zu tragen
+1mov74b	Nötig für den Orbit
+fxsjhg	Zahl der Stufen
+h120g3	Übereinander
+121fgqv	die meisten Raketen
+lqjwsm	Nebeneinander
+vmkb9k	brennen alle von Anfang an
+10v0t9e	Die erste fliegt zurück
+buix2j	und fliegt wieder
+pkoww4	393 kg
+k5obmw	125 bar
+9h912a	9.800 kW
+1sv0iwg	0,25 km/s
+neezye	7,8 km/s
+2yoljr	9,3 km/s
+1661iio	+5 m/s
+bcflt4	144 t
+17hjehy	+21 m/s
+9t4veo	1 t
+zj5vpd	2 t
+1u1mcfr	4 t
+1phouqy	3,0 km/s
+ggru77	97 m³
+11huq4f	3,1 km/s
+15t0pqf	125 m³
+1n9d5k2	3,8 km/s
+1y85wo7	279 m³
+10z6nnx	17 kg
+8ivt0e	1 kg
+1rg35ne	1,2 km/s
+ori0sr	3.400 °C
+p77k7	3.000 °C
+y8futc	71 bar
+jvjh4e	1.300 °C
+k9xl3v	0,9 bar
+vysrye	3,4 km/s
+u05odt	22 t
+1fvzla3	7,9 km/s
+4ivnzb	11,6 km/s
+xuvdh7	112 t
+4pjxfm	+7,7 km/s
+enwr3r	422 t
+deegio	+3,9 km/s
+amoasz	12,5 km/s

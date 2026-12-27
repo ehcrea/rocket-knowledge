@@ -25,7 +25,6 @@ icvydn	Katmanları kaldır
 1prywzy	Tüm parçalar
 1lrzbkg	Nasıl çalışır
 54d9i6	Hareketli resimlerle kısa dersler. Her biri sorularla biter; sayıları sevenler için daha derine iner.
-1ecypsl	Yeni dersler yolda: motorun içi, yakıtlar, kademeler, malzemeler ve yörüngeler.
 cocq5o	Kendini dene
 158puyo	Daha derine in
 v5h1ma	Harflerin anlamı
@@ -291,3 +290,408 @@ xv2to6	Yavaşlama: üçü
 cn1rki	Birinci kademe: geri uçar ve iner
 jfgfkz	İkinci kademe
 fl4l6g	Bu hangi parça?
+rccxzi	Kendi roketini yap
+1kfsuk6	Roket yapıcı
+1k8x9z9	Yakıtı, motorları, kademeleri ve malzemeyi seç; roketin yörüngeye ulaşıyor mu, gör.
+16ifnr	Yeni dersler yolda: yakıtlar, malzemeler ve yörüngeler.
+e93scv	Parçaları seç ve roketinin alçak yörüngeye ulaşıp ulaşamadığını gör. Bir kaydırıcıyı oynattıkça bütün sayılar yeniden hesaplanır.
+v6t3hy	Senin roketin
+r8vxvb	Bizim rokete dön
+t0e52r	Ne kadar hızlanabilir?
+dkdlq2	Bunu yapabilir misin?
+1jbwvbz	Roket yapıcı nasıl çalışır
+r6dpky	Derslerdeki formülleri ve kendi roketimizi kullanır. İlk kademenin bütün motorları eşit güçtedir, yakıt kademelere sabit bir oranla bölünür ve üstteki motorlar rokete uydurulur. Tankların ağırlıkları tahminidir, bu yüzden gerçek bir tasarım biraz farklı çıkar. En fazla faydalı yük bir sınırdır: gerçek roketler biraz yakıtı yedekte tutar, geri inen kademeye de yakıt gerekir.
+uam7z6	Roket denklemi
+odh7wd	Roketlerin neden kademeleri var
+17deoam	Lüle neden bu biçimde
+1udyd6x	National Space Society: Sıvı yakıtların karşılaştırması
+21iemf	NASA: Karbon fiber tank denemeleri
+sh2icp	Bütün dersler
+5uezmt	Örnek hesap: motorlarımızdan biri
+owj35r	Her saniye {q} kg; 1 m³ de {r} kg gelir: yani {v} m³
+dcxsdr	Pompalar basıncı {p} bar artırır. Bu, odadaki 125 bardan fazladır; çünkü borularda, kanallarda ve enjektörde de basınç kaybolur
+puhgq0	Sıvıya geçen güç: {v} m³/s × {p} bar = {P} kW
+dui6p6	Gücün yalnızca %{e} kadarı sıvıya ulaşır, bu yüzden türbin {P} kW vermelidir
+10wsxan	Pompalara {P} kW gerekir.
+an7r3o	Bu, 75 kW gücünde {n} küçük araba demektir.
+1bjs5qo	Örnek hesap: ilk kademenin lülesi
+103ogv3	Boğazda: {T} K, yani ses hızı {v} m/s
+sawewf	Uçtaki alan boğazdakinin {r} katıdır
+1hkqhh5	Orada gaz {T} K sıcaklıktadır ve hızı {v} m/s olur
+duejga	Uzayda, uçtaki basıncın etkisi de eklenince bu {a} m/s ederdi. Motorumuz {b} değerine ulaşır, yani %{p}: gerçek bir lüle her zaman biraz kaybeder
+10dzy24	Bu yükseklik için fazlasıyla geniş: gaz duvardan kopar.
+1x2y7yt	Bu yükseklik için biraz geniş: hava gazı sıkıştırır.
+1m9lbrp	Bu yükseklik için tam uygun.
+qheswj	Bu yükseklik için dar: daha geniş bir lüle daha çok iterdi.
+3q1ami	Gaz {v} m/s hızla ve {p} bar basınçla çıkar. Dışarıdaki hava {a} bar.
+1pngv6g	Örnek hesap: roketimiz tek parça olsaydı
+1054nrt	Dolu: {a} t. İçindeki {p} t yakıt ve oksijen olmadan: {b} t
+14aaf34	Yani doluyken {r} kat ağırdır ve ln {r} = {l}
+utckqz	Gazın hızı olan {v} m/s ile çarpılınca: {d} km/s
+e12ye9	Bu, gereken {n} km/s değerinden az. Çözüm: kademeler.
+gblw0f	{d} km/s hız kazanabilir.
+1iq8tz3	Alçak yörünge için yeterli.
+w1zry2	Alçak yörünge için yeterli değil.
+105xcvp	Doluyken boş hâlinin {r} katı ağırlıkta.
+jktw1e	Örnek hesap: iki kademe birlikte
+c5evdd	İlk kademe: {a} tondan {b} tona inerken {v} km/s kazandırır
+157p180	Sonra ilk kademe ({a} t), biraz sonra da burun ({b} t) atılır
+11tkbx1	İkinci kademe: {a} tondan {b} tona inerken {v} km/s kazandırır
+1pdubi3	Toplam {v} km/s
+1odgn26	İki kademe birlikte {v} km/s kazandırır.
+1h3gd1j	Bu yükle en iyi pay yaklaşık %{b}.
+u8rzrk	Motorlar roketin ağırlığından daha az itiyor. Motor ekle ya da yakıtı azalt.
+13rt23q	O kadar yavaş yükselirdi ki yakıtın çoğu onu yalnızca havada tutmaya giderdi. Motor ekle ya da yakıtı azalt.
+14ko7e2	{v} km/s eksik.
+ze0ypg	Bir kademe ekle ki boş tanklarını atabilsin.
+1ddv05q	En fazla {p} t yükle oraya ulaşırdı.
+4lg1vn	Daha hafif bir malzeme dene.
+1o9po5p	Daha çok yakıt ya da gazı daha hızlı çıkan bir yakıt dene.
+ptafa6	{v} km/s fazlası var. Gereğinden çok motoru var ve motorlar ağırdır.
+g2pe5t	{v} km/s fazlası var.
+shc09s	Rampadan kalkamayacak kadar ağır.
+10j2gv0	Rampadan çok yavaş ayrılıyor.
+vpp1fh	Geri düşüyor: hızı yörüngeye yetmiyor.
+3dl2h2	Yörüngeye ulaşıyor!
+1vibaxc	Başardın!
+n9vpku	Yan yatmış roketin. Uzunluğu {m} m.
+cp3p8r	{m} m uzunluğunda
+1tfbxa3	Beyaz çizgi: alçak yörünge için yaklaşık {v} km/s gerekir.
+irb6fj	Toplam
+13cheuh	{x} × ağırlık
+138rcd1	Boş kademeler
+ub9ypb	Alçak yörüngeye en fazla yük
+1c6lasb	yok
+1cyzehs	Sonraki ders: {x}
+7ym8b3	Bir
+92gzwp	İki
+cu3hb7	Üç
+14td1vd	İlk kademenin yakıtı
+by348n	Metan
+jn8ohh	Hidrojen
+w25pbp	Üstteki yakıt
+12nk96q	Tanklar ve gövde
+1pimbfq	Alüminyum
+1ea4gpw	Çelik
+1mq800w	Karbon fiber
+9d6mam	İlk kademenin motorları
+1w1n4dq	Yörüngeye 20 t taşı.
+jcaicf	En fazla 160 t ağırlığında bir roketle yörüngeye 8 t taşı.
+1ea38ko	Tek kademeyle yörüngeye ulaş. Dünya’dan bunu başaran gerçek bir roket yok.
+5lwa9c	Tek kademe: {v} km/s
+1g4cs4r	İlk kademe: {v} km/s
+1sv4iin	İkinci kademe: {v} km/s
+7s2uf4	Üçüncü kademe: {v} km/s
+1j6zgg0	Roket motorunun içi
+pipeyp	Küçük bir odada şiddetli bir ateş ve onu beslemeye yetecek güçte pompalar.
+11binhq	Saniyede 393 kg yakan bir ateş
+1oi8fh	İlk kademenin her motoru saniyede 393 kg yakıt ve oksijen yakar: beş yetişkinin ağırlığı kadar. Bunların hepsi, bir küvetten küçük bir yerde, yanma odasında yanar.
+689ldm	Basınca karşı itmek
+1nfuc18	Odadaki basınç 125 bardır, yani araba lastiğindekinin yaklaşık elli katı. Buna dayanacak tanklar fazlasıyla ağır olurdu. Bu yüzden tanklarda yalnızca yaklaşık 3 bar vardır; yakıtı ve oksijeni odaya pompalar basar.
+1am3ale	Pompaları küçük bir ateş döndürür
+1trgx7z	Yakıtın küçük bir kısmı ayrı, küçük bir odada yanar. Çıkan gaz bir türbini, türbin de pompaları döndürür. Motorumuzda bunlara 9.800 kW gerekir; yaklaşık 130 küçük arabanın gücü. Hepsine birden turbopompa denir.
+43csj5	İyi karıştırmak
+2itw0p	Yakıt ve oksijen enjektörden girer: küçük deliklerle dolu metal bir plaka. Onları ince ışınlara böler; ışınlar buluşur ve karışır. İyi karışmazlarsa ateş düzensiz yanar ve motoru sarsmaya başlayabilir.
+a4ovsc	Metalin dayanabileceğinden sıcak
+1hzamrp	Ateş yaklaşık 3.400 °C, çelik ise yaklaşık 1.500 °C’de erir. Duvar dayanır, çünkü serin yakıt önce duvarın içindeki dar kanallardan akar ve ısıyı alıp götürür. Sonra aynı yakıt yakılır.
+1nqvwss	Önce çalıştır, sonra bırak
+2gzi8j	Motorlar çalışırken sağlam kollar roketi hâlâ yerde tutar. Bilgisayarlar yedisini de kısa bir süre denetler. Biri iyi çalışmazsa hepsi kapatılır ve roket yerde kalır. Her şey yolundaysa kollar bırakır.
+o0otwh	Motorun içinde bombalar
+pc73tr	Haziran 1962’de, Ay roketi Saturn V için yapılan bir F-1 motorundaki ateş sarsılmaya başladı ve motoru parçaladı. Mühendisler çare bulmak için çalışan motorların içinde bilerek küçük bombalar patlattı; ateşin yeniden sakinleşip sakinleşmediğine baktılar. Bakır duvarlarla bölünmüş daha iyi bir enjektörle sakinleşti.
+1xllsgs	Büyük bir roket motoruna neden pompa gerekir?
+a6td5p	Yakıtı ve oksijeni odadaki yüksek basınca karşı içeri itmek için
+12vtuh9	Sıcak gazı lüleden dışarı pompalamak için
+1ni9ck5	Kalkıştan önce tankları doldurmak için
+or896u	Odadaki basınç tanklardakinden çok daha yüksektir. Pompalar olmasa sıcak gaz yakıtı geri iterdi.
+s9axtx	Yanma odasının duvarının erimesini ne önler?
+1fy9vql	Erimeyen bir metalden yapılmıştır
+mmyuqw	Duvardaki kanallardan serin yakıt akar
+hr5ui	Dışından soğuk hava geçer
+ds0xvv	Yakıt, enjektöre giderken ısıyı üzerine alır. Ateş, eriyen çelikten iki kattan daha sıcaktır.
+12xzhw1	Motorumuzun pompalarını ne döndürür?
+1pnrfci	Büyük bir pil
+ogb95m	Uçuş sırasındaki rüzgâr
+1re1jql	Küçük bir ateşin gazıyla dönen bir türbin
+1oe4la5	Biraz yakıt kendine ait küçük bir odada yanar. Gazı türbini döndürür. Bazı küçük roketler gerçekten pil kullanır.
+4n0er2	Motorlar çalıştıktan sonra roket neden bir an yerde tutulur?
+1hqxeih	Rampayı ısıtmak için
+1acxcug	Bütün motorların iyi çalıştığını denetlemek için
+kgterx	Yeterince hafiflesin diye biraz yakıt yakmak için
+x8c532	Kollar bırakana kadar her şey güvenle kapatılabilir.
+12k3hu6	Bir pompaya gereken güç: ne kadar sıvı taşıdığı çarpı basıncı ne kadar artırdığı. Gücün bir kısmı kaybolur; ne kadarının kaldığını η söyler.
+gqjqfv	pompaların gücü, watt (W); 1 kW 1.000 W eder
+sfz2tj	saniyede geçen yakıt ve oksijen kütlesi, kg/s
+lznkr1	pompanın eklediği basınç, Pa; 1 bar 100.000 Pa eder
+1aa9s26	1 m³ yakıt ve oksijenin birlikte kütlesi, kg
+1ie9hp4	gücün sıvıya ulaşan payı
+suh219	Saniyede yakıt ve oksijen
+wz8d98	Eklenen basınç
+w19hxj	Sıvıya ulaşan pay
+5d596o	Önce dar, sonra geniş: bu tuhaf biçim ısıyı hıza çevirir.
+108unug	Tek çıkış
+1vstasc	Sıcak gaz her yöne bastırır. Kapalı bir kürede bütün bu itmeler birbirini dengeler. Alta bir delik aç: artık orada aşağı doğru iten bir şey kalmaz, ama gaz tepeye bastırmayı sürdürür. Böylece küre yukarı gider.
+f6llzm	Daralınca hızlanır
+jfzol	Bahçe hortumunun ucunu sıkarsan su daha hızlı çıkar. Gaz da en dar yere, boğaza giderken aynısını yapar. Orada ses hızına ulaşır; bu sıcak gazda ses hızı 1,2 km/s’dir. Boğazı daha da daraltmak gazı hızlandırmaz.
+jhx4mx	Genişleyince daha da hızlanır
+w4tdhc	Şimdi şaşırtıcı bir şey olur. Sesten hızlı giden gaz, yol genişledikçe hızlanır. Yayılır ve kendini ileri iter. Lülenin ucunda hızı 3,0 km/s olur; çevremizdeki havada sesin hızının neredeyse dokuz katı.
+oil842	Isı hıza dönüşür
+14rpce6	Bu hız bedava değildir. Gaz lüleden geçerken 3.400 °C’den yaklaşık 1.300 °C’ye soğur, basıncı da 125 bardan 1 barın altına düşer. Lüle, ısıyı ve basıncı hıza çevirmiştir.
+1i6g4zv	Tek boy her yere uymaz
+ru74j6	Lülenin ucundaki basınç dışarıdaki havanınkine uymalıdır. Her lüle yalnızca tek bir yükseklikte tam uygundur. Daha aşağıda hava gazı sıkıştırır; daha yukarıda gaz lüleden çıktıktan sonra yayılır ve orada artık itmez.
+4yakmr	İki kademe, iki lüle
+do8av5	İlk kademe yoğun havada çalışmaya başlar, bu yüzden lüleleri 1,0 m genişliktedir. İkinci kademe neredeyse hiç hava olmayan yerde çalışır: lülesi 2,1 m genişliktedir. Gaz daha çok yayılır, daha hızlı çıkar ve her kilogramdan %14 daha fazla itme verir.
+1pquv12	Buhar makinesinden ödünç alındı
+nak87q	Bu biçim uzay roketlerinden eskidir. İsveçli mühendis Gustaf de Laval, onu 1890 dolaylarında bir türbini hızlı buharla döndürmek için kullandı. 1915’te Amerikalı Robert Goddard sıradan roketleri ölçtü ve enerjilerinin yalnızca yaklaşık %2’sini hıza çevirdiklerini gördü. De Laval’inki gibi bir lüleyle %63’e kadar çıktı.
+1j7n3oy	Lülenin boğazında gaza ne olur?
+fn96aj	Bir an durur
+yfyusz	Ses hızına ulaşır
+17ij8sw	Havanın sıcaklığına kadar soğur
+13e49tx	Bu sıcak gazda ses hızı yaklaşık 1,2 km/s’dir; havadakinin üç katından fazla.
+1fihv58	Boğazdan sonra, lülenin genişlediği yerde ne olur?
+awno54	Gaz daha da hızlanır
+118w3kw	Gaz, geniş bir nehirdeki su gibi yavaşlar
+udgu8c	Hız aynı kalır
+14qvtnv	Ses hızının altında genişleyen yol gazı yavaşlatır. Üstünde ise hızlandırır.
+1smhx3d	Gazın hızı nereden gelir?
+1a8zr0u	Yalnızca pompalardan
+97xsl8	Lülenin çevresindeki havadan
+9r96kj	Gazın ısısından ve basıncından
+19i2nav	Gaz girdiğinden çok daha soğuk çıkar. Kaybettiği ısı hıza dönüşmüştür.
+16mkh7d	İkinci kademenin lülesi neden çok daha geniştir?
+v8dja4	Daha az ağırlık taşıdığı için
+199g23s	Neredeyse hiç hava olmayan yerde çalıştığı için
+1f09chn	Başka bir yakıt yaktığı için
+uqztai	Geri bastıran hava olmayınca gaz lülenin içinde daha çok yayılabilir. Yoğun havada gaz, bu kadar geniş bir lülenin duvarından kopardı.
+o09ki	Bir gazdaki ses hızı. Boğazdaki gaz bu hızla akar.
+1ndq2ay	Lülenin ucundaki hız. Basınç p_c değerinden p_e değerine ne kadar çok düşerse gaz o kadar hızlanır.
+78w1xg	ses hızı, m/s
+dh1p4s	gazın uçtaki hızı, m/s
+12kdx8w	gazın ısıyı nasıl depoladığı; burada yaklaşık 1,2
+1wgacyi	bu gazın gaz sabiti, 370 J/(kg·K)
+8ysitv	o yerdeki sıcaklık, kelvin (K); 0 °C 273 K eder
+1u7tg2j	yanma odasındaki sıcaklık, K
+fbfa9o	yanma odasındaki basınç
+1b2rub	lülenin ucundaki basınç
+1rpgqzk	Boğaza göre uç
+7puwki	Yükseklik
+1sivvfz	Tasarım
+11iid8x	Bir roket neden neredeyse tamamen yakıttır ve neden bu kadar azı uzaya ulaşır.
+pst5yp	Her şey hızla ilgili
+q3y111	Alçak yörüngede kalmak için 7,8 km/s gerekir. Yerçekimine karşı tırmanmak ve havayı yarmak buna yaklaşık 1,5 km/s ekler. Yani bir roket yaklaşık 9,3 km/s’ye ulaşabilmelidir. Bir yolcu uçağı 0,25 ile uçar.
+3wmnnz	Yakıtı yakıt taşır
+168c0dh	Dolu roketimizde bir ton yakıt yakmak yalnızca 5 m/s kazandırır. İlk kademe neredeyse boşaldığında aynı bir ton 21 m/s kazandırır. İlk yaktığın yakıt, çoğunlukla sonra yakacağın yakıtı kaldırmaya gider.
+1utq3wd	Ağırlık katlanır, hız eklenir
+8k28hu	Önemli olan, roketin doluyken boş hâlinden ne kadar ağır olduğudur. İki kat ağırlık 2,1 km/s verir. Bir 2,1 daha için dört kat, sonra sekiz kat ağır olması gerekir. Hız eşit adımlarla artar, ağırlık ise her seferinde ikiye katlanır.
+ib4gh	Daha hızlı gaz işe yarar
+t998qq	Gaz ne kadar hızlı çıkarsa aynı ağırlıktan o kadar çok hız elde edersin. En hızlı gazı hidrojen verir, ama o kadar hafiftir ki gazyağının neredeyse üç katı yer ister. Büyük tank ağır tank demektir; yani her şeyin bir bedeli vardır.
+7zz610	Neredeyse hepsi yakıt
+16qsk1c	Rampada roketimizin %93’ü yakıt ve oksijen, %5’i roketin kendisidir. Faydalı yük yalnızca %1,5’tir. Dolu bir gazoz kutusunun da yaklaşık %94’ü gazozdur; yani roket, içindekine göre bir gazoz kutusu kadar hafiftir.
+166jv2u	Her kilogram önemli
+17tury9	İkinci kademeyi 1 kg hafifletirsen 1 kg daha fazla yük taşırsın. İlk kademede bunun için 17 kg hafifletmen gerekir, çünkü o erken ayrılır. En hafif ve en pahalı malzemeler bu yüzden yukarıda kullanılır.
+1w7fbkb	Bunu hesaplayan bir öğretmen
+ql463v	Konstantin Tsiolkovski on yaşında işitme yetisini kaybetti ve okulu bırakmak zorunda kaldı; kendi kendini yetiştirdi. Rusya’da matematik öğretmeni oldu ve 1903’te, ilk uçağın uçmasından aylar önce, bugün hâlâ her roketin uyduğu denklemi yayımladı. Kendisi hiç roket yapmadı.
+19vvmfd	Bir roketin ne kadar hız kazanabileceğini ne belirler?
+ial1kp	Yalnızca tanklarının büyüklüğü
+x4guv8	Gazının ne kadar hızlı çıktığı ve doluyken boş hâlinden ne kadar ağır olduğu
+89lodr	Motorlarının ne kadar güçlü olduğu
+1f4zpbh	Gazı ve yakıt payı aynı olan küçük bir roketle büyük bir roket aynı hıza ulaşır.
+1urxwco	Bir roket doluyken iki kat ağır ve 2 km/s kazanıyor. 4 km/s kazanması için doluyken ne kadar ağır olmalı?
+o7gbtd	Boş hâlinin üç katı
+uh557n	Boş hâlinin dört katı
+1nwg8xm	Boş hâlinin on katı
+n07hzx	Her ikiye katlama aynı hızı ekler. İki kez ikiye katlamak dört kat eder.
+swx1mp	En hızlı gazı hidrojen verir. Sakıncası nedir?
+fqywnb	Ağırdır
+h5macy	Çok yavaş yanar
+81872w	Çok yer kaplar
+tfbilv	Hidrojen çok hafiftir; bu yüzden tankları büyük olmalıdır ve büyük tanklar daha ağırdır.
+14xr5gc	Bir kilogram hafifletmek en çok nerede işe yarar?
+1i2eb3r	İkinci kademede
+1bswm8b	İlk kademede
+1o2ypft	Fark etmez
+ru8qs0	Yörüngeye kadar giden şey en çok yakıta mal olur. İlk kademe erken ayrılır.
+ijj43n	Roket denklemi: kazanılan hız, gazın hızı çarpı dolu ağırlığın boş ağırlığa oranının doğal logaritmasıdır.
+1hdurqk	Aynısının tersten yazılışı: gereken hız için dolu roketin ne kadar daha ağır olması gerektiği.
+1of24li	roketin kazanabileceği hız, m/s; “delta-v” diye okunur
+1jj97is	doluyken kütle
+gogbwy	yakıt bittiğinde kütle
+d8eugh	doğal logaritma; ln 2 yaklaşık 0,69
+1lmqetx	2,718 sayısı
+cj0hek	Doluyken ağırlık
+dkiq1a	Boşken ağırlık
+6xbb7i	Boş bir tank ölü ağırlıktır. İşin sırrı onu geride bırakmaktır.
+1walj3s	Boş ama hâlâ ağır
+d68tl6	İki buçuk dakika sonra ilk kademe boşalır. Tankları ve motorları hâlâ 22 t gelir; bu, faydalı yükün neredeyse üç katıdır. Kalan bütün yakıt boş metali itmeye harcanırdı.
+1ab6jyt	Tek kademe yetmez
+1ch4q4n	Roketimizin her şeyi sonuna kadar taşıdığını düşün. Aynı yakıt, metal ve yükle 7,9 km/s’ye ulaşırdı. Yörünge için yaklaşık 9,3 gerekir. İki kademeyle 11,6’ya ulaşabilir. Şimdiye kadar hiçbir roket Dünya’dan yörüngeye tek kademeyle ulaşmadı.
+1xhyddb	Bırak gitsin
+157yvz5	İlk kademe boşalınca kilidi açılır ve itilerek uzaklaştırılır. Birkaç saniye sonra ikinci kademe motorunu ateşler. Geriye kalkış ağırlığının dörtte birinden azı kalmıştır ve roket çabucak hızlanabilir.
+og8c8i	Küçük kademe, hızın çoğu
+133mw0r	İlk kademe 422 t gelir ve 3,9 km/s kazandırır. İkincisi yalnızca 112 t gelir ve 7,7 km/s kazandırır. İlk kademenin işi zordur: her şeyi yoğun havanın içinden kaldırır. İkincisi hafiftir ve gazı daha hızlı çıkar.
+vwjzwr	Neden on kademe değil?
+gloxa1	İkinci kademe 3,7 km/s ekler, üçüncüsü yalnızca 0,9. Ayrıca her kademeye kendi motoru gerekir ve doğru anda ayrılması şarttır; yani ters gidebilecek şey çoğalır. Bu yüzden çoğu roketin iki ya da üç kademesi vardır.
+nyscnc	Üç ayrı yol
+1wbsqzz	Kademeler üst üste durabilir ya da kalkıştan itibaren yanan yan roketlerle yan yana olabilir. İlk kademenin yitip gitmesi de gerekmez: bizimki döner, geri uçar ve yeniden uçmak üzere iner. Bunun için biraz yakıt saklaması gerekir.
+fywz8o	Neredeyse beş yüzyıl önce çizildi
+1lrg4ja	On altıncı yüzyılda Transilvanya’da bir cephaneliğin başında olan Conrad Haas, birkaç kademeli roketleri anlattı. El yazması, Romanya’daki Sibiu arşivinde ancak 1961’de bulundu. Bütün ömrü silahlarla geçti, ama şöyle yazdı: “Tavsiyem daha çok barış ve hiç savaş olmamasıdır.”
+gzy7cv	Roket ilk kademesini neden bırakır?
+cpmwvq	Aşağıdakileri uyarmak için
+sc0jdf	Boş tankları ve motorları taşımamak için
+1m2rhkm	Motorlar fazla ısındığı için
+o43il0	Boş metal, faydalı yükün neredeyse üç katı ağırlıktadır. O olmayınca kalan yakıt çok daha fazla hız kazandırır.
+1asif16	Roketimize en çok hızı hangi kademe kazandırır?
+fnjzem	İkinci kademe
+zne3s8	İlk kademe
+1vjq47m	İkisi eşit
+1sayde2	İkinci kademe 7,7 km/s, ilki 3,9 kazandırır. İlk kademe her şeyi kaldırmak zorundadır.
+ecilxf	Roketlerin neden on kademesi yoktur?
+1io8135	Yasaktır
+17kistl	Fazla hafif olurlardı
+17xdzyk	Eklenen her kademe daha az işe yarar ve ters gidebilecek şey çoğalır
+1map519	Üçüncü kademe ikinciden çok daha az kazandırır; oysa her kademeye kendi motoru gerekir ve her biri ayrılmak zorundadır.
+1amroa7	Bir ilk kademenin geri inebilmesi için ne yapması gerekir?
+67r5ea	Dönüş için biraz yakıt saklamak
+15tdom8	Yükü geri indirmek
+nelhfy	Önce yörüngeye ulaşmak
+yycqjz	Yavaşlayıp inmek için yakıt gerekir. Bu yüzden yüke biraz daha az hız kazandırabilir.
+105voiu	Her kademenin kendi roket denklemi vardır ve hızlar toplanır.
+yih74b	bütün kademelerin toplam hızı, m/s
+1ep12sz	ilk ve ikinci kademenin gaz hızı
+1746jqs	kalkışta bütün roket
+d4vses	ilk kademe boşaldığında bütün roket
+xmj3ie	ilk kademe ve burun ayrıldıktan sonra kalan
+8bw5ty	aynısı, ikinci kademe boşaldığında
+117ot9i	Yakıtın ilk kademedeki payı
+lvejsp	Turbopompa
+ckftnr	Bir motorun pompaları ve onları döndüren türbin, birlikte.
+115tv5g	Türbin
+wrmox	Gaz akımıyla dönen kanatlı bir çark.
+3cytd5	Enjektör
+143f3gt	Yakıtın ve oksijenin yanma odasına girdiği, küçük deliklerle dolu plaka.
+cxmrzw	Soğutma kanalları
+1ufngeu	Motor duvarının içindeki dar kanallar. İçlerinden serin yakıt akar ve ısıyı alıp götürür.
+1oyvuey	Bar
+u20phe	Bir basınç birimi. Çevremizdeki hava yaklaşık 1 bar basınç yapar; bir araba lastiğinde yaklaşık 2,5 bar vardır.
+329haq	Ses hızı
+os11as	Sesin ne kadar hızlı yayıldığı: çevremizdeki havada yaklaşık 0,34 km/s, sıcak gazda çok daha hızlı.
+cssi2r	Delta-v (Δv)
+stbfbp	Bir roketin yakıtıyla kazanabileceği toplam hız. Alçak yörünge için yaklaşık 9,3 km/s gerekir.
+eu8rae	Kütle oranı
+1mqe1ha	Bir roketin doluyken boş hâlinden kaç kat ağır olduğu.
+117oj97	Yan roket (booster)
+1isaqqa	İlk dakikalarda yandan yardım eden roket. İlk kademeye de çoğu zaman booster denir.
+18yjicf	her saniye, tek bir motorda:
+17p61hr	beş yetişkin ağırlığında
+13mh6zt	Tank
+1y2iphn	Pompa
+ppa69q	yaklaşık 3 bar
+1o2ipjc	Küçük ateş
+10riswh	Oksijen pompası
+oryket	Yakıt pompası
+1cr59r5	yaklaşık 130 küçük araba gücünde
+1g4rm3p	delik dolu bir plaka
+1h7ses4	İyi karışınca
+1e55qvk	düzgün yanar
+448v09	Ateş
+8rwse8	yaklaşık 3.400 °C
+69ni6h	Duvarın içinden
+10nlj9n	serin yakıt akar
+b968wc	Çeliğin erimesi:
+rp2y0v	yaklaşık 1.500 °C
+1f1lzvd	Yanma odasının duvarı, çok büyütülmüş
+ws4x1u	Bir an
+10mbhw1	yerde tutulur
+sqbw1r	Yedisi de iyi çalışıyor mu?
+yaqg9u	O zaman bırak!
+dmg1p1	Yolcu uçağı
+v44sl8	Alçak yörüngeye giden roket
+p11k0c	yörüngede kalmak için
+lao67n	tırmanış ve hava
+etxkg1	toplam
+zf1lr0	Dolu
+1pkdnod	1 t yakıtla:
+1h5aunc	Kazanılan hız, km/s
+1rf72ju	Boş roket
+1b3yqoi	Doluyken iki kat ağır: hep aynı ek hız
+1y2q12z	100 tonun kapladığı yer
+1xb16fn	Roketin kendisi
+16ksstg	daha hafif
+1txgg8e	daha çok yük
+147fooj	En pahalısı, en uzağa taşınandır
+yomt0f	Doluyken iki kat ağır:
+14z1762	hep aynı ek hız
+1tufrdt	Kapalı: her yana bastırır
+is9kc2	ve hiçbir yere gitmez
+b0rfg3	Altı açık: yukarı itilir
+v8jk9b	bu gazdaki ses hızı
+1pitglx	Daralınca
+azoack	hızlanır
+yi95se	uçta
+1ujnkyd	Sıcaklık
+1iz0z42	Basınç
+2w2xwg	Hız
+13plyo1	Oda
+1llf32i	Uç
+18oqy14	Hava gazı sıkıştırır
+1va9hbg	Biraz daha yukarıda
+dywuxu	Gaz dümdüz akar
+1eait4s	Yayılır, biraz itme kaybolur
+rknjrg	1,0 m geniş
+1udkgkq	2,1 m geniş
+pv0r1a	Gazın uzaydaki hızı:
+1ntd2i	+%14 itme
+yfbpw	her kilogramdan
+35xhna	Genişleyince
+18xe8va	daha da hızlanır
+1exfyvk	Gazın uzaydaki hızı
+21wyjp	Boş tanklar ve motorlar
+1mud3n9	Tek kademe
+us2hgc	İki kademe
+1ty0wgz	Yörünge için:
+1twmizu	Aynı yakıt, metal ve yük
+th9138	İkinci kademe motorunu ateşler
+cj8brx	İlk kademe ayrılıp düşer
+458ybk	taşınacak 22 t eksildi
+1mov74b	Yörünge için gereken
+fxsjhg	Kademe sayısı
+h120g3	Üst üste
+121fgqv	çoğu roket
+lqjwsm	Yan yana
+vmkb9k	hepsi baştan yanar
+10v0t9e	İlki geri uçar
+buix2j	ve yeniden kullanılır
+pkoww4	393 kg
+k5obmw	125 bar
+9h912a	9.800 kW
+1sv0iwg	0,25 km/s
+neezye	7,8 km/s
+2yoljr	9,3 km/s
+1661iio	+5 m/s
+bcflt4	144 t
+17hjehy	+21 m/s
+9t4veo	1 t
+zj5vpd	2 t
+1u1mcfr	4 t
+1phouqy	3,0 km/s
+ggru77	97 m³
+11huq4f	3,1 km/s
+15t0pqf	125 m³
+1n9d5k2	3,8 km/s
+1y85wo7	279 m³
+10z6nnx	17 kg
+8ivt0e	1 kg
+1rg35ne	1,2 km/s
+ori0sr	3.400 °C
+p77k7	3.000 °C
+y8futc	71 bar
+jvjh4e	1.300 °C
+k9xl3v	0,9 bar
+vysrye	3,4 km/s
+u05odt	22 t
+1fvzla3	7,9 km/s
+4ivnzb	11,6 km/s
+xuvdh7	112 t
+4pjxfm	+7,7 km/s
+enwr3r	422 t
+deegio	+3,9 km/s
+amoasz	12,5 km/s
