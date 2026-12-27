@@ -1,0 +1,299 @@
+# ui
+u9hmxx	Skip to the content
+rmubod	Rocket Knowledge
+7q5wa	Menu
+1keh1vx	Sections
+16us7mj	Language
+9mr371	How do rockets work?
+1gbigxc	Take a rocket apart, find out what each part does, and learn step by step what it takes to reach space.
+ec049h	Explore the rocket
+o3cv2k	Start with the first lesson
+ibtt44	Loading the drawing…
+wiwy1x	Drawing
+17718	Swipe the drawing sideways to see all of it.
+yun67s	3D model of the rocket. Drag to turn it.
+1hrtni0	Loading the 3D model…
+9ydb8b	The 3D model could not be loaded. Check your connection.
+982hh6	Try again
+icvydn	Peel away
+1nfy1mx	Numbers
+198yjp	Zoom to the part
+110wpq2	Zoom out
+19blqjd	Zoom in
+1me42xw	Whole rocket
+1t5jxvs	Previous
+1padbm0	Next
+1prywzy	All parts
+1lrzbkg	How it works
+54d9i6	Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.
+1ecypsl	More lessons are on the way: inside the engine, fuels, stages, materials and orbits.
+cocq5o	Check yourself
+158puyo	Go deeper
+v5h1ma	What the letters mean
+j6t7q3	Worked example: our rocket at launch
+9tpfwc	Try it yourself
+oj38q	Words
+195ydw1	Sources
+18njoeb	Our rocket is our own design. Its numbers are worked out from the values shown on its page.
+mbtrw5	Glossary
+1ntxvs7	The words used on this site, in plain language.
+q2wcam	Search a word
+1yzt3x0	No word matches. Try fewer letters.
+1m6nthw	Quiz
+popbel	About this site
+1ckldow	Rocket Knowledge explains rockets to anyone who is curious. It is free, has no advertising and does not track you.
+1vpkpzi	What you will not find here
+17pnq14	This site explains principles and history. It gives no recipes for propellants and no instructions for building motors.
+10ciyfj	Drawings and texts
+7lq8wi	All drawings and 3D models are our own and simplified. You may share the texts and drawings unchanged, with the name of this site, for non-commercial use (CC BY-NC-ND 4.0). The program code is under the MIT licence.
+13fcb3t	Rocket Knowledge, by E. Tozlu
+1wdrmeb	Ship Knowledge
+e7hy47	Aircraft Knowledge
+6nrvkg	Thrust: {q} kg/s × {v} m/s = {F} kN
+mnjsg3	Weight: {m} kg × 9.81 m/s² = {W} kN
+mt4l53	Gain in speed: {F} kN ÷ {m} t − 9.81 = {a} m/s every second
+11r8rcc	100 km/h (27.8 m/s) after {s} seconds
+6y61e9	It lifts off and gains {a} m/s every second.
+d7vtac	Too heavy: it stays on the pad.
+184x0wx	Thrust {F} kN, which is {w} times the weight.
+1iuct1j	The drawing could not be loaded. Check your connection and reload the page.
+1dtx3x9	Being made
+n6hn1l	Open
+1ss9mdg	Not visible in this drawing. See: {views}.
+dikzww	Put together
+14mysx4	Spread apart
+j4z771	Pause
+bk85tv	Play
+34do8b	Step {n}
+1psklkh	Right.
+v0dd22	Not quite.
+1bucdhs	Hide the numbers
+shl6nd	Show the numbers
+1pob5wr	Play again
+30xvgf	Start
+128cw1p	{n} of {all} right.
+1msx0re	Ten questions about the parts of the rocket and the lessons.
+yjb5g9	Question {n} of {all}
+1prc8k6	It is: {x}.
+21udr4	Rocket Knowledge — how rockets work, drawn part by part
+1vvujl4	An interactive guide to rockets: explore a rocket part by part in drawings and in 3D, and learn step by step why it goes up. Free, in four languages.
+cegybp	Parts
+clteou	The drawings, lessons and 3D model need JavaScript. The texts are below.
+17587z8	Outside
+obgkh1	Cut open
+175yhe5	Engines from below
+64kfkc	Stages apart
+156lxlv	3D model
+dvi7s5	Closed
+1vlqcgq	One side open
+jcn4kh	Without the skin
+g93c70	Without fuel and oxygen
+fl4l6g	Which part is this?
+c653le	Rockets
+1901nrj	One rocket, inside and out: five views with 23 parts explained.
+6656rv	Lessons with moving pictures, questions and sources.
+yugfpb	History
+1ngmbqj	From fire arrows to today, with rockets drawn to one scale.
+n2y3bk	Let's go to space!
+1iauin	Launch our rocket and fly it to orbit yourself.
+ih7jga	The words of rockets in plain language.
+1afik20	Ten questions about parts and lessons.
+vy4b1e	This part is being made. It will tell the story of rockets from fire arrows to today, with the good and the bad, and with rockets drawn to one scale.
+gucwyh	This part is being made. You will launch the rocket of this site, drop the first stage and fly to orbit yourself.
+# rocket reusable
+11tzz4s	Reusable rocket
+zfkin9	Our own design
+zfxj9a	A rocket with two stages that carries satellites to orbit. The first stage does the heavy lifting, then flies back and lands on its legs, ready to be used again. This is our own design, with sizes typical of rockets that fly today.
+1kpdcfp	Length
+yixol2	57 m
+gfxz9b	Width
+1aajp1e	4.4 m
+13c6sb1	Weight at launch
+17t9bok	544 t
+1kc0vyo	Fuel and oxygen
+11avrs5	508 t, 93% of the weight
+1jm2my4	Payload to low orbit
+1x7v4ar	8 t
+5r4w13	Thrust at launch
+wnz1et	7,600 kN
+kq7h22	Stages
+y2rnvc	2, the first one lands again
+112axt9	Fuel
+10bnx8q	Kerosene and liquid oxygen
+1wkvy85	Fairing
+124r6uq	A light shell that protects the payload from the wind and the heat on the way up. Above about 110 km there is almost no air left, so it splits in two and falls away: carrying it further would waste fuel.
+18i2xc5	Payload
+11auxwk	What the whole rocket is for. Here it is a satellite of 8 tonnes, with its solar panels folded to fit. That is only about 1.5% of the weight on the launch pad.
+7ijdt2	Payload adapter
+1dytox5	The ring that holds the payload during the shaking launch. In orbit it lets go, and springs push the payload gently away.
+yf3rwl	Flight computers
+183vakt	They work out where the rocket is and where it should go, many times a second, and turn the engines to steer. There are several, so that one can fail without ending the flight.
+9j194i	Second-stage oxygen tank
+845aq0	There is no air in space, so a rocket brings its own oxygen. As a liquid at about −183 °C it takes far less room than as a gas.
+12hq89y	Second-stage fuel tank
+1w3g0rf	Holds kerosene for the second stage. This stage gives the payload most of its speed: the first stage stops at about 2.8 km/s, and orbit needs about 7.8.
+1rripf4	Second-stage engine
+4ib33z	One engine that starts after the first stage has dropped away, where there is almost no air. It can stop and start again, to reach the right orbit.
+1fpil7e	Vacuum nozzle
+1xuktes	Much wider than the nozzles below. Without air pressing on it, the gas can spread further inside the nozzle and leave faster, so each kilogram of fuel gives more push.
+175ji1d	Interstage
+ppqqj8	A strong ring that joins the two stages and covers the second-stage engine. It stays on the first stage when they separate.
+1n7k1bp	Grid fins
+dy5pni	Four small lattice wings, folded flat during the launch. They open on the way down and steer the falling stage to its landing place.
+n9qo6c	Gas thrusters
+16it1z7	Small jets of cold gas that turn the empty stage around in space, where fins have no air to work on.
+25xqhi	First-stage oxygen tank
+dtcsw	The largest tank on the rocket. Burning kerosene takes far more oxygen than kerosene. Its wall is also the outside of the rocket: a second wall would only add weight.
+1hubg3u	First-stage fuel tank
+ewsl8k	Holds kerosene, much like the fuel of a jet aircraft. It can stay at normal temperature, which makes it easy to store.
+akvj2o	Shared tank wall
+1wufpc6	One curved wall between oxygen and fuel, in place of two. It saves weight and length. The curve lets a thin wall stand the pressure.
+16u15v3	Oxygen pipe
+1l2b57d	Brings oxygen from the upper tank, straight through the fuel tank, to the engines at the bottom.
+1v7n2tq	Helium bottles
+g7xqna	Hold helium under very high pressure. As a tank empties, helium fills the space. This keeps the thin walls stiff and the pumps supplied.
+jpqq7e	Thrust structure
+adafo6	A strong frame that takes the push of all seven engines and spreads it evenly into the thin tank wall above.
+fg5bn9	First-stage engines
+sg2sr9	Seven engines, together about 7,600 kN of thrust at sea level: enough to lift 775 tonnes. For the landing only the middle one is needed.
+1now8mx	Nozzle
+hzz0ko	Hot gas squeezes through the narrow throat and then spreads out in the bell. That turns heat and pressure into speed, straight backwards.
+1ftevy1	Landing legs
+1xx7rg7	Four legs, folded against the side. They swing out just before the landing, and are kept light because every kilogram has to be carried up first.
+ik5tv0	Heat shield
+170jxhz	Protects the pipes and the tank from the glowing gas around the engines, both at launch and when the stage falls back through the air, tail first.
+gpskjm	Cable duct
+1ht7f34	A cover along the outside for cables and thin pipes. There is no room for them inside, because the tanks fill the whole width.
+bp77gv	Slosh rings
+yf08e6	Rings on the inside of the tank wall that calm the liquid. Without them it could swing from side to side and push the rocket off course.
+# lesson push
+68cifn	Thrust
+2u540l	Why a rocket goes up
+1qvmg1u	A rocket does not push against the ground or the air. It throws gas down, and that pushes the rocket up.
+1f4hw7m	Throw something, and you move too
+12xajmg	Stand on a skateboard and throw a heavy ball. The ball goes one way and you roll the other way. You did not push against a wall: you pushed against the ball, and the ball pushed back.
+1modnkg	A rocket throws gas
+1isq3sx	In the engine, burning fuel becomes very hot gas under high pressure. The gas can only escape at the bottom. The engine pushes the gas down, and the gas pushes the engine up just as hard. This push is called thrust.
+1wq550g	It works even better without air
+j016vo	Many people think a rocket pushes against the air. In space there is no air, and yet the same engines push harder there: 8,200 kN in place of 7,600 kN. Air only gets in the way, because it presses back on the nozzle.
+1kvj3il	More gas, faster gas
+l1igbc	Two things make thrust: how much gas leaves every second, and how fast it goes. Our rocket throws out 2.7 tonnes of gas every second, at about 2.8 km per second. Double either one, and the thrust doubles.
+17uqye8	Thrust must beat weight
+f7t6yb	Gravity pulls our rocket down with 5.3 MN. The engines push it up with 7.6 MN. Only the difference makes it gain speed, so a rocket leaves the pad slowly: it needs almost 7 seconds to reach 100 km/h.
+19s0cn9	Lighter every second
+1voxbza	The gas that leaves was part of the weight. After two and a half minutes almost three quarters of the weight is gone, while the engines still push as hard. So the rocket gains speed faster and faster. Real rockets often turn their engines down near the end, to keep the forces on the rocket within limits.
+84f369	Moving picture of the lesson. The text below describes each step.
+16orj1h	Even a newspaper got it wrong
+17berxx	In 1920 the New York Times wrote that a rocket could not work in space, because it would have nothing to push against. It made fun of the rocket pioneer Robert Goddard. On 17 July 1969, with Apollo 11 on its way to the Moon, the newspaper printed a correction.
+titwfo	What pushes a rocket up?
+xdcjql	The gas in the engine, pressing on the engine itself
+fnfoxw	The gas, pushing off from the ground
+ui88ja	The air below the rocket
+jb2w2z	The engine pushes the gas down, and the gas pushes the engine up. Ground and air are not needed.
+wblj3y	The same engine runs at the launch pad and later in space. Where is its thrust greater?
+1jbvsrr	At the launch pad
+9t9i8k	In space
+41xokj	It is the same in both places
+1r18wxz	At the launch pad the air presses back on the nozzle. In space nothing does.
+nqaqzx	A rocket weighs 5.3 MN. Its engines push with 5.0 MN. What happens?
+y2wzc	It rises slowly
+1avqqog	It rises, but only for a short time
+13e3bs6	It stays on the pad until it has burned enough fuel
+tep5wd	Thrust must be greater than weight. As fuel burns, the rocket gets lighter, but until then it only wastes fuel.
+of528l	Why does a rocket gain speed faster and faster?
+1rfwyp1	Its engines get stronger and stronger
+11ezdog	It gets lighter while the engines keep pushing
+13tprtv	Gravity ends just above the air
+87tiis	The same push on less weight gives more speed. Thrust also grows a little as the air gets thinner, but far less. Gravity is still about 94% as strong at 200 km.
+13d4pg5	Thrust is the mass of gas that leaves every second, times its speed.
+13cjf55	The same in full: the speed of the gas, plus the effect of pressure at the end of the nozzle. In space p_a is zero, so the thrust is greater. The speed v_e in the first formula already includes this.
+1yi0blt	How fast the rocket gains speed, straight up and without air.
+waeifv	thrust, in newtons (N); 1 MN is a million newtons
+5adagp	mass of gas per second, in kg/s
+tow02	effective speed of the gas, in m/s
+ncyjo8	real speed of the gas at the end of the nozzle, in m/s
+rzn5lw	pressure of the gas at the end of the nozzle, in Pa
+mk5rl7	pressure of the air outside, in Pa
+1nptgvx	area of the end of the nozzle, in m²
+pmr3l3	mass of the whole rocket at that moment, in kg
+1tsp9jq	gravity, 9.81 m/s²
+1e7ryld	gain in speed every second, in m/s²
+72z1p3	Gas per second
+1n5tlor	Speed of the gas
+l5n4pf	Weight of the rocket
+# glossary
+e7bk5a	The push of an engine. It is measured in newtons.
+16i5exl	Weight
+em39dm	The pull of gravity on something. In daily life we give it in kilograms or tonnes; to compare it with thrust we use newtons.
+14ysnyf	Newton (N)
+bw3y51	The unit of force. The weight of a small apple is about 1 N. A kilonewton (kN) is a thousand newtons, a meganewton (MN) a million.
+12wpcay	The bell at the end of an engine. In it, hot gas spreads out and gains speed.
+t05ppz	Throat
+1kt9jxn	The narrowest place between the combustion chamber and the bell of the nozzle.
+ozcb88	Combustion chamber
+144m5ks	The part of the engine where fuel and oxygen burn.
+3lc9i8	Propellant
+3ixkqy	Everything a rocket burns and throws out: the fuel and the oxygen together.
+c0g05n	What burns, for example kerosene, methane or hydrogen.
+es6a8w	Oxidiser
+1u1ffht	What the fuel needs in order to burn. On most large rockets it is liquid oxygen.
+1uxjo7r	Liquid oxygen
+ns7weh	Oxygen cooled to about −183 °C, so that it becomes a liquid and takes little room.
+1sox1mi	Exhaust speed
+15kmkpm	How fast the gas leaves the engine. The faster it goes, the more push each kilogram of propellant gives.
+10h021	Thrust-to-weight ratio
+ht5q7h	Thrust divided by weight. Above 1 a rocket can lift off. Many rockets start between 1.2 and 1.6.
+cscafh	Stage
+1iovh92	A part of the rocket with its own tanks and engines. It drops away when its propellant is used up.
+pvxrg7	The ring that joins two stages.
+o2gse1	What the rocket carries to space, such as a satellite.
+1ozy9l0	The shell around the payload that protects it on the way up through the air.
+1481zan	Orbit
+1s7j5ox	A path around the Earth or another body. Something in orbit keeps falling, but moves sideways so fast that it never hits the ground.
+10hducy	Vacuum
+1cl1iht	A space with no air in it.
+9cocsz	Launch pad
+dyalcz	The place a rocket takes off from.
+i2gam0	Tonne (t)
+1huz707	1,000 kilograms.
+# drawing push
+axwgke	The ball goes left
+1deyef0	You go right
+n6z3nj	The gas pushes
+1rts647	the engine up
+1we38ve	The engine pushes
+1e55icf	the gas down
+1hw71x3	Equally strong
+rywk36	8,200 kN
+p142m3	Air presses back
+xc537u	No air
+1kd9gcm	Every second:
+1nmwily	2.7 t of gas
+1owam7k	almost two cars
+9ari52	2.8 km every second
+i6cmk7	sea level to the top of Everest in 3 seconds
+wawitx	7.6 MN
+30oo26	5.3 MN
+5872y1	2.3 MN
+2h0t1c	Left over:
+1s16dsg	gains speed
+5xo863	At launch
+1ihxzyj	Thrust:
+1e2ja01	1.4 × weight
+1wwg10u	After 1 minute
+1ny6652	379 t
+1w7a6lo	2.2 × weight
+zxemie	Almost empty
+210uce	146 t
+uk6hm	5.7 × weight
+# drawing reusable
+148g15o	Second stage and payload
+1f25z9b	First stage
+vmiljz	Kerosene
+18mr7jb	Helium
+v70eaj	Which engines burn?
+1rcu2e6	Launch: all seven
+xv2to6	Slowing down: three
+17wekym	Landing: one
+cn1rki	First stage: flies back and lands
+jfgfkz	Second stage

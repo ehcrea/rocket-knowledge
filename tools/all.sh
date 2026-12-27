@@ -1,0 +1,10 @@
+#!/bin/sh
+# Regenerate everything from the sources and build the pages.
+set -e
+cd "$(dirname "$0")/.."
+python3 tools/phys.py
+for f in tools/drawings/reusable.py tools/drawings/lesson_*.py; do python3 "$f"; done
+python3 tools/m3d/model3d.py
+python3 tools/i18n/extract.py
+python3 tools/i18n/embed.py
+python3 tools/build.py

@@ -1,0 +1,219 @@
+# Plan: Rocket Knowledge
+
+Written on 27 December 2026. Nothing is built yet, apart from one small test (section 7).
+It builds on [Ship Knowledge](https://ship.ehcrea.com/) and [Aircraft Knowledge](https://aircraft.ehcrea.com/): their
+code, `LEARNINGS_AND_SPEC.md`, plans and git history were read for this.
+
+## 1. The idea
+
+Rockets explained for curious beginners and students, in plain words, with drawings you can open up. By the end a visitor can
+**design a rocket, launch it, and understand why it stays in orbit**.
+
+One line connects everything: *thrust → fuel → mass → stages → speed → orbit → coming home*.
+
+What is new compared with the sister sites: ships and aircraft are mostly about **parts**. Rockets are mostly about **numbers that
+fight each other**. So labs and the launch matter more here, and a long list of vehicles matters less.
+
+## 2. Decisions, with the default used if you don't mind
+
+| # | Question | Default |
+|---|---|---|
+| 1 | Address | `rocket.ehcrea.com`, repository `ehcrea/rocket-knowledge`. Neither exists yet |
+| 2 | Real names? | **Yes**, for rockets that have flown: history makes no sense without them. Own schematic drawings, no logos, no agency emblems. The rocket you fly is our own design |
+| 3 | "Let's go to space!" | A 3D launch to orbit, with exercises and "Show me". No scores, as on the other sites |
+| 4 | Languages | EN, TR, NL, DE from the first release |
+| 5 | When does it go public? | After session 7: 4 rockets, 12 lessons, history, the builder and the launch. Not after 50 vehicles |
+| 6 | Licence | As on the aircraft site: MIT for code, CC BY-NC-ND 4.0 for content |
+
+## 3. What we learned, and what changes because of it
+
+| Learned on the other sites | On the rocket site |
+|---|---|
+| Everything in one script grew too big. Compressed, `app.js` is now 900 kB (ship) and 1,180 kB (aircraft). Splitting languages, 3D models and games came late on the ship site, and not yet on the aircraft site | **Start from the ship code**, which loads those on demand. Go one step further: each rocket's and each lesson's drawing is its own file too |
+| The menu is full. At a window 1,211 px wide, both sites hide tabs behind an arrow, including the game | At most **six** tabs, languages in one small menu, About in the footer. Checked in German first |
+| The front page came three weeks late; visitors landed on a ship without an introduction | Front page in the first release |
+| Both sites added questions and deeper material afterwards, lesson by lesson | Every lesson is born complete: steps, questions, "Go deeper", sources, words |
+| The games needed repairs for shaking, slow phones and overlapping buttons | Reuse the solved parts from day one (section 7) |
+| Changing an English text loses its three translations | English is finished and checked first; translation is the last step of each session |
+| Facts were corrected afterwards (four in the ship review of 26 December) | Every number has a source or a test before it goes in |
+| "Future" subjects age quickly | The labels **Flying today / Being tested / Still an idea**, and one dated box per lesson |
+| The spec was copied to the aircraft site and the copies drifted apart | This repository links to the ship spec and writes down only the differences |
+| Still open on both sites: a check by an expert and by native speakers, and tests on a real phone | Ask people **before** the public release (section 10) |
+
+**Kept as it is:** one design file with generators, plain data tables, translation by text, 2D and 3D sharing coordinates and part
+numbers, automatic checks, links to every state, offline use, reduced motion, own fonts, no libraries, no copied pictures.
+
+## 4. The sections
+
+Your eight subjects, and where each one lives:
+
+| Tab | Contains | Your subjects |
+|---|---|---|
+| **Rockets** | Vehicles, engines and structures with numbered parts, in 2D and 3D | Materials, design |
+| **How it works** | Lessons and labs in five groups | How they work, thrust, fuels, materials, design parameters, orbit |
+| **History** | A timeline with rockets drawn to one scale | History |
+| **Let's go to space!** | The launch | Let's go to space |
+| **Glossary** | Words with a picture | |
+| **Quiz** | As on the other sites, plus "Which came first?" | |
+
+### Rockets
+
+A rocket is long and thin, and looks nearly the same from the side and from above. The four views of the other sites do not fit.
+
+- It is drawn **lying down**, nose to the right, so the existing drawing area, numbers and phone layout can be reused.
+- Views: **Outside · Cut open · Engines from below · Stages apart**.
+- The 3D model stands upright. "Peel away" and "Spread apart" already exist, and suit a rocket perfectly.
+- The size comparison stands all rockets upright next to a person and a well-known tower.
+
+| Release | Pages |
+|---|---|
+| **First** | Reusable two-stage rocket (our own, the one you fly) · V-2 · Saturn V · Soyuz · a liquid-fuel engine, cut open |
+| **Later** | Space Shuttle · Ariane 5 · Falcon 9 · Starship · SLS · a small launcher · a solid booster · a crew capsule · the Moon lander · a space station · a satellite · a tank wall · an ion engine |
+
+### How it works
+
+**Bold** = first release (12).
+
+| Group | Lessons |
+|---|---|
+| **Thrust** | **Why a rocket goes up** (it does not push against the air) · **Inside a rocket engine** · **Why the nozzle has that shape** · Pumps and engine cycles · Steering a rocket |
+| **Fuels** | **Choosing a fuel** (kerosene, methane, hydrogen, storable, solid) · Solid rockets · Keeping it cold · Electric and nuclear engines |
+| **Design** | **The rocket equation** · **Why rockets have stages** · **The first eight minutes** (weight, air pressure, the turn) · Landing a booster |
+| **Materials** | **Light and strong** (aluminium-lithium, steel, carbon fibre) · **Surviving the heat** (nozzles, heat shields) |
+| **Orbit** | **Falling around the Earth** · **Which orbit for what?** · **Changing orbit** · Meeting and docking · To the Moon and Mars · Coming home · Space junk · Living in space · When things go wrong |
+
+### Three labs
+
+1. **Rocket builder**, the heart of the site. Choose payload, fuel, engines, number of stages and tank material. It shows mass, thrust
+   against weight, and the speed the rocket can reach, and says in one sentence what is wrong: "Too heavy to leave the pad." Then **Fly it**
+   opens the same rocket in Let's go to space!
+2. **Nozzle lab:** change the size of the nozzle and the height; see the flame and the thrust change.
+3. **Orbit lab:** Newton's cannon, then burns forwards and backwards; see the orbit change shape.
+
+### History
+
+About 25 moments, from Chinese fire arrows to this year. Each has a drawing, two or three sentences and a link to a rocket or lesson.
+
+- **Honest:** the V-2 was a weapon, built by forced labourers. Challenger and Columbia are told calmly, with what was learned.
+- **Not one country's story:** China, Russia, Germany, America, Europe, India, Japan and Türkiye. Lagâri Hasan Çelebi's flight of 1633 is
+  labelled as a legend; Türkiye's first astronaut flew in 2024.
+- "This year" is one dated box, so that one text can be updated.
+
+## 5. Limits on the content
+
+- Principles and history only. **No recipes, mixing ratios or building instructions** for propellants or motors, and nothing on weapon guidance.
+- Agency logos and emblems are left out. [NASA](https://www.nasa.gov/nasa-brand-center/images-and-media/) allows most of its pictures for education, but not its insignia. We draw everything ourselves anyway.
+- Failures and deaths are never a joke or an effect in the game. A failed launch stops, explains why and offers "Try again".
+
+## 6. How it is built
+
+- Copy from the **ship** site: the renderer, build, translation scripts, 3D viewer, on-demand loading, lesson and question kits.
+- Copy from the **aircraft** site: the "Go deeper" panels and calculators, link pictures per language, and most of the game.
+- New: cache prefix `rk-`, preview port 8767, a night-sky look with the same fonts and orange accent, so the three sites read as a family.
+- One physics file for lessons, labs, builder and game, so they can never disagree. Every number on the site is tested against it.
+- Links between the three sites, both ways, in the footer.
+
+| Compressed size | Limit | Ship / aircraft today |
+|---|---|---|
+| First visit, English | **350 kB** | 900 / 1,180 kB (`app.js` alone) |
+| Another language, extra | 120 kB | 215–224 kB on the ship site |
+| One rocket with its drawings | 25 kB | |
+| One lesson with questions and lab | 35 kB | |
+| The game | 120 kB | 89 kB (sailing) |
+| One 3D model | 40,000 triangles, built in 150 ms | the same |
+
+## 7. Let's go to space!
+
+You stand at the pad with our own two-stage rocket. Count down, launch, tip over gently, drop the first stage, reach orbit, and look down.
+
+### The test: is it playable?
+
+I simulated a launch in two dimensions, with real gravity, air and a turning Earth (`tools/spikes/ascent.mjs`). The rocket is invented,
+with typical values: 544 t at launch, 8 t of payload.
+
+| Result | Value |
+|---|---|
+| Thrust against weight at launch | 1.42 |
+| First stage empty | after 151 s, at 72 km, 2.8 km/s |
+| In orbit | after 8 min 17 s, 200 × 210 km |
+| Tipping over by 1° to 7° | reaches orbit; 5.5° leaves the most fuel |
+| Tipping over by 7.5° | runs out of fuel just short of orbit |
+| Tipping over by 8° or more | falls back to Earth |
+| Working out the whole launch | about 10 ms on this computer |
+
+**Conclusion:** yes. A beginner has room for mistakes, and the mistakes teach something. Eight minutes suits a "Time ×1 / ×4" button.
+The upper stage was steered automatically, so steering by hand is not proven. The loss to air drag came out low (about 33 m/s) and must be
+checked against published values before any lesson uses it.
+
+### Exercises
+
+| # | Exercise | Lesson | When |
+|---|---|---|---|
+| 1 | Lift off | Why a rocket goes up | First release |
+| 2 | Tip over at the right moment | The first eight minutes | First release |
+| 3 | Drop a stage | Why rockets have stages | First release |
+| 4 | Reach orbit, then stop the engine: why don't you fall? | Falling around the Earth | First release |
+| 5 | Climb from 200 to 400 km (two burns, about 116 m/s together) | Changing orbit | First release |
+| 6 | Fly the rocket you built | The rocket equation | First release |
+| 7 | Come home through the air | Coming home | Later |
+| 8 | Land the booster | Landing a booster | Later |
+| 9 | Dock with a station | Meeting and docking | Later |
+| 10 | Land on the Moon | To the Moon and Mars | Later |
+
+### Hard parts, tried first (session 2)
+
+| Problem | Answer |
+|---|---|
+| The Earth is 12,700 km wide and a bolt is 1 cm: numbers on a graphics chip are too coarse, and things shake | Keep positions in double precision and draw everything relative to the camera |
+| Near and far do not fit in one depth range | Draw the Earth and sky first, then the rocket with its own range |
+| One orbit takes 88 minutes | Speed up time; without thrust, follow the exact orbit instead of small steps |
+| Steering to orbit is hard | Help is on at first, in the controls only and never in the physics; you switch it off later |
+| Space is empty, so speed cannot be seen | The map and the orbit line are as important as the view outside |
+
+**Reused from the other games:** drawing between physics steps, automatic picture quality, the layout function, touch, controller, full screen
+on iPhone, "Show me", start card, sound off at first.
+
+## 8. Sessions
+
+Each one ends with something you can look at, and stops for your "Ship it".
+
+| # | Result | Size |
+|---|---|---|
+| 1 | **One of everything:** the empty site with on-demand loading, our own rocket in all views and 3D, and the lesson "Why a rocket goes up", in four languages, on a phone | Large |
+| 2 | **Proof of the launch:** Earth, sky, a simple rocket, all of section 7's hard parts, measured | Large |
+| 3 | Lessons: engine, nozzle, rocket equation, stages. The **Rocket builder** | Large |
+| 4 | **History**, with V-2, Saturn V and Soyuz in 2D and 3D | Large |
+| 5 | Lessons: three on orbit, and the first eight minutes. Orbit lab | Medium |
+| 6 | **Let's go to space!** exercises 1 to 6, instruments, touch, "Show me" | Large |
+| 7 | Lessons: fuels, light and strong, heat. The engine page, nozzle lab, front page, quiz, glossary. Review, then **public** | Large |
+| 8+ | Later rockets, lessons and exercises 7 to 10, chosen after seeing what visitors like | |
+
+**Session 1 was built on 27 December 2026** (first visit 105 kB of the 350 kB limit). New in the method: every lesson picture is drawn twice, wide and upright for phones; the 3D view names its parts at the sides.
+
+Session 1 decides the look and the method; session 2 decides whether the game is possible as described. If session 2 disappoints, the game
+becomes a side view with the same physics, and the rest of the plan stays as it is.
+
+## 9. Facts
+
+**Checked on 27 December 2026.** The news items must be checked again on the day they are used.
+
+| Subject | What was found |
+|---|---|
+| Artemis II | Four people flew around the Moon and landed on 10 April 2026: [NASA](https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/) |
+| Artemis III | Now a test in Earth orbit, planned for 2027. The first landing moves to Artemis IV, planned for 2028: [NASA](https://www.nasa.gov/missions/artemis/artemis-iii/nasa-outlines-preliminary-artemis-iii-mission-plans/), [Astronomy](https://www.astronomy.com/space-exploration/nasa-overhauls-artemis-adds-second-mission-before-first-lunar-landing/) |
+| Starship | Reports say booster and ship were both caught on 21 and 22 December 2026: [Space.com](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt). **Sources disagree** whether a ship had been caught before |
+| Launches in 2026 | About 303 to 307 attempts so far: [Orbit Codex](https://orbitcodex.com/tracker/launches), [Flight Atlas](https://www.flightatlas.org/history/2026/statistics) |
+| Orbit figures in this plan | Worked out in `ascent.mjs`: 7.79 km/s and 88 min at 200 km; 7.67 km/s and 92 min at 400 km |
+
+**Still to check before building:** every size and weight of a real rocket, all history dates, fuel and material values, typical losses during
+a launch, and Turkish space terms (find an official word list, as DHMİ's was for aircraft).
+
+## 10. Checks
+
+- As on the other sites: number spacing, all texts translated, tests for each lesson, lab and 3D model, wide screen and phone, reduced motion,
+  keyboard.
+- New tests: energy stays constant in orbit, the result is the same at 30 and 144 frames a second, "Show me" completes every exercise, and builder and game
+  give the same speed for the same rocket.
+- **From you, before the public release:** a try on a real phone, and if possible someone who works with rockets and a native speaker each for
+  Dutch and German to read the lessons.
+- The domain needs one DNS record for `rocket.ehcrea.com`, like the two you have.

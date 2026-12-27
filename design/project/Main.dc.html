@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rocket Knowledge — how rockets work, drawn part by part</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<style>
+:root{--bg:#0A1322;--card:#13213A;--card2:#1A2C49;--line:#2C4060;--ink:#F3F0E8;--soft:#B9C6D4;--or:#F08A3C;--ok:#7BD88F;--no:#FF9C84}
+*{box-sizing:border-box}html{background:var(--bg);scroll-padding-top:80px}body{margin:0;color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;background:var(--bg)}
+#app{min-height:100vh;background:radial-gradient(1100px 520px at 80% -80px,#1D3560 0,transparent 70%),var(--bg)}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1.15;margin:0;letter-spacing:-.01em}h1{font-size:clamp(28px,4vw,42px)}h2{font-size:23px}h3{font-size:18px}
+p{margin:0}a{color:#FFB27A}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px;border-radius:6px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.top{position:sticky;top:0;z-index:20;background:#0A1322;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:800 19px/1.1 Archivo,Inter,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}.brand svg{width:26px;height:26px}
+.tabs{display:flex;gap:2px;margin-left:auto}.tabs a{color:var(--soft);text-decoration:none;font-weight:600;font-size:15px;padding:9px 11px;border-radius:8px;white-space:nowrap}.tabs a:hover{color:var(--ink);background:var(--card)}.tabs a[aria-current]{color:var(--ink);background:var(--card2);box-shadow:inset 0 -3px 0 var(--or)}
+.lang{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 6px;font-weight:600;font-size:14px}.lang option{color:#0B2233}
+.menu{display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-weight:600}
+main.wrap{padding-top:30px;padding-bottom:56px}main:focus{outline:none}.lead{font-size:18px;color:var(--soft);max-width:74ch;margin-top:10px}.kick{color:var(--or);font-weight:600;font-size:14px;margin-bottom:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card2);font-weight:600;text-decoration:none;color:var(--ink)}.btn:hover{border-color:var(--or)}.btn.go{background:var(--or);border-color:var(--or);color:#111B2B}.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 12px}.seg a,.seg button{min-height:42px;padding:8px 15px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:15px;text-decoration:none;color:var(--soft)}.seg [aria-current],.seg [aria-pressed=true]{background:var(--or);border-color:var(--or);color:#111B2B}
+.stage{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#101F36}.pan{overflow-x:auto;-webkit-overflow-scrolling:touch}.pic{position:relative}.pic svg{display:block;width:100%;height:auto;font-family:Inter,system-ui,sans-serif}.pic svg.over{position:absolute;inset:0}
+.wait{display:flex;align-items:center;justify-content:center;aspect-ratio:1000/340;color:var(--soft);padding:20px;text-align:center}
+.num{cursor:pointer}.num .d{fill:#0B2233;stroke:#F3F0E8;stroke-width:2}.num:hover .d{fill:#2B4C72}.num.on .d{fill:#F08A3C}.num text{fill:#fff;font-weight:700;font-size:11.5px;text-anchor:middle}.num.on text{fill:#111B2B}.box{fill:rgba(240,138,60,.12);stroke:#F08A3C;stroke-width:2.4;stroke-dasharray:7 5}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:18px;margin-top:18px;align-items:start}.part{border-left:4px solid var(--or)}.part h2{margin-bottom:8px}.part .row{margin-top:16px}
+.plist{list-style:none;margin:12px 0 0;padding:0;columns:2;column-gap:14px}.plist li{break-inside:avoid}.plist button{display:flex;gap:10px;align-items:center;width:100%;min-height:40px;text-align:left;background:none;border:0;border-radius:8px;padding:5px 8px;line-height:1.3}.plist button:hover{background:var(--card2)}.plist button[aria-pressed=true]{background:var(--card2);box-shadow:inset 3px 0 0 var(--or)}.plist b{flex:none;width:26px;height:26px;border-radius:50%;background:#0B1B30;border:1.5px solid #8FA3B8;display:grid;place-items:center;font-size:12px}.plist .off{opacity:.55}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:18px 0 0}.facts div{background:var(--card);padding:13px 16px}.facts dt{color:var(--soft);font-size:14px}.facts dd{margin:2px 0 0;font-weight:600}
+.m3{position:relative;height:min(74vh,680px);min-height:480px;background:radial-gradient(circle at 50% 60%,#2A4A78 0,#0E1B31 62%,#0A1322 100%)}.m3 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.m3 canvas[data-m3d]{cursor:grab;touch-action:pan-y}.m3 canvas[data-m3d-ui]{pointer-events:none}.m3 .wait{position:absolute;inset:0;aspect-ratio:auto}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;background:var(--card);border-top:1px solid var(--line)}.ctl label{display:flex;gap:10px;align-items:center;font-weight:600}.ctl input{width:120px}.ctl .soft{min-width:178px}.ctl .btn{padding:9px 14px}input[type=range]{accent-color:var(--or);min-height:32px}
+.lsn{background:#0B1730}.lb{font-family:Inter,system-ui,sans-serif}
+.steps{display:flex;gap:8px;margin:14px 0;align-items:center;flex-wrap:wrap}.steps .n{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);font-weight:600}.steps .n[aria-current]{background:var(--or);color:#111B2B;border-color:var(--or)}
+.say{min-height:132px}.say h2{margin-bottom:6px}.say p{font-size:18px;max-width:78ch}
+.sec{margin-top:34px}.sec>h2{margin-bottom:12px}
+.q{margin-top:12px}.q p.t{font-weight:600;margin-bottom:10px}.ans{display:grid;gap:8px}.ans button{text-align:left;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px}.ans button:hover{border-color:var(--or)}.ans .yes{border-color:var(--ok);background:#1B4032}.ans .no{border-color:var(--no);background:#4A2726}.why{margin-top:10px}
+.eq{font:600 22px/1.4 Archivo,Inter,sans-serif;color:#FFD2A8}.dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:10px 0 0}.dl dt{font-weight:600;color:#FFD2A8}.dl dd{margin:0}
+.calc label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;margin-top:10px}.calc input{grid-column:1/-1;width:100%}.res{margin-top:14px;font-size:18px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips a{padding:8px 13px;border:1px solid var(--line);border-radius:99px;background:var(--card);text-decoration:none;color:var(--ink);font-size:15px}.chips a:hover{border-color:var(--or)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}.tile{display:block;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}.tile:hover{border-color:var(--or);transform:translateY(-2px)}.tile p{color:var(--soft);margin-top:6px}.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;margin-top:12px;background:#1B4032;color:#B9F0C6}.tag.soon{background:#33415A;color:#D5DEE8}
+.hero{display:grid;gap:22px}.hero .stage .lead{display:none}.hero .row{margin-top:20px}
+.gl{display:grid;gap:10px;margin-top:18px}.gl .card{padding:15px 18px;scroll-margin-top:90px}.gl .on{border-color:var(--or)}.gl h2{font-size:18px}.find{width:min(420px,100%);min-height:46px;margin-top:18px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card)}.find::placeholder{color:#93A4B7}
+.bar{height:8px;border-radius:9px;background:var(--card2);overflow:hidden;margin:18px 0}.bar i{display:block;height:100%;background:var(--or)}
+.foot{border-top:1px solid var(--line);color:var(--soft);font-size:15px}.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:22px;padding-bottom:30px}.foot span{margin-right:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:30;background:#fff;color:#111;padding:8px 14px}
+.hint{display:none;color:var(--soft);font-size:14px;margin-top:8px}
+@keyframes rk-in{0%{opacity:0;transform:translateY(8px)}}
+@media (max-width:1060px){.menu{display:block}.tabs{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 16px}.tabs.open{display:flex}.tabs a{padding:12px 14px;font-size:17px}}
+@media (max-width:820px){.two,.grid{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.wrap{padding:0 16px}.top .wrap{gap:10px;min-height:58px}.brand{font-size:16px;white-space:normal}.pan .pic{width:820px}.pan.tall .pic{width:760px}.hint{display:block}.plist{columns:1}.m3{height:66vh;min-height:430px}.say p{font-size:17px}.seg a{padding:8px 11px;font-size:14.5px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</helmet>
+<a class="skip" href="#main" onClick="{{skip}}">Skip to the content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1c4 3.4 5.4 7.200 5.400 11.200V18H7.600v-5.800C7.600 8.200 9 4.400 13 1Z" fill="#F3F0E8"></path><circle cx="13" cy="10" r="2.300" fill="#2B5C8F"></circle><path d="M7.600 12.500 3.500 18.500h4.100ZM18.400 12.500l4.100 6h-4.100Z" fill="#E07B2A"></path><path d="M9.500 19.500h7L13 25.500Z" fill="#F5B04A"></path></svg>Rocket Knowledge</a>
+  <button class="menu" aria-expanded="{{menuOpen}}" onClick="{{toggleMenu}}">Menu</button>
+  <nav class="{{tabsCls}}" aria-label="Sections"><sc-for list="{{tabs}}" as="x"><a href="{{x.href}}" aria-current="{{x.cur}}">{{x.label}}</a></sc-for></nav>
+  <select class="lang" aria-label="Language" onChange="{{setLang}}"><sc-for list="{{langs}}" as="l"><option value="{{l.id}}" selected="{{l.on}}">{{l.name}}</option></sc-for></select>
+</div></header>
+<main id="main" class="wrap" tabindex="-1">
+
+<sc-if value="{{is.home}}"><div class="hero">
+  <div><h1>How do rockets work?</h1><p class="lead">Take a rocket apart, find out what each part does, and learn step by step what it takes to reach space.</p>
+  <div class="row"><a class="btn go" href="#rockets/reusable/out">Explore the rocket</a><a class="btn" href="#learn/push/1">Start with the first lesson</a></div></div>
+  <a class="stage" href="#rockets/reusable/out" aria-label="Explore the rocket"><div class="pic"><sc-draw name="reusable-out"><div class="wait">Loading the drawing…</div></sc-draw></div></a>
+</div>
+<div class="grid"><sc-for list="{{tiles}}" as="x"><a class="card tile" href="{{x.href}}"><h2>{{x.label}}</h2><p>{{x.text}}</p><span class="{{x.tagCls}}">{{x.tag}}</span></a></sc-for></div></sc-if>
+
+<sc-if value="{{is.rockets}}">
+  <p class="kick">{{R.kicker}}</p><h1>{{R.title}}</h1><p class="lead">{{R.intro}}</p>
+  <nav class="seg" aria-label="Drawing"><sc-for list="{{views}}" as="v"><a href="{{v.href}}" aria-current="{{v.cur}}">{{v.label}}</a></sc-for></nav>
+  <sc-if value="{{flat}}"><div class="stage"><div class="{{panCls}}" data-pan="1"><div class="pic">
+    <sc-draw name="{{drawName}}"><div class="wait">{{waitText}}</div></sc-draw>
+    <svg class="over" viewBox="{{box}}" aria-hidden="true"><sc-for list="{{marks}}" as="m"><rect class="box" x="{{m.x}}" y="{{m.y}}" width="{{m.w}}" height="{{m.h}}" rx="6"></rect></sc-for><sc-for list="{{dots}}" as="d"><g class="{{d.cls}}" onClick="{{d.pick}}"><circle cx="{{d.x}}" cy="{{d.y}}" r="17" fill="transparent"></circle><circle class="d" cx="{{d.x}}" cy="{{d.y}}" r="12"></circle><text x="{{d.x}}" y="{{d.ty}}">{{d.n}}</text></g></sc-for></svg>
+  </div></div></div><p class="hint">Swipe the drawing sideways to see all of it.</p></sc-if>
+  <sc-if value="{{solid}}"><div class="stage"><div class="m3"><canvas data-m3d="1" role="img" aria-label="3D model of the rocket. Drag to turn it."></canvas><canvas data-m3d-ui="1" aria-hidden="true"></canvas><sc-if value="{{m3.wait}}"><div class="wait">Loading the 3D model…</div></sc-if><sc-if value="{{m3.fail}}"><div class="wait"><p>The 3D model could not be loaded. Check your connection.<br><br><button class="btn" onClick="{{m3.again}}">Try again</button></p></div></sc-if></div>
+    <div class="ctl"><label>Peel away <input type="range" min="0" max="{{m3.max}}" step="1" value="{{m3.peel}}" onInput="{{m3.onPeel}}" aria-valuetext="{{m3.peelName}}"></label><span class="soft">{{m3.peelName}}</span>
+    <button class="btn" aria-pressed="{{m3.spread}}" onClick="{{m3.onSpread}}">{{m3.spreadName}}</button><button class="btn" aria-pressed="{{m3.nums}}" onClick="{{m3.onNums}}">Numbers</button>
+    <button class="btn" onClick="{{m3.near}}">Zoom to the part</button><button class="btn" aria-label="Zoom out" onClick="{{m3.out}}">−</button><button class="btn" aria-label="Zoom in" onClick="{{m3.in}}">+</button><button class="btn" onClick="{{m3.reset}}">Whole rocket</button></div></div></sc-if>
+  <div class="two"><section class="card part" aria-live="polite"><h2>{{part.n}}. {{part.name}}</h2><p>{{part.text}}</p><sc-if value="{{part.away}}"><p class="soft" style="margin-top:10px">{{part.awayText}}</p></sc-if><div class="row"><button class="btn" onClick="{{part.prev}}">Previous</button><button class="btn" onClick="{{part.next}}">Next</button></div></section>
+  <section class="card"><h2>All parts</h2><ul class="plist"><sc-for list="{{parts}}" as="p"><li><button class="{{p.cls}}" aria-pressed="{{p.on}}" onClick="{{p.pick}}"><b>{{p.n}}</b>{{p.name}}</button></li></sc-for></ul></section></div>
+  <dl class="facts"><sc-for list="{{R.facts}}" as="f"><div><dt>{{f.0}}</dt><dd>{{f.1}}</dd></div></sc-for></dl>
+</sc-if>
+
+<sc-if value="{{is.learn}}"><h1>How it works</h1><p class="lead">Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.</p>
+  <div class="grid"><sc-for list="{{lessons}}" as="l"><a class="card tile" href="{{l.href}}"><p class="kick">{{l.group}}</p><h2>{{l.title}}</h2><p>{{l.lead}}</p></a></sc-for></div>
+  <p class="lead">More lessons are on the way: inside the engine, fuels, stages, materials and orbits.</p></sc-if>
+
+<sc-if value="{{is.lesson}}"><p class="kick">{{L.group}}</p><h1>{{L.title}}</h1><p class="lead">{{L.lead}}</p>
+  <div class="stage lsn" style="margin-top:20px"><div class="pic"><sc-draw name="{{L.draw}}"><div class="wait" style="{{L.waitBox}}">{{waitText}}</div></sc-draw></div></div>
+  <div class="steps"><button class="btn go" onClick="{{L.play}}">{{L.playText}}</button><sc-for list="{{L.nums}}" as="n"><button class="n" aria-current="{{n.cur}}" aria-label="{{n.label}}" onClick="{{n.go}}">{{n.n}}</button></sc-for><button class="btn" onClick="{{L.prev}}" disabled="{{L.first}}">Previous</button><button class="btn" onClick="{{L.next}}" disabled="{{L.last}}">Next</button></div>
+  <section class="card say" aria-live="polite"><h2>{{L.stepTitle}}</h2><p>{{L.stepText}}</p></section>
+  <section class="sec"><h2>{{L.storyTitle}}</h2><div class="card"><p>{{L.story}}</p></div></section>
+  <section class="sec"><h2>Check yourself</h2><sc-for list="{{L.qs}}" as="q"><div class="card q"><p class="t">{{q.q}}</p><div class="ans"><sc-for list="{{q.a}}" as="a"><button class="{{a.cls}}" onClick="{{a.pick}}">{{a.text}}</button></sc-for></div><sc-if value="{{q.done}}"><p class="why" aria-live="polite"><b>{{q.verdict}}</b> {{q.why}}</p></sc-if></div></sc-for></section>
+  <section class="sec"><h2>Go deeper</h2><button class="btn" aria-expanded="{{L.deepOpen}}" onClick="{{L.toggleDeep}}">{{L.deepText}}</button>
+    <sc-if value="{{L.deepOpen}}"><div class="two"><div class="card"><sc-for list="{{L.eqs}}" as="e"><div style="margin-bottom:18px"><p class="eq">{{e.0}}</p><p>{{e.1}}</p></div></sc-for><h3>What the letters mean</h3><dl class="dl"><sc-for list="{{L.syms}}" as="s"><dt>{{s.0}}</dt><dd>{{s.1}}</dd></sc-for></dl></div>
+    <div><div class="card"><h3>Worked example: our rocket at launch</h3><sc-for list="{{L.ex}}" as="x"><p style="margin-top:8px">{{x}}</p></sc-for></div>
+    <div class="card calc" style="margin-top:16px"><h3>Try it yourself</h3><sc-for list="{{L.calc}}" as="c"><label><span>{{c.name}}</span><b>{{c.show}}</b><input type="range" min="{{c.min}}" max="{{c.max}}" step="{{c.step}}" value="{{c.v}}" onInput="{{c.on}}"></label></sc-for><p class="res" aria-live="polite">{{L.res}}</p><p class="soft">{{L.res2}}</p></div></div></div></sc-if></section>
+  <section class="sec"><h2>Words</h2><div class="chips"><sc-for list="{{L.words}}" as="w"><a href="{{w.href}}">{{w.term}}</a></sc-for></div></section>
+  <section class="sec"><h2>Sources</h2><ul><sc-for list="{{L.sources}}" as="s"><li><a href="{{s.1}}" rel="noopener">{{s.0}}</a></li></sc-for></ul><p class="soft">Our rocket is our own design. Its numbers are worked out from the values shown on its page.</p></section>
+</sc-if>
+
+<sc-if value="{{is.soon}}"><h1>{{soon.title}}</h1><p class="lead">{{soon.text}}</p><div class="row" style="margin-top:22px"><a class="btn go" href="#learn/push/1">Start with the first lesson</a><a class="btn" href="#rockets/reusable/out">Explore the rocket</a></div></sc-if>
+
+<sc-if value="{{is.glossary}}"><h1>Glossary</h1><p class="lead">The words used on this site, in plain language.</p><input class="find" type="search" placeholder="Search a word" aria-label="Search a word" value="{{find}}" onInput="{{onFind}}">
+  <div class="gl"><sc-for list="{{gloss}}" as="g"><article class="{{g.cls}}" id="{{g.el}}"><h2>{{g.term}}</h2><p>{{g.def}}</p></article></sc-for><sc-if value="{{noGloss}}"><p>No word matches. Try fewer letters.</p></sc-if></div></sc-if>
+
+<sc-if value="{{is.quiz}}"><h1>Quiz</h1>
+  <sc-if value="{{Q.run}}"><p class="lead">{{Q.count}}</p><div class="bar"><i style="{{Q.bar}}"></i></div><div class="card q"><p class="t">{{Q.head}}</p><p style="margin-bottom:14px">{{Q.q}}</p><div class="ans"><sc-for list="{{Q.a}}" as="a"><button class="{{a.cls}}" onClick="{{a.pick}}">{{a.text}}</button></sc-for></div><sc-if value="{{Q.done}}"><p class="why" aria-live="polite"><b>{{Q.verdict}}</b> {{Q.why}}</p><div class="row" style="margin-top:14px"><button class="btn go" onClick="{{Q.next}}">Next</button></div></sc-if></div></sc-if>
+  <sc-if value="{{Q.idle}}"><p class="lead">{{Q.intro}}</p><div class="row" style="margin-top:20px"><button class="btn go" onClick="{{Q.start}}">{{Q.startText}}</button></div></sc-if></sc-if>
+
+<sc-if value="{{is.about}}"><h1>About this site</h1><p class="lead">Rocket Knowledge explains rockets to anyone who is curious. It is free, has no advertising and does not track you.</p>
+  <div class="card" style="margin-top:20px"><h2>What you will not find here</h2><p>This site explains principles and history. It gives no recipes for propellants and no instructions for building motors.</p></div>
+  <div class="card" style="margin-top:16px"><h2>Drawings and texts</h2><p>All drawings and 3D models are our own and simplified. You may share the texts and drawings unchanged, with the name of this site, for non-commercial use (CC BY-NC-ND 4.0). The program code is under the MIT licence.</p></div></sc-if>
+
+</main>
+<footer class="foot"><div class="wrap"><span>Rocket Knowledge, by E. Tozlu</span><a href="#about">About this site</a><a href="https://ship.ehcrea.com/">Ship Knowledge</a><a href="https://aircraft.ehcrea.com/">Aircraft Knowledge</a></div></footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+/*PHYS*/
+const PHYS = (() => {
+  const G0 = 9.80665, MU = 3.986004e14, RE = 6371000, P0 = 101325;
+  const ROCKET = {
+    d: 4.4, length: 57, payload: 8000, fairing: 1800,
+    s1: { dry: 22000, prop: 400000, n: 7, T0: 7.6e6, Tv: 8.2e6, isp0: 282, ispv: 311, tank: [[4.0, 14.4], [14.4, 31.6]] },
+    s2: { dry: 4500, prop: 108000, n: 1, Tv: 9.3e5, ispv: 348, tank: [[37.2, 40.6], [40.6, 45.4]] },
+  };
+  const launchMass = (R) => R.s1.dry + R.s1.prop + R.s2.dry + R.s2.prop + R.payload + R.fairing;
+  const ve = (isp) => isp * G0;
+  const thrust = (mdot, v) => mdot * v;
+  const flow = (T, isp) => T / (isp * G0);
+  const twr = (T, m) => T / (m * G0);
+  const accel = (T, m) => T / m - G0;
+  const dv = (isp, m0, m1) => isp * G0 * Math.log(m0 / m1);
+  return { G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv };
+})();
+/*end PHYS*/
+/*H3D*/
+// The 3D models are not in the page's script: core.js (the viewer) and one file for each family of rockets are fetched when a visitor
+// opens a model. model3d.py fills in the files and, for each model, its family and its last peel step.
+const H3D = (() => {
+  const FILES = {"core": "models/core.js?v=3cd98ff7b6", "rockets": "models/rockets.js?v=fac6d6ee9e"}, IDS = {"reusable": ["rockets", 3]}, got = {}, busy = {}; let core = null;
+  const get = (f) => got[f] || (got[f] = new Promise((ok, no) => {
+    const s = document.createElement('script'); s.src = (window.RK_BASE || '../../') + FILES[f]; s.onload = ok; s.onerror = no; document.head.appendChild(s);
+  }));
+  const ready = (id) => !!core && core.has(id);
+  function load(id) {
+    const fam = IDS[id][0];
+    return Promise.all([get('core'), get(fam)]).then(() => { core = core || window.RK3D.core(); if (!core.has(id)) core.add(window.RK3D[fam]); })
+      .catch((e) => { delete got.core; delete got[fam]; throw e; }); // so that a second try asks again
+  }
+  return {
+    get cw() { return core ? core.cw : 1000; }, get ch() { return core ? core.ch : 560; },
+    has: (id) => !!IDS[id], ready, peelMax: (id) => (IDS[id] ? IDS[id][1] : 0),
+    // After each render: draw the model the page asks for, or fetch it first; done(true or false) tells the page how that went.
+    sync(st, id, name, pick, done) {
+      if (!IDS[id] || ready(id) || !document.querySelector('canvas[data-m3d]')) { if (core) core.sync(st, id, name, pick); return; }
+      if (busy[id]) return;
+      busy[id] = true; load(id).then(() => true, () => false).then((ok) => { busy[id] = false; done(id, ok); });
+    },
+    zoomBy(f) { if (core) core.zoomBy(f); }, reset() { if (core) core.reset(); }, look(at, z) { if (core) core.look(at, z); }, lookPart(n, z) { if (core) core.lookPart(n, z); }, turnTo(a, b, c) { if (core) core.turnTo(a, b, c); },
+  };
+})();
+/*end H3D*/
+/*i18n*/const I18N_FILES = {"tr": "lang/tr.js?v=0bd1dcf7a7", "nl": "lang/nl.js?v=258d471e00", "de": "lang/de.js?v=4b082e506e"};/*endi18n*/
+/*draws*/const DRAW_FILES = {};/*enddraws*/
+let LANG = window.RK_LANG || 'en';
+const LANGS = [['en', 'English'], ['tr', 'Türkçe'], ['nl', 'Nederlands'], ['de', 'Deutsch']];
+// Every text is looked up by a key made from the English one (tools/i18n). Tables below hold English; it is translated when shown.
+function hkey(str){ let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); }
+function t(en){ if (!en || LANG === 'en') return en; const d = (window.RK_I18N || {})[LANG]; return (d && d[hkey(en)]) || en; }
+const tf = (en, v) => t(en).replace(/\{(\w+)\}/g, (_, k) => v[k]);
+const nf = (v, d) => Number(v).toLocaleString(LANG === 'en' ? 'en-GB' : LANG, { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
+window.RK_T = t;
+// Drawings are files of their own (draw/*.js), fetched when a page first needs one.
+const drawBusy = {}, narrow = window.matchMedia ? matchMedia('(max-width:640px)') : {}; // on a phone a lesson shows its upright pictures
+window.RK_NEED = (name) => {
+  const f = name.split('-')[0]; if (drawBusy[f] || !DRAW_FILES[f]) return;
+  drawBusy[f] = 1; const s = document.createElement('script'), app = () => window.RK_APP;
+  s.src = (window.RK_BASE || '../../') + DRAW_FILES[f];
+  s.onload = () => { app().setState({ drawErr: null }); requestAnimationFrame(() => requestAnimationFrame(() => app().seek(true))); }; s.onerror = () => { s.remove(); app().setState({ drawErr: f }); };
+  document.head.appendChild(s);
+};
+
+const VIEWS = [['out', 'Outside'], ['cut', 'Cut open'], ['base', 'Engines from below'], ['apart', 'Stages apart'], ['3d', '3D model']];
+const ASK = 'Which part is this?';
+const PEEL = ['Closed', 'One side open', 'Without the skin', 'Without fuel and oxygen'];
+const ROCKETS = [
+/*R:reusable*/
+{"id": "reusable", "group": "fly", "label": "Reusable rocket", "title": "Reusable rocket", "kicker": "Our own design", "intro": "A rocket with two stages that carries satellites to orbit. The first stage does the heavy lifting, then flies back and lands on its legs, ready to be used again. This is our own design, with sizes typical of rockets that fly today.", "facts": [["Length", "57 m"], ["Width", "4.4 m"], ["Weight at launch", "544 t"], ["Fuel and oxygen", "508 t, 93% of the weight"], ["Payload to low orbit", "8 t"], ["Thrust at launch", "7,600 kN"], ["Stages", "2, the first one lands again"], ["Fuel", "Kerosene and liquid oxygen"]], "list": ["Fairing", "Payload", "Payload adapter", "Flight computers", "Second-stage oxygen tank", "Second-stage fuel tank", "Second-stage engine", "Vacuum nozzle", "Interstage", "Grid fins", "Gas thrusters", "First-stage oxygen tank", "First-stage fuel tank", "Shared tank wall", "Oxygen pipe", "Helium bottles", "Thrust structure", "First-stage engines", "Nozzle", "Landing legs", "Heat shield", "Cable duct", "Slosh rings"], "text": ["A light shell that protects the payload from the wind and the heat on the way up. Above about 110 km there is almost no air left, so it splits in two and falls away: carrying it further would waste fuel.", "What the whole rocket is for. Here it is a satellite of 8 tonnes, with its solar panels folded to fit. That is only about 1.5% of the weight on the launch pad.", "The ring that holds the payload during the shaking launch. In orbit it lets go, and springs push the payload gently away.", "They work out where the rocket is and where it should go, many times a second, and turn the engines to steer. There are several, so that one can fail without ending the flight.", "There is no air in space, so a rocket brings its own oxygen. As a liquid at about −183 °C it takes far less room than as a gas.", "Holds kerosene for the second stage. This stage gives the payload most of its speed: the first stage stops at about 2.8 km/s, and orbit needs about 7.8.", "One engine that starts after the first stage has dropped away, where there is almost no air. It can stop and start again, to reach the right orbit.", "Much wider than the nozzles below. Without air pressing on it, the gas can spread further inside the nozzle and leave faster, so each kilogram of fuel gives more push.", "A strong ring that joins the two stages and covers the second-stage engine. It stays on the first stage when they separate.", "Four small lattice wings, folded flat during the launch. They open on the way down and steer the falling stage to its landing place.", "Small jets of cold gas that turn the empty stage around in space, where fins have no air to work on.", "The largest tank on the rocket. Burning kerosene takes far more oxygen than kerosene. Its wall is also the outside of the rocket: a second wall would only add weight.", "Holds kerosene, much like the fuel of a jet aircraft. It can stay at normal temperature, which makes it easy to store.", "One curved wall between oxygen and fuel, in place of two. It saves weight and length. The curve lets a thin wall stand the pressure.", "Brings oxygen from the upper tank, straight through the fuel tank, to the engines at the bottom.", "Hold helium under very high pressure. As a tank empties, helium fills the space. This keeps the thin walls stiff and the pumps supplied.", "A strong frame that takes the push of all seven engines and spreads it evenly into the thin tank wall above.", "Seven engines, together about 7,600 kN of thrust at sea level: enough to lift 775 tonnes. For the landing only the middle one is needed.", "Hot gas squeezes through the narrow throat and then spreads out in the bell. That turns heat and pressure into speed, straight backwards.", "Four legs, folded against the side. They swing out just before the landing, and are kept light because every kilogram has to be carried up first.", "Protects the pipes and the tank from the glowing gas around the engines, both at launch and when the stage falls back through the air, tail first.", "A cover along the outside for cables and thin pipes. There is no room for them inside, because the tanks fill the whole width.", "Rings on the inside of the tank wall that calm the liquid. Without them it could swing from side to side and push the rocket off course."], "views": {"out": {"w": 1000, "h": 340, "spots": [[1, 783.2, 117, 172.8, 82, 868.0, 158], [22, 111.2, 155, 656.0, 7, 485.6, 58, 485.6, 158], [4, 770.4, 122.8, 12.8, 70.4, 776.8, 66, 776.8, 128], [5, 693.6, 122.8, 76.8, 70.4, 732, 158], [6, 636, 122.8, 57.6, 70.4, 664.8, 158], [9, 549.6, 122.8, 86.4, 70.4, 562.4, 176], [10, 575.2, 119, 38.4, 78, 594.4, 78, 594.4, 133], [11, 616.8, 151, 14.4, 14, 645.6, 92, 624.3, 158], [12, 274.4, 122.8, 275.2, 70.4, 380, 142], [13, 108, 122.8, 166.4, 70.4, 245.6, 176], [17, 66.4, 122.8, 41.6, 70.4, 90.4, 74, 90.4, 128], [20, 71.2, 112, 148.8, 92, 162.4, 90, 156, 118], [18, 42.4, 122.8, 24.0, 70.4, 24, 98, 53.6, 134], [19, 39.2, 147, 17.6, 22, 22, 206, 49.6, 162]]}, "cut": {"w": 1000, "h": 440, "spots": [[1, 457.4, 49, 291.6, 138, 684.2, 84], [2, 489.8, 69, 145.8, 98, 543.8, 118], [3, 457.4, 77, 32.4, 82, 476.3, 208, 473.6, 140], [4, 435.8, 58.6, 21.6, 118.8, 446.6, 28, 446.6, 88], [5, 306.2, 58.6, 129.6, 118.8, 360.2, 142], [6, 211.7, 58.6, 94.5, 118.8, 263, 90], [16, 376.4, 68, 37.8, 28, 395.3, 82], [7, 171.2, 98, 37.8, 40, 184.7, 26, 184.7, 112], [8, 101, 91, 72.9, 54, 125.3, 118], [9, 63.2, 58.6, 145.8, 118.8, 82.1, 160], [10, 111.8, 176, 70.2, 12, 144.2, 208, 141.5, 182], [11, 179.3, 164, 21.6, 18, 225.2, 208, 189.3, 173], [12, 464.3, 262.6, 450.9, 118.8, 629, 322], [13, 180.8, 262.6, 270, 118.8, 315.8, 290], [14, 448.1, 262.6, 27, 118.8, 464.3, 236, 464.3, 292], [15, 170, 313, 297, 18, 251, 322], [16, 777.5, 276, 97.2, 28, 826.1, 290], [23, 515.6, 366, 351, 14, 688.4, 412, 688.4, 372], [17, 126.8, 262.6, 43.2, 118.8, 153.8, 246, 151.1, 280], [18, 99.8, 274, 27, 96, 24, 268, 110.6, 284], [19, 59.3, 267, 39.1, 110, 26, 322, 75.5, 322], [21, 97.1, 262.6, 9, 118.8, 40, 412, 102.0, 378], [20, 107.9, 381, 251.1, 18, 224, 412, 224, 390]]}, "base": {"w": 1000, "h": 440, "spots": [[18, 186, 76, 288, 288, 385.1, 312.5], [19, 290, 180, 80, 80, 330, 220], [21, 268, 71, 124, 34, 330, 96], [20, 484.1, 166, 50, 108, 568, 220, 512, 220], [10, 158.8, 48.8, 90, 90, 148.8, 102.8, 208.8, 98.8]]}, "apart": {"w": 1000, "h": 340, "spots": [[12, 209.2, 121.4, 223.6, 57.2, 308, 138], [13, 74, 121.4, 135.2, 57.2, 183.2, 162], [18, 22, 121.4, 45.5, 57.2, 33.7, 84, 33.7, 132], [20, 44.1, 113, 120.9, 74, 113, 84, 105.2, 118], [9, 432.8, 121.4, 70.2, 57.2, 443.2, 162], [10, 453.6, 116, 35.1, 68, 458.8, 84, 466.6, 128], [11, 486.1, 143, 13, 14, 510.8, 218, 493.5, 150], [8, 508.4, 136, 33.8, 28, 521.4, 84, 521.4, 144], [7, 542.2, 142, 20.8, 16, 555.2, 216, 555.2, 154], [6, 563, 121.4, 46.8, 57.2, 585.1, 150], [5, 609.8, 121.4, 62.4, 57.2, 641, 150], [4, 672.2, 121.4, 10.4, 57.2, 677.4, 84, 677.4, 130], [3, 682.6, 130, 14.3, 40, 689.1, 216, 689.1, 160], [2, 728, 126, 70.2, 48, 754, 150], [1, 730.8, 44, 153.4, 60, 793.2, 80]]}}},
+/*end R:reusable*/
+];
+const LESSONS = [
+{ id: 'push', group: 'Thrust', title: 'Why a rocket goes up',
+  lead: 'A rocket does not push against the ground or the air. It throws gas down, and that pushes the rocket up.',
+  steps: [
+    ['Throw something, and you move too', 'Stand on a skateboard and throw a heavy ball. The ball goes one way and you roll the other way. You did not push against a wall: you pushed against the ball, and the ball pushed back.'],
+    ['A rocket throws gas', 'In the engine, burning fuel becomes very hot gas under high pressure. The gas can only escape at the bottom. The engine pushes the gas down, and the gas pushes the engine up just as hard. This push is called thrust.'],
+    ['It works even better without air', 'Many people think a rocket pushes against the air. In space there is no air, and yet the same engines push harder there: 8,200 kN in place of 7,600 kN. Air only gets in the way, because it presses back on the nozzle.'],
+    ['More gas, faster gas', 'Two things make thrust: how much gas leaves every second, and how fast it goes. Our rocket throws out 2.7 tonnes of gas every second, at about 2.8 km per second. Double either one, and the thrust doubles.'],
+    ['Thrust must beat weight', 'Gravity pulls our rocket down with 5.3 MN. The engines push it up with 7.6 MN. Only the difference makes it gain speed, so a rocket leaves the pad slowly: it needs almost 7 seconds to reach 100 km/h.'],
+    ['Lighter every second', 'The gas that leaves was part of the weight. After two and a half minutes almost three quarters of the weight is gone, while the engines still push as hard. So the rocket gains speed faster and faster. Real rockets often turn their engines down near the end, to keep the forces on the rocket within limits.'],
+  ],
+  alt: 'Moving picture of the lesson. The text below describes each step.',
+  storyTitle: 'Even a newspaper got it wrong',
+  story: 'In 1920 the New York Times wrote that a rocket could not work in space, because it would have nothing to push against. It made fun of the rocket pioneer Robert Goddard. On 17 July 1969, with Apollo 11 on its way to the Moon, the newspaper printed a correction.',
+  questions: [
+    { q: 'What pushes a rocket up?', a: ['The gas in the engine, pressing on the engine itself', 'The gas, pushing off from the ground', 'The air below the rocket'], c: 0, why: 'The engine pushes the gas down, and the gas pushes the engine up. Ground and air are not needed.' },
+    { q: 'The same engine runs at the launch pad and later in space. Where is its thrust greater?', a: ['At the launch pad', 'In space', 'It is the same in both places'], c: 1, why: 'At the launch pad the air presses back on the nozzle. In space nothing does.' },
+    { q: 'A rocket weighs 5.3 MN. Its engines push with 5.0 MN. What happens?', a: ['It rises slowly', 'It rises, but only for a short time', 'It stays on the pad until it has burned enough fuel'], c: 2, why: 'Thrust must be greater than weight. As fuel burns, the rocket gets lighter, but until then it only wastes fuel.' },
+    { q: 'Why does a rocket gain speed faster and faster?', a: ['Its engines get stronger and stronger', 'It gets lighter while the engines keep pushing', 'Gravity ends just above the air'], c: 1, why: 'The same push on less weight gives more speed. Thrust also grows a little as the air gets thinner, but far less. Gravity is still about 94% as strong at 200 km.' },
+  ],
+  eqs: [['F = ṁ · v_e', 'Thrust is the mass of gas that leaves every second, times its speed.'], ['F = ṁ · v + (p_e − p_a) · A_e', 'The same in full: the speed of the gas, plus the effect of pressure at the end of the nozzle. In space p_a is zero, so the thrust is greater. The speed v_e in the first formula already includes this.'], ['a = F / m − g', 'How fast the rocket gains speed, straight up and without air.']],
+  syms: [['F', 'thrust, in newtons (N); 1 MN is a million newtons'], ['ṁ', 'mass of gas per second, in kg/s'], ['v_e', 'effective speed of the gas, in m/s'], ['v', 'real speed of the gas at the end of the nozzle, in m/s'], ['p_e', 'pressure of the gas at the end of the nozzle, in Pa'], ['p_a', 'pressure of the air outside, in Pa'], ['A_e', 'area of the end of the nozzle, in m²'], ['m', 'mass of the whole rocket at that moment, in kg'], ['g', 'gravity, 9.81 m/s²'], ['a', 'gain in speed every second, in m/s²']],
+  words: ['thrust', 'weight', 'newton', 'nozzle', 'propellant', 'exhaust-speed', 'thrust-to-weight', 'vacuum'],
+  sources: [['NASA: Rocket thrust', 'https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-thrust'], ['NASA: How rockets work (PDF)', 'https://www.nasa.gov/wp-content/uploads/2012/03/rockets-guide-20-how-rockets-work.pdf'], ['Popular Science: the New York Times correction', 'https://www.popsci.com/military-aviation-amp-space/article/2009-07/new-york-times-nasa-youre-right-rockets-do-work-space']] },
+];
+// What "Go deeper" of a lesson works out: the example, the sliders and their result
+const DEEP = {
+  push: {
+    ex: () => { const R = PHYS.ROCKET, m = PHYS.launchMass(R), q = PHYS.flow(R.s1.T0, R.s1.isp0), a = PHYS.accel(R.s1.T0, m);
+      return [tf('Thrust: {q} kg/s × {v} m/s = {F} kN', { q: nf(q), v: nf(PHYS.ve(R.s1.isp0)), F: nf(R.s1.T0 / 1e3) }), tf('Weight: {m} kg × 9.81 m/s² = {W} kN', { m: nf(m), W: nf(m * PHYS.G0 / 1e3) }).replace('9.81', nf(9.81, 2)), tf('Gain in speed: {F} kN ÷ {m} t − 9.81 = {a} m/s every second', { F: nf(R.s1.T0 / 1e3), m: nf(m / 1e3, 1), a: nf(a, 1) }).replace('9.81', nf(9.81, 2)), tf('100 km/h (27.8 m/s) after {s} seconds', { s: nf(100 / 3.6 / a, 1) }).replace('27.8', nf(27.8, 1))]; },
+    calc: [['q', 'Gas per second', 0.5, 5, 0.05, 2.75, (v) => nf(v, 2) + ' t'], ['v', 'Speed of the gas', 1.5, 4.5, 0.05, 2.75, (v) => nf(v, 2) + ' km/s'], ['m', 'Weight of the rocket', 100, 1000, 10, 540, (v) => nf(v) + ' t']],
+    res: (c) => { const F = PHYS.thrust(c.q * 1e3, c.v * 1e3), a = PHYS.accel(F, c.m * 1e3), w = PHYS.twr(F, c.m * 1e3);
+      return [a > 0 ? tf('It lifts off and gains {a} m/s every second.', { a: nf(a, 1) }) : t('Too heavy: it stays on the pad.'), tf('Thrust {F} kN, which is {w} times the weight.', { F: nf(F / 1e3), w: nf(w, 2) })]; },
+  },
+};
+const GLOSS = [
+['thrust', 'Thrust', 'The push of an engine. It is measured in newtons.'],
+['weight', 'Weight', 'The pull of gravity on something. In daily life we give it in kilograms or tonnes; to compare it with thrust we use newtons.'],
+['newton', 'Newton (N)', 'The unit of force. The weight of a small apple is about 1 N. A kilonewton (kN) is a thousand newtons, a meganewton (MN) a million.'],
+['nozzle', 'Nozzle', 'The bell at the end of an engine. In it, hot gas spreads out and gains speed.'],
+['throat', 'Throat', 'The narrowest place between the combustion chamber and the bell of the nozzle.'],
+['combustion-chamber', 'Combustion chamber', 'The part of the engine where fuel and oxygen burn.'],
+['propellant', 'Propellant', 'Everything a rocket burns and throws out: the fuel and the oxygen together.'],
+['fuel', 'Fuel', 'What burns, for example kerosene, methane or hydrogen.'],
+['oxidiser', 'Oxidiser', 'What the fuel needs in order to burn. On most large rockets it is liquid oxygen.'],
+['liquid-oxygen', 'Liquid oxygen', 'Oxygen cooled to about −183 °C, so that it becomes a liquid and takes little room.'],
+['exhaust-speed', 'Exhaust speed', 'How fast the gas leaves the engine. The faster it goes, the more push each kilogram of propellant gives.'],
+['thrust-to-weight', 'Thrust-to-weight ratio', 'Thrust divided by weight. Above 1 a rocket can lift off. Many rockets start between 1.2 and 1.6.'],
+['stage', 'Stage', 'A part of the rocket with its own tanks and engines. It drops away when its propellant is used up.'],
+['interstage', 'Interstage', 'The ring that joins two stages.'],
+['payload', 'Payload', 'What the rocket carries to space, such as a satellite.'],
+['fairing', 'Fairing', 'The shell around the payload that protects it on the way up through the air.'],
+['orbit', 'Orbit', 'A path around the Earth or another body. Something in orbit keeps falling, but moves sideways so fast that it never hits the ground.'],
+['vacuum', 'Vacuum', 'A space with no air in it.'],
+['launch-pad', 'Launch pad', 'The place a rocket takes off from.'],
+['tonne', 'Tonne (t)', '1,000 kilograms.'],
+];
+const TABS = [['rockets', 'Rockets', 'One rocket, inside and out: five views with 23 parts explained.'], ['learn', 'How it works', 'Lessons with moving pictures, questions and sources.'], ['history', 'History', 'From fire arrows to today, with rockets drawn to one scale.'], ['space', "Let's go to space!", 'Launch our rocket and fly it to orbit yourself.'], ['glossary', 'Glossary', 'The words of rockets in plain language.'], ['quiz', 'Quiz', 'Ten questions about parts and lessons.']];
+const SOON = { history: 'This part is being made. It will tell the story of rockets from fire arrows to today, with the good and the bad, and with rockets drawn to one scale.', space: 'This part is being made. You will launch the rocket of this site, drop the first stage and fly to orbit yourself.' };
+const HOME = { rockets: '#rockets/reusable/out' };
+
+function parseHash(){
+  const [v, a, b, c] = location.hash.slice(1).split('/'), base = { menu: false };
+  if (v === 'rockets') { const id = ROCKETS.some((r) => r.id === a) ? a : ROCKETS[0].id, R = ROCKETS.find((r) => r.id === id), n = +c; return Object.assign(base, { view: v, rocket: id, face: VIEWS.some((x) => x[0] === b) ? b : 'out' }, n >= 1 && n <= R.list.length ? { part: n } : {}); }
+  if (v === 'learn' && LESSONS.some((l) => l.id === a)) return Object.assign(base, { view: 'lesson', lesson: a, step: Math.min(LESSONS.find((l) => l.id === a).steps.length, Math.max(1, +b || 1)) });
+  if (v === 'glossary') return Object.assign(base, { view: v, word: a || null, find: '' });
+  if (['learn', 'history', 'space', 'quiz', 'about'].includes(v)) return Object.assign(base, { view: v });
+  return Object.assign(base, { view: 'home' });
+}
+const hashOf = (s) => s.view === 'home' ? '' : s.view === 'rockets' ? `#rockets/${s.rocket}/${s.face}/${s.part}` : s.view === 'lesson' ? `#learn/${s.lesson}/${s.step}` : '#' + s.view + (s.word ? '/' + s.word : '');
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+// Ten questions: seven about parts, three from the lessons. Texts stay English here and are translated when shown.
+function makeQuiz(){
+  const parts = ROCKETS.flatMap((R) => R.list.map((n, i) => ({ name: n, text: R.text[i], all: R.list })));
+  const P = shuffle(parts).slice(0, 7).map((p) => ({ head: ASK, q: p.text, a: shuffle([p.name, ...shuffle(p.all.filter((x) => x !== p.name)).slice(0, 3)]), right: p.name, why: '' }));
+  const L = shuffle(LESSONS.flatMap((l) => l.questions.map((q) => ({ head: l.title, q: q.q, a: shuffle(q.a), right: q.a[q.c], why: q.why })))).slice(0, 3);
+  return shuffle([...P, ...L]);
+}
+
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = Object.assign({ rocket: ROCKETS[0].id, face: 'out', part: 1, step: 1, lesson: 'push', numbers: true, peel: 0, spread: false, ans: {}, calc: {}, find: '', word: null }, parseHash()); }
+  h3(){ const s = this.state; H3D.sync(s, s.rocket, (n) => t(ROCKETS.find((r) => r.id === s.rocket).list[n - 1]), (n) => this.setState({ part: n }), (id, ok) => this.setState({ h3err: ok ? null : id })); }
+  title(){ const s = this.state, x = s.view === 'lesson' ? LESSONS.find((l) => l.id === s.lesson).title : s.view === 'rockets' ? ROCKETS.find((r) => r.id === s.rocket).title : (TABS.find((y) => y[0] === s.view) || [])[1]; document.title = (x ? t(x) + ' — ' : '') + t('Rocket Knowledge'); }
+  componentDidMount(){
+    window.addEventListener('hashchange', () => { if (location.hash !== '#main') { this.stop(); this.setState(parseHash()); } });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && this.state.menu) this.setState({ menu: false }); });
+    if (narrow.addEventListener) narrow.addEventListener('change', () => this.forceUpdate());
+    this.title(); this.seek(true); if (this.state.view === 'rockets' && this.state.face === '3d') this.h3();
+  }
+  componentDidUpdate(_, was){
+    const s = this.state, moved = ['view', 'rocket', 'lesson'].some((k) => s[k] !== was[k]);
+    if (moved) { window.scrollTo(0, 0); this.title(); }
+    const h = hashOf(s); if (h !== location.hash && (s.view === 'rockets' || s.view === 'lesson')) history.replaceState(null, '', h || location.pathname);
+    if (s.view === 'rockets' && s.face === '3d') this.h3(); else if (was.face === '3d' && was.view === 'rockets') this.h3();
+    if (moved || s.part !== was.part || s.face !== was.face || s.word !== was.word) this.seek();
+  }
+  // On a phone the drawing is wider than the screen: bring the chosen part into view. In the glossary: the chosen word.
+  seek(now){
+    const s = this.state, pan = document.querySelector('[data-pan]');
+    if (s.view === 'glossary' && s.word) { const el = document.getElementById('w-' + s.word); if (el) el.scrollIntoView({ block: 'center' }); }
+    if (s.view !== 'rockets' || s.face === '3d' || !pan || pan.scrollWidth <= pan.clientWidth) return;
+    const V = ROCKETS.find((r) => r.id === s.rocket).views[s.face], z = V.spots.find((q) => q[0] === s.part);
+    if (z) pan.scrollTo({ left: z[5] / V.w * pan.scrollWidth - pan.clientWidth / 2, behavior: now === true || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  stop(){ clearInterval(this.timer); this.timer = null; }
+  play(n){
+    if (this.timer) { this.stop(); this.setState({ playing: false }); return; }
+    const from = this.state.step >= n ? 1 : this.state.step; this.setState({ playing: true, step: from });
+    this.timer = setInterval(() => { const k = this.state.step + 1; if (k >= n) this.stop(); this.setState({ step: Math.min(n, k), playing: k < n }); }, 9000);
+  }
+  choices(list, right, picked, pick){ return list.map((x) => ({ text: t(x), cls: picked == null ? '' : x === right ? 'yes' : x === picked ? 'no' : '', pick: () => { if (picked == null) pick(x); } })); }
+  renderVals(){
+    const s = this.state, v = s.view, set = (o) => this.setState(o), tab = v === 'lesson' ? 'learn' : v;
+    const out = { is: { [v === 'history' || v === 'space' ? 'soon' : v]: true }, menuOpen: s.menu ? 'true' : 'false', toggleMenu: () => set({ menu: !s.menu }), tabsCls: 'tabs' + (s.menu ? ' open' : ''),
+      skip: (e) => { e.preventDefault(); document.getElementById('main').focus(); },
+      tabs: TABS.map(([id, label]) => ({ label: t(label), href: HOME[id] || '#' + id, cur: id === tab ? 'page' : null })),
+      langs: LANGS.map(([id, name]) => ({ id, name, on: id === LANG ? 'selected' : null })), setLang: (e) => { const l = e.target.value; if (l !== LANG) location.href = (window.RK_BASE || './') + (l === 'en' ? '' : l + '/') + location.hash; },
+      waitText: s.drawErr ? t('The drawing could not be loaded. Check your connection and reload the page.') : t('Loading the drawing…') };
+    if (v === 'home') out.tiles = TABS.map(([id, label, text]) => ({ label: t(label), text: t(text), href: HOME[id] || '#' + id, tag: SOON[id] ? t('Being made') : t('Open'), tagCls: 'tag' + (SOON[id] ? ' soon' : '') }));
+    if (SOON[v]) out.soon = { title: t(TABS.find((x) => x[0] === v)[1]), text: t(SOON[v]) };
+    if (v === 'rockets') this.rocketVals(out, s, set);
+    if (v === 'learn') out.lessons = LESSONS.map((l) => ({ href: `#learn/${l.id}/1`, group: t(l.group), title: t(l.title), lead: t(l.lead) }));
+    if (v === 'lesson') this.lessonVals(out, s, set);
+    if (v === 'glossary') {
+      const f = s.find.trim().toLocaleLowerCase(LANG); out.find = s.find; out.onFind = (e) => set({ find: e.target.value });
+      out.gloss = GLOSS.map(([id, a, b]) => ({ el: 'w-' + id, term: t(a), def: t(b), cls: 'card' + (id === s.word ? ' on' : '') })).filter((g) => !f || g.term.toLocaleLowerCase(LANG).includes(f)).sort((a, b) => a.term.localeCompare(b.term, LANG)); out.noGloss = !out.gloss.length;
+    }
+    if (v === 'quiz') this.quizVals(out, s, set);
+    return out;
+  }
+  rocketVals(out, s, set){
+    const R = ROCKETS.find((r) => r.id === s.rocket), N = R.list.length, V = R.views[s.face], solid = s.face === '3d', on = V && V.spots.find((z) => z[0] === s.part), go = (n) => () => set({ part: n });
+    const has = (n) => solid || V.spots.some((z) => z[0] === n), where = VIEWS.filter(([id]) => R.views[id] && R.views[id].spots.some((z) => z[0] === s.part)).map((x) => t(x[1]));
+    Object.assign(out, { R: { kicker: t(R.kicker), title: t(R.title), intro: t(R.intro), facts: R.facts.map((f) => f.map(t)) }, solid, flat: !solid,
+      views: VIEWS.map(([id, label]) => ({ label: t(label), href: `#rockets/${R.id}/${id}/${s.part}`, cur: id === s.face ? 'true' : null })),
+      part: { n: s.part, name: t(R.list[s.part - 1]), text: t(R.text[s.part - 1]), prev: go((s.part + N - 2) % N + 1), next: go(s.part % N + 1), away: !has(s.part), awayText: tf('Not visible in this drawing. See: {views}.', { views: where.join(', ') }) },
+      parts: R.list.map((x, i) => ({ n: i + 1, name: t(x), on: i + 1 === s.part ? 'true' : 'false', cls: has(i + 1) ? '' : 'off', pick: go(i + 1) })) });
+    if (!solid) Object.assign(out, { drawName: R.id + '-' + s.face, box: `0 0 ${V.w} ${V.h}`, panCls: 'pan' + (V.h > 400 ? ' tall' : ''), marks: on ? [{ x: on[1], y: on[2], w: on[3], h: on[4] }] : [],
+      dots: V.spots.map((z) => ({ n: z[0], x: z[5], y: z[6], ty: z[6] + 4, cls: 'num' + (z[0] === s.part ? ' on' : ''), pick: go(z[0]) })) });
+    else { const max = H3D.peelMax(R.id), fail = s.h3err === R.id; out.m3 = { max, peel: Math.min(s.peel, max), peelName: t(PEEL[Math.min(s.peel, max)]), onPeel: (e) => set({ peel: +e.target.value }), spread: s.spread ? 'true' : 'false', spreadName: s.spread ? t('Put together') : t('Spread apart'), onSpread: () => { H3D.reset(); set({ spread: !s.spread }); }, nums: s.numbers ? 'true' : 'false', onNums: () => set({ numbers: !s.numbers }),
+      near: () => H3D.lookPart(s.part, 3.2), in: () => H3D.zoomBy(1.3), out: () => H3D.zoomBy(0.77), reset: () => H3D.look(null, 1), wait: !fail && !H3D.ready(R.id), fail, again: () => set({ h3err: null }) }; }
+  }
+  lessonVals(out, s, set){
+    const L = LESSONS.find((l) => l.id === s.lesson), D = DEEP[L.id], n = L.steps.length, go = (k) => () => { this.stop(); set({ step: k, playing: false }); }, c = {};
+    D.calc.forEach((x) => { const k = L.id + x[0]; c[x[0]] = k in s.calc ? s.calc[k] : x[5]; }); const res = D.res(c);
+    out.an = { cls: `an an-${L.id} c${s.step}`, alt: t(L.alt) };
+    out.L = { draw: L.id + (narrow.matches ? '-m' : ''), waitBox: 'aspect-ratio:' + (narrow.matches ? '500/560' : '1000/440'), group: t(L.group), title: t(L.title), lead: t(L.lead), stepTitle: `${s.step}. ${t(L.steps[s.step - 1][0])}`, stepText: t(L.steps[s.step - 1][1]),
+      play: () => this.play(n), playText: s.playing ? t('Pause') : t('Play'), nums: L.steps.map((x, i) => ({ n: i + 1, cur: i + 1 === s.step ? 'step' : null, label: tf('Step {n}', { n: i + 1 }), go: go(i + 1) })), prev: go(Math.max(1, s.step - 1)), next: go(Math.min(n, s.step + 1)), first: s.step === 1 ? '' : null, last: s.step === n ? '' : null,
+      storyTitle: t(L.storyTitle), story: t(L.story),
+      qs: L.questions.map((q, i) => { const k = L.id + i, a = s.ans[k], right = q.a[q.c]; return { q: t(q.q), a: this.choices(q.a, right, a, (x) => set({ ans: Object.assign({}, this.state.ans, { [k]: x }) })), done: a != null, verdict: a === right ? t('Right.') : t('Not quite.'), why: t(q.why) }; }),
+      deepOpen: !!s.deep, deepText: s.deep ? t('Hide the numbers') : t('Show the numbers'), toggleDeep: () => set({ deep: !s.deep }), eqs: L.eqs.map(([a, b]) => [a, t(b)]), syms: L.syms.map(([a, b]) => [a, t(b)]), ex: D.ex(),
+      calc: D.calc.map(([id, name, min, max, step, , show]) => ({ name: t(name), min, max, step, v: c[id], show: show(c[id]), on: (e) => set({ calc: Object.assign({}, this.state.calc, { [L.id + id]: +e.target.value }) }) })), res: res[0], res2: res[1],
+      words: L.words.map((w) => ({ href: '#glossary/' + w, term: t(GLOSS.find((g) => g[0] === w)[1]) })), sources: L.sources };
+  }
+  quizVals(out, s, set){
+    const z = s.quiz, Q = z && z.list[z.i], start = () => set({ quiz: { list: makeQuiz(), i: 0, score: 0, picked: null } });
+    if (!Q) { out.Q = { idle: true, start, startText: z ? t('Play again') : t('Start'), intro: z ? tf('{n} of {all} right.', { n: z.score, all: z.list.length }) : t('Ten questions about the parts of the rocket and the lessons.') }; return; }
+    out.Q = { run: true, count: tf('Question {n} of {all}', { n: z.i + 1, all: z.list.length }), bar: `width:${z.i / z.list.length * 100}%`, head: t(Q.head), q: t(Q.q), a: this.choices(Q.a, Q.right, z.picked, (x) => set({ quiz: Object.assign({}, z, { picked: x, score: z.score + (x === Q.right ? 1 : 0) }) })), done: z.picked != null, verdict: z.picked === Q.right ? t('Right.') : t('Not quite.'), why: Q.why ? t(Q.why) : z.picked === Q.right ? '' : tf('It is: {x}.', { x: t(Q.right) }), next: () => set({ quiz: Object.assign({}, z, { i: z.i + 1, picked: null }) }) };
+  }
+}
+function seoText(){ return { title: t('Rocket Knowledge — how rockets work, drawn part by part'), desc: t('An interactive guide to rockets: explore a rocket part by part in drawings and in 3D, and learn step by step why it goes up. Free, in four languages.'), lead: t('Take a rocket apart, find out what each part does, and learn step by step what it takes to reach space.'), partsH: t('Parts'), noJs: t('The drawings, lessons and 3D model need JavaScript. The texts are below.') }; }
+</script>
+</body>
+</html>
