@@ -11,6 +11,7 @@ Sister sites: [Ship Knowledge](https://ship.ehcrea.com/) and [Aircraft Knowledge
 | `tools/phys.js`: the numbers of our rocket and the formulas | a block in the page; the lessons, drawings and tests use it too |
 | `tools/drawings/*.py`: one file for each rocket and each lesson | `draw/*.js`, fetched when a page needs them |
 | `tools/m3d/`: the 3D viewer and the models | `models/*.js`, fetched when a model is opened |
+| `tools/game/`: the launch, tried out at `tools/spikes/launch.html` | not in the site yet (session 6) |
 | `tools/i18n/*.tsv`: the translations | `lang/*.js`; a page loads only its own language |
 
 Do not edit the files on the right. Needs Python 3 and Node, no packages.

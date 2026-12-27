@@ -126,24 +126,27 @@ About 25 moments, from Chinese fire arrows to this year. Each has a drawing, two
 
 You stand at the pad with our own two-stage rocket. Count down, launch, tip over gently, drop the first stage, reach orbit, and look down.
 
-### The test: is it playable?
+### The proof (session 2, 27 December 2026): yes, it works as planned
 
-I simulated a launch in two dimensions, with real gravity, air and a turning Earth (`tools/spikes/ascent.mjs`). The rocket is invented,
-with typical values: 544 t at launch, 8 t of payload.
+Fly it at `tools/spikes/launch.html`; add `?fps` for the drawing speed. English only, and not linked from the site. The parts the game keeps are
+`tools/game/ascent.js` (physics, pilot) and `launch.js` (picture, instruments, controls). Tests: `tools/tests/launch.test.mjs`.
 
-| Result | Value |
+| Question | Measured |
 |---|---|
-| Thrust against weight at launch | 1.42 |
-| First stage empty | after 151 s, at 72 km, 2.8 km/s |
-| In orbit | after 8 min 17 s, 200 × 210 km |
-| Tipping over by 1° to 7° | reaches orbit; 5.5° leaves the most fuel |
-| Tipping over by 7.5° | runs out of fuel just short of orbit |
-| Tipping over by 8° or more | falls back to Earth |
-| Working out the whole launch | about 10 ms on this computer |
+| Does anything shake? | No. In orbit the rocket's place on the screen wobbles by 0.001 of a point. Handing whole-Earth numbers to the graphics chip would give 6.7 points |
+| Is it fast enough? | Apple M3, best quality: 3.5 to 5.6 ms a picture at 1920 × 1200, 2.4 to 3.1 ms at phone size (563 × 1218). Lower levels take over by themselves. **Not measured on a real phone** |
+| Same flight on every screen? | Yes: identical at 30, 60 and 144 pictures a second and at Time ×4 and ×10 |
+| Exact orbit | Back at its start within 1 m after ten turns |
+| "Show me" | Orbit of 195 × 200 km after 8 min 19 s, 15.2 t of fuel left |
+| How exact must the tip-over be? | 4° to 9° reaches orbit if the rest is flown well; 7° to 7.5° is best; 9.5° falls back |
+| Can it be steered by hand? | Two flights through the page, one with keys and one with touch, reached orbit, steered by a script that looks at the dial now and then. Of 200 simulated pilots who react late and misread the dial, 100% succeed; twice as clumsy 95%, three times 73%. **No person has tried it yet** |
+| Losses on the way up | Gravity 872, drag 45, steering 602 m/s. Real: Saturn V 1534 / 40 / 243, Titan IV 1442 / 156 / 65 ([Georgia Tech, from Humble, Henry and Larson](https://seitzman.gatech.edu/classes/ae4451/vehicle_acceleration.pdf)). Drag is right for its size; the split between gravity and steering differs, so no lesson should quote it |
+| Size, compressed | 21 kB, and 17 kB for the rocket model, of the 120 kB limit |
 
-**Conclusion:** yes. A beginner has room for mistakes, and the mistakes teach something. Eight minutes suits a "Time ×1 / ×4" button.
-The upper stage was steered automatically, so steering by hand is not proven. The loss to air drag came out low (about 33 m/s) and must be
-checked against published values before any lesson uses it.
+**Simplified on purpose:** the flight stays in one plane; the Earth is a ball; the first stage eases off by itself; the second engine starts by itself;
+the wind limits how far the nose can turn, but the rocket never breaks. The map of the Earth is drawn by hand, true to a few degrees.
+
+**Left for session 6:** exercises, translation, sound, controller, full screen, a livelier launch site, and its place in the site.
 
 ### Exercises
 
@@ -189,6 +192,9 @@ Each one ends with something you can look at, and stops for your "Ship it".
 | 8+ | Later rockets, lessons and exercises 7 to 10, chosen after seeing what visitors like | |
 
 **Session 1 was built on 27 December 2026** (first visit 105 kB of the 350 kB limit). New in the method: every lesson picture is drawn twice, wide and upright for phones; the 3D view names its parts at the sides.
+
+**Session 2 was built on 27 December 2026:** the game stays 3D. It found one wrong number: the first stage's gas speed in space did not fit its thrust
+(311 s, now 304.3 s in `phys.js`; no text used it).
 
 Session 1 decides the look and the method; session 2 decides whether the game is possible as described. If session 2 disappoints, the game
 becomes a side view with the same physics, and the rest of the plan stays as it is.
