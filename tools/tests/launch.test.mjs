@@ -1,7 +1,7 @@
 // The launch: the physics, the pilots and the arithmetic of the picture. node --test tools/tests/*.mjs
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import { person } from '../game/people.mjs';
 const read = (f) => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
-const [P, A, L] = new Function(read('phys.js') + read('game/ascent.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
+const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
 const show = (stop = (S) => S.seen) => { const S = A.start(); while (!stop(S) && S.phase !== 'end' && S.t < 1500) { A.pilot(S); A.step(S); } return S; };
 
 test('the first stage: thrust, gas speed and flow agree at the ground and in space', () => {
@@ -40,21 +40,20 @@ test('nothing shakes: a bolt on the rocket, worked out as the graphics chip does
     const good = at(id, t.map((v, k) => v + o[k])), chip = at(f, r.map((v, k) => f(v + f(o[k])))), plain = at(f, r.map((v, k) => f(f(v + f(C.at[k])) - f(C.eye[k])))); // plain: the whole-Earth numbers handed to the chip
     worst = Math.max(worst, Math.hypot(chip[0] - good[0], chip[1] - good[1])); naive = Math.max(naive, Math.hypot(plain[0] - good[0], plain[1] - good[1]));
   }
-  console.log(`   shake: ${worst.toFixed(4)} points; without the trick ${naive.toFixed(1)}`); assert.ok(worst < 0.1); assert.ok(naive > 1);
+  console.log(`   shake: ${worst.toFixed(6)} points; without the trick ${naive.toFixed(1)}`); assert.ok(worst < 0.1); assert.ok(naive > 1);
 });
-// The Rocket builder and the launch must agree. The green mark tips every rocket over by 7 degrees, while the best angle depends on the design. So these designs all start with about 1.45 times their weight in thrust, and are flown with 7 and with 5 degrees.
-const A5 = new Function('PHYS', read('game/ascent.js').replace('TIP = 7 *', 'TIP = 5 *') + ';return ASCENT')(P);
-const fly = (R, A0 = A) => { const A = A0, S = A.start(R), gain = [0, 0]; let n = 0; while (!S.seen && S.phase !== 'end' && S.t < 1300 && n++ < 9e4) { A.pilot(S); const k = S.k, on = S.phase === 'up' || S.phase === 'push'; A.step(S); if (on) gain[k] += S.acc * A.DT; } return { S, gain }; };
-test('the builder and the flight give the same rocket the same speed', () => {
-  const R = P.build(P.OURS), { S, gain } = fly(R), s = R.s2, left = P.dv(s.ispv, s.dry + S.prop[1] + R.payload, s.dry + R.payload), sum = P.judge(P.OURS).sum;
-  assert.ok(S.seen); assert.ok(Math.abs((gain[0] + gain[1] + left) / sum - 1) < 0.01, `${gain[0] + gain[1] + left} ${sum}`);
+// ---------------- the exercises of "Let's go to space!"
+const play = (id, fly, max = 9000) => { const E = L.EX[id], S = E.begin(); S.help = true; let c = '', n = 0; while (!(c = E.check(S, A.look(S))) && S.t < max && n++ < 6e5) { if (id === 'higher' && !S.on && A.toTop(S) > 90) { A.advance(S, 1 / 60, 1000, (q) => fly(q)); fly(S); } else { fly(S); A.step(S); } } return { c, S, l: A.look(S) }; };
+const showMe = (id) => (S) => (L.demo[id] || A.pilot)(S);
+test('"Show me" finishes every exercise, and the card has a title and a whole text', () => {
+  L.G.R = P.build(P.OURS);
+  for (const id of Object.keys(L.EX)) { const { c, S, l } = play(id, showMe(id)); assert.equal(c, 'ok', `${id}: ${c} at ${S.t}`); const [a, b] = L.verdict('ok', S, l); assert.ok(a && b && !/NaN|undefined|Infinity|\{/.test(a + b), id + ': ' + b); }
 });
-test('what the builder says about orbit comes true in the simulated flight', () => {
-  let yes = 0, no = 0;
-  for (const low of ['kerosene', 'methane', 'hydrogen']) for (const up of ['kerosene', 'hydrogen']) for (const n of [7, 14]) {
-    const o = { ...P.OURS, low, up, n }, push = (prop) => P.judge({ ...o, prop }).push; let prop = 50; while (push(prop) > 1.45) prop += 5;
-    const top = P.most({ ...o, prop });
-    for (const f of [0.85, 1.35]) { const q = { ...o, prop, pay: top * f }, j = P.judge(q), got = [A, A5].some((a) => fly(j.R, a).S.seen); assert.equal(got, j.say === 'orbit', `${low} ${up} ${n} ${prop} t, payload ${q.pay.toFixed(1)} t: ${j.say}, flight ${got}`); got ? yes++ : no++; }
-  }
-  assert.ok(yes === 12 && no === 12);
+test('every way to fail is noticed and explained', () => {
+  const by = (id, f) => play(id, f, 4000), at = (deg) => (S) => { A.pilot(S); if (S.phase === 'up' && S.t > 5) S.cmd.turn = S.t < 30 && Math.abs(S.hold) < deg * Math.PI / 180 ? 1 : 0; };
+  const got = [by('tip', at(0)), by('tip', at(25)), by('stage', () => {}), by('orbit', at(25)), by('higher', (S) => { S.cmd.turn = Math.abs(S.hold) < 1.55 + 1.5 && S.t < 60 ? 1 : 0; if (S.t > 50 && !S.on) A.act.engine(S); })];
+  assert.equal(got[0].c, 'steep'); assert.ok(['flat', 'ground', 'air'].includes(got[1].c), got[1].c); assert.equal(got[2].c, 'late'); assert.ok(['ground', 'air', 'dry'].includes(got[3].c), got[3].c); assert.ok(['low', 'spent'].includes(got[4].c), got[4].c);
+  for (const { c, S, l } of got) { const [a, b] = L.verdict(c, S, l); assert.ok(a && b && !/NaN|undefined|Infinity|\{/.test(a + b), c + ': ' + b); }
+  L.G.R = P.build({ ...P.OURS, n: 4 }); assert.equal(by('own', showMe('own')).c, 'heavy'); L.G.R = P.build({ ...P.OURS, n: 5 }); assert.equal(by('own', showMe('own')).c, 'slow');
+  L.G.R = P.build({ ...P.OURS, pay: 60 }); assert.equal(by('own', showMe('own')).c, 'dry');
 });

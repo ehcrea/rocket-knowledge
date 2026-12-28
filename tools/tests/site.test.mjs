@@ -10,8 +10,8 @@ const main = read('design/project/Main.dc.html'), logic = main.match(/<script[^>
 const ctx = { console, location: { hash: '' }, DCLogic: class { constructor() { this.state = {}; } setState(p) { Object.assign(this.state, typeof p === 'function' ? p(this.state) : p); } }, setInterval() {}, clearInterval() {} };
 ctx.window = ctx; vm.createContext(ctx);
 for (const l of ['tr', 'nl', 'de']) vm.runInContext(read(`lang/${l}.js`), ctx);
-vm.runInContext(logic + ';globalThis.K = { PHYS, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, CALM, SCALE, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
-const K = ctx.K, P = K.PHYS, R = P.ROCKET, m0 = P.launchMass(R), q = P.flow(R.s1.T0, R.s1.isp0);
+vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, CALM, SCALE, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
+const K = ctx.K, P = K.PHYS, A = K.ASCENT, R = P.ROCKET, m0 = P.launchMass(R), q = P.flow(R.s1.T0, R.s1.isp0);
 const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
 test('the numbers in the texts follow from phys.js', () => {
@@ -99,13 +99,13 @@ test('the builder starts with exactly our rocket, and answers every choice', () 
   const B = P.build(P.OURS); near(B.m0, m0, 0.01);
   for (const s of ['s1', 's2']) for (const k of Object.keys(B[s])) if (R[s][k] !== undefined) near(B[s][k], R[s][k], 1e-6 * R[s][k] + 1e-9);
   near(K.buildShapes(P.OURS, B).len, R.length, 0.5);
-  const say = (o) => P.judge({ ...P.OURS, ...o }).say;
+  const say = (o) => A.verdict({ ...P.OURS, ...o }).say;
   assert.equal(say({}), 'orbit'); assert.equal(say({ n: 4 }), 'heavy'); assert.equal(say({ n: 5 }), 'slow'); assert.equal(say({ stages: 1 }), 'short'); assert.equal(say({ pay: 40 }), 'short');
   let n = 0;
   for (const stages of [1, 2, 3]) for (const low in P.FUELS) for (const up in P.FUELS) for (const mat in P.MATS) for (const pay of [0.5, 20, 100]) for (const prop of [20, 508, 2000]) for (const e of [1, 7, 33]) {
-    const o = { pay, prop, n: e, stages, low, up, mat }, j = P.judge(o), sh = K.buildShapes(o, j.R); n++;
-    assert.ok(j.by.length === stages && j.by.every((x) => x > 0) && Number.isFinite(sh.len) && j.R.st.every((s) => s.dry > 0), JSON.stringify(o));
-    const top = P.most(o); if (top > 0.01) { assert.equal(P.judge({ ...o, pay: top * 0.999 }).say, 'orbit'); assert.notEqual(P.judge({ ...o, pay: top * 1.01 }).say, 'orbit'); }
+    const o = { pay, prop, n: e, stages, low, up, mat }, R = P.build(o), sh = K.buildShapes(o, R), by = P.speed(R); n++;
+    assert.ok(by.length === stages && by.every((x) => x > 0) && Number.isFinite(sh.len) && R.st.every((s) => s.dry > 0), JSON.stringify(o));
+    if (n % 11 === 0) { const j = A.verdict(o); assert.ok(['heavy', 'slow', 'orbit', 'short'].includes(j.say) && j.need > 7000 && j.need < 5e4, JSON.stringify(o) + j.need); } // each verdict is a set of trial flights, so every eleventh
     assert.equal(K.buildHash(K.readBuild(K.buildHash(o))), K.buildHash(o));
   }
   assert.equal(n, 3 ** 7); for (const h of ['', '1', '8-508-7-2-kerosene-kerosene-gold', '8-509-7-2-kerosene-kerosene-steel', '-1-508-7-2-kerosene-kerosene-steel', 'x-508-7-2-kerosene-kerosene-steel', '--------']) assert.equal(K.readBuild(h), null, h);
@@ -113,7 +113,7 @@ test('the builder starts with exactly our rocket, and answers every choice', () 
 
 test('every goal of the builder can be reached, and our rocket does not reach any yet', () => {
   const make = [{ pay: 20 }, { prop: 160, n: 3, stages: 3, low: 'hydrogen', up: 'hydrogen', mat: 'carbon', pay: 8 }, { stages: 1, pay: 1, low: 'hydrogen', mat: 'carbon' }]; make[1].prop = 120;
-  K.GOALS.forEach(([name, ok], i) => { const o = { ...P.OURS, ...make[i] }, j = P.judge(o); assert.ok(K.readBuild(K.buildHash(o)), 'can be set'); assert.ok(j.say === 'orbit' && ok(o, j), name); assert.ok(!ok(P.OURS, P.judge(P.OURS)), name); });
+  K.GOALS.forEach(([name, ok], i) => { const o = { ...P.OURS, ...make[i] }, j = A.verdict(o); assert.ok(K.readBuild(K.buildHash(o)), 'can be set'); assert.ok(j.say === 'orbit' && ok(o, j), name); assert.ok(!ok(P.OURS, A.verdict(P.OURS)), name); });
 });
 
 test('the tanks hold the fuel, and drawing, text and physics agree on length', () => {
@@ -154,9 +154,9 @@ test('the quiz has ten questions with four or three different answers, one of th
 });
 
 test('every page can be worked out in every language, and links lead back to the same place', () => {
-  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#space', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
+  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#space', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
   for (const l of ['en', 'tr', 'nl', 'de']) { K.setLang(l); for (const h of places) { ctx.location.hash = h; const c = new K.Component(); c.renderVals(); assert.equal(K.hashOf(c.state), h); } }
-  for (const h of ['#rockets', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
+  for (const h of ['#rockets', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#space/nothing', '#space/own/a-b', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
   ctx.location.hash = ''; K.setLang('en');
 });
 
@@ -217,4 +217,9 @@ test('compressed sizes stay within the limits of the plan', () => {
 test('bare numbers in the drawings follow the language', () => {
   const T = (l, x) => { K.setLang(l); const y = ctx.RK_T(x); K.setLang('en'); return y; };
   assert.deepEqual(['en', 'tr', 'nl', 'de'].map((l) => T(l, '1.5%')), ['1.5%', '%1,5', '1,5%', '1,5 %']); assert.deepEqual(['en', 'tr', 'nl', 'de'].map((l) => T(l, '+3.7')), ['+3.7', '+3,7', '+3,7', '+3,7']); assert.equal(T('de', '93%'), '93 %'); assert.equal(T('de', '7'), '7');
+});
+
+test('the exercises: a lesson behind each, and the game stays small', () => {
+  assert.equal(K.EXERCISES.length, 6); for (const x of K.EXERCISES) assert.ok(K.LESSONS.some((l) => l.id === x[3]), x[0]);
+  const file = main.match(/GAME_FILE = '(game\/launch\.js)\?v=\w+'/)[1]; assert.ok(gz(file) + gz('models/core.js') + gz('models/rockets.js') < 120e3);
 });

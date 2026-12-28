@@ -261,3 +261,15 @@ a launch, and Turkish space terms (find an official word list, as DHMİ's was fo
 - **From you, before the public release:** a try on a real phone, and if possible someone who works with rockets and a native speaker each for
   Dutch and German to read the lessons.
 - The domain needs one DNS record for `rocket.ehcrea.com`, like the two you have.
+
+## Session 6: result (28 December 2026)
+
+"Let's go to space!" is a section of the site: six exercises (`#space`, `#space/<id>`, `#space/own/<design>`), in four languages.
+
+- **Physics (`tools/game/ascent.js`):** one to three stages; tip-over worked out for each rocket by trial flights; drag sized to the rocket. A rocket pushing less than 1.1 times its weight is not let go. The first stage never pushes more than twice the launch weight.
+- **The builder now flies each design** (`ASCENT.verdict`, `ASCENT.most`) in place of comparing with 9.3 km/s, which was wrong near the limit: 30 of 98 designs chosen there. In 1,120 random designs, 13 differed from the full flight, all designs that only just made it and were called "too slow"; none was promised an orbit it missed. The line for "enough" was moved slightly after that run.
+- **Game (`tools/game/launch.js`, `.css`, `.py`):** sent to the browser as `game/launch.js`, only when an exercise is opened. Its place in the page is `<rk-game>`, which `dc-runtime.js` leaves alone.
+- **Tests:** "Show me" finishes every exercise; failures are explained; builder and flight agree for one, two and three stages (`builder.test.mjs`).
+- **Checked in a browser on this Mac:** exercises 2, 4 and 5 flown by a script with keys, 3 and 4 with touch; phone size upright and sideways, reduced motion, offline, full screen.
+- **Not checked:** a person flying it, a real phone, a real game controller, how the sound sounds, native speakers.
+- **Marks for finished exercises** last until the page is reloaded: nothing is stored on the visitor's device.

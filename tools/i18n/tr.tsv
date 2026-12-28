@@ -55,7 +55,6 @@ mt4l53	Hız artışı: {F} kN ÷ {m} t − 9.81 = saniyede {a} m/s
 d7vtac	Çok ağır: rampada kalıyor.
 184x0wx	İtki {F} kN, yani ağırlığın {w} katı.
 1iuct1j	Çizim yüklenemedi. Bağlantını kontrol et ve sayfayı yenile.
-1dtx3x9	Hazırlanıyor
 n6hn1l	Açık
 1ss9mdg	Bu çizimde görünmüyor. Şuraya bak: {views}.
 dikzww	Birleştir
@@ -89,9 +88,7 @@ c653le	Roketler
 yugfpb	Tarih
 1ngmbqj	Ateş oklarından bugüne, aynı ölçekte çizilmiş roketlerle.
 n2y3bk	Haydi uzaya!
-1iauin	Roketimizi fırlat ve yörüngeye kendin uçur.
 ih7jga	Roket terimleri, sade bir dille.
-gucwyh	Bu bölüm hazırlanıyor. Bu sitenin roketini fırlatacak, ilk kademeyi bırakacak ve yörüngeye kendin uçacaksın.
 11tzz4s	Yeniden kullanılabilir roket
 zfkin9	Kendi tasarımımız
 zfxj9a	Yörüngeye uydu taşıyan iki kademeli bir roket. Ağır işi ilk kademe yapar, sonra geri uçup ayaklarının üzerine iner ve yeniden kullanılmaya hazır olur. Bu bizim kendi tasarımımızdır; ölçüleri bugün uçan roketler için tipiktir.
@@ -350,7 +347,6 @@ vpp1fh	Geri düşüyor: hızı yörüngeye yetmiyor.
 1vibaxc	Başardın!
 n9vpku	Yan yatmış roketin. Uzunluğu {m} m.
 cp3p8r	{m} m uzunluğunda
-1tfbxa3	Beyaz çizgi: alçak yörünge için yaklaşık {v} km/s gerekir.
 irb6fj	Toplam
 13cheuh	{x} × ağırlık
 138rcd1	Boş kademeler
@@ -1295,3 +1291,149 @@ p15m6a	700 km
 h2s68n	20.200 km
 1vp5fmq	35.786 km
 1jt16aj	39.000 km
+1nowfor	Uçur
+1dl1cdl	Altı alıştırma: ilk metrelerden daha yüksek bir yörüngeye kadar. İki okla ve tek bir düğmeyle uçuyorsun. Takılırsan “Bana göster” senin yerine uçar.
+1nau15f	Uçuş, derslerdeki fiziğe uyar: itki, ağırlık, hava ve yerçekimi saniyede 60 kez hesaplanır. Karalar ve bulutlar ise yalnızca kabaca doğrudur.
+114csen	Tüm alıştırmalar
+21ejtr	Roket hazırlanıyor…
+qc2m1g	Fırlatma yüklenemedi. İnternete bağlı mısın?
+129xfku	Roketi değiştir
+fh0g2u	Tüm tuşlar
+1qy8eue	Eğ
+9ro2s2	Turuncu düğme
+pxqihs	Boşluk tuşu
+1q4eyv8	Zaman
+1m0420z	T
+q5w460	Görünüm
+1mk39ex	V
+1n42gsv	P
+1dvvwok	Ses
+1ji7ms8	M
+lvozxc	Tam ekran
+1i49mbd	F
+1xkbo69	Çevreye bakmak için sürükle, yaklaşmak için iki parmağını aç ya da tekerleği çevir. Oyun kolu da çalışır: sol çubuk eğer, A turuncu düğmedir. Yükseldikçe ses azalır, çünkü sesin havaya ihtiyacı vardır.
+43tabe	Sonraki alıştırma
+v082s3	Alıştırma {n}/{m}
+b05a98	Sıradaki: {x}
+1xv57xw	Kendin uçur: {x}
+uab4ro	Beyaz çizgi: bu roketin alçak yörünge için yaklaşık {v} km/s hıza ihtiyacı var. Bunu bir deneme uçuşu hesapladı.
+fan1az	Yörünge: {a}–{b} km
+1unnotg	Dünya’dan ayrılıyor
+es0rgf	Uzay başlıyor, yaklaşık 100 km
+al027g	Uçuyor!
+1exya3u	Roket {s} saniyede {h} km yükseldi. Kalkışta motorlar roketi ağırlığının {a} katı kuvvetle itiyordu. O zamandan beri {f} t yakıt ve oksijen harcandı. Roket artık daha hafif ve gittikçe daha çabuk hızlanıyor.
+18it0zh	Tam kararında
+19u1gnt	Birinci kademe {h} km yükseklikte boşaldı. Roket artık yukarıdan çok yana doğru, {v} km/s hızla uçuyor ve buradan yörüngeye ulaşabilir. Sen onu yalnızca biraz eğdin. Gerisini yerçekimi yaptı.
+q1blpu	Boş kademe gitti
+1tzwvoz	Boş kademe olmadan roket {a} t daha hafif. Artık tek bir küçük motor onu 4 km/s’nin üstüne çıkarmaya yetiyor. Sırtında hâlâ {a} t boş depo taşısaydı yörüngeye asla ulaşamazdı.
+1mjr8ew	Yörüngedesin!
+16fhdbb	Motor kapalı, ama yine de aşağı düşmüyorsun. Aslında sürekli düşüyorsun. Ama yana doğru {v} km/s hızla uçuyorsun. Bu o kadar hızlı ki, Dünya altında aynı çabuklukla kıvrılıp uzaklaşıyor. Şimdi {a} ile {b} km arasında bir yüksekliktesin ve {m} dakikada bir tur atıyorsun.
+dc7mcn	Daha yüksek bir yörünge
+9kukra	Uydu şimdi {a} ile {b} km arasında uçuyor. İki itiş de ileriye doğruydu ve {f} kg yakıt yetti. Yine de eskisinden daha yavaş: 7,8 yerine {v} km/s. Yörünge ne kadar yüksekse uydu o kadar yavaştır.
+1529veg	Roketin yörüngede!
+l9zyyp	{p} t yük taşıyor ve {a} ile {b} km arasında uçuyor. Son kademesindeki yakıtın %{f} kadarı kaldı.
+124s2br	Geri düştü
+1egpksn	Roket fazla eğildi ve yere düştü. Önce dümdüz yukarı uç, sonra yalnızca biraz eğ.
+1ccw1s9	Havaya geri düştü
+i8sibm	Yukarıda kalacak kadar hızlı yana uçmuyordu. Başta biraz daha az eğ, boş kademeleri hemen bırak ve burnu yeşil işarette tut.
+1rdfk4	Yakıt bitti
+5j07kb	{v} km/s hıza ulaştı, ama alçak yörünge için 7,8 gerekir. Bu roket, kusursuz bir uçuşla bile bunu başaramaz. Onu Roket yapıcıda değiştir.
+at2ccm	Yeterince hızlı, ama yolu hâlâ havanın içine giriyor. Bir dahaki sefere burnu yeşil işarete daha yakın tut.
+1j8bfd2	{v} km/s, yukarıda kalmak için çok yavaş. Bir dahaki sefere burnu yeşil işarete daha yakın tut ki yakıt boşa gitmesin.
+1cxkeml	Yerinden kıpırdamıyor
+va0o6q	Motorlar var gücüyle itiyor, ama roketin ağırlığı bundan fazla. Daha çok motor ya da daha az yakıt gerekiyor.
+8edbjt	Kelepçeler bırakmıyor
+v0eszl	Motorlar roketin ağırlığından ancak biraz fazla itiyor. Roket o kadar yavaş yükselirdi ki rüzgâr onu kuleye savurabilirdi. Daha çok motor ya da daha az yakıt gerekiyor.
+1omo026	Fazla dik
+1wfxxim	Birinci kademe boşaldı, ama roket neredeyse dümdüz yukarı uçuyor. Yana doğru yeterince hızlanamadan geri düşecek. Bir dahaki sefere biraz daha fazla eğ.
+thg4hw	Fazla yatık
+1rqxm2w	Roket fazla eğildi ve hâlâ havanın derinlerinde. Buradan çıkamaz. Bir dahaki sefere daha az eğ.
+1ri4ml8	Çok bekledin
+1ln1tn8	Roket 40 saniyedir hiçbir motor çalışmadan {a} t boş depo taşıyor. Yerçekimi onu bu süre boyunca yavaşlattı. Kademeyi boşalır boşalmaz bırak.
+2vehny	Yörüngesi havaya giriyor
+io25yq	Geriye doğru ya da yukarı aşağı ittin. Bu, yörüngenin öbür tarafını alçaltır. Burnu uçtuğun yöne, yeşil işarete çevir ve yeniden it.
+1sylom7	Uydu artık yörüngesini değiştiremez. İki kısa itiş yeter: biri şimdi, biri de yarım tur sonra.
+eggax7	Her saniye 1 m/s ekler ve yörüngenin öbür tarafı yükselir.
+1hrqkjr	Bu 400 km’den yüksek. Motoru durdur.
+1fd46ns	Şimdi alçak taraf yükseliyor. 400 km’de durdur.
+kdwpj	En yüksek nokta 400 km’ye ulaşınca durdur.
+1gidkea	Fazla yüksek. Geri dön ve alçak taraftayken kısa süre geriye doğru it.
+1bdrnbw	Burun uçtuğun yöne bakarken motoru çalıştır.
+ebjhep	Şimdi tepeye varana kadar, yarım tur bekle. Zamanı hızlandır.
+1o99jsv	Tepedesin. Bir kez daha ileri it.
+ydl46y	Motorlar çalışıyor. Tam güce ulaşana kadar kelepçeler roketi tutuyor.
+1gcd68r	Fırlat düğmesine bas.
+14tvbfr	Fırlat düğmesine bas. 12 saniye sonra biraz sağa eğ.
+1mzli7w	Hedefin: 200 km yükseklik ve yana doğru saniyede 7,8 km.
+arrw9q	Yakıt bitti.
+14tjm71	Birinci kademe boşaldı.
+8w6xdz	Birinci kademe boşaldı: bırak.
+42dn0c	Motorlar roketin ağırlığından daha güçlü itiyor, bu yüzden yükseliyor.
+1blhb2a	Dümdüz yukarı, yoğun havanın dışına. Yönlendirmen gerekmiyor.
+jzdi0u	Birinci kademe neredeyse boş. Hazır ol.
+1ccqgy5	Önce dümdüz yukarı, yoğun havanın dışına.
+1quztwu	Şimdi biraz doğuya eğiliyor.
+e2da1n	Biraz sağa, yeşil işarete doğru eğ.
+n1ysed	Biraz sağa eğ: yaklaşık {d} derece.
+zytbgg	Şimdi dokunma: burun rüzgârı izliyor, yerçekimi yolu büküyor.
+9vir2h	Burnu rüzgârda, beyaz halkanın üstünde tut.
+1sl26rq	Boş kademe düşüyor. Sonraki motor birazdan çalışacak.
+mcmsa0	Yörüngedesin, motor kapalı. Hep düşüyorsun, Dünya da hep kıvrılıp uzaklaşıyor.
+99vla9	Yörüngen şimdi havaya giriyor.
+2tos1k	Yakıt kalmadı ve hız yukarıda kalmaya yetmiyor.
+lknjge	Bu kademe boşaldı.
+tutn3q	Bu kademe boşaldı: bırak.
+1kl5wrp	Motor kapalı. Henüz yörüngede değilsin.
+16mves1	Yörüngedesin: motoru durdur!
+vq6y5p	Şimdi daha çok yana: seni yukarıda tutan yükseklik değil, hızdır.
+s1f26f	Burnu yeşil işarette tut. Artık gereken şey hız.
+1a0k39o	Yana doğru it. En alçak nokta 150 km’yi geçince motoru durdur.
+39rjx0	Hazır
+1l3cnst	Yakıt, kademe {n}
+ck2fkk	{x} × ağırlık
+1bicsne	kapalı
+fhbsli	Fırlat
+13jk1f7	İkinci kademeyi bırak
+3dybn3	Birinci kademeyi bırak
+12c5830	Motoru durdur
+16ri9pi	Motoru çalıştır
+15r9tz	Zaman ×{n}
+1engc7w	Devam
+16h1g4p	Yardım: açık
+xkficl	Yardım: kapalı
+h68n7x	Ben uçurayım
+3ywr4q	Bana göster
+zmnv1z	Ses: açık
+1j3s0cb	Ses: kapalı
+mjgdzs	Küçült
+9ggkv	İşte böyle
+jddjg7	Çevrene bak
+1p7lcgc	Şimdi sen
+3lorq6	Yeniden uç
+6we7k6	Roket, Dünya ve gökyüzü. Görünümü parmağınla ya da fareyle çevir.
+i3zeah	Göstergeler
+17ovdtu	Yana doğru
+42v1eh	Uçuşun haritası
+fy80v3	Sola eğ
+1ck6btj	Burnun yönü
+144ndlc	Sağa eğ
+1lg92qt	Burada 3B yok
+cq45zp	Bu tarayıcı 3B çizemiyor, oysa fırlatma için bu gerekli.
+d45qj0	Baştan
+162axyh	İki yuvarlak düğmeyle eğ. Gerisini turuncu düğme yapar.
+h8tqft	← ve → ok tuşlarıyla eğ. Boşluk tuşu turuncu düğmeye basar.
+14qwhew	Burun zaten doğru yöne bakıyor. Sen yalnızca motoru çalıştırıp durduruyor ve zamanın ne kadar hızlı akacağını seçiyorsun.
+1wndr63	Roketimizi fırlat ve altı alıştırmada kendin yörüngeye uçur.
+mcz8ft	Kalkış
+fyq0hq	Roketimizi fırlat ve 10 km’ye kadar yükselmesine izin ver. Tek düğme yeter.
+5jqvvo	Eğilme
+137c0pa	Fırlatmadan hemen sonra roketi biraz eğ. Yoğun havadan, yörüngeye götürebilecek bir yolda çıkmalı.
+opy2v9	Kademe bırakma
+6cjx92	Birinci kademe neredeyse boş. Onu zamanında bırak ve ikinciyle 4 km/s’ye kadar uç.
+37unls	Yörüngeye ulaş
+mamg8p	Rampadan yörüngeye uç ve motoru durdur. Neden düşmüyorsun?
+1nshwwr	Daha yüksek bir yörüngeye çık
+1hgokhx	Bir uyduyu iki kısa itişle 200 km’den 400 km’ye çıkar.
+7ueffz	Kendi roketini uçur
+dhouur	Roket yapıcıda yaptığın roketi fırlat. Yörüngeye ulaşıyor mu?
+1jpqbvm	Rampada “Yana doğru” zaten 0,4 km/s gösterir: Dünya döner ve roketi de birlikte taşır.

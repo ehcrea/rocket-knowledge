@@ -13,6 +13,7 @@ const H3D = (() => {
   }
   return {
     get cw() { return core ? core.cw : 1000; }, get ch() { return core ? core.ch : 560; },
+    need: load, // fetch a model without showing it
     has: (id) => !!IDS[id], ready, peelMax: (id) => (IDS[id] ? IDS[id][1] : 0),
     // After each render: draw the model the page asks for, or fetch it first; done(true or false) tells the page how that went.
     sync(st, id, name, pick, done) {

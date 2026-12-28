@@ -55,7 +55,6 @@ mt4l53	Toename van de snelheid: {F} kN ÷ {m} t − 9.81 = {a} m/s per seconde
 d7vtac	Te zwaar: hij blijft op het platform staan.
 184x0wx	Stuwkracht {F} kN, dat is {w} keer het gewicht.
 1iuct1j	De tekening kon niet worden geladen. Controleer je verbinding en laad de pagina opnieuw.
-1dtx3x9	In de maak
 n6hn1l	Open
 1ss9mdg	Niet te zien in deze tekening. Zie: {views}.
 dikzww	Samenvoegen
@@ -89,9 +88,7 @@ c653le	Raketten
 yugfpb	Geschiedenis
 1ngmbqj	Van vuurpijlen tot nu, met raketten op dezelfde schaal getekend.
 n2y3bk	Op naar de ruimte!
-1iauin	Lanceer onze raket en vlieg hem zelf naar een baan om de aarde.
 ih7jga	Woorden over raketten, in gewone taal.
-gucwyh	Dit deel is in de maak. Je lanceert straks de raket van deze site, stoot de eerste trap af en vliegt zelf naar een baan om de aarde.
 11tzz4s	Herbruikbare raket
 zfkin9	Ons eigen ontwerp
 zfxj9a	Een raket met twee trappen die satellieten naar een baan om de aarde brengt. De eerste trap doet het zware werk, vliegt dan terug en landt op zijn poten, klaar om opnieuw te worden gebruikt. Dit is ons eigen ontwerp, met maten die typisch zijn voor raketten van nu.
@@ -350,7 +347,6 @@ vpp1fh	Hij valt terug: te weinig snelheid voor een baan om de aarde.
 1vibaxc	Gelukt!
 n9vpku	Jouw raket, liggend. Hij is {m} m lang.
 cp3p8r	{m} m lang
-1tfbxa3	Witte lijn: voor een lage baan is ongeveer {v} km/s nodig.
 irb6fj	Samen
 13cheuh	{x} × het gewicht
 138rcd1	Lege trappen
@@ -1295,3 +1291,149 @@ p15m6a	700 km
 h2s68n	20.200 km
 1vp5fmq	35.786 km
 1jt16aj	39.000 km
+1nowfor	Vlieg ermee
+1dl1cdl	Zes oefeningen, van de eerste meters tot een hogere baan. Je vliegt met twee pijlen en één knop. Kom je er niet uit, dan vliegt “Laat zien” het voor je.
+1nau15f	De vlucht volgt dezelfde natuurkunde als de lessen: stuwkracht, gewicht, lucht en zwaartekracht worden 60 keer per seconde uitgerekend. Het land en de wolken kloppen maar ongeveer.
+114csen	Alle oefeningen
+21ejtr	De raket wordt klaargemaakt…
+qc2m1g	De lancering kon niet worden geladen. Ben je online?
+129xfku	Verander de raket
+fh0g2u	Alle knoppen en toetsen
+1qy8eue	Kantelen
+9ro2s2	De oranje knop
+pxqihs	Spatiebalk
+1q4eyv8	Tijd
+1m0420z	T
+q5w460	Beeld
+1mk39ex	V
+1n42gsv	P
+1dvvwok	Geluid
+1ji7ms8	M
+lvozxc	Volledig scherm
+1i49mbd	F
+1xkbo69	Sleep om rond te kijken, en knijp of scroll om dichterbij te komen. Een gamecontroller werkt ook: de linkerstick kantelt, A is de oranje knop. Hoog in de lucht wordt het geluid zachter, want geluid heeft lucht nodig.
+43tabe	Volgende oefening
+v082s3	Oefening {n} van {m}
+b05a98	Volgende: {x}
+1xv57xw	Vlieg het zelf: {x}
+uab4ro	Witte lijn: deze raket heeft ongeveer {v} km/s nodig voor een lage baan. Een proefvlucht heeft dat uitgerekend.
+fan1az	Baan: {a} tot {b} km
+1unnotg	Verlaat de aarde
+es0rgf	Begin van de ruimte, ± 100 km
+al027g	Hij vliegt!
+1exya3u	De raket is na {s} seconden {h} km hoog. Bij de start duwden de motoren {a} keer zo hard als het gewicht van de raket. Sindsdien is {f} t brandstof en zuurstof verbruikt. De raket is dus lichter en versnelt steeds sterker.
+18it0zh	Precies goed
+19u1gnt	De eerste trap is leeg, op {h} km hoogte. De raket vliegt nu meer opzij dan omhoog, met {v} km/s, en kan vanaf hier de baan om de aarde halen. Jij kantelde hem maar een beetje. De zwaartekracht deed de rest.
+q1blpu	Weg met de lege trap
+1tzwvoz	Zonder de lege trap is de raket {a} t lichter. Eén kleine motor is nu genoeg om voorbij 4 km/s te komen. Met nog {a} t lege tanks op zijn rug zou hij nooit in een baan om de aarde komen.
+1mjr8ew	Je bent in een baan om de aarde!
+16fhdbb	De motor is uit, en toch val je niet naar beneden. Je valt wel, de hele tijd. Maar je vliegt met {v} km/s opzij, zo snel dat de aarde onder je net zo hard wegbuigt. Je bent nu tussen {a} en {b} km hoog en gaat elke {m} minuten één keer rond.
+dc7mcn	Een hogere baan
+9kukra	De satelliet vliegt nu tussen {a} en {b} km hoog. Beide keren duwde je vooruit, en {f} kg brandstof was genoeg. En toch gaat hij langzamer dan eerst: {v} km/s in plaats van 7,8. Hoe hoger de baan, hoe langzamer.
+1529veg	Jouw raket is in een baan om de aarde!
+l9zyyp	Hij draagt {p} t en vliegt tussen {a} en {b} km hoog. In de laatste trap is nog {f}% van de brandstof over.
+124s2br	Hij kwam weer naar beneden
+1egpksn	De raket kantelde te ver en viel terug op de grond. Vlieg eerst recht omhoog en kantel dan maar een beetje.
+1ccw1s9	Hij viel terug in de lucht
+i8sibm	Hij ging niet snel genoeg opzij om boven te blijven. Kantel in het begin iets minder, laat lege trappen meteen vallen en houd de neus op het groene teken.
+1rdfk4	Brandstof op
+5j07kb	Hij haalde {v} km/s, maar voor een lage baan is 7,8 nodig. Deze raket kan het niet, zelfs niet met een perfecte vlucht. Verander hem in de raketbouwer.
+at2ccm	Hij is snel genoeg, maar zijn baan loopt nog door de lucht. Houd de neus de volgende keer dichter bij het groene teken.
+1j8bfd2	Met {v} km/s is hij te langzaam om boven te blijven. Houd de neus de volgende keer dichter bij het groene teken, zodat je geen brandstof verspilt.
+1cxkeml	Hij komt niet van zijn plaats
+va0o6q	De motoren duwen zo hard ze kunnen, maar de raket weegt meer dan dat. Er zijn meer motoren nodig, of minder brandstof.
+8edbjt	De klemmen laten niet los
+v0eszl	De motoren duwen nauwelijks harder dan de raket weegt. Hij zou zo langzaam stijgen dat de wind hem tegen de toren kan blazen. Er zijn meer motoren nodig, of minder brandstof.
+1omo026	Te steil
+1wfxxim	De eerste trap is leeg, maar de raket vliegt bijna recht omhoog. Hij valt terug voordat hij snel genoeg opzij gaat. Kantel de volgende keer iets meer.
+thg4hw	Te vlak
+1rqxm2w	De raket kantelde te ver en zit nog diep in de lucht. Daar komt hij niet meer uit. Kantel de volgende keer minder.
+1ri4ml8	Je wachtte te lang
+1ln1tn8	De raket draagt nu al 40 seconden {a} t lege tanks mee, terwijl er geen motor werkt. Al die tijd remde de zwaartekracht hem af. Laat de trap vallen zodra hij leeg is.
+2vehny	Zijn baan loopt door de lucht
+io25yq	Je duwde achteruit, of omhoog en omlaag. Dan zakt de andere kant van de baan. Richt de neus de kant op waarheen je vliegt, op het groene teken, en duw opnieuw.
+1sylom7	De satelliet kan zijn baan niet meer veranderen. Twee keer kort duwen is genoeg: één keer nu, en één keer een halve ronde later.
+eggax7	Elke seconde komt er 1 m/s bij, en de andere kant van de baan gaat omhoog.
+1hrqkjr	Dat is hoger dan 400 km. Zet de motor uit.
+1fd46ns	Nu gaat de lage kant omhoog. Stop bij 400 km.
+kdwpj	Stop als het hoogste punt op 400 km is.
+1gidkea	Te hoog. Draai om, en duw even achteruit als je aan de lage kant bent.
+1bdrnbw	Start de motor, met de neus de kant op waarheen je vliegt.
+ebjhep	Wacht nu tot je boven bent, een halve ronde verder. Laat de tijd sneller gaan.
+1o99jsv	Je bent boven. Duw nog één keer vooruit.
+ydl46y	Motoren aan. De klemmen houden vast tot ze op volle kracht duwen.
+1gcd68r	Druk op Lanceren.
+14tvbfr	Druk op Lanceren. Kantel na 12 seconden een beetje naar rechts.
+1mzli7w	Je doel: 200 km hoog, en elke seconde 7,8 km opzij.
+arrw9q	De brandstof is op.
+14tjm71	De eerste trap is leeg.
+8w6xdz	De eerste trap is leeg: laat hem vallen.
+42dn0c	De motoren duwen harder dan de raket weegt, dus gaat hij omhoog.
+1blhb2a	Recht omhoog, uit de dikke lucht. Je hoeft niet te sturen.
+jzdi0u	De eerste trap is bijna leeg. Houd je klaar.
+1ccqgy5	Eerst recht omhoog, uit de dikke lucht.
+1quztwu	Nu kantelt hij een beetje, naar het oosten.
+e2da1n	Kantel een beetje naar rechts, naar het groene teken.
+n1ysed	Kantel een beetje naar rechts: ongeveer {d} graden.
+zytbgg	Nu loslaten: de neus volgt de wind, en de zwaartekracht buigt de baan om.
+9vir2h	Houd de neus in de wind: op de witte ring.
+1sl26rq	De lege trap valt weg. De volgende motor start zo meteen.
+mcmsa0	In een baan, motor uit. Je blijft vallen, en de aarde blijft wegbuigen.
+99vla9	Je baan loopt nu door de lucht.
+2tos1k	Geen brandstof meer, en niet snel genoeg om boven te blijven.
+lknjge	Deze trap is leeg.
+tutn3q	Deze trap is leeg: laat hem vallen.
+1kl5wrp	Motor uit. Je bent nog niet in een baan om de aarde.
+16mves1	Je bent in een baan: zet de motor uit!
+vq6y5p	Nu vooral opzij: snelheid houdt je boven, niet hoogte.
+s1f26f	Houd de neus op het groene teken. Nu heb je snelheid nodig.
+1a0k39o	Duw opzij. Zet de motor uit zodra het laagste punt boven 150 km komt.
+39rjx0	Klaar
+1l3cnst	Brandstof, trap {n}
+ck2fkk	{x} × gewicht
+1bicsne	uit
+fhbsli	Lanceren
+13jk1f7	Laat de tweede trap vallen
+3dybn3	Laat de eerste trap vallen
+12c5830	Zet de motor uit
+16ri9pi	Start de motor
+15r9tz	Tijd ×{n}
+1engc7w	Verder
+16h1g4p	Hulp: aan
+xkficl	Hulp: uit
+h68n7x	Laat mij vliegen
+3ywr4q	Laat zien
+zmnv1z	Geluid: aan
+1j3s0cb	Geluid: uit
+mjgdzs	Weer klein
+9ggkv	Zo doe je dat
+jddjg7	Kijk rond
+1p7lcgc	Nu jij
+3lorq6	Nog een keer
+6we7k6	De raket, de aarde en de lucht. Draai het beeld met een vinger of de muis.
+i3zeah	Instrumenten
+17ovdtu	Opzij
+42v1eh	Kaart van de vlucht
+fy80v3	Kantel naar links
+1ck6btj	Richting van de neus
+144ndlc	Kantel naar rechts
+1lg92qt	Geen 3D hier
+cq45zp	Deze browser kan niet in 3D tekenen, en dat is nodig voor de lancering.
+d45qj0	Opnieuw
+162axyh	Kantel met de twee ronde knoppen. De oranje knop doet de rest.
+h8tqft	Kantel met de pijltjestoetsen ← en →. De spatiebalk drukt op de oranje knop.
+14qwhew	De neus wijst al de goede kant op. Je zet alleen de motor aan en uit, en kiest hoe snel de tijd gaat.
+1wndr63	Lanceer onze raket en vlieg hem zelf naar een baan om de aarde, in zes oefeningen.
+mcz8ft	Opstijgen
+fyq0hq	Lanceer onze raket en laat hem naar 10 km klimmen. Eén knop is genoeg.
+5jqvvo	Kantelen
+137c0pa	Kantel de raket een beetje, vlak na de start. Hij moet uit de dikke lucht komen op een pad dat naar een baan om de aarde kan leiden.
+opy2v9	Een trap laten vallen
+6cjx92	De eerste trap is bijna leeg. Laat hem op tijd vallen en vlieg met de tweede door tot 4 km/s.
+37unls	Haal de baan om de aarde
+mamg8p	Vlieg van het lanceerplatform naar een baan om de aarde en zet de motor uit. Waarom val je niet?
+1nshwwr	Klim naar een hogere baan
+1hgokhx	Breng een satelliet van 200 km naar 400 km hoogte, met twee keer kort duwen.
+7ueffz	Vlieg met je eigen raket
+dhouur	Lanceer de raket die je in de raketbouwer hebt gemaakt. Haalt hij de baan om de aarde?
+1jpqbvm	Op het lanceerplatform staat “Opzij” al op 0,4 km/s: de aarde draait en neemt de raket mee.

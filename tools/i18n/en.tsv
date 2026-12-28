@@ -42,6 +42,7 @@ bxc6wh	Sources:
 h96x0e	Fire Newton’s cannon, then push a satellite into the orbit you want.
 1ejbkuy	More lessons are on the way: fuels and materials.
 e93scv	Choose the parts and see whether your rocket can reach a low orbit. Every number is worked out as you move a slider.
+1nowfor	Fly it
 v6t3hy	Your rocket
 r8vxvb	Back to our rocket
 t0e52r	How fast can it go?
@@ -80,6 +81,30 @@ oj38q	Words
 18njoeb	Our rocket is our own design. Its numbers are worked out from the values shown on its page.
 vtjhse	Try it in the Orbit lab
 sh2icp	All lessons
+n2y3bk	Let's go to space!
+1dl1cdl	Six exercises, from the first metres to a higher orbit. You fly with two arrows and one button. If you get stuck, “Show me” flies it for you.
+1vibaxc	Done!
+1nau15f	The flight follows the same physics as the lessons: thrust, weight, air and gravity are worked out 60 times in every second. The land and the clouds are only roughly right.
+114csen	All exercises
+21ejtr	Getting the rocket ready…
+qc2m1g	The launch could not be loaded. Are you online?
+129xfku	Change the rocket
+fh0g2u	All controls
+1qy8eue	Tilt
+9ro2s2	The orange button
+pxqihs	Space bar
+1q4eyv8	Time
+1m0420z	T
+q5w460	View
+1mk39ex	V
+j4z771	Pause
+1n42gsv	P
+1dvvwok	Sound
+1ji7ms8	M
+lvozxc	Full screen
+1i49mbd	F
+1xkbo69	Drag to look around, and pinch or scroll to come closer. A game controller works too: the left stick tilts, A is the orange button. High up the sound fades, because sound needs air.
+1jpqbvm	On the launch pad, “Sideways” already shows 0.4 km/s: the Earth turns, and it takes the rocket along.
 mbtrw5	Glossary
 1ntxvs7	The words used on this site, in plain language.
 q2wcam	Search a word
@@ -167,21 +192,23 @@ jl1tjl	Together {v} km/s, about half of what the whole way up from the ground to
 gcx45z	The way there takes {t}.
 1b81uqw	{x} minutes
 4gswkk	{x} days
+43tabe	Next exercise
 1iuct1j	The drawing could not be loaded. Check your connection and reload the page.
-1dtx3x9	Being made
 n6hn1l	Open
-xw5yf2	Look inside: {x}
 e3alj	Lesson: {x}
+v082s3	Exercise {n} of {m}
+b05a98	Next: {x}
+xw5yf2	Look inside: {x}
 1ss9mdg	Not visible in this drawing. See: {views}.
 dikzww	Put together
 14mysx4	Spread apart
-j4z771	Pause
 bk85tv	Play
 34do8b	Step {n}
 1psklkh	Right.
 v0dd22	Not quite.
 1bucdhs	Hide the numbers
 shl6nd	Show the numbers
+1xv57xw	Fly it yourself: {x}
 u8rzrk	The engines push less than the rocket weighs. Add engines, or take less fuel.
 13rt23q	It would rise so slowly that much of its fuel only holds it up. Add engines, or take less fuel.
 14ko7e2	It lacks {v} km/s.
@@ -195,10 +222,9 @@ shc09s	Too heavy to leave the pad.
 10j2gv0	It leaves the pad too slowly.
 vpp1fh	It falls back: too little speed for orbit.
 3dl2h2	It reaches orbit!
-1vibaxc	Done!
 n9vpku	Your rocket, lying down. It is {m} m long.
 cp3p8r	{m} m long
-1tfbxa3	White line: a low orbit needs about {v} km/s.
+uab4ro	White line: about {v} km/s is what this rocket needs for a low orbit. A trial flight has worked it out.
 irb6fj	Together
 13c6sb1	Weight at launch
 5r4w13	Thrust at launch
@@ -248,6 +274,116 @@ yjb5g9	Question {n} of {all}
 1vlky3s	An interactive guide to rockets: take four rockets apart in drawings and in 3D, learn step by step how they reach space, and read their history. Free, in four languages.
 cegybp	Parts
 clteou	The drawings, lessons and 3D model need JavaScript. The texts are below.
+# game
+fan1az	Orbit: {a} to {b} km
+1unnotg	Leaving the Earth
+es0rgf	Space begins, about 100 km
+al027g	It flies!
+1exya3u	The rocket is {h} km up, after {s} seconds. At launch its engines pushed {a} times its weight. {f} t of fuel and oxygen are gone since then, so the rocket is lighter, and it gains speed faster and faster.
+18it0zh	Just right
+19u1gnt	The first stage is empty, {h} km up. The rocket now flies more sideways than up, at {v} km/s, and from here it can reach orbit. You tipped it over only a little. Gravity did the rest.
+q1blpu	Off with the empty stage
+1tzwvoz	Without the empty stage the rocket is {a} t lighter. One small engine is now enough to take it past 4 km/s. With {a} t of empty tanks still on its back, it would never reach orbit.
+1mjr8ew	You are in orbit!
+16fhdbb	The engine is off, and yet you don’t fall down. You do fall, all the time. But you fly sideways at {v} km/s, so fast that the Earth curves away below you just as quickly. You are now between {a} and {b} km up, and go around once every {m} minutes.
+dc7mcn	A higher orbit
+9kukra	The satellite now flies between {a} and {b} km up. Both pushes were forwards, and {f} kg of fuel was enough. And yet it is slower than before: {v} km/s in place of 7.8. The higher the orbit, the slower.
+1529veg	Your rocket is in orbit!
+l9zyyp	It carries {p} t and flies between {a} and {b} km up. {f}% of the fuel in its last stage is left.
+124s2br	It came back down
+1egpksn	The rocket tipped over too far and fell back to the ground. Fly straight up at first, then tip over only a little.
+1ccw1s9	It fell back into the air
+i8sibm	It was not fast enough sideways to stay up. Tip over a little less at the start, drop empty stages at once, and keep the nose on the green mark.
+1rdfk4	Out of fuel
+5j07kb	It got to {v} km/s, but a low orbit needs 7.8. This rocket cannot do it, not even with a perfect flight. Change it in the Rocket builder.
+at2ccm	It is fast enough, but its path still dips into the air. Keep the nose closer to the green mark next time.
+1j8bfd2	At {v} km/s it is too slow to stay up. Keep the nose closer to the green mark next time, so that no fuel is wasted.
+1cxkeml	It does not move
+va0o6q	The engines push with all they have, but the rocket weighs more than that. It needs more engines or less fuel.
+8edbjt	The clamps do not let go
+v0eszl	The engines push hardly more than the rocket weighs. It would rise so slowly that the wind could blow it against the tower. It needs more engines or less fuel.
+1omo026	Too steep
+1wfxxim	The first stage is empty, but the rocket flies almost straight up. It will fall back before it is fast enough sideways. Tip over a little more next time.
+thg4hw	Too flat
+1rqxm2w	The rocket tipped over too far, and is still deep in the air. It cannot get out from here. Tip over less next time.
+1ri4ml8	You waited too long
+1ln1tn8	For 40 seconds the rocket has carried {a} t of empty tanks, without any engine running. Gravity has slowed it down all that time. Drop the stage as soon as it is empty.
+2vehny	Its orbit dips into the air
+io25yq	You pushed backwards, or up and down. That lowers the other side of the orbit. Point the nose the way you fly, on the green mark, and push again.
+1sylom7	The satellite cannot change its orbit any more. Two short pushes are enough: one now, and one half a turn later.
+eggax7	Every second adds 1 m/s, and the other side of the orbit rises.
+1hrqkjr	That is higher than 400 km. Stop the engine.
+1fd46ns	Now the low side rises. Stop at 400 km.
+kdwpj	Stop when the highest point reaches 400 km.
+1gidkea	Too high. Turn around, and push backwards for a moment when you are on the low side.
+1bdrnbw	Start the engine, with the nose the way you fly.
+ebjhep	Now wait until you are at the top, half a turn from here. Let time run faster.
+1o99jsv	You are at the top. Push forwards once more.
+ydl46y	Engines on. The clamps hold until they push at full strength.
+1gcd68r	Press Launch.
+14tvbfr	Press Launch. After 12 seconds, tip over a little to the right.
+1mzli7w	Your aim: 200 km up, and 7.8 km every second sideways.
+arrw9q	Out of fuel.
+14tjm71	The first stage is empty.
+8w6xdz	The first stage is empty: drop it.
+42dn0c	The engines push harder than the rocket weighs, so it goes up.
+1blhb2a	Straight up, out of the thick air. You need not steer.
+jzdi0u	The first stage is almost empty. Get ready.
+1ccqgy5	Straight up first, out of the thick air.
+1quztwu	Now it tips over a little, to the east.
+e2da1n	Tip over a little to the right, to the green mark.
+n1ysed	Tip over a little to the right: about {d} degrees.
+zytbgg	Hands off now: the nose follows the wind, and gravity bends the path.
+9vir2h	Keep the nose in the wind: on the white ring.
+1sl26rq	The empty stage falls away. The next engine starts in a moment.
+mcmsa0	In orbit, engine off. You keep falling, and the Earth keeps curving away.
+99vla9	Your orbit now dips into the air.
+2tos1k	No fuel left, and not fast enough to stay up.
+lknjge	This stage is empty.
+tutn3q	This stage is empty: drop it.
+1kl5wrp	Engine off. You are not in orbit yet.
+16mves1	You are in orbit: stop the engine!
+vq6y5p	Now mostly sideways: speed keeps you up, not height.
+s1f26f	Keep the nose on the green mark. Now it is speed you need.
+1a0k39o	Push sideways. Stop the engine once the lowest point passes 150 km.
+39rjx0	Ready
+112axt9	Fuel
+1l3cnst	Fuel, stage {n}
+ck2fkk	{x} × weight
+1bicsne	off
+fhbsli	Launch
+13jk1f7	Drop the second stage
+3dybn3	Drop the first stage
+12c5830	Stop the engine
+16ri9pi	Start the engine
+15r9tz	Time ×{n}
+1engc7w	Go on
+16h1g4p	Help: on
+xkficl	Help: off
+h68n7x	Let me fly
+3ywr4q	Show me
+zmnv1z	Sound: on
+1j3s0cb	Sound: off
+mjgdzs	Small again
+9ggkv	That is how it goes
+jddjg7	Look around
+1p7lcgc	Now you
+3lorq6	Fly again
+6we7k6	The rocket, the Earth and the sky. Turn the view with a finger or the mouse.
+i3zeah	Instruments
+7puwki	Height
+17ovdtu	Sideways
+68cifn	Thrust
+42v1eh	Map of the flight
+fy80v3	Tilt left
+1ck6btj	Direction of the nose
+144ndlc	Tilt right
+1lg92qt	No 3D here
+cq45zp	This browser cannot draw in 3D, and the launch needs that.
+d45qj0	Restart
+162axyh	Tilt with the two round buttons. The orange button does the rest.
+h8tqft	Tilt with the arrow keys ← and →. The space bar presses the orange button.
+14qwhew	The nose already points the right way. You only start and stop the engine, and choose how fast time runs.
 # orbit lab
 c2uik3	Make a round orbit about 1,000 km up.
 e46a59	Reach the stationary orbit: round, about 35,800 km up.
@@ -294,11 +430,21 @@ fl4l6g	Which part is this?
 1z0pyxx	Four rockets, inside and out, with every part explained.
 6656rv	Lessons with moving pictures, questions and sources.
 1ngmbqj	From fire arrows to today, with rockets drawn to one scale.
-n2y3bk	Let's go to space!
-1iauin	Launch our rocket and fly it to orbit yourself.
+1wndr63	Launch our rocket and fly it to orbit yourself, in six exercises.
 ih7jga	The words of rockets in plain language.
 1edltuw	Ten questions about parts, lessons and history.
-gucwyh	This part is being made. You will launch the rocket of this site, drop the first stage and fly to orbit yourself.
+mcz8ft	Lift off
+fyq0hq	Launch our rocket and let it climb to 10 km. One button is enough.
+5jqvvo	Tip over
+137c0pa	Tip the rocket over a little, just after the launch. It must come out of the thick air on a path that can lead to orbit.
+opy2v9	Drop a stage
+6cjx92	The first stage is almost empty. Drop it in time, and fly on with the second to 4 km/s.
+37unls	Reach orbit
+mamg8p	Fly from the launch pad to orbit, and stop the engine. Why don’t you fall?
+1nshwwr	Climb to a higher orbit
+1hgokhx	Bring a satellite from 200 km up to 400 km, with two short pushes.
+7ueffz	Fly your own rocket
+dhouur	Launch the rocket that you made in the Rocket builder. Does it reach orbit?
 # rocket reusable
 11tzz4s	Reusable rocket
 zfkin9	Our own design
@@ -313,7 +459,6 @@ gfxz9b	Width
 1x7v4ar	8 t
 wnz1et	7,600 kN
 y2rnvc	2, the first one lands again
-112axt9	Fuel
 10bnx8q	Kerosene and liquid oxygen
 1wkvy85	Fairing
 124r6uq	A light shell that protects the payload from the wind and the heat on the way up. Above about 110 km there is almost no air left, so it splits in two and falls away: carrying it further would waste fuel.
@@ -500,7 +645,6 @@ daxmuz	Booster oxygen tank
 1a2667r	Upper joint
 1hfnuje	The point of each booster rests in a socket on the core and pushes the rocket up from there. When the booster stops pushing, it slips out.
 # lesson push
-68cifn	Thrust
 2u540l	Why a rocket goes up
 1qvmg1u	A rocket does not push against the ground or the air. It throws gas down, and that pushes the rocket up.
 1f4hw7m	Throw something, and you move too
@@ -647,7 +791,6 @@ dh1p4s	speed of the gas at the end, in m/s
 fbfa9o	pressure in the chamber
 1b2rub	pressure at the end of the nozzle
 1rpgqzk	End, compared with the throat
-7puwki	Height
 # lesson equation
 1sivvfz	Design
 11iid8x	Why a rocket is almost all fuel, and why so little of it reaches space.

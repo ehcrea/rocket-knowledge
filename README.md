@@ -11,7 +11,7 @@ Sister sites: [Ship Knowledge](https://ship.ehcrea.com/) and [Aircraft Knowledge
 | `tools/phys.js`: the numbers of our rocket and the formulas | a block in the page; the lessons, drawings and tests use it too |
 | `tools/drawings/*.py`: one file for each rocket and each lesson | `draw/*.js`, fetched when a page needs them |
 | `tools/m3d/`: the 3D viewer and the models | `models/*.js`, fetched when a model is opened |
-| `tools/game/`: the launch, tried out at `tools/spikes/launch.html` | not in the site yet (session 6) |
+| `tools/game/`: the flight (`ascent.js`) and the exercises (`launch.js`, `launch.css`) | a block in the page, and `game/launch.js`, fetched when an exercise is opened |
 | `tools/i18n/*.tsv`: the translations | `lang/*.js`; a page loads only its own language |
 
 Do not edit the files on the right. Needs Python 3 and Node, no packages.
@@ -25,7 +25,7 @@ Do not edit the files on the right. Needs Python 3 and Node, no packages.
 
 - **Text:** write English in the template, in the data tables or in `t('…')`. `tools/i18n/missing.py` lists what has no translation; `add.py` adds a batch. Changing an English text drops its translations.
 - **Numbers:** a number in a text or drawing comes from `phys.js` or has a source, and has a test.
-- **The Rocket builder** (`#build`) works everything out with `PHYS.build` and `PHYS.judge` in `phys.js`; its address holds the design.
+- **The Rocket builder** (`#build`) works everything out with `PHYS.build` in `phys.js`, and flies each design with `ASCENT.verdict` to see whether it reaches orbit; its address holds the design.
 - **The Orbit lab** (`#orbit`, `#orbit/push`) moves everything with `PHYS.coast`, `push` and `orbit`; `tools/tests/orbit.test.mjs` checks these against small steps.
 - **A lesson** has steps, questions, a story, formulas, a calculator, words and sources, and each picture twice: wide (1000 × 440) and upright for phones (500 × 560).
 - **An animation** ends in the resting position, so that with reduced motion each step shows its end.

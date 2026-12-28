@@ -35,7 +35,7 @@ const PHYS = (() => {
   const FUELS = { kerosene: { rho: 1026, isp: 1 }, methane: { rho: 801, isp: 368.3 / 354.6 }, hydrogen: { rho: 358, isp: 455.9 / 354.6 } };
   const MATS = { aluminium: 1, steel: 1.4, carbon: 0.7 }; // weight of tanks and structure for the same strength; carbon: NASA's tank tests, steel: our estimate
   const ENG = 150;          // an engine pushes this many times its own weight
-  const NEED = 9300;        // m/s to a low orbit, climbing and air included (found by flying designs in game/ascent.js)
+  const NEED = 9300;        // m/s to a low orbit, climbing and air included (real designs need 8.7 to 10; game/ascent.js flies each one)
   const SPLIT = { 1: [1], 2: [400 / 508, 108 / 508], 3: [0.74, 0.2, 0.06] };
   // Tanks weigh KT for each m3, legs and fins LEGS for each kg of propellant, upper engines push R2 times the weight: all three follow
   // from our rocket, so that building it gives exactly ROCKET.
@@ -59,12 +59,6 @@ const PHYS = (() => {
     st.forEach((s, i) => { out.push(dv(i ? s.ispv : (s.isp0 + 3 * s.ispv) / 4, m, m - s.prop)); m -= s.prop + s.dry + (i ? 0 : R.fairing); });
     return out;
   }
-  function judge(o) {
-    const R = build(o), by = speed(R), sum = by.reduce((a, b) => a + b, 0), push = twr(R.s1.T0, R.m0);
-    return { R, by, sum, push, spare: sum - NEED, say: push <= 1 ? 'heavy' : push < 1.2 ? 'slow' : sum < NEED ? 'short' : 'orbit' };
-  }
-  // the most payload, in tonnes, with which the same rocket still reaches orbit (0 if none)
-  function most(o) { let a = 0, b = 400; for (let i = 0; i < 40; i++) { const c = (a + b) / 2; if (judge(Object.assign({}, o, { pay: c })).say === 'orbit') a = c; else b = c; } return a; }
   // Orbits. h: height in metres; places are x to the right and y up, from the middle of the Earth, moving clockwise.
   const AIR = 80000, DAY = 86164;                     // below AIR a satellite is stopped by the air; one turn of the Earth in seconds
   const round = (h) => Math.sqrt(MU / (RE + h));      // speed on a round orbit
@@ -88,5 +82,5 @@ const PHYS = (() => {
   const push = (s, dv) => { const v = Math.hypot(s.vx, s.vy); return { x: s.x, y: s.y, vx: s.vx * (1 + dv / v), vy: s.vy * (1 + dv / v) }; }; // forwards, or backwards if below 0
   const ring = (h, v) => ({ x: 0, y: RE + h, vx: v == null ? round(h) : v, vy: 0 });
   const dense = (h) => (h < 11000 ? 1.225 * Math.pow(1 - h / 44331, 4.256) : 0.3639 * Math.exp((11000 - h) / 6342)); // air, kg/m3: the standard atmosphere, good to about 30 km
-  return { G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv, GAS, nozzle, BELL, throat, airp, PUMP, pump, FUELS, MATS, NEED, OURS, build, speed, judge, most, AIR, DAY, round, period, away, hop, orbit, coast, push, ring, dense };
+  return { G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv, GAS, nozzle, BELL, throat, airp, PUMP, pump, FUELS, MATS, NEED, OURS, build, speed, AIR, DAY, round, period, away, hop, orbit, coast, push, ring, dense };
 })();

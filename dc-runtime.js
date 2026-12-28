@@ -143,6 +143,7 @@
       if (!same(a, b)) { parent.replaceChild(adopt(b), a); continue; }
       if (a.nodeType === 3) { if (a.nodeValue !== b.nodeValue) a.nodeValue = b.nodeValue; continue; }
       patchAttrs(a, b);
+      if (a.localName === 'rk-game') continue; // what is inside belongs to game/launch.js
       patchChildren(a, Array.prototype.slice.call(b.childNodes));
     }
     for (i = live.length - 1; i >= fresh.length; i--) parent.removeChild(live[i]);
