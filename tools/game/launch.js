@@ -189,7 +189,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   }
 
   // ---------------- state
-  const G = { S: null, ex: 'orbit', ship: null, go: false, run: false, arm: 0, sound: false, k: 0, speed: 1, pause: false, auto: false, yaw: 0.35, tip: 0.02, dist: 150, near: 1, aim: 28, keys: {}, touch: 0, map: null, path: [], smoke: [], q: 0, ms: 16, slow: 0, time: 0, frames: [], card: '', fit: 1, shift: 0, jolt: 0, hand: false, ff: false, rate: {}, wait: 0, toast: 0 };
+  const G = { S: null, ex: 'orbit', ship: null, go: false, run: false, arm: 0, sound: false, k: 0, speed: 1, pause: false, auto: false, yaw: 0.35, tip: 0.02, dist: 150, near: 1, aim: 28, keys: {}, touch: 0, map: null, path: [], smoke: [], q: 0, ms: 16, slow: 0, time: 0, frames: [], card: '', fit: 1, shift: 0, hand: false, ff: false, rate: {}, wait: 0, toast: 0 };
   const LEVELS = [[1.5, 16], [1.25, 14], [1, 12], [0.8, 10], [0.62, 8], [0.45, 7]]; // picture points per screen point, steps through the air
   let gl, P = {}, B = {}, tex = {}, el = {}, cv, last = 0;
 
@@ -213,7 +213,6 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     const r = Math.hypot(x, y), U = [x / r, y / r, 0], E = [U[1], -U[0], 0], Z = [0, 0, 1], nose = [Math.sin(ang), Math.cos(ang), 0];
     const at = [x + U[0] * (PIVOT + MOUNT), y + U[1] * (PIVOT + MOUNT), 0], aim = add(at, nose, G.aim - PIVOT);
     const cp = Math.cos(G.tip), dir = add(add(add([0, 0, 0], Z, cp * Math.cos(G.yaw)), E, cp * Math.sin(G.yaw)), U, Math.sin(G.tip)); const far = G.dist * G.near * G.fit; let eye = add(aim, dir, far);
-    if (G.jolt) { const q = G.time * 31; eye = add(add(eye, U, Math.sin(q) * G.jolt), E, Math.sin(q * 1.7 + 1) * G.jolt); }
     const low = Math.hypot(...eye) - RE; if (low < 3) eye = add(eye, U, 3 - low);
     const F = norm(add(aim, eye, -1)), Rt = norm(cross(F, U)), Up = cross(Rt, F), tan = Math.tan(24 * Math.PI / 180) * Math.max(1, 0.8 / asp);
     return { S, t, at, aim, shift: G.shift, nose, ang, eye, F, Rt, Up, U, E, tan, asp, h: r - RE, H: Math.hypot(...eye) - RE, k };
@@ -521,7 +520,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   const mid = () => (G.S ? G.ship.aim[G.S.k] + (G.S.open ? 17 : 0) : 28), size = () => (G.ship.size ? G.ship.size : G.ship.key === 'sat' ? 0.24 : Math.max(0.5, G.ship.len / 57));
   const VIEWS = [[0.35, 0.02, 150], [1.25, 0.12, 125], [0.6, 0.9, 170], [2.5, 0.25, 140]];
   function reset(start) { // start: straight into the exercise, without its first card
-    G.S = EX[G.ex].begin(); G.S.help = G.help !== false; G.speed = 1; G.smoke = []; G.k = 1; G.v = 0; [G.yaw, G.tip, G.dist] = [VIEWS[0][0], G.ex === 'higher' || G.ex === 'home' ? 0.42 : G.ex === 'stage' ? 0.2 : VIEWS[0][1], VIEWS[0][2] * size()]; G.aim = mid(); G.near = 1; G.map = null; G.pause = false; G.auto = false; G.shown = false; G.over = ''; G.free = false; G.hand = false; G.ff = false; G.wait = 0; G.res = null; G.rate = {}; G.told = {}; G.jolt = 0; G.step = ''; SUN = sunFor(G.S, { higher: 78, home: 108 }[G.ex]); if (el.toast) el.toast.classList.remove('in'); G.keys = {}; G.touch = 0; G.arm = G.S.phase === 'pad' ? 0 : 1; G.go = !!start;
+    G.S = EX[G.ex].begin(); G.S.help = G.help !== false; G.speed = 1; G.smoke = []; G.k = 1; G.v = 0; [G.yaw, G.tip, G.dist] = [VIEWS[0][0], G.ex === 'higher' || G.ex === 'home' ? 0.42 : G.ex === 'stage' ? 0.2 : VIEWS[0][1], VIEWS[0][2] * size()]; G.aim = mid(); G.near = 1; G.map = null; G.pause = false; G.auto = false; G.shown = false; G.over = ''; G.free = false; G.hand = false; G.ff = false; G.wait = 0; G.res = null; G.rate = {}; G.told = {}; G.step = ''; SUN = sunFor(G.S, { higher: 78, home: 108 }[G.ex]); if (el.toast) el.toast.classList.remove('in'); G.keys = {}; G.touch = 0; G.arm = G.S.phase === 'pad' ? 0 : 1; G.go = !!start;
     const L = A.look(G.S); G.org = back() ? L.up - A.OMP * G.S.t : 0; G.low = false; if (back()) { G.path = [[0, L.h / 1000]]; if (el.card) { card(start ? '' : 'intro'); panel(); } return; } G.path = G.S.phase === 'pad' ? [[0, 0]] : []; if (G.ex === 'stage') { const q = A.start(); for (let i = 0; q.t < G.S.t; i++) { A.pilot(q); A.step(q); if (i % 240 === 0) { const l = A.look(q); G.path.push([R * A.wrap(l.up - A.OMP * q.t), l.h / 1000]); } } } G.path.push([R * A.wrap(L.up - A.OMP * G.S.t), L.h / 1000]);
     if (el.card) { card(start ? '' : 'intro'); panel(); }
   }
@@ -543,7 +542,6 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     if (S.phase !== 'pad') smoke(Math.min(ft, 1)); if (S.count || S.t) G.arm += (1 - G.arm) * (1 - Math.exp(-dt * 1.6)); const L = A.look(S);
     if (ft > 0 && was[3] === S.k) { const e = G.rate.fuel === undefined || !S.on ? 1 : 0.15, f = (k, v) => { G.rate[k] = (G.rate[k] || 0) + (v / ft - (G.rate[k] || 0)) * e; }; f('fuel', was[0] - S.prop[S.k]); f('peri', L.peri - was[1]); f('apo', L.apo - was[2]); } else if (was[3] !== S.k) G.rate = {};
     const d = R * A.wrap(L.up - A.OMP * S.t - G.org), z = G.path[G.path.length - 1]; if ((!S.seen || G.low) && (!back() || G.low || G.ex === 'land') && Math.hypot(d - z[0], L.h / 1000 - z[1]) > (G.ex === 'land' ? 0.3 : 1.5)) G.path.push([d, L.h / 1000]);
-    const roar = G.still ? 0 : (S.thr || 0) * Math.exp(-L.h / 9000) * 0.32 + clamp(L.q / 40000, 0, 1) * 0.16; G.jolt += ((['sat', 'cap'].includes(G.ship.key) ? 0 : roar) - G.jolt) * (1 - Math.exp(-dt * 4));
     const ease = 1 - Math.exp(-dt * 0.8); G.aim += (mid() - G.aim) * ease; G.near += ((S.open ? 4.2 : G.ex === 'land' ? (L.h < 1500 ? 1.15 : 0.9) : S.k && S.t - S.sepT > 8 ? 0.55 : 1) - G.near) * ease; direct(S, L, dt); news(S, L); look();
   }
   // a game controller: left stick or cross steers, A presses the button, B changes the view, X the time, Start pauses
@@ -573,7 +571,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
 <div class="head" data-e="head"><ol class="stp" data-e="steps"></ol><p class="tell" data-e="say" role="status"></p><div class="toast" data-e="toast" role="status"></div></div><div class="big" data-e="big" aria-hidden="true"></div>
 <div class="icons"><button data-e="sound">${ic('mute', 'a')}${ic('loud', 'b')}</button><button data-e="viewb" aria-label="${x(t('View'))}" title="${x(t('View'))}">${ic('view')}</button><button data-e="full">${ic('big', 'a')}${ic('small', 'b')}</button><button data-e="menu" class="mn" aria-label="${x(t('Pause'))}" title="${x(t('Pause'))}">${ic('menu')}</button></div>
 <div class="dash" data-e="bar"><button class="tilt" data-e="left" aria-label="${x(t('Tilt left'))}">${ic('left')}</button><section class="ins" aria-label="${x(t('Instruments'))}"><div class="v time"><span class="k">${x(t('Time'))}</span><b data-e="time"></b></div>${row(t('Height'), 'hv', 'hb', 'h')}${row(['sl'], 'vv', 'vb', 's')}${row(['tl'], 'tv', 'tb', 'th', ' o')}${row(['fl'], 'fv', 'fb', 'f', ' y')}</section>
-<div class="do"><button class="ff" data-e="ff">${ic('ff')}<span data-e="fft"></span></button><button class="go" data-e="go"></button><span class="auto" data-e="auto" role="status"></span><button data-e="mine">${x(t('Let me fly'))}</button></div><button class="tilt r" data-e="right" aria-label="${x(t('Tilt right'))}">${ic('right')}</button></div>
+<div class="act"><div class="do"><button class="ff" data-e="ff">${ic('ff')}<span data-e="fft"></span></button><button class="go" data-e="go"></button><span class="auto" data-e="auto" role="status"></span><button data-e="mine">${x(t('Let me fly'))}</button></div><button class="tilt r" data-e="right" aria-label="${x(t('Tilt right'))}">${ic('right')}</button></div></div>
 <section class="card box first" data-e="intro" hidden><p class="no" data-e="no"></p><h2 data-e="it"></h2><p data-e="ip"></p><p class="how" data-e="ih"></p><div><button class="go2" data-e="start"></button><button data-e="demo"></button></div></section>
 <section class="card box mid" data-e="pcard" role="dialog" aria-label="${x(t('Pause'))}" hidden><h2>${x(t('Pause'))}</h2><div class="stack"><button class="go2" data-e="resume">${x(t('Go on'))}</button><button data-e="restart">${x(t('Start again'))}</button><button data-e="show">${x(t('Show me'))}</button><button data-e="help"><span data-e="helpt"></span></button></div><p class="how">${x(t('With help on, the green gate shows where the nose should point.'))}</p></section>
 <section class="card box last" data-e="card" role="alert" hidden><h2 data-e="ct"></h2><p data-e="cp"></p><div><button data-e="again"></button><button data-e="on"></button></div></section>

@@ -313,7 +313,7 @@ const H3D = (() => {
 })();
 /*end H3D*/
 /*GAME*/
-const GAME_FILE = 'game/launch.js?v=319c734d1e';
+const GAME_FILE = 'game/launch.js?v=2da0acad0b';
 /*end GAME*/
 // The exercises of "Let's go to space!" are a file of their own too. It needs the 3D model of our rocket.
 const GAME = { api: null, busy: null, load(){
