@@ -288,7 +288,6 @@ fl4l6g	Welches Teil ist das?
 rccxzi	Bau deine eigene Rakete
 1kfsuk6	Raketenbaukasten
 1k8x9z9	Wähle Brennstoff, Triebwerke, Stufen und Material und finde heraus, ob deine Rakete die Umlaufbahn erreicht.
-16ifnr	Weitere Lektionen folgen: Brennstoffe, Materialien und Umlaufbahnen.
 e93scv	Wähle die Teile und sieh, ob deine Rakete eine niedrige Umlaufbahn erreicht. Jede Zahl wird berechnet, während du einen Regler bewegst.
 v6t3hy	Deine Rakete
 r8vxvb	Zurück zu unserer Rakete
@@ -923,3 +922,376 @@ njdkpj	25 m
 q48d1z	50 m
 wrmm9u	75 m
 h8d5nf	100 m
+1aufmmk	Umlaufbahn-Labor
+e9e11f	Newtons Kanone
+1mrath4	Vorwärts und rückwärts
+15ea9yc	Zweimal Schub nach vorn: {x} und {y} m/s.
+lo1scq	Zweimal Schub nach hinten: {x} und {y} m/s.
+c2uik3	Baue eine runde Umlaufbahn in etwa 1.000 km Höhe.
+e46a59	Erreiche die geostationäre Umlaufbahn: rund, in etwa 35.800 km Höhe.
+didm4q	Komm nach Hause, mit Schüben von zusammen höchstens 150 m/s.
+h96x0e	Feuere Newtons Kanone ab und bringe dann einen Satelliten auf die Umlaufbahn, die du willst.
+1ejbkuy	Weitere Lektionen kommen noch: Treibstoffe und Materialien.
+5m17mk	Feuere Newtons Kanone ab oder schiebe einen Satelliten vorwärts und rückwärts, und sieh zu, wie sich die Bahn ändert. Erde, Höhen und Geschwindigkeiten sind maßstäblich.
+1h34eia	Experiment
+1qsjhxz	Geostationäre Umlaufbahn
+csqena	Größe des Schubs
+1qyvhnp	Schub nach vorn
+12y7krv	Schub nach hinten
+1mrxanc	Zum tiefsten Punkt springen
+qvs85u	Zum höchsten Punkt springen
+16t0irr	Neu anfangen
+o04oz	Der Flug in Zahlen
+qdjjru	Probier das aus
+flfzvd	Fang langsam an und werde Schritt für Schritt schneller. Finde das Tempo, bei dem die Kugel gerade oben bleibt. Finde dann das Tempo, bei dem sie nie zurückkommt.
+i18eeb	So funktioniert das Labor
+huagef	Die Bahnen folgen denselben Gesetzen wie echte Umlaufbahnen, nur die Erde zieht. Ein Schub zählt so, als geschähe er in einem Augenblick. Die grüne und die violette Linie zeigen, wohin dich ein Schub jetzt bringen würde. Beim Versuch mit der Kanone gibt es in ihrer Höhe keine Luft, und die Kugel wird nicht gebremst; für den Satelliten beginnt die Luft bei 80 km. Die echte Luft wird allmählich dünner, und niedrige Satelliten sinken jeden Tag ein wenig.
+eqzas6	Um die Erde herum fallen
+1d3ga0i	Welche Umlaufbahn wofür?
+119tjq2	Die Umlaufbahn ändern
+vtjhse	Probier es im Umlaufbahn-Labor
+1j367ku	Beispiel: eine Minute nach dem Start
+1jgiguq	Höhe {h} km, Geschwindigkeit {v} m/s
+1p5bi7v	Die Luft wiegt dort {d} kg/m³, ein Drittel von der am Boden
+bbkt17	½ × {d} × {v}² = {q} Pa
+q6x8ng	Das ist, als stünden auf jedem Quadratmeter {t} t
+vwrl5p	Die Luft drückt mit {t} t auf jeden Quadratmeter.
+13ub0ek	Das ist mehr, als die meisten Raketen aushalten sollen.
+1oto8hj	Die Luft ist hier {p} % so dicht wie am Boden.
+5wj40e	Beispiel: die Raumstation
+gyl5ba	Vom Mittelpunkt der Erde aus: {a} + {b} = {r} km
+su1xyk	Geschwindigkeit: √({m} / {r}) = {v} km/s
+7tz0j	Einmal herum: {l} km mit diesem Tempo, {t} Minuten
+1o00ql7	Das macht {n} Runden in 24 Stunden
+19l48eb	Er braucht {v} km/s, um oben zu bleiben.
+nyluqj	Eine Runde dauert {t}.
+1fw114w	Beispiel: am Himmel stillstehen
+10a038p	Eine Drehung der Erde: 23 Stunden, 56 Minuten und 4 Sekunden, also {s} Sekunden
+8u7tyi	Die Formel ergibt {r} km vom Mittelpunkt der Erde
+2994oj	Der Boden am Äquator ist {a} km vom Mittelpunkt entfernt, die Höhe ist also {h} km
+wx8wy1	Die Geschwindigkeit dort: {v} km/s
+1niwo0q	{x} Stunden
+ilhoxn	Er muss in {h} km Höhe fliegen.
+crf6dq	Dort fliegt er {v} km/s und sieht {p} % der Erde auf einmal.
+1ebz7wj	Beispiel: von der niedrigen zur geostationären Umlaufbahn
+1xriyzc	Runde Umlaufbahn in 400 km Höhe: {v} km/s
+1r04aaa	Erster Schub: {v} km/s. Die andere Seite steigt auf {h} km
+f6xl2v	Eine halbe Runde später, nach {t}, der zweite Schub: {v} km/s
+jl1tjl	Zusammen {v} km/s, etwa halb so viel wie der ganze Weg vom Boden herauf
+1cshd6q	Du bist schon da.
+gcx45z	Der Weg dorthin dauert {t}.
+1b81uqw	{x} Minuten
+4gswkk	{x} Tage
+1bqnwkk	Zu langsam: Sie fällt zurück.
+uhnj93	Sie landet {d} km entfernt. Versuch es etwas schneller.
+t8pyvb	Fast: Sie taucht in die Luft ein.
+1kuwgwe	Auf der anderen Seite ist sie so tief, dass die Luft sie stoppen würde.
+itzw5o	Für immer weg.
+1m1bc1i	Das ist schneller als die Fluchtgeschwindigkeit. Die Kugel kommt nie zurück.
+rz02mz	Sie fällt um die Erde herum!
+wnhda5	Sie fällt immer weiter und landet nie. Das ist eine Umlaufbahn.
+1bn9k92	Eine lange Schleife.
+be2gd7	Sie steigt bis auf {h} und kommt zur Kanone zurück.
+1pn62t9	Er ist wieder in der Luft.
+tg4sjl	Die Luft bremst ihn, und er kommt nach Hause.
+14cifbd	Er verlässt die Erde für immer.
+tkso9i	Jetzt ist er schneller als die Fluchtgeschwindigkeit. Drück auf „Neu anfangen“ für einen neuen Versuch.
+11e5m7k	Er wird in die Luft eintauchen.
+h00qeh	Dort wird ihn die Luft stoppen. Willst du oben bleiben, gib vorher Schub nach vorn.
+18c5q4m	Eine runde Umlaufbahn.
+rtug94	Bei Schub nach vorn steigt die andere Seite. Bei Schub nach hinten sinkt sie.
+z3kgy0	Eine lang gestreckte Umlaufbahn.
+2a7655	Damit sie rund wird, spring zum höchsten Punkt und gib dort Schub nach vorn, oder zum tiefsten und gib Schub nach hinten.
+2zqpvt	nie
+8091b1	keine Grenze
+13zk294	Die Erde mit einer Kanone ganz oben, in 200 km Höhe, und der Weg der Kugel.
+1dtst6u	Die Erde und die Bahn des Satelliten. Die Zahlen stehen darunter.
+6du1mx	Höchster Punkt
+z2zp8l	Einmal herum
+1tcupvq	Höhe jetzt
+xayddk	Tempo jetzt
+a98a71	Tiefster Punkt
+cn0305	in der Luft
+1jkotie	Alle Schübe zusammen
+1u0wb14	Die ersten acht Minuten
+kljrgc	Unsere Rakete braucht 8 Minuten und 19 Sekunden von der Rampe bis in die Umlaufbahn. Der größte Teil des Wegs geht nicht nach oben, sondern zur Seite.
+22mq9q	Erst langsam
+8pbroe	Vollgetankt wiegt die Rakete 544 t, und ihre Triebwerke schieben nur 1,4-mal so stark. Also beginnt sie sanft: Sie braucht 5 Sekunden, um so hoch zu steigen, wie sie lang ist. Aber jede Sekunde verbrennt sie 2,7 t und wird leichter. Nach 10 Sekunden ist sie 160 km/h schnell, nach einer Minute etwa 1.400.
+8f4dti	Ein kleines Kippen
+12gf1dv	Nach 12 Sekunden kippt sie um 7°, mehr nicht. Von da an biegt die Schwerkraft den Weg, und die Spitze folgt ihm einfach. So kommt die Luft immer von vorn. Eine scharfe Kurve in dichter Luft könnte eine Rakete zerbrechen. Nach zweieinhalb Minuten ist sie schon um 66° geneigt.
+zukvl8	Die Luft drückt am stärksten
+o3oawf	Schneller heißt mehr Wind, höher heißt dünnere Luft. Nach etwa einer Minute, in 10 km Höhe, ist beides zusammen am schlimmsten: Die Luft drückt mit 3 t auf jeden Quadratmeter. Ingenieure nennen das Max q. Unsere Triebwerke gehen eine Weile auf drei Viertel zurück, bis die Luft dünner ist.
+1i4gmz	Gewicht abwerfen
+18zr8fs	Nach 2 Minuten und 31 Sekunden ist die erste Stufe leer und fällt weg. Gut eine halbe Minute später, in 110 km Höhe, gibt es kaum noch Luft. Die Hülle um den Satelliten hat ihre Arbeit getan, also öffnet sie sich und fällt weg. Was weg ist, muss nicht mehr geschoben werden.
+mj1q2s	Vor allem zur Seite
+qtxbwm	Wenn unsere Rakete die Umlaufbahn erreicht, ist sie 200 km hoch, aber 1.550 km von der Rampe entfernt. Höhe allein nützt nichts: Was nur nach oben fliegt, fällt gerade wieder herunter. Darum schiebt die zweite Stufe fast waagerecht, beinahe sechs Minuten lang.
+476lc6	Triebwerk aus
+1rmzfus	Bei 7,8 km/s geht das Triebwerk aus. Von jetzt an braucht die Rakete gar keinen Schub mehr: Sie fällt um die Erde herum. Der Weg dorthin kostete Treibstoff für etwa 9,3 km/s. Der Unterschied ging für den Aufstieg, die Luft und das Drehen drauf.
+9slkkc	Zweimal vom Blitz getroffen
+z6xlyb	Am 14. November 1969 startete Apollo 12 in dunkle Wolken. Nach 36 Sekunden schlug der Blitz ein, nach 52 Sekunden noch einmal. Die Anzeigen in der Kabine spielten verrückt. Im Kontrollzentrum erkannte John Aaron die seltsamen Zahlen und wusste, welcher Schalter sie zurückbringen würde. Die Saturn V hatte einen eigenen Computer, hoch oben in der Rakete. Er hatte unbeirrt weitergesteuert, und fünf Tage später gingen zwei aus der Besatzung auf dem Mond spazieren.
+1e7sorc	Warum steigt eine Rakete am Anfang so langsam?
+1ocncn2	Ihre Triebwerke schieben nur etwas stärker, als sie wiegt
+1t7zu5n	Die Triebwerke sind noch kalt
+727ot	Damit die Leute zusehen können
+m9r22k	Unsere Rakete schiebt 1,4-mal so stark, wie sie wiegt. Während sie Treibstoff verbrennt, wird sie leichter und beschleunigt stärker.
+1sjtagp	Was biegt den Weg nach dem kleinen Kippen?
+kqabdm	Der Wind
+1esmojq	Große Flossen
+1fpjvp	Die Schwerkraft
+1eqvn7z	Sobald die Rakete ein wenig geneigt ist, zieht die Schwerkraft den Weg herum, und die Spitze folgt ihm.
+1129l1h	Wann drückt die Luft am stärksten auf unsere Rakete?
+17dhdrq	Auf der Rampe
+91456l	Nach etwa einer Minute
+shjpeq	In der Umlaufbahn
+1fd8i52	Auf der Rampe gibt es kein Tempo und weiter oben kaum noch Luft. Dazwischen, in etwa 10 km Höhe, ist beides zusammen am schlimmsten.
+ol2hfn	Was tut die zweite Stufe vor allem?
+1njjvvs	Zur Seite schieben
+15vb93m	Gerade nach oben schieben
+885rxc	Die erste Stufe zurücklenken
+xxyd92	Eine Umlaufbahn braucht Tempo entlang der Erde. Höhe allein würde den Satelliten nicht oben halten.
+1x1x4rx	Der Druck des Winds. Doppeltes Tempo ergibt vierfachen Druck.
+g21tza	Druck des Winds, in Pascal; 10.000 Pa sind wie 1 t auf jedem Quadratmeter
+142bdyo	Dichte der Luft, in kg/m³: 1,2 am Boden, weiter oben weniger
+170mx00	Geschwindigkeit durch die Luft, in m/s
+we98lx	Satelliten hängen nicht im All, und die Schwerkraft hat sie nicht losgelassen. Sie fallen die ganze Zeit und verfehlen dabei immer die Erde.
+tfuvi9	Wirf einen Ball
+1mf6np	Wirf drei Bälle waagerecht von einer 5 m hohen Mauer: einen langsam, einen schneller, einen kräftig. Der kräftige fliegt am weitesten, aber alle drei landen nach einer Sekunde. Tempo zur Seite hält den Fall nicht auf. Es entscheidet nur, wie weit du kommst.
+1ht5dwh	Der Boden krümmt sich weg
+1hurqwu	Die Erde ist rund. Auf 8 km sinkt der Boden um 5 m. Stell dir also etwas vor, das in einer Sekunde 8 km weit fliegt. In dieser Sekunde fällt es 5 m, aber auch der Boden ist um 5 m gesunken. Es ist so hoch wie vorher.
+1bjkwdt	Schnell genug
+1r86ovs	Isaac Newton stellte sich eine Kanone auf einem sehr hohen Berg vor. Schießt sie langsam, fällt die Kugel zurück. Schießt sie schneller, landet sie weiter weg. In 200 km Höhe reichen 7,8 km/s: Die Kugel fällt um die Erde herum und landet nie. Das ist eine Umlaufbahn.
+uuj3h3	Die Schwerkraft ist noch da
+z7kg5p	In der Höhe der Raumstation zieht die Erde noch mit 89 % ihrer Kraft am Boden. Ohne diesen Zug flöge die Station geradeaus davon. Was dort oben fehlt, ist nicht die Schwerkraft, sondern die Luft, die sie bremsen würde.
+14i9m9y	Noch schneller
+quvfje	Bei 9 km/s wird der Weg zu einer langen Schleife. Sie steigt bis auf etwa 6.800 km und kommt zurück. Ab etwa 11 km/s kommt nichts mehr zurück. So brechen Raumschiffe zu anderen Planeten auf.
+1imw289	Warum alle schweben
+18iq5cc	Kabine, Mensch und Apfel fallen alle gleich schnell um die Erde. Nichts drückt auf etwas anderes, also scheint alles nichts zu wiegen. Du kennst das Gefühl für einen Moment, wenn du auf einem Trampolin springst.
+hg3nxb	Ein Berg, den es nicht gibt
+1gjx346	Newton dachte sich seine Kanone mehr als zwei Jahrhunderte vor dem ersten Satelliten aus. Das Bild wurde 1728 gedruckt, ein Jahr nach seinem Tod. 1977 brach es zu den Sternen auf: Es ist eines der Bilder auf den goldenen Schallplatten, die die beiden Voyager-Sonden tragen.
+5r9q97	Warum fällt ein Satellit nicht herunter?
+16rg7w5	Im All gibt es keine Schwerkraft
+1si4dt3	Er fällt, ist aber zur Seite so schnell, dass er die Erde verfehlt
+10l1vo5	Sein Triebwerk hält ihn oben
+outn86	Er fällt die ganze Zeit. Der Boden krümmt sich unter ihm so schnell weg, wie er fällt.
+1i38h1j	Wie stark ist die Schwerkraft an der Raumstation?
+mg6t2l	Fast so stark wie am Boden
+1gvni4n	Etwa halb so stark
+13szinr	Es gibt keine
+re57xv	Sie beträgt noch 89 %. Die Station ist nur 400 km hoch, und der Mittelpunkt der Erde liegt weit darunter.
+1re9nop	Warum schweben Astronauten?
+1a49ni0	Die Luft in der Kabine trägt sie
+1i57zhh	Sie sind zu weit von der Erde weg
+1yapszb	Sie fallen zusammen mit ihrer Kabine
+co7t5n	Alles fällt gleich schnell, also drückt nichts auf den Boden.
+2nvtnk	Was passiert bei 11 km/s?
+g0uy9m	Die Umlaufbahn wird rund
+i6b42l	Es verlässt die Erde für immer
+1x4yppr	Es fällt sofort zurück
+1tdsex4	Bei etwa 11 km/s bremst der Zug der Erde es, holt es aber nie zurück.
+vlzbt9	Das Tempo für eine runde Umlaufbahn: je weiter draußen, desto langsamer.
+ur59zy	Die Zeit für eine Runde: je weiter draußen, desto länger.
+1qhqimc	Geschwindigkeit in einer runden Umlaufbahn
+12xynom	Zeit für eine Runde
+1d8kvd9	Abstand zum Mittelpunkt der Erde: 6.371 km plus die Höhe
+rbsdca	Stärke des Zugs der Erde: 398.600 km³/s²
+lgr7dv	Jede Höhe hat ihr eigenes Tempo und ihre eigene Zeit für eine Runde. Darum hat jede Aufgabe im All ihre eigene Umlaufbahn.
+106w4w7	Niedrig: knapp über der Luft
+165373y	Die Raumstation fliegt etwa 400 km hoch und braucht für eine Runde 92 Minuten. Das ist näher, als es klingt: Wäre die Erde ein Ball von 1 m Breite, flöge die Station 3 cm darüber. Eine niedrige Umlaufbahn kostet am wenigsten Treibstoff, darum sind die meisten Satelliten hier.
+1vviuzz	Über die Pole
+j60cne	Ein Satellit, der über beide Pole fliegt, sieht die Erde unter sich drehen. In 700 km Höhe dauert eine Runde 99 Minuten, und in dieser Zeit dreht sich die Erde um 25° weiter. So sieht er Streifen für Streifen jeden Ort. Viele kommen an jedem Ort zur gleichen Tageszeit vorbei, damit man die Bilder vergleichen kann.
+1qvuu29	In der Mitte: den Weg finden
+265u4j	Die Satelliten von GPS kreisen in 20.200 km Höhe, einmal alle 12 Stunden. Jeder sendet ständig die Uhrzeit und seinen Ort. Dein Handy vergleicht die Signale von mindestens vier Satelliten und berechnet, wo du bist.
+qqoisk	Am Himmel stillstehen
+ssxmvm	In 35.786 km Höhe dauert eine Runde genau so lange wie eine Drehung der Erde: 23 Stunden und 56 Minuten. Vom Boden aus gesehen steht ein solcher Satellit über dem Äquator still. Eine Schüssel auf dem Dach muss ihm nie folgen.
+1vppgs0	Eine Schleife für den hohen Norden
+1fypmi	Vom hohen Norden aus stehen Satelliten über dem Äquator zu tief am Himmel oder sind gar nicht zu sehen. Eine lange, geneigte Schleife hilft. Nahe der Erde saust der Satellit vorbei, aber hoch oben, bis zu 39.000 km entfernt, wird er langsam. So verbringt er etwa acht seiner zwölf Stunden über dem Norden.
+19nn8la	Nah oder fern?
+2mqqwq	Ein niedriger Satellit sieht scharf, aber nur 3 % der Erde auf einmal. Von der geostationären Umlaufbahn aus sind es 42 %, aber aus großer Ferne, und der Weg dorthin kostet viel mehr Treibstoff. Also fliegen Menschen und Kameras niedrig, die Navigation in der Mitte und das Fernsehen hoch oben.
+1g0nog3	Eine Idee, fast zwanzig Jahre zu früh
+19yu6tf	Im Oktober 1945 beschrieb der Schriftsteller Arthur C. Clarke in einer Zeitschrift, wie Satelliten, die über dem Äquator stillstehen, Radio in die ganze Welt bringen könnten. Noch konnte keine Rakete sie dorthin bringen. Syncom 3, gestartet am 19. August 1964, war der erste Satellit, der am Himmel stillstand. In jenem Herbst übertrug er Fernsehbilder von den Olympischen Spielen in Tokio über den Pazifik.
+6z600x	Warum steht ein Fernsehsatellit am Himmel still?
+18vtal	Er bewegt sich nicht mehr
+3zz1ut	Er dreht sich genau so schnell wie die Erde
+1go9xyr	Er hängt am Zug des Monds
+hctb3c	Er fliegt etwa 3 km/s, aber eine Runde dauert so lange wie eine Drehung der Erde.
+1e2r67v	Welche Umlaufbahn passt für Fotos der ganzen Erde?
+1yui860	Eine niedrige über die Pole
+1170e22	Eine geostationäre
+az6rkx	Eine niedrige über dem Äquator
+bklubx	Die Erde dreht sich darunter, also kommt er Streifen für Streifen über jeden Ort, und das aus der Nähe.
+1eevhet	Wie viele Navigationssatelliten braucht dein Handy mindestens?
+1cpw05h	Vier
+j1y87v	Vier Signale ergeben den Ort, die Höhe und die genaue Uhrzeit.
+18gkhcw	Wo ist ein Satellit auf einer langen Schleife am langsamsten?
+onr0rw	An seinem höchsten Punkt
+t9uhsi	An seinem tiefsten Punkt
+1k1bh53	Er ist überall gleich schnell
+l7b709	Auf dem Weg nach oben verliert er Tempo, wie ein Ball, den du hochwirfst. Auf dem Weg nach unten gewinnt er es zurück.
+n7popd	Wenn du weißt, wie lange eine Runde dauern muss, ergibt das den Abstand zum Mittelpunkt der Erde.
+ytq5lk	Abstand zum Mittelpunkt der Erde
+tcgg06	Zeit für eine Runde
+mfwi36	In der Umlaufbahn kannst du nicht lenken wie im Auto. Gib Schub nach vorn, und am Ende bist du höher und langsamer.
+1d5kepr	Die andere Seite steigt
+1po27d1	Ein Raumschiff kreist in 400 km Höhe und schiebt sich nach vorn, bis es 100 m/s schneller ist. Dort, wo es schiebt, bleibt die Höhe gleich. Aber eine halbe Runde später ist es 760 km hoch. Dann kommt es wieder auf 400 km herunter, und so geht es Runde für Runde weiter.
+hzh7i8	Zwei Schübe machen sie rund
+1l9cll0	Am höchsten Punkt ist es zu langsam, um dort zu bleiben. Ein zweiter Schub an dieser Stelle, wieder etwa 100 m/s, hebt auch die niedrige Seite an. Jetzt ist die Umlaufbahn rund, 760 km hoch. Viele Satelliten kommen so auf ihre Umlaufbahn.
+1b8fkp3	Schneller, und doch langsamer
+whk8wq	Es hat zweimal nach vorn geschoben. Trotzdem fliegt es in 760 km Höhe 7,47 km/s, weniger als die 7,67 von vorher. Das Tempo ging in den Aufstieg, wie bei einem Ball, den du hochwirfst. Weiter oben bewegt sich alles langsamer und braucht länger.
+17w1ybq	Einholen durch Bremsen
+5494i4	Wie erreichst du eine Station, die auf derselben Umlaufbahn vor dir fliegt? Schiebst du auf sie zu, steigst du und fällst zurück. Also bremst du ein wenig. Du sinkst, nimmst einen kürzeren Weg und holst auf. Eine Runde später bist du wieder auf der alten Höhe, und da ist sie. Echte Raumschiffe machen das in vielen kleinen Schritten.
+y7ygxb	Drehen ist teuer
+100eqmn	Eine Umlaufbahn um nur 1° zu kippen kostet 134 m/s, mehr als der erste Schub oben. 60° kosten 7,7 km/s, so viel wie das ganze Tempo des Raumschiffs. Darum nehmen Raketen gleich die richtige Richtung, und Satelliten für den Äquator startet man am besten in seiner Nähe.
+1g5ot28	Ein kleiner Schub nach Hause
+kydgcb	Um nach Hause zu kommen, gibst du 100 m/s Schub nach hinten, kaum mehr als 1 % deines Tempos. Eine halbe Runde später taucht die Bahn auf etwa 60 km ab, und dort ist genug Luft, um dich zu stoppen. Die Luft erledigt den Rest, und ein Hitzeschild hält die Hitze draußen.
+1mnpu2x	Bewegtes Bild zur Lektion. Die Umlaufbahnen sind größer gezeichnet, als sie sind. Der Text darunter beschreibt jeden Schritt.
+h5awuk	Die missglückte Verfolgung
+bktqow	Am 3. Juni 1965 sollte Gemini 4 nahe an die leere Stufe der eigenen Rakete heranfliegen. James McDivitt tat, was man am Steuer eines Autos täte: Er zielte darauf und gab Schub. Aber jeder Schub änderte seine Umlaufbahn, und die Stufe kam nicht näher. Als mehr als 40 % des Treibstoffs weg waren, musste er aufgeben. Im Dezember trafen sich Gemini 6A und Gemini 7 in der Umlaufbahn, nach den Regeln dieser Lektion.
+14kez8b	Du gibst einmal Schub nach vorn. Was passiert?
+4um4qp	Die ganze Umlaufbahn steigt
+1kqd2mo	Die gegenüberliegende Seite der Umlaufbahn steigt
+1h0dm3z	Du wirst nur schneller
+zhmq10	An der Stelle des Schubs bleibt die Höhe gleich. Eine halbe Runde später bist du höher.
+19phhks	Eine Station fliegt auf derselben Umlaufbahn vor dir. Wie erreichst du sie?
+40b8s3	Erst ein wenig bremsen
+jrnjwi	Direkt auf sie zu schieben
+1s62fyz	Warten, bis sie zurückkommt
+1p7xzic	Durch Bremsen kommst du tiefer, wo eine Runde weniger lange dauert. So holst du auf.
+yjlh0b	Welche Änderung kostet am meisten Treibstoff?
+8d0x1b	Von 400 auf 760 km
+62twzd	Aus 400 km nach Hause kommen
+5cgbno	Die Umlaufbahn um 60° kippen
+sryw1t	Um 60° kippen kostet 7,7 km/s. Die beiden anderen kosten 0,2 km/s oder weniger.
+x6jz0x	Was stoppt ein Raumschiff auf dem Heimweg?
+1tyr2o0	Die Luft
+1gzbghm	Allein sein Triebwerk
+go77i7	Der Zug der Erde
+p3quzj	Ein kleiner Schub genügt, um in die Luft einzutauchen. Die Luft nimmt fast das ganze Tempo weg.
+50382h	Die Geschwindigkeit an jeder Stelle einer Umlaufbahn. Ein Schub kostet den Unterschied zwischen dem Tempo davor und danach.
+1bszsg4	Geschwindigkeit an dieser Stelle
+122pw30	Abstand zum Mittelpunkt der Erde an dieser Stelle
+omzv5o	die halbe Länge der Umlaufbahn, vom tiefsten bis zum höchsten Punkt
+6s9hn9	Von
+iaukp0	Nach
+12etqui	Die Anziehung zwischen allen Dingen, die Masse haben. Am Boden lässt die Erde alles jede Sekunde um 9,8 m/s schneller fallen.
+1k1p022	Satellit
+ud65qw	Etwas, das um einen größeren Himmelskörper kreist. Der Mond ist ein natürlicher Satellit der Erde.
+1ej4mi9	Ellipse
+1ahsa62	Ein Kreis, der in eine Richtung gestreckt ist. Die meisten Umlaufbahnen sind Ellipsen, und die Erde liegt näher an einem Ende.
+ath759	Tiefster Punkt (Perigäum)
+vah1nm	Die Stelle einer Umlaufbahn, die der Erde am nächsten ist. Hier ist ein Satellit am schnellsten.
+1nx53uv	Höchster Punkt (Apogäum)
+1t9jve3	Die Stelle einer Umlaufbahn, die am weitesten von der Erde entfernt ist. Hier ist ein Satellit am langsamsten.
+5xzs5z	Schwerelosigkeit
+3rafr2	Kein Gewicht spüren, weil du und alles um dich herum zusammen fallen.
+ingq91	Fluchtgeschwindigkeit
+1o2hb0	Die Geschwindigkeit, bei der etwas nie zurückkommt: etwa 11 km/s nahe der Erde.
+aowvel	Niedrige Umlaufbahn
+w1e0ia	Eine Umlaufbahn bis etwa 2.000 km Höhe. Die Raumstation und die meisten Satelliten sind hier.
+gi0hq7	Polare Umlaufbahn
+x7llim	Eine Umlaufbahn über beide Pole. Die Erde dreht sich darunter, also kommt der Satellit über jeden Ort.
+1aj1l2g	Die Umlaufbahn 35.786 km über dem Äquator. Eine Runde dauert so lange wie eine Drehung der Erde, also scheint der Satellit stillzustehen.
+1d1dp37	Bahnneigung
+1p0kir7	Wie stark eine Umlaufbahn gegen den Äquator geneigt ist, in Grad. Über die Pole sind es etwa 90°.
+d6nony	Max q
+1oemxmk	Der Moment eines Starts, in dem die Luft am stärksten auf die Rakete drückt.
+1ph3u3g	Schwerkraftwende
+1q1sv34	So dreht eine Rakete von oben zur Seite: Sie kippt ein wenig, und die Schwerkraft biegt den Weg.
+17alrv5	Hier Schub
+t2ojjq	für 100 m/s
+afxo4e	Vorher
+1pwzkv5	1: Die ferne Seite steigt
+1c7cs9p	2: Die nahe Seite folgt
+1mzdyb2	Zwei Schübe, halbe Runde Abstand
+1hly5yf	und die Bahn ist wieder rund
+1g47vn9	Zweimal Schub nach vorn,
+vju3j3	und doch langsamer als vorher
+3j9nep	Kapsel: bremst, sinkt
+n7kfhb	und nimmt den kürzeren Weg
+rt74fm	Station: der längere Weg
+v18vkp	Nach einer Runde treffen sie sich
+19gomhw	1° drehen
+58fs05	28° drehen
+1s8by0h	60° drehen
+pp07h6	Also: gleich richtig starten
+1ezu2p8	Schub zurück: 100 m/s
+uyeqoc	Den Rest macht die Luft
+1dyc7wr	Nach 5 Sekunden
+1x4ktlo	so hoch, wie sie lang ist
+bim6a3	Nach 10 Sekunden
+1gsvk4x	Kippt nach 12 Sekunden um 7°
+1t50bb9	Den Rest biegt die Schwerkraft
+qgfcry	nach 1 Minute, in 10 km Höhe
+1rbztpb	3 t auf jeden m²
+1oik75l	3 Minuten, 110 km
+1lueq3b	Fast keine Luft mehr
+tp4f3q	Die Hülle fällt weg
+1rp9kee	Erste Stufe leer
+1edu65y	200 km hoch, 1.550 km zur Seite
+ni59v	Alles im gleichen Maßstab
+nf6c1z	Tempo in der Umlaufbahn
+7z2yxd	Verbraucht für Aufstieg,
+15nbi2n	Luft und Drehen
+tbkoku	Triebwerk aus. Alles schwebt.
+4ma7jo	200 km hoch
+n7jux5	1.550 km zur Seite
+kuuuz8	Alle drei landen nach 1 Sekunde
+1poa2a5	Höhen viel zu groß gezeichnet
+8qqyiu	Schnell genug: landet nie
+1xc1i02	Zu langsam: fällt zurück
+1y95the	Am Boden
+hqf38x	In der Station
+2tefuc	Zug der Erde
+1435vsa	Etwa 9 km/s: eine lange Schleife
+t0o0ih	und wieder zurück
+1256jl4	Ab 11 km/s: für immer weg
+1ewhanw	7,8 km/s: rund
+h2l2cy	Kabine
+1emm44f	Apfel
+1vndd3k	Alle fallen gleich schnell
+1btl0s3	9 km/s: eine lange Schleife
+aeoega	11 km/s: für immer weg
+1jfw9k9	Einmal herum: 92 Minuten
+10i1nvc	Raumstation, viele Satelliten
+1rajehs	Einmal herum: 99 Minuten
+1uzfoa6	Darunter dreht sich die Erde,
+1yjevbc	so sieht er jeden Ort
+5p3khv	Fotos, Wetter, Eis, Wälder
+iyrjun	Einmal herum: 12 Stunden
+1llobiz	Dein Handy hört mindestens vier
+1i0yyze	Den Weg finden
+itf0ej	Einmal herum: ein Tag
+vin3ar	Dreht sich genau mit der Erde
+1j8p0ur	Fernsehen, Wetter
+1l4vm26	Acht Stunden, langsam, über dem Norden
+1vnp0ri	Vier Stunden, schnell, für den Rest
+1rtui3e	Funk für den hohen Norden
+1dcndpd	Niedrig
+1my52wf	Menschen, Fotos der Erde
+17pyed4	Mittel
+l9m93j	Geostationär
+10ulk5u	Im gleichen Maßstab gezeichnet
+1u9gg1k	400 km → 760 km
+s32kis	760 km
+17vk9n5	7,47 km/s
+1x5qbc9	400 km
+1pj5q9z	7,67 km/s
+4vcd58	0,1 km/s
+f6a335	3,7 km/s
+1q05465	7,7 km/s
+1asoh9	400 km → 60 km
+6fxxq8	760 km: 7,47 km/s
+ijhrr1	400 km: 7,67 km/s
+7ggh09	160 km/h
+tgr0f3	1.400 km/h
+11xyumf	5 m
+1icoggh	5 m/s
+1907urp	10 m/s
+pr4b3e	20 m/s
+19x46at	8 km
+y3c0mm	4 m/s
+148nkr6	8 m/s
+13xhynt	14 m/s
+p15m6a	700 km
+h2s68n	20.200 km
+1vp5fmq	35.786 km
+1jt16aj	39.000 km

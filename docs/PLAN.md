@@ -209,6 +209,12 @@ Each one ends with something you can look at, and stops for your "Ship it".
 - **Text to renew:** the last moment (Artemis II) carries "Written in December 2026".
 - **For session 5:** the orbit lessons can link to Sputnik, Gagarin and the space station in the history.
 
+**Session 5 was built on 28 December 2026:** the lessons "The first eight minutes" (`climb`), "Falling around the Earth" (`fall`), "Which orbit for what?" (`orbits`) and "Changing orbit" (`change`), and the Orbit lab at `#orbit` and `#orbit/push`. First visit 154 kB; the new lessons 14 to 19 kB each.
+- **Orbit lab:** Newton's cannon (1 to 12 km/s, 200 km up) and pushes forwards and backwards from 400 km, with three goals. Everything is to scale; the paths are exact, and tests check them against small steps.
+- **"The first eight minutes"** is our own rocket's flight from `ascent.js`. If the rocket or its pilot changes, tests show which numbers in the text no longer fit.
+- **Simplified:** no air at the height of the cannon; for the satellite the air begins at 80 km; a push happens in one moment. The page says so. The orbits in "Changing orbit" are drawn too large, and the picture's description says so.
+- **For session 6:** `PHYS.orbit`, `coast` and `push` can serve the exercises in orbit.
+
 Session 1 decides the look and the method; session 2 decides whether the game is possible as described. If session 2 disappoints, the game
 becomes a side view with the same physics, and the rest of the plan stays as it is.
 
@@ -232,6 +238,16 @@ becomes a side view with the same physics, and the rest of the plan stays as it 
 | Soyuz | 49.5 m, 10.3 m wide, 310 t: [ESA](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/PromISSe/Facts_about_the_Soyuz) |
 | V-2 | 14 m, 12.5 to 13 t: [designation-systems.net](https://www.designation-systems.net/dusrm/app4/v-2.html). More people died making it than by its use: [Smithsonian](https://airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor), [USHMM](https://encyclopedia.ushmm.org/content/en/article/dora-mittelbau-overview) |
 | History dates | Each moment on the page names its own source. Dates of landings and launches are local where sources give two (Falcon 9: 21 December 2015, in UTC the 22nd) |
+
+**Checked on 28 December 2026 for session 5:**
+
+| Subject | What was found |
+|---|---|
+| Apollo 12 | Lightning 36.5 and 52 seconds after lift-off: [NASA](https://science.nasa.gov/resource/lightning-strikes-twice/) |
+| Gemini 4 | Tried to reach its spent stage and gave up after using about 42% of the fuel: [NASA](https://www.nasa.gov/mission/gemini-iv/), [Wikipedia](https://en.wikipedia.org/wiki/Gemini_4) |
+| Newton's cannon | Printed in 1728; on the Voyager records: [Wikipedia](https://en.wikipedia.org/wiki/Newton%27s_cannonball) |
+| Syncom 3 | Launched on 19 August 1964, first geostationary satellite: [CelesTrak](https://celestrak.org/columns/v04n07/). Carried the Tokyo Olympics, but was not the first television across the Pacific: [Wikipedia](https://en.wikipedia.org/wiki/Syncom) |
+| Kinds of orbits | [ESA](https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits), [NASA](https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/) |
 
 **Still to check before building:** sizes and weights of later rockets, fuel and material values, typical losses during
 a launch, and Turkish space terms (find an official word list, as DHMİ's was for aircraft).

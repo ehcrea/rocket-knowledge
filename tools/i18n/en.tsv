@@ -38,7 +38,9 @@ bxc6wh	Sources:
 54d9i6	Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.
 1kfsuk6	Rocket builder
 1k8x9z9	Choose fuel, engines, stages and material, and find out whether your rocket reaches orbit.
-16ifnr	More lessons are on the way: fuels, materials and orbits.
+1aufmmk	Orbit lab
+h96x0e	Fire Newton’s cannon, then push a satellite into the orbit you want.
+1ejbkuy	More lessons are on the way: fuels and materials.
 e93scv	Choose the parts and see whether your rocket can reach a low orbit. Every number is worked out as you move a slider.
 v6t3hy	Your rocket
 r8vxvb	Back to our rocket
@@ -51,12 +53,32 @@ odh7wd	Why rockets have stages
 17deoam	Why the nozzle has that shape
 1udyd6x	National Space Society: Liquid fuels compared
 21iemf	NASA: Tests of a tank of carbon fibre
+5m17mk	Fire Newton’s cannon, or push a satellite forwards and backwards, and watch the path change. The Earth, the heights and the speeds are to scale.
+1h34eia	Experiment
+1qsjhxz	Stationary orbit
+2w2xwg	Speed
+448v09	Fire
+csqena	Size of the push
+1qyvhnp	Push forwards
+12y7krv	Push backwards
+1mrxanc	Skip to the lowest point
+qvs85u	Skip to the highest point
+16t0irr	Start again
+o04oz	The flight in numbers
+qdjjru	Try this
+flfzvd	Start slowly and go faster step by step. Find the speed at which the ball just stays up. Then find the speed at which it never comes back.
+i18eeb	How the lab works
+huagef	The paths follow the same laws as real orbits, with only the Earth pulling. A push counts as if it happened in one moment. The green and purple lines show where a push would take you now. In the cannon experiment there is no air at the height of the cannon, and the ball is not slowed down; for the satellite, the air begins at 80 km. The real air thins out slowly, and low satellites sink a little every day.
+eqzas6	Falling around the Earth
+1d3ga0i	Which orbit for what?
+119tjq2	Changing orbit
 cocq5o	Check yourself
 158puyo	Go deeper
 v5h1ma	What the letters mean
 9tpfwc	Try it yourself
 oj38q	Words
 18njoeb	Our rocket is our own design. Its numbers are worked out from the values shown on its page.
+vtjhse	Try it in the Orbit lab
 sh2icp	All lessons
 mbtrw5	Glossary
 1ntxvs7	The words used on this site, in plain language.
@@ -113,6 +135,38 @@ c5evdd	First stage: from {a} t to {b} t gives {v} km/s
 1pdubi3	Together {v} km/s
 1odgn26	Together the two stages give {v} km/s.
 1h3gd1j	With this payload the best share is about {b}%.
+1j367ku	Worked example: one minute after launch
+1jgiguq	Height {h} km, speed {v} m/s
+1p5bi7v	The air there weighs {d} kg/m³, a third of that at the ground
+bbkt17	½ × {d} × {v}² = {q} Pa
+q6x8ng	That is as if {t} t stood on every square metre
+vwrl5p	The air presses with {t} t on every square metre.
+13ub0ek	That is more than most rockets are made for.
+1oto8hj	The air here is {p}% as dense as at the ground.
+5wj40e	Worked example: the space station
+gyl5ba	From the middle of the Earth: {a} + {b} = {r} km
+su1xyk	Speed: √({m} / {r}) = {v} km/s
+7tz0j	Once around: {l} km at that speed, {t} minutes
+1o00ql7	That makes {n} turns in 24 hours
+19l48eb	It must do {v} km/s to stay up.
+nyluqj	Once around takes {t}.
+1fw114w	Worked example: standing still in the sky
+10a038p	One turn of the Earth: 23 hours, 56 minutes and 4 seconds, or {s} seconds
+8u7tyi	The formula gives {r} km from the middle of the Earth
+2994oj	The ground at the equator is {a} km from the middle, so the height is {h} km
+wx8wy1	The speed there: {v} km/s
+1niwo0q	{x} hours
+ilhoxn	It must fly {h} km up.
+crf6dq	There it does {v} km/s and sees {p}% of the Earth at a time.
+1ebz7wj	Worked example: from low orbit to the stationary one
+1xriyzc	Round orbit at 400 km: {v} km/s
+1r04aaa	First push: {v} km/s. The other side rises to {h} km
+f6xl2v	Half a turn later, after {t}, the second push: {v} km/s
+jl1tjl	Together {v} km/s, about half of what the whole way up from the ground took
+1cshd6q	You are there already.
+gcx45z	The way there takes {t}.
+1b81uqw	{x} minutes
+4gswkk	{x} days
 1iuct1j	The drawing could not be loaded. Check your connection and reload the page.
 1dtx3x9	Being made
 n6hn1l	Open
@@ -152,6 +206,37 @@ irb6fj	Together
 138rcd1	Empty stages
 ub9ypb	Most payload to low orbit
 1c6lasb	none
+1bqnwkk	Too slow: it falls back.
+uhnj93	It lands {d} km away. Try a little faster.
+t8pyvb	Almost: it dips into the air.
+1kuwgwe	On the far side it is so low that the air would stop it.
+itzw5o	Gone for good.
+1m1bc1i	This is faster than the escape speed. The ball never comes back.
+rz02mz	It falls around the Earth!
+wnhda5	It keeps falling and never lands. This is an orbit.
+1bn9k92	A long loop.
+be2gd7	It climbs to {h} and comes back to the cannon.
+1pn62t9	It is back in the air.
+tg4sjl	The air slows it down, and it comes home.
+14cifbd	It leaves the Earth for good.
+tkso9i	Now it is faster than the escape speed. Press “Start again” for another try.
+11e5m7k	It will dip into the air.
+h00qeh	The air will stop it there. If you want to stay up, push forwards before it gets there.
+18c5q4m	A round orbit.
+rtug94	Push forwards, and the other side rises. Push backwards, and it sinks.
+z3kgy0	A long orbit.
+2a7655	To make it round, skip to the highest point and push forwards there, or to the lowest and push backwards.
+2zqpvt	never
+8091b1	no limit
+13zk294	The Earth with a cannon at the top, 200 km up, and the path of the ball.
+1dtst6u	The Earth and the path of the satellite. The numbers are below.
+6du1mx	Highest point
+z2zp8l	Once around
+1tcupvq	Height now
+xayddk	Speed now
+a98a71	Lowest point
+cn0305	in the air
+1jkotie	All pushes together
 1cyzehs	Next lesson: {x}
 1pob5wr	Play again
 30xvgf	Start
@@ -163,6 +248,14 @@ yjb5g9	Question {n} of {all}
 1vlky3s	An interactive guide to rockets: take four rockets apart in drawings and in 3D, learn step by step how they reach space, and read their history. Free, in four languages.
 cegybp	Parts
 clteou	The drawings, lessons and 3D model need JavaScript. The texts are below.
+# orbit lab
+c2uik3	Make a round orbit about 1,000 km up.
+e46a59	Reach the stationary orbit: round, about 35,800 km up.
+didm4q	Come home with pushes of at most 150 m/s together.
+e9e11f	Newton’s cannon
+1mrath4	Forwards and backwards
+15ea9yc	Two pushes forwards: {x} and {y} m/s.
+lo1scq	Two pushes backwards: {x} and {y} m/s.
 # builder
 kq7h22	Stages
 7ym8b3	One
@@ -645,6 +738,170 @@ d4vses	whole rocket when the first stage is empty
 xmj3ie	what is left after the first stage and the nose have dropped away
 8bw5ty	the same when the second stage is empty
 117ot9i	Share of the fuel in the first stage
+# lesson climb
+1u0wb14	The first eight minutes
+kljrgc	Our rocket needs 8 minutes and 19 seconds from the pad to orbit. Most of that way is not up, but sideways.
+22mq9q	Slowly at first
+8pbroe	Full of fuel, the rocket weighs 544 t, and its engines push only 1.4 times as hard. So it starts gently: it needs 5 seconds to rise by its own length. But every second it burns 2.7 t and gets lighter. After 10 seconds it does 160 km/h, after a minute about 1,400.
+8f4dti	A small tip
+12gf1dv	After 12 seconds it tips over by 7°, no more. From then on gravity bends the path, and the nose simply follows it. That way the air always comes from the front. Turning sharply in thick air could break a rocket. After two and a half minutes it already leans over by 66°.
+zukvl8	The air presses hardest
+o3oawf	Faster means more wind, higher means thinner air. After about a minute, 10 km up, the two together are at their worst: the air presses with 3 t on every square metre. Engineers call this max q. Our engines ease off to three quarters for a while, until the air is thinner.
+1i4gmz	Throwing weight away
+18zr8fs	After 2 minutes and 31 seconds the first stage is empty and drops away. A little more than half a minute later, 110 km up, there is hardly any air left. The shell around the satellite has done its work, so it opens and falls away. What is gone no longer has to be pushed.
+mj1q2s	Mostly sideways
+qtxbwm	When it reaches orbit, our rocket is 200 km up but 1,550 km away from the pad. Height alone is no use: whatever only flies up falls straight back down. That is why the second stage pushes almost level, for nearly six minutes.
+476lc6	Engine off
+1rmzfus	At 7.8 km/s the engine stops. From now on the rocket needs no push at all: it falls around the Earth. Getting there took fuel for about 9.3 km/s. The difference was spent on the climb, on the air and on turning.
+9slkkc	Struck by lightning, twice
+z6xlyb	On 14 November 1969 Apollo 12 took off into dark clouds. After 36 seconds lightning struck, and after 52 seconds it struck again. The instruments in the cabin went wild. In mission control John Aaron recognised the strange numbers and knew which switch would bring them back. The Saturn V had a computer of its own, high up in the rocket. It had steered straight on, and five days later two of the crew walked on the Moon.
+1e7sorc	Why does a rocket rise so slowly at first?
+1ocncn2	Its engines push only a little harder than it weighs
+1t7zu5n	The engines are still cold
+727ot	To give people time to watch
+m9r22k	Our rocket pushes 1.4 times as hard as it weighs. As it burns its fuel, it gets lighter and gains speed faster.
+1sjtagp	What bends the path after the small tip?
+kqabdm	The wind
+1esmojq	Large fins
+1fpjvp	Gravity
+1eqvn7z	Once the rocket leans a little, gravity pulls the path over, and the nose follows it.
+1129l1h	When does the air press hardest on our rocket?
+17dhdrq	On the pad
+91456l	After about a minute
+shjpeq	In orbit
+1fd8i52	On the pad there is no speed, and higher up there is hardly any air. In between, about 10 km up, both together are at their worst.
+ol2hfn	What does the second stage mostly do?
+1njjvvs	Push sideways
+15vb93m	Push straight up
+885rxc	Steer the first stage back
+xxyd92	An orbit needs speed along the Earth. Height alone would not keep the satellite up.
+1x1x4rx	The pressure of the wind. Twice the speed gives four times the pressure.
+g21tza	pressure of the wind, in pascal; 10,000 Pa is like 1 t on each square metre
+142bdyo	density of the air, in kg/m³: 1.2 at the ground, less higher up
+170mx00	speed through the air, in m/s
+# lesson fall
+1481zan	Orbit
+we98lx	Satellites do not hang in space, and gravity has not let go of them. They fall all the time, and keep missing the Earth.
+tfuvi9	Throw a ball
+1mf6np	Throw three balls level from a wall 5 m high: one slowly, one faster, one hard. The hard one flies farthest, but all three land after one second. Speed to the side does not stop the fall. It only decides how far you get.
+1ht5dwh	The ground curves away
+1hurqwu	The Earth is round. Over 8 km the ground sinks by 5 m. So imagine something that flies 8 km in one second. In that second it falls 5 m, but the ground has sunk by 5 m too. It is as high as before.
+1bjkwdt	Fast enough
+1r86ovs	Isaac Newton imagined a cannon on a very high mountain. Fire slowly, and the ball falls back. Fire faster, and it lands farther away. 200 km up, 7.8 km/s is enough: the ball falls around the Earth and never lands. That is an orbit.
+uuj3h3	Gravity is still there
+z7kg5p	At the height of the space station the Earth still pulls with 89% of its strength on the ground. Without that pull the station would fly off in a straight line. What is missing up there is not gravity but air, which would slow it down.
+14i9m9y	Faster still
+quvfje	At 9 km/s the path becomes a long loop. It climbs to about 6,800 km and comes back. From about 11 km/s it never comes back. That is how spacecraft leave for other planets.
+1imw289	Why everyone floats
+18iq5cc	Cabin, person and apple all fall around the Earth equally fast. Nothing presses on anything else, so everything seems to weigh nothing. You know the feeling for a moment, when you jump on a trampoline.
+hg3nxb	A mountain that does not exist
+1gjx346	Newton thought of his cannon more than two centuries before the first satellite. The picture was printed in 1728, a year after his death. In 1977 it left for the stars: it is one of the pictures on the golden records that the two Voyager spacecraft carry.
+5r9q97	Why does a satellite not fall down?
+16rg7w5	There is no gravity in space
+1si4dt3	It falls, but moves sideways so fast that it misses the Earth
+10l1vo5	Its engine holds it up
+outn86	It falls all the time. The ground curves away below it as fast as it falls.
+1i38h1j	How strong is gravity at the space station?
+mg6t2l	Almost as strong as on the ground
+1gvni4n	About half
+13szinr	There is none
+re57xv	It is still 89%. The station is only 400 km up, and the middle of the Earth is far below.
+1re9nop	Why do astronauts float?
+1a49ni0	The air in the cabin carries them
+1i57zhh	They are too far from the Earth
+1yapszb	They fall together with their cabin
+co7t5n	Everything falls equally fast, so nothing presses on the floor.
+2nvtnk	What happens at 11 km/s?
+g0uy9m	The orbit becomes round
+i6b42l	It leaves the Earth for good
+1x4yppr	It falls back at once
+1tdsex4	At about 11 km/s the pull of the Earth slows it down, but never brings it back.
+vlzbt9	The speed for a round orbit: the farther out, the slower.
+ur59zy	The time for one turn: the farther out, the longer.
+1qhqimc	speed in a round orbit
+12xynom	time for one turn
+1d8kvd9	distance from the middle of the Earth: 6,371 km plus the height
+rbsdca	strength of the pull of the Earth: 398,600 km³/s²
+# lesson orbits
+lgr7dv	Every height has its own speed and its own time for one turn. So every job in space has its own orbit.
+106w4w7	Low: just above the air
+165373y	The space station flies about 400 km up and goes around once in 92 minutes. That is closer than it sounds: if the Earth were a ball 1 m wide, the station would fly 3 cm above it. A low orbit costs the least fuel, so most satellites are here.
+1vviuzz	Over the poles
+j60cne	A satellite that passes over both poles sees the Earth turn below it. At 700 km one turn takes 99 minutes, and in that time the Earth moves on by 25°. So strip by strip it sees every place. Many pass each place at the same time of day, so that the pictures can be compared.
+1qvuu29	In the middle: finding the way
+265u4j	The satellites of GPS circle 20,200 km up, once every 12 hours. Each one keeps sending the time and its place. Your phone compares the signals of at least four of them and works out where you are.
+qqoisk	Standing still in the sky
+ssxmvm	At 35,786 km one turn takes exactly as long as one turn of the Earth: 23 hours and 56 minutes. Seen from the ground, such a satellite above the equator stands still. A dish on a roof never has to follow it.
+1vppgs0	A loop for the far north
+1fypmi	From the far north, satellites above the equator are too low in the sky, or out of sight. A long, tilted loop helps. Near the Earth the satellite rushes by, but high up, as far as 39,000 km away, it slows down. So it spends about eight of its twelve hours above the north.
+19nn8la	Near or far?
+2mqqwq	A low satellite sees sharply, but only 3% of the Earth at a time. From the stationary orbit it is 42%, but from far away, and it takes much more fuel to get there. So people and cameras fly low, navigation in the middle, and television high up.
+1g0nog3	An idea almost twenty years early
+19yu6tf	In October 1945 the writer Arthur C. Clarke described in a magazine how satellites that stand still above the equator could carry radio to the whole world. No rocket could bring them there yet. Syncom 3, launched on 19 August 1964, was the first satellite that stood still in the sky. That autumn it carried television of the Olympic Games in Tokyo across the Pacific.
+6z600x	Why does a satellite for television stand still in the sky?
+18vtal	It has stopped moving
+3zz1ut	It turns exactly as fast as the Earth
+1go9xyr	It hangs on the pull of the Moon
+hctb3c	It moves at about 3 km/s, but one turn takes as long as one turn of the Earth.
+1e2r67v	Which orbit suits photos of the whole Earth?
+1yui860	A low one over the poles
+1170e22	A stationary one
+az6rkx	A low one above the equator
+bklubx	The Earth turns below it, so strip by strip it passes over every place, and from close by.
+1eevhet	How many navigation satellites does your phone need at least?
+1cpw05h	Four
+j1y87v	Four signals give the place, the height and the exact time.
+18gkhcw	Where is a satellite on a long loop slowest?
+onr0rw	At its highest point
+t9uhsi	At its lowest point
+1k1bh53	It is equally fast everywhere
+l7b709	On the way up it loses speed, like a ball that you throw. On the way down it gains it again.
+n7popd	If you know how long one turn must take, this gives the distance from the middle of the Earth.
+ytq5lk	distance from the middle of the Earth
+tcgg06	Time for one turn
+# lesson change
+mfwi36	In orbit you cannot steer as you would a car. Push forwards, and you end up higher and slower.
+1d5kepr	The other side rises
+1po27d1	A spacecraft circles 400 km up and pushes itself forwards, until it is 100 m/s faster. Where it pushes, the height stays the same. But half a turn later it is 760 km up. Then it comes back down to 400 km, and so on, turn after turn.
+hzh7i8	Two pushes make it round
+1l9cll0	At the highest point it is too slow to stay there. A second push at that place, again of about 100 m/s, lifts the low side as well. Now the orbit is round, 760 km up. Many satellites reach their orbit in this way.
+1b8fkp3	Faster, and yet slower
+whk8wq	It has pushed forwards twice. Yet at 760 km it does 7.47 km/s, less than the 7.67 it had before. The speed went into climbing, as with a ball that you throw upwards. Higher up, everything moves more slowly and takes longer.
+17w1ybq	Catch up by braking
+5494i4	How do you reach a station ahead of you in the same orbit? If you push towards it, you climb, and fall behind. So you brake a little. You sink, take a shorter way and gain on it. One turn later you are back at the old height, and there it is. Real spacecraft do it in many small steps.
+y7ygxb	Turning is expensive
+100eqmn	To tilt an orbit by only 1° costs 134 m/s, more than the first push above. 60° costs 7.7 km/s, all the speed that the spacecraft has. So rockets take the right direction from the start, and satellites for the equator are best launched close to it.
+1g5ot28	A small push home
+kydgcb	To come home you push backwards by 100 m/s, little more than 1% of your speed. Half a turn later the path dips to about 60 km, and there is enough air there to stop you. The air does the rest, and a heat shield keeps the heat out.
+1mnpu2x	Moving picture of the lesson. The orbits are drawn larger than they are. The text below describes each step.
+h5awuk	The chase that failed
+bktqow	On 3 June 1965 Gemini 4 was to fly close to the empty stage of its own rocket. James McDivitt did what a driver would do: he pointed at it and pushed. But every push changed his orbit, and the stage would not come closer. When more than 40% of the fuel was gone, he had to give up. In December Gemini 6A and Gemini 7 met in orbit, by the rules of this lesson.
+14kez8b	You push forwards once. What happens?
+4um4qp	The whole orbit rises
+1kqd2mo	The opposite side of the orbit rises
+1h0dm3z	You only get faster
+zhmq10	At the place of the push the height stays the same. Half a turn later you are higher.
+19phhks	A station is ahead of you in the same orbit. How do you reach it?
+40b8s3	Brake a little first
+jrnjwi	Push straight towards it
+1s62fyz	Wait until it comes back
+1p7xzic	Braking brings you lower, where one turn takes less time. So you gain on it.
+yjlh0b	Which change costs the most fuel?
+8d0x1b	From 400 to 760 km
+62twzd	Coming home from 400 km
+5cgbno	Tilting the orbit by 60°
+sryw1t	Tilting by 60° costs 7.7 km/s. The other two cost 0.2 km/s or less.
+x6jz0x	What stops a spacecraft on its way home?
+1tyr2o0	The air
+1gzbghm	Its engine alone
+go77i7	The pull of the Earth
+p3quzj	A small push is enough to dip into the air. The air takes away almost all of the speed.
+50382h	The speed at any place of an orbit. The cost of a push is the difference between the speed before and after.
+1bszsg4	speed at this place
+122pw30	distance from the middle of the Earth at this place
+omzv5o	half the length of the orbit, from the lowest to the highest point
+6s9hn9	From
+iaukp0	To
 # history
 5d8o4x	Gunpowder and ideas
 1ipyo3f	Liquid fuel
@@ -739,7 +996,6 @@ cscafh	Stage
 pvxrg7	The ring that joins two stages.
 o2gse1	What the rocket carries to space, such as a satellite.
 1ozy9l0	The shell around the payload that protects it on the way up through the air.
-1481zan	Orbit
 1s7j5ox	A path around the Earth or another body. Something in orbit keeps falling, but moves sideways so fast that it never hits the ground.
 10hducy	Vacuum
 1cl1iht	A space with no air in it.
@@ -764,6 +1020,86 @@ eu8rae	Mass ratio
 1mqe1ha	How many times heavier a rocket is full than empty.
 117oj97	Booster
 1isaqqa	A rocket at the side that helps during the first minutes. A first stage is often called a booster too.
+12etqui	The pull between all things that have mass. On the ground the Earth makes everything fall faster by 9.8 m/s every second.
+1k1p022	Satellite
+ud65qw	Something that circles a larger body. The Moon is a natural satellite of the Earth.
+1ej4mi9	Ellipse
+1ahsa62	A circle that is stretched in one direction. Most orbits are ellipses, with the Earth nearer to one end.
+ath759	Lowest point (perigee)
+vah1nm	The place of an orbit that is nearest to the Earth. Here a satellite is fastest.
+1nx53uv	Highest point (apogee)
+1t9jve3	The place of an orbit that is farthest from the Earth. Here a satellite is slowest.
+5xzs5z	Weightlessness
+3rafr2	Feeling no weight, because you and everything around you fall together.
+ingq91	Escape speed
+1o2hb0	The speed at which something never comes back: about 11 km/s close to the Earth.
+aowvel	Low orbit
+w1e0ia	An orbit up to about 2,000 km high. The space station and most satellites are here.
+gi0hq7	Polar orbit
+x7llim	An orbit over both poles. The Earth turns below it, so the satellite passes over every place.
+1aj1l2g	The orbit 35,786 km above the equator. One turn takes as long as one turn of the Earth, so the satellite seems to stand still.
+1d1dp37	Inclination
+1p0kir7	How far an orbit is tilted against the equator, in degrees. Over the poles it is about 90°.
+d6nony	Max q
+1oemxmk	The moment of a launch when the air presses hardest on the rocket.
+1ph3u3g	Gravity turn
+1q1sv34	The way a rocket turns from up to sideways: it tips a little, and gravity bends the path.
+# drawing change
+17alrv5	Push here
+1u9gg1k	400 km → 760 km
+t2ojjq	for 100 m/s
+afxo4e	Before
+1pwzkv5	1: the far side rises
+1c7cs9p	2: the near side follows
+1mzdyb2	Two pushes, half a turn apart
+1hly5yf	and the orbit is round again
+s32kis	760 km
+17vk9n5	7.47 km/s
+1x5qbc9	400 km
+1pj5q9z	7.67 km/s
+1g47vn9	Two pushes forwards,
+vju3j3	and it is slower than before
+3j9nep	Capsule: brakes, sinks lower,
+n7kfhb	and takes a shorter way
+rt74fm	Station: the longer way
+v18vkp	After one turn they meet
+19gomhw	Turn by 1°
+4vcd58	0.1 km/s
+58fs05	Turn by 28°
+f6a335	3.7 km/s
+1s8by0h	Turn by 60°
+1q05465	7.7 km/s
+pp07h6	So: start in the right direction
+1ezu2p8	Push back: 100 m/s
+1asoh9	400 km → 60 km
+uyeqoc	The air does the rest
+6fxxq8	760 km: 7.47 km/s
+ijhrr1	400 km: 7.67 km/s
+# drawing climb
+1dyc7wr	After 5 seconds
+1x4ktlo	as high as it is long
+bim6a3	After 10 seconds
+7ggh09	160 km/h
+1wwg10u	After 1 minute
+tgr0f3	1,400 km/h
+1gsvk4x	Tips over by 7° after 12 seconds
+1t50bb9	Gravity bends the rest of the way
+qgfcry	after 1 minute, 10 km up
+1rbztpb	3 t on every m²
+1oik75l	3 minutes, 110 km
+1lueq3b	No more air to speak of
+tp4f3q	The shell falls away
+1rp9kee	First stage empty
+1edu65y	200 km up, 1,550 km sideways
+ni59v	Everything to one scale
+nf6c1z	Speed in orbit
+neezye	7.8 km/s
+7z2yxd	Spent on the climb, the air
+15nbi2n	and turning
+2yoljr	9.3 km/s
+tbkoku	Engine off. Everything floats.
+4ma7jo	200 km up
+n7jux5	1,550 km sideways
 # drawing engine
 pkoww4	393 kg
 18yjicf	every second, in one engine:
@@ -780,7 +1116,6 @@ oryket	Fuel pump
 1g4rm3p	a plate full of holes
 1h7ses4	Mixed well,
 1e55qvk	burns evenly
-448v09	Fire
 8rwse8	about 3,400 °C
 69ni6h	Cool fuel flows
 10nlj9n	through the wall
@@ -795,10 +1130,8 @@ yaqg9u	Then let go!
 dmg1p1	Airliner
 1sv0iwg	0.25 km/s
 v44sl8	Rocket to low orbit
-neezye	7.8 km/s
 p11k0c	to stay in orbit
 lao67n	climbing and air
-2yoljr	9.3 km/s
 etxkg1	in all
 zf1lr0	Full
 1pkdnod	1 t of fuel gives
@@ -829,12 +1162,37 @@ jfgfkz	Second stage
 147fooj	What is carried furthest costs most
 yomt0f	Twice as heavy when full:
 14z1762	always the same extra speed
+# drawing fall
+11xyumf	5 m
+1icoggh	5 m/s
+1907urp	10 m/s
+pr4b3e	20 m/s
+kuuuz8	All three land after 1 second
+19x46at	8 km
+1poa2a5	Heights are drawn far too large
+8qqyiu	Fast enough: it never lands
+1xc1i02	Too slow: it falls back
+1y95the	On the ground
+hqf38x	In the station
+2tefuc	Pull of the Earth
+1435vsa	About 9 km/s: a long loop
+t0o0ih	and back again
+1256jl4	From 11 km/s: gone for good
+1ewhanw	7.8 km/s: round
+h2l2cy	Cabin
+1i84mn4	Person
+1emm44f	Apple
+1vndd3k	All fall equally fast
+y3c0mm	4 m/s
+148nkr6	8 m/s
+13xhynt	14 m/s
+1btl0s3	9 km/s: a long loop
+aeoega	11 km/s: gone for good
 # drawing history
 njdkpj	25 m
 q48d1z	50 m
 wrmm9u	75 m
 h8d5nf	100 m
-1i84mn4	Person
 6fxt8a	Goddard, 1926
 ra68v1	Sputnik, 1957
 1564ijn	Our rocket
@@ -853,7 +1211,6 @@ azoack	faster
 yi95se	at the end
 1ujnkyd	Temperature
 1iz0z42	Pressure
-2w2xwg	Speed
 13plyo1	Chamber
 ori0sr	3,400 °C
 p77k7	3,000 °C
@@ -874,6 +1231,31 @@ yfbpw	from each kilogram
 35xhna	Wider:
 18xe8va	faster still
 1exfyvk	Speed of the gas in space
+# drawing orbits
+1jfw9k9	Once around: 92 minutes
+10i1nvc	Space station, many satellites
+p15m6a	700 km
+1rajehs	Once around: 99 minutes
+1uzfoa6	The Earth turns below it,
+1yjevbc	so it sees every place
+5p3khv	Photos, weather, ice, forests
+h2s68n	20,200 km
+iyrjun	Once around: 12 hours
+1llobiz	Your phone listens to at least four
+1i0yyze	Finding the way
+1vp5fmq	35,786 km
+itf0ej	Once around: one day
+vin3ar	It turns exactly with the Earth
+1j8p0ur	Television, weather
+1jt16aj	39,000 km
+1l4vm26	Eight hours, slowly, above the north
+1vnp0ri	Four hours, fast, for the rest
+1rtui3e	Radio for the far north
+1dcndpd	Low
+1my52wf	People, photos of the Earth
+17pyed4	Middle
+l9m93j	Stationary
+10ulk5u	Drawn to one scale
 # drawing push
 axwgke	The ball goes left
 1deyef0	You go right
@@ -898,7 +1280,6 @@ wawitx	7.6 MN
 5xo863	At launch
 1ihxzyj	Thrust:
 1e2ja01	1.4 × weight
-1wwg10u	After 1 minute
 1ny6652	379 t
 1w7a6lo	2.2 × weight
 210uce	146 t

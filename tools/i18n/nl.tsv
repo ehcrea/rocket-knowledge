@@ -288,7 +288,6 @@ fl4l6g	Welk onderdeel is dit?
 rccxzi	Bouw je eigen raket
 1kfsuk6	Raketbouwer
 1k8x9z9	Kies brandstof, motoren, trappen en materiaal, en ontdek of je raket een baan om de aarde haalt.
-16ifnr	Er komen nog meer lessen: brandstoffen, materialen en banen.
 e93scv	Kies de onderdelen en kijk of je raket een lage baan haalt. Elk getal wordt berekend terwijl je een schuif verplaatst.
 v6t3hy	Jouw raket
 r8vxvb	Terug naar onze raket
@@ -923,3 +922,376 @@ njdkpj	25 m
 q48d1z	50 m
 wrmm9u	75 m
 h8d5nf	100 m
+1aufmmk	Baanlab
+e9e11f	Het kanon van Newton
+1mrath4	Vooruit en achteruit
+15ea9yc	Twee duwen vooruit: {x} en {y} m/s.
+lo1scq	Twee duwen achteruit: {x} en {y} m/s.
+c2uik3	Maak een ronde baan op ongeveer 1.000 km hoogte.
+e46a59	Bereik de geostationaire baan: rond, op ongeveer 35.800 km hoogte.
+didm4q	Kom thuis met duwen van samen hoogstens 150 m/s.
+h96x0e	Vuur het kanon van Newton af en duw daarna een satelliet in de baan die je wilt.
+1ejbkuy	Er komen nog meer lessen: brandstoffen en materialen.
+5m17mk	Vuur het kanon van Newton af, of duw een satelliet vooruit en achteruit, en kijk hoe de baan verandert. De aarde, de hoogtes en de snelheden zijn op schaal.
+1h34eia	Experiment
+1qsjhxz	Geostationaire baan
+csqena	Grootte van de duw
+1qyvhnp	Duw vooruit
+12y7krv	Duw achteruit
+1mrxanc	Ga naar het laagste punt
+qvs85u	Ga naar het hoogste punt
+16t0irr	Begin opnieuw
+o04oz	De vlucht in getallen
+qdjjru	Probeer dit eens
+flfzvd	Begin langzaam en ga stap voor stap sneller. Zoek de snelheid waarbij de kogel net boven blijft. Zoek daarna de snelheid waarbij hij nooit meer terugkomt.
+i18eeb	Hoe het lab werkt
+huagef	De banen volgen dezelfde wetten als echte banen, met alleen de aarde die trekt. Een duw telt alsof hij in één moment gebeurt. De groene en paarse lijn laten zien waar een duw je nu heen zou brengen. Bij het kanon is er geen lucht op de hoogte van het kanon, en de kogel wordt niet afgeremd; voor de satelliet begint de lucht op 80 km. De echte lucht wordt langzaam dunner, en lage satellieten zakken elke dag een beetje.
+eqzas6	Vallen om de aarde heen
+1d3ga0i	Welke baan waarvoor?
+119tjq2	Van baan veranderen
+vtjhse	Probeer het in het baanlab
+1j367ku	Voorbeeld: een minuut na de lancering
+1jgiguq	Hoogte {h} km, snelheid {v} m/s
+1p5bi7v	De lucht weegt daar {d} kg/m³, een derde van die op de grond
+bbkt17	½ × {d} × {v}² = {q} Pa
+q6x8ng	Dat is alsof er op elke vierkante meter {t} t staat
+vwrl5p	De lucht drukt met {t} t op elke vierkante meter.
+13ub0ek	Dat is meer dan waar de meeste raketten voor gemaakt zijn.
+1oto8hj	De lucht is hier {p}% zo dicht als op de grond.
+5wj40e	Voorbeeld: het ruimtestation
+gyl5ba	Vanaf het midden van de aarde: {a} + {b} = {r} km
+su1xyk	Snelheid: √({m} / {r}) = {v} km/s
+7tz0j	Eén rondje: {l} km met die snelheid, {t} minuten
+1o00ql7	Dat zijn {n} rondjes in 24 uur
+19l48eb	Hij moet {v} km/s halen om boven te blijven.
+nyluqj	Eén rondje duurt {t}.
+1fw114w	Voorbeeld: stilstaan aan de hemel
+10a038p	Eén draai van de aarde: 23 uur, 56 minuten en 4 seconden, oftewel {s} seconden
+8u7tyi	De formule geeft {r} km vanaf het midden van de aarde
+2994oj	De grond bij de evenaar ligt {a} km van het midden, dus de hoogte is {h} km
+wx8wy1	De snelheid daar: {v} km/s
+1niwo0q	{x} uur
+ilhoxn	Hij moet op {h} km hoogte vliegen.
+crf6dq	Daar gaat hij {v} km/s en ziet hij {p}% van de aarde tegelijk.
+1ebz7wj	Voorbeeld: van een lage baan naar de geostationaire
+1xriyzc	Ronde baan op 400 km: {v} km/s
+1r04aaa	Eerste duw: {v} km/s. De andere kant stijgt naar {h} km
+f6xl2v	Een halve ronde later, na {t}, de tweede duw: {v} km/s
+jl1tjl	Samen {v} km/s, ongeveer de helft van wat de hele weg vanaf de grond kostte
+1cshd6q	Je bent er al.
+gcx45z	De weg erheen duurt {t}.
+1b81uqw	{x} minuten
+4gswkk	{x} dagen
+1bqnwkk	Te langzaam: hij valt terug.
+uhnj93	Hij komt {d} km verder neer. Probeer het iets sneller.
+t8pyvb	Bijna: hij duikt in de lucht.
+1kuwgwe	Aan de andere kant is hij zo laag dat de lucht hem zou stoppen.
+itzw5o	Voorgoed weg.
+1m1bc1i	Dit is sneller dan de ontsnappingssnelheid. De kogel komt nooit meer terug.
+rz02mz	Hij valt om de aarde heen!
+wnhda5	Hij blijft vallen en komt nooit neer. Dat is een baan om de aarde.
+1bn9k92	Een lange lus.
+be2gd7	Hij klimt tot {h} en komt terug bij het kanon.
+1pn62t9	Hij is terug in de lucht.
+tg4sjl	De lucht remt hem af, en hij komt thuis.
+14cifbd	Hij verlaat de aarde voorgoed.
+tkso9i	Nu gaat hij sneller dan de ontsnappingssnelheid. Druk op “Begin opnieuw” voor nog een poging.
+11e5m7k	Hij gaat in de lucht duiken.
+h00qeh	De lucht stopt hem daar. Wil je boven blijven, duw dan vooruit voordat hij er is.
+18c5q4m	Een ronde baan.
+rtug94	Duw vooruit, en de andere kant stijgt. Duw achteruit, en hij daalt.
+z3kgy0	Een langgerekte baan.
+2a7655	Wil je hem rond maken, ga dan naar het hoogste punt en duw daar vooruit, of naar het laagste en duw achteruit.
+2zqpvt	nooit
+8091b1	geen grens
+13zk294	De aarde met bovenaan een kanon, op 200 km hoogte, en de baan van de kogel.
+1dtst6u	De aarde en de baan van de satelliet. De getallen staan eronder.
+6du1mx	Hoogste punt
+z2zp8l	Eén rondje
+1tcupvq	Hoogte nu
+xayddk	Snelheid nu
+a98a71	Laagste punt
+cn0305	in de lucht
+1jkotie	Alle duwen samen
+1u0wb14	De eerste acht minuten
+kljrgc	Onze raket doet er 8 minuten en 19 seconden over, van het platform tot in de baan om de aarde. Het grootste deel gaat niet omhoog, maar opzij.
+22mq9q	Eerst langzaam
+8pbroe	Vol brandstof weegt de raket 544 t, en de motoren duwen maar 1,4 keer zo hard. Daarom begint hij rustig: hij heeft 5 seconden nodig om zijn eigen lengte te stijgen. Maar elke seconde verbrandt hij 2,7 t en wordt hij lichter. Na 10 seconden gaat hij 160 km/u, na een minuut ongeveer 1.400.
+8f4dti	Een kleine kanteling
+12gf1dv	Na 12 seconden kantelt hij 7°, meer niet. Vanaf dan buigt de zwaartekracht de weg om, en de neus volgt gewoon. Zo komt de lucht altijd van voren. Scherp draaien in dikke lucht kan een raket breken. Na tweeënhalve minuut helt hij al 66° over.
+zukvl8	De lucht drukt het hardst
+o3oawf	Sneller betekent meer wind, hoger betekent dunnere lucht. Na ongeveer een minuut, op 10 km hoogte, zijn die twee samen op hun ergst: de lucht drukt met 3 t op elke vierkante meter. Ingenieurs noemen dit max q. Onze motoren gaan een tijdje terug naar driekwart, tot de lucht dunner is.
+1i4gmz	Gewicht weggooien
+18zr8fs	Na 2 minuten en 31 seconden is de eerste trap leeg en valt hij weg. Ruim een halve minuut later, op 110 km hoogte, is er bijna geen lucht meer. De schaal om de satelliet heeft zijn werk gedaan, dus hij gaat open en valt weg. Wat weg is, hoeft niet meer geduwd te worden.
+mj1q2s	Vooral opzij
+qtxbwm	Als onze raket in zijn baan komt, is hij 200 km hoog maar 1.550 km van het platform. Alleen hoogte helpt niet: wat alleen omhoog vliegt, valt recht terug. Daarom duwt de tweede trap bijna vlak, bijna zes minuten lang.
+476lc6	Motor uit
+1rmzfus	Bij 7,8 km/s stopt de motor. Vanaf nu heeft de raket helemaal geen duw meer nodig: hij valt om de aarde heen. Er komen kostte brandstof voor ongeveer 9,3 km/s. Het verschil ging op aan het klimmen, aan de lucht en aan het draaien.
+9slkkc	Twee keer door de bliksem geraakt
+z6xlyb	Op 14 november 1969 vertrok Apollo 12 de donkere wolken in. Na 36 seconden sloeg de bliksem in, en na 52 seconden nog een keer. De meters in de cabine sloegen op hol. In de vluchtleiding herkende John Aaron de vreemde getallen, en hij wist welke schakelaar ze terug zou brengen. De Saturn V had een eigen computer, hoog in de raket. Die had gewoon rechtdoor gestuurd, en vijf dagen later liepen twee van de bemanning op de maan.
+1e7sorc	Waarom stijgt een raket eerst zo langzaam?
+1ocncn2	De motoren duwen maar iets harder dan hij weegt
+1t7zu5n	De motoren zijn nog koud
+727ot	Zodat mensen kunnen kijken
+m9r22k	Onze raket duwt 1,4 keer zo hard als hij weegt. Terwijl hij brandstof verbrandt, wordt hij lichter en versnelt hij sterker.
+1sjtagp	Wat buigt de weg om na die kleine kanteling?
+kqabdm	De wind
+1esmojq	Grote vinnen
+1fpjvp	De zwaartekracht
+1eqvn7z	Zodra de raket een beetje helt, trekt de zwaartekracht de weg om, en de neus volgt.
+1129l1h	Wanneer drukt de lucht het hardst op onze raket?
+17dhdrq	Op het platform
+91456l	Na ongeveer een minuut
+shjpeq	In de baan om de aarde
+1fd8i52	Op het platform is er geen snelheid, en hogerop is er bijna geen lucht. Daartussen, op ongeveer 10 km, zijn die twee samen op hun ergst.
+ol2hfn	Wat doet de tweede trap vooral?
+1njjvvs	Opzij duwen
+15vb93m	Recht omhoog duwen
+885rxc	De eerste trap terugsturen
+xxyd92	Een baan vraagt snelheid langs de aarde. Alleen hoogte zou de satelliet niet boven houden.
+1x1x4rx	De druk van de wind. Twee keer zo snel geeft vier keer zoveel druk.
+g21tza	druk van de wind, in pascal; 10.000 Pa is als 1 t op elke vierkante meter
+142bdyo	dichtheid van de lucht, in kg/m³: 1,2 op de grond, hoger minder
+170mx00	snelheid door de lucht, in m/s
+we98lx	Satellieten hangen niet in de ruimte, en de zwaartekracht heeft ze niet losgelaten. Ze vallen de hele tijd, en missen de aarde telkens.
+tfuvi9	Gooi een bal
+1mf6np	Gooi drie ballen vlak weg van een muur van 5 m hoog: één langzaam, één sneller, één hard. De harde vliegt het verst, maar alle drie landen ze na één seconde. Snelheid opzij stopt de val niet. Die bepaalt alleen hoe ver je komt.
+1ht5dwh	De grond buigt weg
+1hurqwu	De aarde is rond. Over 8 km zakt de grond 5 m. Stel je nu iets voor dat 8 km in één seconde vliegt. In die seconde valt het 5 m, maar de grond is ook 5 m gezakt. Het is dus net zo hoog als eerst.
+1bjkwdt	Snel genoeg
+1r86ovs	Isaac Newton stelde zich een kanon voor op een heel hoge berg. Schiet langzaam, en de kogel valt terug. Schiet sneller, en hij komt verder weg neer. Op 200 km hoogte is 7,8 km/s genoeg: de kogel valt om de aarde heen en komt nooit neer. Dat is een baan om de aarde.
+uuj3h3	De zwaartekracht is er nog
+z7kg5p	Op de hoogte van het ruimtestation trekt de aarde nog met 89% van haar kracht op de grond. Zonder die trek zou het station rechtdoor wegvliegen. Wat daarboven ontbreekt is niet de zwaartekracht maar de lucht, die het zou afremmen.
+14i9m9y	Nog sneller
+quvfje	Bij 9 km/s wordt de baan een lange lus. Hij klimt tot ongeveer 6.800 km en komt terug. Vanaf ongeveer 11 km/s komt hij nooit meer terug. Zo vertrekken ruimteschepen naar andere planeten.
+1imw289	Waarom iedereen zweeft
+18iq5cc	Cabine, mens en appel vallen allemaal even snel om de aarde heen. Niets drukt op iets anders, dus alles lijkt niets te wegen. Je kent dat gevoel heel even, als je op een trampoline springt.
+hg3nxb	Een berg die niet bestaat
+1gjx346	Newton bedacht zijn kanon meer dan twee eeuwen voor de eerste satelliet. De tekening werd in 1728 gedrukt, een jaar na zijn dood. In 1977 vertrok ze naar de sterren: het is een van de afbeeldingen op de gouden platen aan boord van de twee Voyagers.
+5r9q97	Waarom valt een satelliet niet naar beneden?
+16rg7w5	In de ruimte is geen zwaartekracht
+1si4dt3	Hij valt, maar gaat zo snel opzij dat hij de aarde mist
+10l1vo5	Zijn motor houdt hem omhoog
+outn86	Hij valt de hele tijd. De grond buigt net zo snel onder hem weg als hij valt.
+1i38h1j	Hoe sterk is de zwaartekracht bij het ruimtestation?
+mg6t2l	Bijna zo sterk als op de grond
+1gvni4n	Ongeveer de helft
+13szinr	Er is er geen
+re57xv	Die is nog 89%. Het station is maar 400 km hoog, en het midden van de aarde ligt ver daaronder.
+1re9nop	Waarom zweven astronauten?
+1a49ni0	De lucht in de cabine draagt ze
+1i57zhh	Ze zijn te ver van de aarde
+1yapszb	Ze vallen samen met hun cabine
+co7t5n	Alles valt even snel, dus niets drukt op de vloer.
+2nvtnk	Wat gebeurt er bij 11 km/s?
+g0uy9m	De baan wordt rond
+i6b42l	Het verlaat de aarde voorgoed
+1x4yppr	Het valt meteen terug
+1tdsex4	Bij ongeveer 11 km/s remt de trek van de aarde het af, maar brengt het nooit terug.
+vlzbt9	De snelheid voor een ronde baan: hoe verder weg, hoe langzamer.
+ur59zy	De tijd voor één rondje: hoe verder weg, hoe langer.
+1qhqimc	snelheid in een ronde baan
+12xynom	tijd voor één rondje
+1d8kvd9	afstand tot het midden van de aarde: 6.371 km plus de hoogte
+rbsdca	sterkte van de trek van de aarde: 398.600 km³/s²
+lgr7dv	Elke hoogte heeft zijn eigen snelheid en zijn eigen tijd voor één rondje. Daarom heeft elke taak in de ruimte zijn eigen baan.
+106w4w7	Laag: net boven de lucht
+165373y	Het ruimtestation vliegt op ongeveer 400 km hoogte en doet 92 minuten over één rondje. Dat is dichterbij dan het klinkt: als de aarde een bal van 1 m breed was, vloog het station er 3 cm boven. Een lage baan kost de minste brandstof, dus de meeste satellieten zijn hier.
+1vviuzz	Over de polen
+j60cne	Een satelliet die over beide polen gaat, ziet de aarde onder zich draaien. Op 700 km duurt één rondje 99 minuten, en in die tijd draait de aarde 25° verder. Zo ziet hij strook voor strook elke plek. Veel van deze satellieten komen overal op hetzelfde tijdstip van de dag langs, zodat je de foto’s kunt vergelijken.
+1qvuu29	In het midden: de weg vinden
+265u4j	De satellieten van GPS draaien op 20.200 km hoogte, één rondje per 12 uur. Elk ervan zendt steeds de tijd en zijn plaats uit. Je telefoon vergelijkt de signalen van minstens vier satellieten en rekent uit waar je bent.
+qqoisk	Stilstaan aan de hemel
+ssxmvm	Op 35.786 km duurt één rondje precies zo lang als één draai van de aarde: 23 uur en 56 minuten. Vanaf de grond gezien staat zo’n satelliet boven de evenaar stil. Een schotel op het dak hoeft hem nooit te volgen.
+1vppgs0	Een lus voor het hoge noorden
+1fypmi	Vanuit het hoge noorden staan satellieten boven de evenaar te laag aan de hemel, of ze zijn niet te zien. Een lange, schuine lus helpt. Dicht bij de aarde schiet de satelliet voorbij, maar hoog boven, tot 39.000 km ver, gaat hij langzamer. Zo is hij ongeveer acht van zijn twaalf uur boven het noorden.
+19nn8la	Dichtbij of ver weg?
+2mqqwq	Een lage satelliet ziet scherp, maar slechts 3% van de aarde tegelijk. Vanuit de geostationaire baan is dat 42%, maar van ver weg, en er komen kost veel meer brandstof. Dus mensen en camera’s vliegen laag, navigatie in het midden en televisie hoog.
+1g0nog3	Een idee, bijna twintig jaar te vroeg
+19yu6tf	In oktober 1945 beschreef de schrijver Arthur C. Clarke in een tijdschrift hoe satellieten die stilstaan boven de evenaar radio naar de hele wereld konden brengen. Geen raket kon ze daar toen heen brengen. Syncom 3, gelanceerd op 19 augustus 1964, was de eerste satelliet die stilstond aan de hemel. Dat najaar bracht hij televisiebeelden van de Olympische Spelen in Tokio naar de overkant van de Grote Oceaan.
+6z600x	Waarom staat een satelliet voor televisie stil aan de hemel?
+18vtal	Hij beweegt niet meer
+3zz1ut	Hij draait precies even snel als de aarde
+1go9xyr	Hij hangt aan de trek van de maan
+hctb3c	Hij gaat ongeveer 3 km/s, maar één rondje duurt zo lang als één draai van de aarde.
+1e2r67v	Welke baan past bij foto’s van de hele aarde?
+1yui860	Een lage over de polen
+1170e22	Een geostationaire
+az6rkx	Een lage boven de evenaar
+bklubx	De aarde draait eronder, dus strook voor strook komt hij over elke plek, en van dichtbij.
+1eevhet	Hoeveel navigatiesatellieten heeft je telefoon minstens nodig?
+1cpw05h	Vier
+j1y87v	Vier signalen geven de plaats, de hoogte en de precieze tijd.
+18gkhcw	Waar is een satelliet in een lange lus het langzaamst?
+onr0rw	Op zijn hoogste punt
+t9uhsi	Op zijn laagste punt
+1k1bh53	Hij is overal even snel
+l7b709	Op weg naar boven verliest hij snelheid, als een bal die je opgooit. Op weg naar beneden krijgt hij die terug.
+n7popd	Als je weet hoelang één rondje moet duren, geeft dit de afstand tot het midden van de aarde.
+ytq5lk	afstand tot het midden van de aarde
+tcgg06	Tijd voor één rondje
+mfwi36	In een baan om de aarde kun je niet sturen als in een auto. Duw vooruit, en je komt hoger uit en gaat langzamer.
+1d5kepr	De andere kant stijgt
+1po27d1	Een ruimteschip draait op 400 km en duwt zichzelf vooruit, tot het 100 m/s sneller gaat. Waar het duwt, blijft de hoogte gelijk. Maar een halve ronde later is het 760 km hoog. Dan komt het weer terug naar 400 km, en zo gaat het ronde na ronde door.
+hzh7i8	Twee duwen maken hem rond
+1l9cll0	Op het hoogste punt gaat het te langzaam om daar te blijven. Een tweede duw op die plek, weer van ongeveer 100 m/s, tilt ook de lage kant op. Nu is de baan rond, op 760 km. Veel satellieten komen zo in hun baan.
+1b8fkp3	Sneller, en toch langzamer
+whk8wq	Het heeft twee keer vooruit geduwd. Toch gaat het op 760 km 7,47 km/s, minder dan de 7,67 van daarvoor. De snelheid ging op aan het klimmen, als bij een bal die je omhoog gooit. Hogerop beweegt alles langzamer en duurt alles langer.
+17w1ybq	Inhalen door te remmen
+5494i4	Hoe bereik je een station dat voor je uit vliegt in dezelfde baan? Duw je ernaartoe, dan klim je en raak je achterop. Dus rem je een beetje. Je zakt, neemt een kortere weg en loopt in. Een ronde later ben je terug op de oude hoogte, en daar is het. Echte ruimteschepen doen het in veel kleine stappen.
+y7ygxb	Draaien is duur
+100eqmn	Een baan maar 1° kantelen kost 134 m/s, meer dan de eerste duw hierboven. 60° kost 7,7 km/s, alle snelheid die het ruimteschip heeft. Daarom kiezen raketten meteen de goede richting, en kun je satellieten voor de evenaar het best dicht bij de evenaar lanceren.
+1g5ot28	Een kleine duw naar huis
+kydgcb	Om thuis te komen duw je 100 m/s achteruit, iets meer dan 1% van je snelheid. Een halve ronde later duikt je baan naar ongeveer 60 km, en daar is genoeg lucht om je te stoppen. De lucht doet de rest, en een hitteschild houdt de hitte buiten.
+1mnpu2x	Bewegende tekening bij de les. De banen zijn groter getekend dan ze zijn. De tekst eronder beschrijft elke stap.
+h5awuk	De mislukte achtervolging
+bktqow	Op 3 juni 1965 moest Gemini 4 dicht bij de lege trap van zijn eigen raket komen. James McDivitt deed wat een automobilist zou doen: hij richtte erop en duwde. Maar elke duw veranderde zijn baan, en de trap kwam niet dichterbij. Toen meer dan 40% van de brandstof op was, moest hij het opgeven. In december ontmoetten Gemini 6A en Gemini 7 elkaar in de ruimte, volgens de regels van deze les.
+14kez8b	Je duwt één keer vooruit. Wat gebeurt er?
+4um4qp	De hele baan stijgt
+1kqd2mo	De andere kant van de baan stijgt
+1h0dm3z	Je gaat alleen sneller
+zhmq10	Op de plek van de duw blijft de hoogte gelijk. Een halve ronde later ben je hoger.
+19phhks	Een station vliegt voor je uit in dezelfde baan. Hoe bereik je het?
+40b8s3	Eerst een beetje remmen
+jrnjwi	Er recht op af duwen
+1s62fyz	Wachten tot het terugkomt
+1p7xzic	Door te remmen kom je lager, waar één rondje minder lang duurt. Zo loop je in.
+yjlh0b	Welke verandering kost de meeste brandstof?
+8d0x1b	Van 400 naar 760 km
+62twzd	Thuiskomen vanaf 400 km
+5cgbno	De baan 60° kantelen
+sryw1t	60° kantelen kost 7,7 km/s. De andere twee kosten 0,2 km/s of minder.
+x6jz0x	Wat stopt een ruimteschip op weg naar huis?
+1tyr2o0	De lucht
+1gzbghm	Alleen zijn motor
+go77i7	De trek van de aarde
+p3quzj	Een kleine duw is genoeg om in de lucht te duiken. De lucht haalt bijna alle snelheid weg.
+50382h	De snelheid op elke plek van een baan. De prijs van een duw is het verschil tussen de snelheid ervoor en erna.
+1bszsg4	snelheid op deze plek
+122pw30	afstand tot het midden van de aarde op deze plek
+omzv5o	de halve lengte van de baan, van het laagste tot het hoogste punt
+6s9hn9	Van
+iaukp0	Naar
+12etqui	De aantrekking tussen alle dingen met massa. Op de grond laat de aarde alles elke seconde 9,8 m/s sneller vallen.
+1k1p022	Satelliet
+ud65qw	Iets dat om een groter hemellichaam draait. De maan is een natuurlijke satelliet van de aarde.
+1ej4mi9	Ellips
+1ahsa62	Een cirkel die in één richting is uitgerekt. De meeste banen zijn ellipsen, met de aarde dichter bij één uiteinde.
+ath759	Laagste punt (perigeum)
+vah1nm	De plek in een baan die het dichtst bij de aarde ligt. Hier gaat een satelliet het snelst.
+1nx53uv	Hoogste punt (apogeum)
+1t9jve3	De plek in een baan die het verst van de aarde ligt. Hier gaat een satelliet het langzaamst.
+5xzs5z	Gewichtloosheid
+3rafr2	Geen gewicht voelen, omdat jij en alles om je heen samen vallen.
+ingq91	Ontsnappingssnelheid
+1o2hb0	De snelheid waarbij iets nooit meer terugkomt: ongeveer 11 km/s dicht bij de aarde.
+aowvel	Lage baan
+w1e0ia	Een baan tot ongeveer 2.000 km hoogte. Het ruimtestation en de meeste satellieten zijn hier.
+gi0hq7	Polaire baan
+x7llim	Een baan over beide polen. De aarde draait eronder, dus de satelliet komt over elke plek.
+1aj1l2g	De baan 35.786 km boven de evenaar. Eén rondje duurt zo lang als één draai van de aarde, dus de satelliet lijkt stil te staan.
+1d1dp37	Inclinatie
+1p0kir7	Hoe schuin een baan staat ten opzichte van de evenaar, in graden. Over de polen is dat ongeveer 90°.
+d6nony	Max q
+1oemxmk	Het moment van een lancering waarop de lucht het hardst op de raket drukt.
+1ph3u3g	Zwaartekrachtbocht
+1q1sv34	De manier waarop een raket van omhoog naar opzij draait: hij kantelt een beetje, en de zwaartekracht buigt de weg.
+17alrv5	Duw hier
+t2ojjq	voor 100 m/s
+afxo4e	Eerst
+1pwzkv5	1: de andere kant stijgt
+1c7cs9p	2: deze kant volgt
+1mzdyb2	Twee duwen, een halve ronde ertussen
+1hly5yf	en de baan is weer rond
+1g47vn9	Twee duwen vooruit,
+vju3j3	en toch langzamer dan eerst
+3j9nep	Capsule: remt, zakt
+n7kfhb	en neemt een kortere weg
+rt74fm	Station: de langere weg
+v18vkp	Na één ronde zijn ze samen
+19gomhw	1° draaien
+58fs05	28° draaien
+1s8by0h	60° draaien
+pp07h6	Dus: vertrek in de goede richting
+1ezu2p8	Duw terug: 100 m/s
+uyeqoc	De lucht doet de rest
+1dyc7wr	Na 5 seconden
+1x4ktlo	zo hoog als hij lang is
+bim6a3	Na 10 seconden
+1gsvk4x	Kantelt 7° na 12 seconden
+1t50bb9	De zwaartekracht buigt de rest
+qgfcry	na 1 minuut, op 10 km
+1rbztpb	3 t op elke m²
+1oik75l	3 minuten, 110 km
+1lueq3b	Bijna geen lucht meer
+tp4f3q	De schaal valt weg
+1rp9kee	Eerste trap leeg
+1edu65y	200 km omhoog, 1.550 km opzij
+ni59v	Alles op één schaal
+nf6c1z	Snelheid in de baan
+7z2yxd	Kwijt aan klimmen, lucht
+15nbi2n	en draaien
+tbkoku	Motor uit. Alles zweeft.
+4ma7jo	200 km omhoog
+n7jux5	1.550 km opzij
+kuuuz8	Alle drie landen na 1 seconde
+1poa2a5	Hoogtes veel te groot getekend
+8qqyiu	Snel genoeg: komt nooit neer
+1xc1i02	Te langzaam: valt terug
+1y95the	Op de grond
+hqf38x	In het station
+2tefuc	Trek van de aarde
+1435vsa	Ongeveer 9 km/s: een lange lus
+t0o0ih	en weer terug
+1256jl4	Vanaf 11 km/s: voorgoed weg
+1ewhanw	7,8 km/s: rond
+h2l2cy	Cabine
+1emm44f	Appel
+1vndd3k	Alles valt even snel
+1btl0s3	9 km/s: een lange lus
+aeoega	11 km/s: voorgoed weg
+1jfw9k9	Eén rondje: 92 minuten
+10i1nvc	Ruimtestation, veel satellieten
+1rajehs	Eén rondje: 99 minuten
+1uzfoa6	De aarde draait eronder,
+1yjevbc	dus hij ziet elke plek
+5p3khv	Foto’s, weer, ijs, bossen
+iyrjun	Eén rondje: 12 uur
+1llobiz	Je telefoon hoort er minstens vier
+1i0yyze	De weg vinden
+itf0ej	Eén rondje: één dag
+vin3ar	Draait precies mee met de aarde
+1j8p0ur	Televisie, weer
+1l4vm26	Acht uur, langzaam, boven het noorden
+1vnp0ri	Vier uur, snel, voor de rest
+1rtui3e	Radio voor het hoge noorden
+1dcndpd	Laag
+1my52wf	Mensen, foto’s van de aarde
+17pyed4	Midden
+l9m93j	Geostationair
+10ulk5u	Op één schaal getekend
+1u9gg1k	400 km → 760 km
+s32kis	760 km
+17vk9n5	7,47 km/s
+1x5qbc9	400 km
+1pj5q9z	7,67 km/s
+4vcd58	0,1 km/s
+f6a335	3,7 km/s
+1q05465	7,7 km/s
+1asoh9	400 km → 60 km
+6fxxq8	760 km: 7,47 km/s
+ijhrr1	400 km: 7,67 km/s
+7ggh09	160 km/u
+tgr0f3	1.400 km/u
+11xyumf	5 m
+1icoggh	5 m/s
+1907urp	10 m/s
+pr4b3e	20 m/s
+19x46at	8 km
+y3c0mm	4 m/s
+148nkr6	8 m/s
+13xhynt	14 m/s
+p15m6a	700 km
+h2s68n	20.200 km
+1vp5fmq	35.786 km
+1jt16aj	39.000 km

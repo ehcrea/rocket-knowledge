@@ -70,8 +70,9 @@ def texts(code):
 TABLES = r"""
 const fs = require('fs'), vm = require('vm'), logic = fs.readFileSync(0, 'utf8'), out = [];
 const ctx = { console, location: { hash: '' }, DCLogic: class {} }; ctx.window = ctx; vm.createContext(ctx);
-vm.runInContext(logic + ';globalThis.K = { ROCKETS, LESSONS, GLOSS, TABS, SOON, VIEWS, PEEL, DEEP, ASK, PICKS, SLIDES, GOALS, ERAS, HISTORY, SCALE };', ctx);
+vm.runInContext(logic + ';globalThis.K = { ROCKETS, LESSONS, GLOSS, TABS, SOON, VIEWS, PEEL, DEEP, ASK, PICKS, SLIDES, GOALS, ORB_GOALS, ERAS, HISTORY, SCALE };', ctx);
 const K = ctx.K, add = (sec, ...x) => x.flat(9).forEach((s) => { if (s) out.push([sec, s]); });
+add('orbit lab', K.ORB_GOALS.map((x) => x[0]), 'Orbit lab', ['Newton’s cannon', 'Forwards and backwards', 'Two pushes forwards: {x} and {y} m/s.', 'Two pushes backwards: {x} and {y} m/s.']);
 add('builder', Object.values(K.PICKS).map((p) => [p[0], p[1].map((x) => x[1])]), K.SLIDES.map((x) => x[1]), K.GOALS.map((x) => x[0]), 'Rocket builder', ['The only stage: {v} km/s', 'First stage: {v} km/s', 'Second stage: {v} km/s', 'Third stage: {v} km/s']);
 add('ui', K.VIEWS.map((x) => x[1]), K.PEEL, K.ASK, K.TABS.map((x) => x.slice(1)), Object.values(K.SOON));
 for (const R of K.ROCKETS) { add('rocket ' + R.id, R.label, R.title, R.kicker, R.intro, R.facts); R.list.forEach((n, i) => add('rocket ' + R.id, n, R.text[i])); }

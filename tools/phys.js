@@ -65,5 +65,28 @@ const PHYS = (() => {
   }
   // the most payload, in tonnes, with which the same rocket still reaches orbit (0 if none)
   function most(o) { let a = 0, b = 400; for (let i = 0; i < 40; i++) { const c = (a + b) / 2; if (judge(Object.assign({}, o, { pay: c })).say === 'orbit') a = c; else b = c; } return a; }
-  return { G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv, GAS, nozzle, BELL, throat, airp, PUMP, pump, FUELS, MATS, NEED, OURS, build, speed, judge, most };
+  // Orbits. h: height in metres; places are x to the right and y up, from the middle of the Earth, moving clockwise.
+  const AIR = 80000, DAY = 86164;                     // below AIR a satellite is stopped by the air; one turn of the Earth in seconds
+  const round = (h) => Math.sqrt(MU / (RE + h));      // speed on a round orbit
+  const period = (a) => 2 * Math.PI * Math.sqrt(a ** 3 / MU);
+  const away = (h) => Math.SQRT2 * round(h);          // speed to leave for good
+  const hop = (h1, h2) => { const p = RE + h1, q = RE + h2, a = (p + q) / 2, at = (r) => Math.sqrt(MU * (2 / r - 1 / a)); return { first: at(p) - round(h1), second: round(h2) - at(q), t: period(a) / 2 }; }; // from one round orbit to another
+  function orbit(s) { // s: x, y, vx, vy. low and high are heights, dir the direction of the lowest point, clockwise from up
+    const r = Math.hypot(s.x, s.y), v2 = s.vx ** 2 + s.vy ** 2, rv = s.x * s.vx + s.y * s.vy, H = Math.abs(s.x * s.vy - s.y * s.vx), a = 1 / (2 / r - v2 / MU);
+    const ex = ((v2 - MU / r) * s.x - rv * s.vx) / MU, ey = ((v2 - MU / r) * s.y - rv * s.vy) / MU, e = Math.hypot(ex, ey), p = H * H / MU, bound = a > 0 && Number.isFinite(a);
+    return { a, e, p, dir: e > 1e-9 ? Math.atan2(ex, ey) : 0, low: p / (1 + e) - RE, high: bound ? a * (1 + e) - RE : Infinity, T: bound ? period(a) : Infinity, r, h: r - RE, v: Math.sqrt(v2) };
+  }
+  function coast(s, dt) { // the exact place dt seconds on, for any path (universal variables)
+    const r0 = Math.hypot(s.x, s.y), q = Math.sqrt(MU), al = 2 / r0 - (s.vx ** 2 + s.vy ** 2) / MU, u = (s.x * s.vx + s.y * s.vy) / q;
+    if (al > 1e-12) dt %= period(1 / al);
+    const C = (z) => (z > 1e-6 ? (1 - Math.cos(Math.sqrt(z))) / z : z < -1e-6 ? (Math.cosh(Math.sqrt(-z)) - 1) / -z : 0.5 - z / 24), Z = (z) => { const w = Math.sqrt(Math.abs(z)); return z > 1e-6 ? (w - Math.sin(w)) / w ** 3 : z < -1e-6 ? (Math.sinh(w) - w) / w ** 3 : 1 / 6 - z / 120; };
+    const f = (c) => { const z = al * c * c; return u * c * c * C(z) + (1 - al * r0) * c ** 3 * Z(z) + r0 * c - q * dt; };
+    let a = 0, b = q * dt / r0 + 1; while (f(b) < 0) b *= 2; for (let i = 0; i < 90; i++) { const m = (a + b) / 2; if (f(m) < 0) a = m; else b = m; } // f only rises, so halving always finds it
+    const c = (a + b) / 2, z = al * c * c, F = 1 - c * c * C(z) / r0, G = dt - c ** 3 * Z(z) / q, x = F * s.x + G * s.vx, y = F * s.y + G * s.vy, r = Math.hypot(x, y), Fd = q / (r * r0) * (z * Z(z) - 1) * c, Gd = 1 - c * c * C(z) / r;
+    return { x, y, vx: Fd * s.x + Gd * s.vx, vy: Fd * s.y + Gd * s.vy };
+  }
+  const push = (s, dv) => { const v = Math.hypot(s.vx, s.vy); return { x: s.x, y: s.y, vx: s.vx * (1 + dv / v), vy: s.vy * (1 + dv / v) }; }; // forwards, or backwards if below 0
+  const ring = (h, v) => ({ x: 0, y: RE + h, vx: v == null ? round(h) : v, vy: 0 });
+  const dense = (h) => (h < 11000 ? 1.225 * Math.pow(1 - h / 44331, 4.256) : 0.3639 * Math.exp((11000 - h) / 6342)); // air, kg/m3: the standard atmosphere, good to about 30 km
+  return { G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv, GAS, nozzle, BELL, throat, airp, PUMP, pump, FUELS, MATS, NEED, OURS, build, speed, judge, most, AIR, DAY, round, period, away, hop, orbit, coast, push, ring, dense };
 })();

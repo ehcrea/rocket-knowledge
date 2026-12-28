@@ -288,7 +288,6 @@ fl4l6g	Bu hangi parça?
 rccxzi	Kendi roketini yap
 1kfsuk6	Roket yapıcı
 1k8x9z9	Yakıtı, motorları, kademeleri ve malzemeyi seç; roketin yörüngeye ulaşıyor mu, gör.
-16ifnr	Yeni dersler yolda: yakıtlar, malzemeler ve yörüngeler.
 e93scv	Parçaları seç ve roketinin alçak yörüngeye ulaşıp ulaşamadığını gör. Bir kaydırıcıyı oynattıkça bütün sayılar yeniden hesaplanır.
 v6t3hy	Senin roketin
 r8vxvb	Bizim rokete dön
@@ -923,3 +922,376 @@ njdkpj	25 m
 q48d1z	50 m
 wrmm9u	75 m
 h8d5nf	100 m
+1aufmmk	Yörünge laboratuvarı
+e9e11f	Newton’un topu
+1mrath4	İleri ve geri
+15ea9yc	İki ileri itiş: {x} ve {y} m/s.
+lo1scq	İki geri itiş: {x} ve {y} m/s.
+c2uik3	Yaklaşık 1.000 km yükseklikte yuvarlak bir yörünge kur.
+e46a59	Yer sabit yörüngeye ulaş: yuvarlak, yaklaşık 35.800 km yükseklikte.
+didm4q	Toplamı en fazla 150 m/s olan itişlerle eve dön.
+h96x0e	Newton’un topunu ateşle, sonra bir uyduyu istediğin yörüngeye it.
+1ejbkuy	Yeni dersler yolda: yakıtlar ve malzemeler.
+5m17mk	Newton’un topunu ateşle ya da bir uyduyu ileri geri it ve yolun nasıl değiştiğini izle. Dünya, yükseklikler ve hızlar ölçeklidir.
+1h34eia	Deney
+1qsjhxz	Yer sabit yörünge
+csqena	İtişin büyüklüğü
+1qyvhnp	İleri it
+12y7krv	Geri it
+1mrxanc	En alçak noktaya atla
+qvs85u	En yüksek noktaya atla
+16t0irr	Baştan başla
+o04oz	Sayılarla uçuş
+qdjjru	Bunu dene
+flfzvd	Yavaş başla ve adım adım hızlan. Topun düşmeden kaldığı en düşük hızı bul. Sonra da hiç geri dönmediği hızı bul.
+i18eeb	Laboratuvar nasıl çalışıyor?
+huagef	Yollar gerçek yörüngelerle aynı yasalara uyar; yalnızca Dünya çeker. Bir itiş, tek bir anda olmuş sayılır. Yeşil ve mor çizgiler, şimdi yapılacak bir itişin seni nereye götüreceğini gösterir. Top deneyinde topun bulunduğu yükseklikte hava yoktur ve gülle yavaşlamaz; uydu için hava 80 km yükseklikte başlar. Gerçek hava yavaş yavaş seyrelir ve alçaktaki uydular her gün biraz alçalır.
+eqzas6	Dünya’nın çevresinde düşmek
+1d3ga0i	Hangi iş için hangi yörünge?
+119tjq2	Yörünge değiştirmek
+vtjhse	Yörünge laboratuvarında dene
+1j367ku	Örnek hesap: kalkıştan bir dakika sonra
+1jgiguq	Yükseklik {h} km, hız {v} m/s
+1p5bi7v	Oradaki hava {d} kg/m³ ağırlığında, yerdekinin üçte biri
+bbkt17	½ × {d} × {v}² = {q} Pa
+q6x8ng	Bu, her metrekarenin üstünde {t} t duruyormuş gibidir
+vwrl5p	Hava her metrekareye {t} t ile bastırır.
+13ub0ek	Bu, çoğu roketin dayanabileceğinden fazladır.
+1oto8hj	Buradaki hava, yerdekinin %{p} kadarı yoğunluktadır.
+5wj40e	Örnek hesap: uzay istasyonu
+gyl5ba	Dünya’nın merkezinden: {a} + {b} = {r} km
+su1xyk	Hız: √({m} / {r}) = {v} km/s
+7tz0j	Bir tur: bu hızla {l} km, {t} dakika
+1o00ql7	Bu, 24 saatte {n} tur eder
+19l48eb	Yukarıda kalmak için {v} km/s hızla gitmeli.
+nyluqj	Bir tur {t} sürer.
+1fw114w	Örnek hesap: gökte kıpırdamadan durmak
+10a038p	Dünya’nın bir dönüşü: 23 saat, 56 dakika ve 4 saniye, yani {s} saniye
+8u7tyi	Formül, Dünya’nın merkezinden {r} km verir
+2994oj	Ekvatorda yer, merkezden {a} km uzakta; yani yükseklik {h} km
+wx8wy1	Oradaki hız: {v} km/s
+1niwo0q	{x} saat
+ilhoxn	{h} km yükseklikte uçmalı.
+crf6dq	Orada {v} km/s hızla gider ve bir bakışta Dünya’nın %{p} kadarını görür.
+1ebz7wj	Örnek hesap: alçak yörüngeden yer sabit yörüngeye
+1xriyzc	400 km yükseklikte yuvarlak yörünge: {v} km/s
+1r04aaa	İlk itiş: {v} km/s. Karşı taraf {h} km yüksekliğe çıkar
+f6xl2v	Yarım tur sonra, {t} geçince, ikinci itiş: {v} km/s
+jl1tjl	Toplam {v} km/s, yerden yukarıya bütün yolun gerektirdiğinin yaklaşık yarısı
+1cshd6q	Zaten oradasın.
+gcx45z	Oraya yol {t} sürer.
+1b81uqw	{x} dakika
+4gswkk	{x} gün
+1bqnwkk	Çok yavaş: geri düşüyor.
+uhnj93	{d} km uzağa düşüyor. Biraz daha hızlı dene.
+t8pyvb	Az kaldı: havaya dalıyor.
+1kuwgwe	Karşı tarafta o kadar alçalıyor ki hava onu durdurur.
+itzw5o	Bir daha dönmez.
+1m1bc1i	Bu, kaçış hızından fazla. Gülle bir daha geri gelmez.
+rz02mz	Dünya’nın çevresinde düşüyor!
+wnhda5	Hep düşüyor ama hiç yere inmiyor. İşte yörünge bu.
+1bn9k92	Uzun bir halka.
+be2gd7	{h} yüksekliğe çıkıp topa geri dönüyor.
+1pn62t9	Yeniden havanın içinde.
+tg4sjl	Hava onu yavaşlatıyor ve eve dönüyor.
+14cifbd	Dünya’dan temelli ayrılıyor.
+tkso9i	Artık kaçış hızından daha hızlı. Yeniden denemek için “Baştan başla” düğmesine bas.
+11e5m7k	Havaya dalacak.
+h00qeh	Hava onu orada durduracak. Yukarıda kalmak istiyorsan oraya varmadan ileri it.
+18c5q4m	Yuvarlak bir yörünge.
+rtug94	İleri it, karşı taraf yükselir. Geri it, karşı taraf alçalır.
+z3kgy0	Uzun bir yörünge.
+2a7655	Yuvarlak yapmak için en yüksek noktaya atlayıp orada ileri it, ya da en alçak noktaya atlayıp geri it.
+2zqpvt	hiçbir zaman
+8091b1	sınırsız
+13zk294	En üstünde, 200 km yükseklikte bir top bulunan Dünya ve güllenin yolu.
+1dtst6u	Dünya ve uydunun yolu. Sayılar aşağıda.
+6du1mx	En yüksek nokta
+z2zp8l	Bir tur
+1tcupvq	Şu anki yükseklik
+xayddk	Şu anki hız
+a98a71	En alçak nokta
+cn0305	havanın içinde
+1jkotie	Bütün itişler toplam
+1u0wb14	İlk sekiz dakika
+kljrgc	Roketimiz rampadan yörüngeye 8 dakika 19 saniyede çıkar. Bu yolun çoğu yukarı değil, yana doğrudur.
+22mq9q	Önce yavaş
+8pbroe	Yakıt doluyken roket 544 t gelir ve motorları bunun yalnızca 1,4 katı güçle iter. Bu yüzden yumuşak kalkar: kendi boyu kadar yükselmesi 5 saniye sürer. Ama her saniye 2,7 t yakar ve hafifler. 10 saniye sonra hızı 160 km/sa, bir dakika sonra yaklaşık 1.400 olur.
+8f4dti	Küçük bir eğilme
+12gf1dv	12 saniye sonra roket yalnızca 7° eğilir. Ondan sonra yolu yerçekimi büker, burun da onu izler. Böylece hava hep önden gelir. Yoğun havada keskin bir dönüş roketi kırabilir. İki buçuk dakika sonra roket 66° yatmıştır bile.
+zukvl8	Hava en çok burada bastırır
+o3oawf	Hızlandıkça rüzgâr artar, yükseldikçe hava incelir. Yaklaşık bir dakika sonra, 10 km yükseklikte, ikisi birlikte en kötü hâlindedir: hava her metrekareye 3 t ile bastırır. Mühendisler buna max q der. Motorlarımız hava incelene kadar bir süre dörtte üçe iner.
+1i4gmz	Ağırlık atmak
+18zr8fs	2 dakika 31 saniye sonra ilk kademe boşalır ve ayrılıp düşer. Yarım dakikadan biraz fazla zaman sonra, 110 km yükseklikte, neredeyse hiç hava kalmamıştır. Uydunun çevresindeki kabuk işini bitirmiştir; açılır ve düşer. Giden parçayı artık itmek gerekmez.
+mj1q2s	Çoğu yana doğru
+qtxbwm	Roketimiz yörüngeye vardığında 200 km yukarıda ama rampadan 1.550 km uzaktadır. Yalnız yükseklik işe yaramaz: sadece yukarı uçan şey dümdüz geri düşer. Bu yüzden ikinci kademe neredeyse altı dakika boyunca hemen hemen yatay iter.
+476lc6	Motor kapalı
+1rmzfus	7,8 km/s hızda motor durur. Artık roketin itilmesi gerekmez: Dünya’nın çevresinde düşer. Oraya varmak yaklaşık 9,3 km/s’lik yakıt istedi. Aradaki fark tırmanışa, havaya ve dönüşe gitti.
+9slkkc	İki kez yıldırım çarptı
+z6xlyb	14 Kasım 1969’da Apollo 12 kara bulutların içine kalktı. 36 saniye sonra yıldırım çarptı, 52 saniye sonra bir daha. Kabindeki göstergeler altüst oldu. Görev kontrolde John Aaron bu tuhaf sayıları tanıdı ve onları hangi düğmenin geri getireceğini biliyordu. Saturn V’in, roketin yukarısında kendi bilgisayarı vardı. O, rotasını hiç bozmamıştı; beş gün sonra mürettebattan iki kişi Ay’da yürüdü.
+1e7sorc	Bir roket başta neden bu kadar yavaş yükselir?
+1ocncn2	Motorları ağırlığından yalnızca biraz daha güçlü iter
+1t7zu5n	Motorlar daha soğuktur
+727ot	İnsanlar seyredebilsin diye
+m9r22k	Roketimiz ağırlığının 1,4 katı güçle iter. Yakıtını yaktıkça hafifler ve daha çabuk hızlanır.
+1sjtagp	Küçük eğilmeden sonra yolu ne büker?
+kqabdm	Rüzgâr
+1esmojq	Büyük kanatçıklar
+1fpjvp	Yerçekimi
+1eqvn7z	Roket biraz yatınca yerçekimi yolu büker, burun da onu izler.
+1129l1h	Hava roketimize en çok ne zaman bastırır?
+17dhdrq	Rampada
+91456l	Yaklaşık bir dakika sonra
+shjpeq	Yörüngede
+1fd8i52	Rampada hız yoktur, yukarıda ise neredeyse hiç hava yoktur. İkisinin arasında, yaklaşık 10 km yükseklikte, ikisi birlikte en kötü hâlindedir.
+ol2hfn	İkinci kademe en çok ne yapar?
+1njjvvs	Yana doğru iter
+15vb93m	Dümdüz yukarı iter
+885rxc	İlk kademeyi geri yönlendirir
+xxyd92	Yörünge, Dünya boyunca hız ister. Yalnız yükseklik uyduyu yukarıda tutmaz.
+1x1x4rx	Rüzgârın basıncı. İki kat hız, dört kat basınç demektir.
+g21tza	rüzgârın basıncı, paskal; 10.000 Pa, her metrekarede 1 t gibidir
+142bdyo	havanın yoğunluğu, kg/m³: yerde 1,2, yukarıda daha az
+170mx00	havaya göre hız, m/s
+we98lx	Uydular uzayda asılı durmaz, yerçekimi de onları bırakmış değildir. Hep düşerler ama Dünya’yı hep ıskalarlar.
+tfuvi9	Bir top at
+1mf6np	5 m yüksek bir duvardan üç topu yatay at: birini yavaş, birini daha hızlı, birini sert. Sert atılan en uzağa gider ama üçü de bir saniye sonra yere iner. Yana doğru hız düşüşü durdurmaz. Yalnızca ne kadar uzağa gideceğini belirler.
+1ht5dwh	Yer kıvrılıp uzaklaşır
+1hurqwu	Dünya yuvarlaktır. 8 km boyunca yer 5 m alçalır. Şimdi bir saniyede 8 km uçan bir şey düşün. O saniyede 5 m düşer ama yer de 5 m alçalmıştır. Yani eskisi kadar yüksektedir.
+1bjkwdt	Yeterince hızlı
+1r86ovs	Isaac Newton çok yüksek bir dağın tepesinde bir top hayal etti. Yavaş ateşlersen gülle geri düşer. Daha hızlı ateşlersen daha uzağa iner. 200 km yükseklikte 7,8 km/s yeter: gülle Dünya’nın çevresinde düşer ve hiç yere inmez. İşte yörünge budur.
+uuj3h3	Yerçekimi hâlâ orada
+z7kg5p	Uzay istasyonunun yüksekliğinde Dünya hâlâ yerdeki gücünün %89 kadarıyla çeker. Bu çekim olmasa istasyon dümdüz uzaklaşıp giderdi. Yukarıda eksik olan yerçekimi değil, onu yavaşlatacak havadır.
+14i9m9y	Daha da hızlı
+quvfje	9 km/s hızda yol uzun bir halkaya dönüşür. Yaklaşık 6.800 km yüksekliğe çıkar ve geri gelir. Yaklaşık 11 km/s’den sonra bir daha geri gelmez. Uzay araçları öteki gezegenlere böyle gider.
+1imw289	Neden herkes süzülür?
+18iq5cc	Kabin, insan ve elma Dünya’nın çevresinde aynı hızla düşer. Hiçbir şey bir başkasına bastırmaz, bu yüzden her şey ağırlıksız görünür. Trambolinde zıplarken bu duyguyu bir an için sen de yaşarsın.
+hg3nxb	Var olmayan bir dağ
+1gjx346	Newton topunu, ilk uydudan iki yüzyıldan fazla önce düşündü. Resim 1728’de, ölümünden bir yıl sonra basıldı. 1977’de yıldızlara doğru yola çıktı: iki Voyager uzay aracının taşıdığı altın plaklardaki resimlerden biridir.
+5r9q97	Bir uydu neden yere düşmez?
+16rg7w5	Uzayda yerçekimi yoktur
+1si4dt3	Düşer ama yana doğru o kadar hızlı gider ki Dünya’yı ıskalar
+10l1vo5	Motoru onu yukarıda tutar
+outn86	Hep düşer. Altındaki yer de onun düştüğü kadar hızlı kıvrılıp uzaklaşır.
+1i38h1j	Uzay istasyonunda yerçekimi ne kadar güçlüdür?
+mg6t2l	Neredeyse yerdeki kadar
+1gvni4n	Yaklaşık yarısı
+13szinr	Hiç yoktur
+re57xv	Hâlâ %89’dur. İstasyon yalnızca 400 km yukarıdadır; Dünya’nın merkezi ise çok daha aşağıdadır.
+1re9nop	Astronotlar neden süzülür?
+1a49ni0	Kabindeki hava onları taşır
+1i57zhh	Dünya’dan çok uzaktadırlar
+1yapszb	Kabinleriyle birlikte düşerler
+co7t5n	Her şey aynı hızla düşer, bu yüzden hiçbir şey zemine bastırmaz.
+2nvtnk	11 km/s hızda ne olur?
+g0uy9m	Yörünge yuvarlak olur
+i6b42l	Dünya’dan temelli ayrılır
+1x4yppr	Hemen geri düşer
+1tdsex4	Yaklaşık 11 km/s hızda Dünya’nın çekimi onu yavaşlatır ama asla geri getiremez.
+vlzbt9	Yuvarlak bir yörünge için gereken hız: uzaklaştıkça azalır.
+ur59zy	Bir turun süresi: uzaklaştıkça uzar.
+1qhqimc	yuvarlak yörüngedeki hız
+12xynom	bir turun süresi
+1d8kvd9	Dünya’nın merkezine uzaklık: 6.371 km artı yükseklik
+rbsdca	Dünya’nın çekim gücü: 398.600 km³/s²
+lgr7dv	Her yüksekliğin kendi hızı ve kendi tur süresi vardır. Bu yüzden uzaydaki her işin kendi yörüngesi vardır.
+106w4w7	Alçak: havanın hemen üstü
+165373y	Uzay istasyonu yaklaşık 400 km yükseklikte uçar ve bir turu 92 dakikada tamamlar. Bu, sandığından daha yakındır: Dünya 1 m genişliğinde bir top olsaydı istasyon onun 3 cm üstünde uçardı. Alçak yörünge en az yakıtı ister, bu yüzden uyduların çoğu buradadır.
+1vviuzz	Kutupların üstünden
+j60cne	İki kutbun da üstünden geçen bir uydu, altında Dünya’nın döndüğünü görür. 700 km yükseklikte bir tur 99 dakika sürer ve bu sürede Dünya 25° döner. Böylece uydu şerit şerit her yeri görür. Birçoğu her yerden günün aynı saatinde geçer; resimler böylece karşılaştırılabilir.
+1qvuu29	Ortada: yol bulmak
+265u4j	GPS uyduları 20.200 km yükseklikte, her 12 saatte bir tur atar. Her biri sürekli saati ve kendi yerini gönderir. Telefonun en az dört tanesinin sinyalini karşılaştırır ve nerede olduğunu hesaplar.
+qqoisk	Gökte kıpırdamadan durmak
+ssxmvm	35.786 km yükseklikte bir tur, Dünya’nın bir dönüşü kadar sürer: 23 saat 56 dakika. Yerden bakınca ekvatorun üstündeki böyle bir uydu yerinde durur. Çatıdaki bir çanağın onu izlemesi hiç gerekmez.
+1vppgs0	Uzak kuzey için bir halka
+1fypmi	Uzak kuzeyden bakınca ekvatorun üstündeki uydular gökte çok alçakta kalır ya da hiç görünmez. Uzun ve eğik bir halka işe yarar. Uydu Dünya’nın yakınından hızla geçer ama yukarıda, 39.000 km uzağa kadar çıkınca yavaşlar. Böylece on iki saatinin yaklaşık sekizini kuzeyin üstünde geçirir.
+19nn8la	Yakın mı, uzak mı?
+2mqqwq	Alçaktaki bir uydu keskin görür ama bir bakışta Dünya’nın yalnızca %3 kadarını görür. Yer sabit yörüngeden bu %42 olur, ama uzaktan; üstelik oraya çıkmak çok daha fazla yakıt ister. Bu yüzden insanlar ve kameralar alçakta, yol bulma uyduları ortada, televizyon ise yukarıda uçar.
+1g0nog3	Neredeyse yirmi yıl erken bir fikir
+19yu6tf	Ekim 1945’te yazar Arthur C. Clarke bir dergide, ekvatorun üstünde yerinde duran uyduların radyoyu bütün dünyaya nasıl taşıyabileceğini anlattı. O zaman onları oraya götürebilecek bir roket yoktu. 19 Ağustos 1964’te fırlatılan Syncom 3, gökte yerinde duran ilk uydu oldu. O sonbahar Tokyo’daki Olimpiyat Oyunları’nın televizyon yayınını Pasifik’in öte yanına taşıdı.
+6z600x	Bir televizyon uydusu gökte neden yerinde durur?
+18vtal	Hareket etmeyi bırakmıştır
+3zz1ut	Tam Dünya ile aynı hızda döner
+1go9xyr	Ay’ın çekiminde asılı durur
+hctb3c	Yaklaşık 3 km/s hızla gider ama bir turu Dünya’nın bir dönüşü kadar sürer.
+1e2r67v	Bütün Dünya’nın fotoğrafları için hangi yörünge uygundur?
+1yui860	Kutupların üstünden geçen alçak bir yörünge
+1170e22	Yer sabit bir yörünge
+az6rkx	Ekvatorun üstünde alçak bir yörünge
+bklubx	Altında Dünya döner; böylece şerit şerit her yerin üstünden, hem de yakından geçer.
+1eevhet	Telefonuna en az kaç yol bulma uydusu gerekir?
+1cpw05h	Dört
+j1y87v	Dört sinyal yeri, yüksekliği ve tam saati verir.
+18gkhcw	Uzun bir halkadaki uydu en yavaş nerededir?
+onr0rw	En yüksek noktasında
+t9uhsi	En alçak noktasında
+1k1bh53	Her yerde aynı hızdadır
+l7b709	Yukarı çıkarken, attığın bir top gibi hız kaybeder. Aşağı inerken onu geri kazanır.
+n7popd	Bir turun ne kadar sürmesi gerektiğini biliyorsan, bu sana Dünya’nın merkezine uzaklığı verir.
+ytq5lk	Dünya’nın merkezine uzaklık
+tcgg06	Bir turun süresi
+mfwi36	Yörüngede araba sürer gibi yön veremezsin. İleri itersen daha yükseğe çıkar ve yavaşlarsın.
+1d5kepr	Karşı taraf yükselir
+1po27d1	Bir uzay aracı 400 km yükseklikte dönüyor ve 100 m/s hızlanana kadar kendini ileri itiyor. İttiği yerde yükseklik aynı kalır. Ama yarım tur sonra 760 km yüksektedir. Sonra yeniden 400 km’ye iner ve her turda böyle sürer.
+hzh7i8	İki itiş onu yuvarlak yapar
+1l9cll0	En yüksek noktada, orada kalmak için çok yavaştır. Tam orada yapılan ikinci itiş, yine yaklaşık 100 m/s, alçak tarafı da kaldırır. Artık yörünge yuvarlaktır ve 760 km yüksektedir. Birçok uydu yörüngesine böyle ulaşır.
+1b8fkp3	Daha hızlı, ama daha yavaş
+whk8wq	İki kez ileri itti. Yine de 760 km’de hızı 7,47 km/s; önceki 7,67’den az. Hız, yukarı attığın bir topta olduğu gibi tırmanışa gitti. Yukarıda her şey daha yavaş gider ve daha uzun sürer.
+17w1ybq	Frenleyerek yetişmek
+5494i4	Aynı yörüngede önünde giden bir istasyona nasıl ulaşırsın? Ona doğru itersen yükselir ve geride kalırsın. Bu yüzden biraz frenlersin. Alçalır, daha kısa bir yoldan gider ve yaklaşırsın. Bir tur sonra eski yüksekliğine dönersin, istasyon da oradadır. Gerçek uzay araçları bunu birçok küçük adımda yapar.
+y7ygxb	Dönmek pahalıdır
+100eqmn	Bir yörüngeyi yalnızca 1° eğmek 134 m/s ister; yukarıdaki ilk itişten fazla. 60° ise 7,7 km/s ister, yani uzay aracının bütün hızını. Bu yüzden roketler baştan doğru yöne gider ve ekvator uyduları en iyi ekvatora yakın bir yerden fırlatılır.
+1g5ot28	Eve dönmek için küçük bir itiş
+kydgcb	Eve dönmek için 100 m/s geri itersin; bu, hızının %1’inden biraz fazladır. Yarım tur sonra yol yaklaşık 60 km’ye iner ve orada seni durdurmaya yetecek kadar hava vardır. Gerisini hava yapar, bir ısı kalkanı da sıcağı dışarıda tutar.
+1mnpu2x	Dersin hareketli resmi. Yörüngeler olduğundan büyük çizildi. Aşağıdaki metin her adımı anlatır.
+h5awuk	Başarısız kovalamaca
+bktqow	3 Haziran 1965’te Gemini 4, kendi roketinin boş kademesine yaklaşacaktı. James McDivitt bir sürücünün yapacağını yaptı: aracı ona çevirdi ve itti. Ama her itiş yörüngesini değiştirdi, kademe bir türlü yaklaşmadı. Yakıtın %40’ından fazlası gidince vazgeçmek zorunda kaldı. Aralık ayında Gemini 6A ve Gemini 7, bu dersin kurallarıyla yörüngede buluştu.
+14kez8b	Bir kez ileri ittin. Ne olur?
+4um4qp	Bütün yörünge yükselir
+1kqd2mo	Yörüngenin karşı tarafı yükselir
+1h0dm3z	Yalnızca hızlanırsın
+zhmq10	İttiğin yerde yükseklik aynı kalır. Yarım tur sonra daha yüksektesin.
+19phhks	Aynı yörüngede önünde bir istasyon var. Ona nasıl ulaşırsın?
+40b8s3	Önce biraz frenlerim
+jrnjwi	Dümdüz ona doğru iterim
+1s62fyz	Geri gelmesini beklerim
+1p7xzic	Frenlemek seni alçaltır; orada bir tur daha kısa sürer. Böylece yaklaşırsın.
+yjlh0b	Hangi değişiklik en çok yakıt ister?
+8d0x1b	400 km’den 760 km’ye çıkmak
+62twzd	400 km’den eve dönmek
+5cgbno	Yörüngeyi 60° eğmek
+sryw1t	60° eğmek 7,7 km/s ister. Öteki ikisi 0,2 km/s ya da daha az.
+x6jz0x	Eve dönen bir uzay aracını ne durdurur?
+1tyr2o0	Hava
+1gzbghm	Yalnızca motoru
+go77i7	Dünya’nın çekimi
+p3quzj	Havaya dalmak için küçük bir itiş yeter. Hızın neredeyse tamamını hava alır.
+50382h	Yörüngenin herhangi bir yerindeki hız. Bir itişin bedeli, önceki ve sonraki hız arasındaki farktır.
+1bszsg4	bu yerdeki hız
+122pw30	bu yerde Dünya’nın merkezine uzaklık
+omzv5o	en alçak noktadan en yüksek noktaya, yörünge uzunluğunun yarısı
+6s9hn9	Nereden
+iaukp0	Nereye
+12etqui	Kütlesi olan bütün şeyler arasındaki çekim. Yerde Dünya, düşen her şeyi her saniye 9,8 m/s hızlandırır.
+1k1p022	Uydu
+ud65qw	Daha büyük bir cismin çevresinde dönen şey. Ay, Dünya’nın doğal uydusudur.
+1ej4mi9	Elips
+1ahsa62	Bir yönde uzatılmış bir çember. Yörüngelerin çoğu elipstir; Dünya bir uca daha yakın durur.
+ath759	En alçak nokta (yerberi)
+vah1nm	Yörüngenin Dünya’ya en yakın yeri. Uydu en hızlı buradadır.
+1nx53uv	En yüksek nokta (yeröte)
+1t9jve3	Yörüngenin Dünya’ya en uzak yeri. Uydu en yavaş buradadır.
+5xzs5z	Ağırlıksızlık
+3rafr2	Sen ve çevrendeki her şey birlikte düştüğü için ağırlık duymamak.
+ingq91	Kaçış hızı
+1o2hb0	Bir şeyin bir daha geri gelmediği hız: Dünya’nın yakınında yaklaşık 11 km/s.
+aowvel	Alçak yörünge
+w1e0ia	Yaklaşık 2.000 km yüksekliğe kadar olan yörünge. Uzay istasyonu ve uyduların çoğu buradadır.
+gi0hq7	Kutup yörüngesi
+x7llim	İki kutbun da üstünden geçen yörünge. Altında Dünya döner, böylece uydu her yerin üstünden geçer.
+1aj1l2g	Ekvatorun 35.786 km üstündeki yörünge. Bir tur, Dünya’nın bir dönüşü kadar sürer; bu yüzden uydu yerinde duruyor gibi görünür.
+1d1dp37	Yörünge eğikliği
+1p0kir7	Yörüngenin ekvatora göre kaç derece eğik olduğu. Kutupların üstünden geçince yaklaşık 90° olur.
+d6nony	Max q
+1oemxmk	Kalkışta havanın rokete en çok bastırdığı an.
+1ph3u3g	Yerçekimi dönüşü
+1q1sv34	Roketin yukarıdan yana dönme biçimi: biraz eğilir, yolu yerçekimi büker.
+17alrv5	Burada it
+t2ojjq	100 m/s ile
+afxo4e	Önce
+1pwzkv5	1: karşı taraf yükselir
+1c7cs9p	2: bu taraf da yükselir
+1mzdyb2	İki itiş, arada yarım tur
+1hly5yf	ve yörünge yeniden yuvarlak
+1g47vn9	İki kez ileri itti,
+vju3j3	ama öncekinden yavaş
+3j9nep	Kapsül: frenler, alçalır,
+n7kfhb	daha kısa yoldan gider
+rt74fm	İstasyon: daha uzun yol
+v18vkp	Bir tur sonra buluşurlar
+19gomhw	1° dönmek
+58fs05	28° dönmek
+1s8by0h	60° dönmek
+pp07h6	Yani: baştan doğru yöne kalk
+1ezu2p8	Geri itiş: 100 m/s
+uyeqoc	Gerisini hava yapar
+1dyc7wr	5 saniye sonra
+1x4ktlo	boyu kadar yüksekte
+bim6a3	10 saniye sonra
+1gsvk4x	12 saniye sonra 7° eğilir
+1t50bb9	Yolun gerisini yerçekimi büker
+qgfcry	1 dakika sonra, 10 km yukarıda
+1rbztpb	Her m²’ye 3 t
+1oik75l	3 dakika, 110 km
+1lueq3b	Artık neredeyse hava yok
+tp4f3q	Kabuk ayrılıp düşer
+1rp9kee	İlk kademe boş
+1edu65y	200 km yukarıda, 1.550 km yanda
+ni59v	Her şey aynı ölçekte
+nf6c1z	Yörüngedeki hız
+7z2yxd	Tırmanışa, havaya
+15nbi2n	ve dönüşe giden
+tbkoku	Motor kapalı. Her şey süzülür.
+4ma7jo	200 km yukarıda
+n7jux5	1.550 km yanda
+kuuuz8	Üçü de 1 saniye sonra yere iner
+1poa2a5	Yükseklikler çok büyütüldü
+8qqyiu	Yeterince hızlı: hiç inmez
+1xc1i02	Çok yavaş: geri düşer
+1y95the	Yerde
+hqf38x	İstasyonda
+2tefuc	Dünya’nın çekimi
+1435vsa	Yaklaşık 9 km/s: uzun bir halka
+t0o0ih	ve geri dönüş
+1256jl4	11 km/s ve üstü: bir daha dönmez
+1ewhanw	7,8 km/s: yuvarlak
+h2l2cy	Kabin
+1emm44f	Elma
+1vndd3k	Hepsi aynı hızla düşer
+1btl0s3	9 km/s: uzun bir halka
+aeoega	11 km/s: bir daha dönmez
+1jfw9k9	Bir tur: 92 dakika
+10i1nvc	Uzay istasyonu, birçok uydu
+1rajehs	Bir tur: 99 dakika
+1uzfoa6	Altında Dünya döner,
+1yjevbc	böylece her yeri görür
+5p3khv	Fotoğraf, hava, buz, ormanlar
+iyrjun	Bir tur: 12 saat
+1llobiz	Telefonun en az dördünü dinler
+1i0yyze	Yol bulmak
+itf0ej	Bir tur: bir gün
+vin3ar	Tam Dünya ile birlikte döner
+1j8p0ur	Televizyon, hava durumu
+1l4vm26	Sekiz saat, yavaşça, kuzeyin üstünde
+1vnp0ri	Dört saat, hızla, geri kalanı
+1rtui3e	Uzak kuzey için radyo
+1dcndpd	Alçak
+1my52wf	İnsanlar, Dünya fotoğrafları
+17pyed4	Orta
+l9m93j	Yer sabit
+10ulk5u	Aynı ölçekte çizildi
+1u9gg1k	400 km → 760 km
+s32kis	760 km
+17vk9n5	7,47 km/s
+1x5qbc9	400 km
+1pj5q9z	7,67 km/s
+4vcd58	0,1 km/s
+f6a335	3,7 km/s
+1q05465	7,7 km/s
+1asoh9	400 km → 60 km
+6fxxq8	760 km: 7,47 km/s
+ijhrr1	400 km: 7,67 km/s
+7ggh09	160 km/sa
+tgr0f3	1.400 km/sa
+11xyumf	5 m
+1icoggh	5 m/s
+1907urp	10 m/s
+pr4b3e	20 m/s
+19x46at	8 km
+y3c0mm	4 m/s
+148nkr6	8 m/s
+13xhynt	14 m/s
+p15m6a	700 km
+h2s68n	20.200 km
+1vp5fmq	35.786 km
+1jt16aj	39.000 km
