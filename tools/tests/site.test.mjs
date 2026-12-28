@@ -230,8 +230,9 @@ test('quiz: a question never gives its own answer away, and leaves deaths and we
 
 test('compressed sizes stay within the limits of the plan', () => {
   const kb = (...f) => f.reduce((s, x) => s + gz(x), 0) / 1024;
-  const first = kb('index.html', 'app.js', 'dc-runtime.js', 'draw/reusable.js') + ['fonts/archivo-latin.woff2', 'fonts/inter-latin.woff2'].reduce((s, f) => s + fs.statSync(new URL(f, root)).size, 0) / 1024;
+  const first = kb('index.html', 'app.js', 'dc-runtime.js', 'draw/reusable.js') + ['fonts/archivo-latin.woff2', 'fonts/inter-latin.woff2', 'pics/hero.webp'].reduce((s, f) => s + fs.statSync(new URL(f, root)).size, 0) / 1024;
   console.log(`first visit ${first.toFixed(0)} kB; German ${kb('lang/de.js').toFixed(0)} kB; rockets ${K.ROCKETS.map((q) => kb(`draw/${q.id}.js`).toFixed(0)).join('/')} kB; history ${kb('draw/history.js').toFixed(0)} kB; lessons ${K.LESSONS.map((l) => kb(`draw/${l.id}.js`).toFixed(0)).join('/')} kB; 3D ${kb('models/core.js', 'models/rockets.js').toFixed(0)} + ${kb('models/classics.js').toFixed(0)} kB`);
+  const small = (n) => fs.statSync(new URL(`pics/${n}.webp`, root)).size / 1024, cards = [...K.LESSONS.map((l) => 'lesson-' + l.id), ...K.EXERCISES.map((x) => 'fly-' + x[0]), 'page-build', 'page-nozzle', 'page-orbit', 'page-rockets']; let all = 0; for (const n of cards) { const z = small(n); all += z; assert.ok(z < 20, `${n} ${z}`); } assert.ok(all < 250, `all pictures ${all}`); // every card has its picture
   assert.ok(first < 350); for (const l of ['tr', 'nl', 'de']) assert.ok(kb(`lang/${l}.js`) < 120); for (const f of [...K.ROCKETS.map((q) => q.id), 'history']) assert.ok(kb(`draw/${f}.js`) < 25, f); for (const l of K.LESSONS) assert.ok(kb(`draw/${l.id}.js`) < 35, l.id);
 });
 

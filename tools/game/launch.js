@@ -10,7 +10,9 @@ const LAUNCH = (() => {
   const mod = (a, b) => a - b * Math.floor(a / b), mix = (a, b, t) => a + (b - a) * t;
   const TILES = [66000, 6600, 660, 66, 10].map((n) => ROUND / n);       // sizes of the pattern, km; each fits round the Earth a whole number of times
   const PIVOT = 25, MOUNT = 9;                                          // the rocket turns about 25 m above its nozzles, which stand 9 m above the ground
-  const SUN = norm([0.62, 0.62, 0.48]);                                 // morning at the pad: the sun in the south-east
+  let SUN = norm([0.62, 0.62, 0.48]);                                   // morning at the pad: the sun in the south-east
+  // In orbit an exercise chooses its own time of day, so that what matters happens in the light: a degrees east of the start stands the sun.
+  const MORNING = SUN, sunFor = (S, a) => { if (a == null) return MORNING; const q = Math.atan2(S.x, S.y) + a * Math.PI / 180; return norm([Math.sin(q), Math.cos(q), 0.42]); };
 
   // ---------------- the Earth: outlines drawn by hand for this site, about 2 to 5 degrees true. Longitude, latitude.
   const LAND = [
@@ -68,7 +70,7 @@ void main(){
    vec3 up=(d*t+vec3(0.,R+H,0.))/(R+h);vec3 L=sunAt(h,dot(up,S));Tr=exp(-(BR*oR+BM*1.1*oM));sc+=Tr*L*(BR*eR*pr+BM*eM*pm);oR+=eR*.5;oM+=eM*.5;}
   Tr=exp(-(BR*oR+BM*1.1*oM));}
  vec3 col=vec3(0.);float day=smoothstep(-.12,.25,S.y);
- if(hit){vec3 P=d*T1,n=(P+vec3(0.,R+H,0.))/R;vec2 a=arc(P),p=at+a;float nl=dot(n,S);vec3 sun=20.*sunAt(0.,nl),sky=vec3(.10,.17,.30)*(smoothstep(-.12,.5,nl)*3.+.004);
+ if(hit){vec3 P=d*T1,n=(P+vec3(0.,R+H,0.))/R;vec2 a=arc(P),p=at+a;float nl=dot(n,S);vec3 sun=20.*sunAt(0.,nl),sky=vec3(.10,.17,.30)*(smoothstep(-.12,.5,nl)*3.+.48*(1.-smoothstep(-.12,.1,nl))+.004);
   vec3 g=toE*n;vec4 n3=texture2D(nz,(b3+a)/${TILES[3].toFixed(4)}),n2=texture2D(nz,(b2+a)/${TILES[2].toFixed(5)}),n1=texture2D(nz,(b1+a)/${TILES[1].toFixed(6)}),n0=texture2D(nz,(b0+a)/${TILES[0].toFixed(7)});
   vec2 ll=vec2(atan(g.y,g.x)/6.2831853+.5,.5-asin(clamp(g.z,-1.,1.))/PI);vec4 m=texture2D(map,ll+(n3.rg-.5)*vec2(.006,.012));
   float far=smoothstep(25.,160.,length(p)),land=mix(.5-(p.x-1.6-1.6*(n2.r-.5)-.5*(n1.r-.5)-.02*p.y*p.y*(1.-far))*.4,m.r+(n3.r-.5)*.25+(n2.r-.5)*.12,far),dry=smoothstep(.25,.75,m.g+(n3.g-.5)*.4)*far,ice=smoothstep(.86,.95,abs(g.z)+(n3.r-.5)*.08);
@@ -79,13 +81,13 @@ void main(){
   col=mix(soil,sea,w)*(sun*max(nl,0.)+sky)/PI*1.6;
   vec3 wn=normalize(n+vec3(n0.r-.5,0.,n0.g-.5)*.10/(1.+T1*.05)+vec3(n1.r-.5,0.,n1.g-.5)*.08),hv=normalize(S-d);float gl=pow(max(dot(wn,hv),0.),220.);col+=w*(1.-ice)*sun*gl*.30*step(0.,nl);
   float fr=pow(1.-max(dot(-d,n),0.),5.);col+=w*fr*sky*.5;
-  float nt=1.-smoothstep(-.12,.0,nl);col+=nt*(1.-w)*(1.-ice)*(1.-dry)*far*vec3(1.,.55,.2)*.35*smoothstep(.62,.8,n2.b*.5+n3.a*.6)*smoothstep(.55,.75,n1.b);
+  float nt=1.-smoothstep(-.12,.0,nl);col+=nt*(1.-w)*(1.-ice)*(1.-dry)*far*vec3(1.,.60,.26)*.8*smoothstep(.58,.8,n2.b*.5+n3.a*.6)*smoothstep(.55,.75,n1.b);
  }
  // the layer of clouds, 4 km up: seen from below, from above, and thin when close by
  float HC=4.,cc=(H-HC)*(2.*R+H+HC),Dc=b*b-cc,tc=-1.;if(Dc>0.){float q=sqrt(Dc);if(cc<0.)tc=b>0.?-cc/(b+q):q-b;else if(b<0.)tc=cc/(-b+q);}
  if(tc>0.&&tc<T1){vec3 P=d*tc,n=(P+vec3(0.,R+H,0.))/(R+HC);vec2 a=arc(P);vec4 k4=texture2D(nz,(b4+a)/${TILES[4].toFixed(4)}+vec2(.3,.1)),k3=texture2D(nz,(b3+a)/${TILES[3].toFixed(4)}+.37+(k4.gb-.5)*.35),k2=texture2D(nz,(b2+a)/${TILES[2].toFixed(5)}+.11+(k3.rg-.5)*.6),k1=texture2D(nz,(b1+a)/${TILES[1].toFixed(6)}+(k2.rg-.5)*.4);
   float nl=dot(n,S),v=k4.r*.5+k3.g*.45+k2.r*.30+k1.r*.12,cv=smoothstep(.70,.96,v)*smoothstep(0.,2.5,tc)*.92;if(H<HC)cv*=smoothstep(420.,60.,tc);
-  vec3 lit=(20.*sunAt(HC,nl)*max(nl*.75+.2,0.)+vec3(.35,.5,.8)*smoothstep(-.12,.4,nl)*2.)/PI*(H<HC?.62:.82)*(1.05-.35*smoothstep(.75,1.1,v)*step(H,HC));
+  vec3 lit=(20.*sunAt(HC,nl)*max(nl*.75+.2,0.)+vec3(.35,.5,.8)*(smoothstep(-.12,.4,nl)*2.+.24*(1.-smoothstep(-.12,.1,nl))))/PI*(H<HC?.62:.82)*(1.05-.35*smoothstep(.75,1.1,v)*step(H,HC));
   if(hit)col=mix(col,lit,cv);else{vec3 Tc=exp(-(BR*8.+BM*1.3)*ch(d.y)*.5);sc=mix(sc*20.,Tc*lit+sc*20.*(1.-Tc),cv)/20.;Tr*=1.-cv;}
  }
  if(!hit){float lum=dot(sc,vec3(8.));vec3 w=toW*d*150.,q=floor(w);float s=hash(q+400.);if(s>.988){vec3 f=fract(w)-.5-(vec3(hash(q+17.),hash(q+91.),hash(q+53.))-.5)*.6;col+=smoothstep(.16,.0,length(f))*(.7+5.*fract(s*913.))*exp(-lum*14.);}
@@ -124,7 +126,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     // people's things, to show how large it all is: a road with cars, a fence, a flag, and a truck near the tower
     m.box(-400, 0, 246, 60, 0.12, 254, '#5B5E60'); [[-130, '#B4452F'], [-122, '#E7E4DA'], [-108, '#3E6A94'], [-60, '#E7E4DA'], [20, '#D7A33C']].forEach(([x, c]) => { m.box(x, 0.4, 240, x + 4.4, 1.2, 241.8, c); m.box(x + 0.9, 1.2, 240.1, x + 3.4, 1.8, 241.7, '#2A3440'); });
     m.box(28, 0.9, 22, 36, 3.8, 24.5, '#E7E4DA'); m.box(36.3, 0.9, 22, 38.6, 3, 24.5, '#D7A33C'); for (let x = -140; x <= 140; x += 14) m.box(x, 0, 120, x + 0.2, 2.4, 120.2, '#9AA2A6'); m.round(-56, 60, [[0, 0.15], [16, 0.1]], '#D5D8D4', 6); m.box(-56, 13, 59.95, -51, 16, 60.05, '#F08A3C');
-    for (const [x, z] of [[-42, -36], [42, -36], [42, 36]]) { m.round(x, z, [[0, 1.3], [60, 0.7], [96, 0.12]], '#D5D8D4', 8); }
+    for (const [x, z] of [[-42, -36], [42, -36], [0, -62]]) { m.round(x, z, [[0, 1.3], [60, 0.7], [96, 0.12]], '#D5D8D4', 8); }
     for (const [x, z, co] of [[-85, -40, '#ECEAE3'], [-85, -70, '#ECEAE3'], [80, -75, '#D8B27A']]) { const r = 11; m.round(x, z, Array.from({ length: 11 }, (_, i) => { const a = i / 10 * Math.PI; return [r + 2 - r * Math.cos(a), r * Math.sin(a)]; }), co, 24); m.round(x, z, [[0, 7], [4, 7]], D, 12); }
     m.box(-150, 0, 150, -90, 22, 230, '#C9CFD2'); m.box(-150, 22, 150, -90, 23, 230, '#6E7B84'); m.box(-88, 0, 170, -60, 9, 215, '#A9B4BA');
     for (let i = 0; i < 60; i++) { const a = i * 2.4, r = 170 + (i * 47) % 260, x = Math.cos(a) * r, z = Math.sin(a) * r; if (x > -170 && x < -20 && z > 40) continue; const h = 5 + (i * 7) % 5; m.round(x, z, [[0, 0.5], [h * 0.4, 0.4], [h * 0.4, 3.2], [h, 0]], i % 3 ? '#3F5B36' : '#4C6B3A', 7); }
@@ -187,7 +189,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   }
 
   // ---------------- state
-  const G = { S: null, ex: 'orbit', ship: null, go: false, run: false, arm: 0, sound: false, k: 0, speed: 1, pause: false, auto: false, yaw: 0.35, tip: 0.02, dist: 150, near: 1, aim: 28, keys: {}, touch: 0, map: null, path: [], smoke: [], q: 0, ms: 16, slow: 0, time: 0, frames: [], card: '' };
+  const G = { S: null, ex: 'orbit', ship: null, go: false, run: false, arm: 0, sound: false, k: 0, speed: 1, pause: false, auto: false, yaw: 0.35, tip: 0.02, dist: 150, near: 1, aim: 28, keys: {}, touch: 0, map: null, path: [], smoke: [], q: 0, ms: 16, slow: 0, time: 0, frames: [], card: '', fit: 1, shift: 0, jolt: 0, hand: false, ff: false, rate: {}, wait: 0, toast: 0 };
   const LEVELS = [[1.5, 16], [1.25, 14], [1, 12], [0.8, 10], [0.62, 8], [0.45, 7]]; // picture points per screen point, steps through the air
   let gl, P = {}, B = {}, tex = {}, el = {}, cv, last = 0;
 
@@ -210,14 +212,16 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     const S = G.S, o = S.old, k = o ? G.k : 1, x = o ? mix(o.x, S.x, k) : S.x, y = o ? mix(o.y, S.y, k) : S.y, ang = o ? mix(o.ang, S.ang, k) : S.ang, t = S.t - (o ? (1 - k) * A.DT : 0);
     const r = Math.hypot(x, y), U = [x / r, y / r, 0], E = [U[1], -U[0], 0], Z = [0, 0, 1], nose = [Math.sin(ang), Math.cos(ang), 0];
     const at = [x + U[0] * (PIVOT + MOUNT), y + U[1] * (PIVOT + MOUNT), 0], aim = add(at, nose, G.aim - PIVOT);
-    const cp = Math.cos(G.tip), dir = add(add(add([0, 0, 0], Z, cp * Math.cos(G.yaw)), E, cp * Math.sin(G.yaw)), U, Math.sin(G.tip)); const far = G.dist * G.near; let eye = add(aim, dir, far);
-    const drop = far * 0.10; eye = add(eye, U, -drop); aim.splice(0, 3, ...add(aim, U, -drop)); // the rocket a little above the middle, clear of the controls
+    const cp = Math.cos(G.tip), dir = add(add(add([0, 0, 0], Z, cp * Math.cos(G.yaw)), E, cp * Math.sin(G.yaw)), U, Math.sin(G.tip)); const far = G.dist * G.near * G.fit; let eye = add(aim, dir, far);
+    if (G.jolt) { const q = G.time * 31; eye = add(add(eye, U, Math.sin(q) * G.jolt), E, Math.sin(q * 1.7 + 1) * G.jolt); }
     const low = Math.hypot(...eye) - RE; if (low < 3) eye = add(eye, U, 3 - low);
     const F = norm(add(aim, eye, -1)), Rt = norm(cross(F, U)), Up = cross(Rt, F), tan = Math.tan(24 * Math.PI / 180) * Math.max(1, 0.8 / asp);
-    return { S, t, at, nose, ang, eye, F, Rt, Up, U, E, tan, asp, h: r - RE, H: Math.hypot(...eye) - RE, k };
+    return { S, t, at, aim, shift: G.shift, nose, ang, eye, F, Rt, Up, U, E, tan, asp, h: r - RE, H: Math.hypot(...eye) - RE, k };
   }
   const rel = (p, C) => [p[0] - C.eye[0], p[1] - C.eye[1], p[2] - C.eye[2]];
-  function matrix(C, n, f) { const s = 1 / C.tan, a = -(f + n) / (f - n), b = -2 * f * n / (f - n), X = C.Rt, Y = C.Up, W = C.F; return [X[0] * s / C.asp, Y[0] * s, -W[0] * a, W[0], X[1] * s / C.asp, Y[1] * s, -W[1] * a, W[1], X[2] * s / C.asp, Y[2] * s, -W[2] * a, W[2], 0, 0, b, 0]; }
+  function matrix(C, n, f) { const s = 1 / C.tan, a = -(f + n) / (f - n), b = -2 * f * n / (f - n), X = C.Rt, Y = C.Up, W = C.F; const z = C.shift || 0; return [X[0] * s / C.asp, Y[0] * s + W[0] * z, -W[0] * a, W[0], X[1] * s / C.asp, Y[1] * s + W[1] * z, -W[1] * a, W[1], X[2] * s / C.asp, Y[2] * s + W[2] * z, -W[2] * a, W[2], 0, 0, b, 0]; }
+  // where a place (metres from the camera) is on the screen, in points
+  const spot = (q, C, w, h) => { const z = dot(q, C.F); return z > 0.1 ? [(dot(q, C.Rt) / (z * C.tan * C.asp) + 1) * w / 2, (1 - dot(q, C.Up) / (z * C.tan) - C.shift) * h / 2, z] : null; };
   const about = (a) => [Math.cos(a), -Math.sin(a), 0, Math.sin(a), Math.cos(a), 0, 0, 0, 1]; // columns: the rocket's own x, its nose, south
   // sunlight at a height, after the air: its colour, and none in the Earth's shadow
   function light(h, m) { h = Math.max(0, h / 1000); const t = (R + h) * Math.sqrt(Math.max(0, 1 - m * m)) - R, l = m > 0 ? 1 : clamp((t + 6) / 28, 0, 1), c = 1 / (Math.max(m, 0) + 0.025 * Math.exp(-11 * Math.max(m, 0))); return [0.0058, 0.0135, 0.0331].map((b) => l * 20 * Math.exp(-(b * 8 * Math.exp(-h / 8) + 0.0053 * Math.exp(-h / 1.2)) * c)); }
@@ -228,7 +232,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     const C = scene(w / h), { S, eye } = C, re = Math.hypot(...eye), Lu = eye.map((v) => v / re), Le = norm([Lu[1], -Lu[0], 0]), Ls = cross(Le, Lu), toL = (v) => [dot(v, Le), dot(v, Lu), dot(v, Ls)];
     // the Earth and the sky
     let u = P.earth.u; gl.useProgram(P.earth.p); gl.disable(gl.DEPTH_TEST); gl.disable(gl.BLEND); gl.depthMask(true);
-    gl.uniform3fv(u.F, toL(C.F)); gl.uniform3fv(u.X, toL(C.Rt).map((v) => v * C.tan * C.asp)); gl.uniform3fv(u.Y, toL(C.Up).map((v) => v * C.tan)); gl.uniform1f(u.H, C.H / 1000); gl.uniform1f(u.N, N); gl.uniform3fv(u.S, toL(SUN));
+    gl.uniform3fv(u.F, toL(add(C.F, C.Up, -C.tan * C.shift))); gl.uniform3fv(u.X, toL(C.Rt).map((v) => v * C.tan * C.asp)); gl.uniform3fv(u.Y, toL(C.Up).map((v) => v * C.tan)); gl.uniform1f(u.H, C.H / 1000); gl.uniform1f(u.N, N); gl.uniform3fv(u.S, toL(SUN));
     const a = mod(R * (Math.atan2(eye[0], eye[1]) - A.OMP * C.t) + ROUND / 2, ROUND) - ROUND / 2, b = R * Math.asin(eye[2] / re); gl.uniform2f(u.at, a, b); TILES.forEach((T, i) => gl.uniform2f(u['b' + i], mod(a, T), mod(b, T)));
     // the Earth's own axes: the axis stands in the plane of up and north at the pad, and the Earth turns about it
     const sl = Math.sin(A.LAT), cl = Math.cos(A.LAT), ax = [0, sl, -cl], th = A.OM * C.t - 80.6 * Math.PI / 180, q0 = [0, cl, sl], e0 = [1, 0, 0]; // q0 and e0: in the equator, under the pad and 90 degrees further east
@@ -238,7 +242,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     // the solid things, with their own depth
     gl.enable(gl.DEPTH_TEST); gl.clear(gl.DEPTH_BUFFER_BIT); const VP = matrix(C, Math.max(0.5, G.dist * 0.02), 40000), m = dot(C.U, SUN), sun = light(C.h, m), day = clamp((m + 0.12) / 0.5, 0, 1), thin = Math.exp(-C.h / 12000);
     G.sun = sun; const base = add(C.at, C.nose, G.ship.base[S.k] - PIVOT);
-    u = P.solid.u; gl.useProgram(P.solid.p); gl.uniformMatrix4fv(u.VP, false, VP); gl.uniform3fv(u.S, SUN); gl.uniform3fv(u.sun, sun); gl.uniform3fv(u.sky, [0.9 * thin + 0.05, 1.5 * thin + 0.06, 2.6 * thin + 0.08].map((v) => v * day * 1.3 + 0.10)); gl.uniform3fv(u.low, [1.1, 1.2, 1.3].map((v) => v * day * 0.9 + 0.06));
+    u = P.solid.u; gl.useProgram(P.solid.p); gl.uniformMatrix4fv(u.VP, false, VP); gl.uniform3fv(u.S, SUN); gl.uniform3fv(u.sun, sun); gl.uniform3fv(u.sky, [0.9 * thin + 0.05, 1.5 * thin + 0.06, 2.6 * thin + 0.08].map((v) => v * day * 1.3 + 0.10 + 0.5 * (1 - day))); gl.uniform3fv(u.low, [1.1, 1.2, 1.3].map((v) => v * day * 0.9 + 0.06 + 0.22 * (1 - day)));
     gl.uniform3f(u.glow, 9, 5, 2); gl.uniform4f(u.fire, ...rel(add(base, C.nose, -8), C), S.thr && !S.k && !['sat', 'cap'].includes(G.ship.key) ? 1 : 0);
     const solid = (k, M, o) => { if (!B[k]) return; gl.uniformMatrix3fv(u.M, false, M); gl.uniform3fv(u.o, o); attr(B[k][0], [[3, 0], [3, 12], [4, 24]], 40); gl.drawArrays(gl.TRIANGLES, 0, B[k][1] / 10); };
     const pa = A.OMP * C.t, pp = [Math.sin(pa) * RE, Math.cos(pa) * RE, 0], dp = Math.hypot(...rel(pp, C)); if (dp < 30000) { solid('pad', about(pa), rel(pp, C)); const c = Math.cos(pa), q = Math.sin(pa), d = G.arm * 9; solid('arms', about(pa), rel([pp[0] - c * d, pp[1] + q * d, 0], C)); }
@@ -258,7 +262,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
       else if (!S.k) { one(0, 0, f, (38 + 60 * v * v) * z, 1.15 + 7 * v ** 6, y, [1, 0.42, 0.10], S.thr * (0.9 - 0.45 * v ** 4)); for (let i = 0; i < n; i++) { const a = i / Math.max(1, n - 1) * TAU, e = i < n - 1 ? f * 0.68 : 0; one(e * Math.sin(a), e * Math.cos(a), f * 0.24, (9 + 6 * v) * z, 1.2 + v, y, [1, 0.6, 0.25], S.thr * 0.7); } }
       else { one(0, 0, f, 34 * f, 7, y, [0.35, 0.42, 0.75], 0.32); one(0, 0, f * 0.95, 9 * f, 2.2, y, [1, 0.6, 0.3], 0.8); }
     }
-    gl.depthMask(true); gl.disable(gl.BLEND);
+    gl.depthMask(true); gl.disable(gl.BLEND); if (el.hud) hud(C);
   }
   function attr(b, list, stride) { gl.bindBuffer(gl.ARRAY_BUFFER, b); for (let i = 0; i < 3; i++) if (list[i]) { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, list[i][0], gl.FLOAT, false, stride, list[i][1]); } else gl.disableVertexAttribArray(i); }
   // smoke hangs in the air where it was left; a: angle round the turning Earth, r: height
@@ -279,14 +283,19 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   const OR = '#F08A3C', GREEN = '#7ADA8E', INK = '#F3F0E8', SOFT = '#B9C4D0';
   const back = () => G.ex === 'home' || G.ex === 'land', by = () => (back() ? B0 : A);
   const aimed = (S, L) => (G.ex === 'higher' ? L.path : by().mark(S, L));
-  function dial(L) { // up is up and right is east, as in the picture: where the nose points, where it should, and which way the rocket flies
-    const [g, w] = pen(el.dial), c = w / 2, r = c - 13, on = (a, q) => [c + Math.sin(a) * q, c - Math.cos(a) * q], S = G.S;
-    g.beginPath(); g.arc(c, c, r, 0, TAU); g.fillStyle = 'rgba(10,19,34,.78)'; g.fill(); g.strokeStyle = '#43546C'; g.lineWidth = 1.5; g.stroke();
-    g.beginPath(); g.moveTo(c - r, c); g.lineTo(c + r, c); g.strokeStyle = '#6F8199'; g.stroke(); g.beginPath(); g.arc(c, c, r, 0, Math.PI); g.fillStyle = 'rgba(70,110,150,.28)'; g.fill();
-    for (let i = -6; i <= 6; i++) { const a = i * Math.PI / 12, [x, y] = on(a, r), [u, v] = on(a, r - (i % 2 ? 5 : 9)); g.beginPath(); g.moveTo(x, y); g.lineTo(u, v); g.stroke(); }
-    if (L.V > 20) { const a = S.phase === 'up' ? L.wind : L.path, [x, y] = on(a, r - 16); g.beginPath(); g.arc(x, y, 4.5, 0, TAU); g.strokeStyle = INK; g.lineWidth = 2; g.stroke(); }
-    if (S.help && S.phase !== 'pad' && S.phase !== 'end' && (!S.seen || G.ex === 'higher' || back())) { const a = aimed(S, L); g.beginPath(); g.arc(c, c, r, a - Math.PI / 2 - 0.06, a - Math.PI / 2 + 0.06); g.strokeStyle = GREEN; g.lineWidth = 7; g.stroke(); g.beginPath(); g.moveTo(...on(a, r + 1)); g.lineTo(...on(a - 0.13, r + 13)); g.lineTo(...on(a + 0.13, r + 13)); g.fillStyle = GREEN; g.fill(); }
-    g.save(); g.translate(c, c); g.rotate(L.tilt); g.beginPath(); g.moveTo(0, -r + 3); g.quadraticCurveTo(7, -r + 16, 7, -r + 26); g.lineTo(7, 16); g.lineTo(12, 26); g.lineTo(-12, 26); g.lineTo(-7, 16); g.lineTo(-7, -r + 26); g.quadraticCurveTo(-7, -r + 16, 0, -r + 3); g.fillStyle = OR; g.fill(); g.strokeStyle = '#0A1322'; g.lineWidth = 1.5; g.stroke(); g.restore();
+  // does this exercise ask for steering at this moment?
+  const steered = (S) => !['lift', 'higher'].includes(G.ex) && !(G.ex === 'land' && S.help) && !(G.ex === 'home' && S.open);
+  // Round the craft: a ring in the plane of flight. The orange line is the nose, the green gate where it should point, the small circle the way it flies.
+  function hud(C) {
+    const [g, w, h] = pen(el.hud), S = G.S; if (!G.go || G.over || S.phase === 'pad' || S.phase === 'end') return; const L = A.look(S), c = rel(C.aim, C), m = spot(c, C, w, h); if (!m) return;
+    if (B.ship && L.h < 9000 && L.h > 60) { const a = S.site + A.OMP * C.t, q = spot(rel([Math.sin(a) * (RE + MOUNT), Math.cos(a) * (RE + MOUNT), 0], C), C, w, h); if (q) { const r = Math.max(14, 52 * h / 2 / (q[2] * C.tan)); g.strokeStyle = GREEN; g.lineWidth = 2; for (let i = 0; i < 4; i++) { g.beginPath(); g.arc(q[0], q[1], r, i * TAU / 4 + 0.35, (i + 1) * TAU / 4 - 0.35); g.stroke(); } g.font = '700 13px Inter,sans-serif'; g.fillStyle = GREEN; g.textAlign = 'left'; g.fillText(t('Ship'), q[0] + r + 7, q[1] + 4); } }
+    if (!steered(S) || S.phase === 'coast' || (S.seen && !back())) return;
+    const r = Math.min(G.gap * 0.43, w * 0.41) * m[2] * C.tan * 2 / h, at = (a, k) => spot(add(add(c, C.U, Math.cos(a) * r * k), C.E, Math.sin(a) * r * k), C, w, h);
+    const line = (from, to, k, co, wd) => { g.beginPath(); for (let i = 0; i <= 24; i++) { const q = at(from + (to - from) * i / 24, k); if (!q) return; if (i) g.lineTo(q[0], q[1]); else g.moveTo(q[0], q[1]); } g.strokeStyle = co; g.lineWidth = wd; g.stroke(); };
+    g.lineCap = 'round'; for (let i = 0; i < 4; i++) line(i * TAU / 4, (i + 1) * TAU / 4, 1, 'rgba(243,240,232,.20)', 1.5);
+    const path = S.phase === 'up' ? L.wind : L.path, p = at(path, 1); if (p && L.V > 20) { g.beginPath(); g.arc(p[0], p[1], 5, 0, TAU); g.strokeStyle = INK; g.lineWidth = 2; g.stroke(); }
+    if (S.help) { const a = aimed(S, L), off = A.wrap(a - L.tilt), good = Math.abs(off) < 0.05; for (const e of [-0.075, 0.075]) { const u = at(a + e, 0.94), v = at(a + e, 1.075); if (u && v) { g.beginPath(); g.moveTo(u[0], u[1]); g.lineTo(v[0], v[1]); g.strokeStyle = GREEN; g.lineWidth = good ? 5 : 3.5; g.stroke(); } } line(a - 0.075, a + 0.075, 1.075, GREEN, good ? 5 : 3.5); if (!good) { const k = Math.sign(off); if (Math.abs(off) > 0.12) line(L.tilt, a - k * 0.1, 1.0, 'rgba(122,218,142,.55)', 3); const u = at(a - k * 0.09, 1), v1 = at(a - k * 0.15, 1.045), v2 = at(a - k * 0.15, 0.955); if (u && v1 && v2) { g.beginPath(); g.moveTo(u[0], u[1]); g.lineTo(v1[0], v1[1]); g.lineTo(v2[0], v2[1]); g.fillStyle = GREEN; g.fill(); } } }
+    const n0 = at(L.tilt, 0.9), n1 = at(L.tilt, 1.07); if (n0 && n1) { g.beginPath(); g.moveTo(n0[0], n0[1]); g.lineTo(n1[0], n1[1]); g.strokeStyle = '#0A1322'; g.lineWidth = 8; g.stroke(); g.strokeStyle = OR; g.lineWidth = 5; g.stroke(); }
   }
   // the way back, height against distance: the path so far, where it would come down without its engines, and the ship
   function chart(g, w, h, L) {
@@ -299,14 +308,14 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   const way = (L) => R * A.wrap(L.up - A.OMP * G.S.t - G.org); // how far round the turning Earth from where the map begins, km
   const km = (m) => nf(m / 1000, Math.abs(m) < 9950 ? 1 : 0);
   function map(L) {
-    const [g, w, h] = pen(el.map), S = G.S; if (G.ex === 'land' || (G.ex === 'home' && G.low)) return chart(g, w, h, L); const whole = G.map === null ? !!S.seen || (S.phase === 'push' && L.peri > 0) : G.map; g.font = '600 11px Inter,sans-serif'; g.lineJoin = 'round';
+    if (!el.map.clientWidth) return; const [g, w, h] = pen(el.map), S = G.S; if (G.ex === 'land' || (G.ex === 'home' && G.low)) return chart(g, w, h, L); const whole = G.map === null ? !!S.seen || (S.phase === 'push' && L.peri > 0) : G.map; g.font = '600 11px Inter,sans-serif'; g.lineJoin = 'round';
     if (whole) { // the Earth and the orbit from the side, to scale
       const big = G.ex === 'higher' ? 8 : 1, swell = (r) => (big > 1 ? R + Math.max(0, r - R) * big : r); // between 200 and 400 km there is little to see, so there heights are drawn 8 times as large
       const far = Math.max(R + 700, isFinite(L.apo) ? swell(Math.min(L.apo / 1000, 60000) + R) : 3 * R, big > 1 ? R + 440 * big : 0), k = Math.min(w, h - 26) / 2 * 0.93 / far, cx = w / 2, cy = (h - 24) / 2 + 2, sc = (x, y) => { const q = Math.hypot(x, y) / 1000, z = swell(q) / q; return [cx + x / 1000 * z * k, cy - y / 1000 * z * k]; };
-      g.beginPath(); g.arc(cx, cy, R * k, 0, TAU); g.fillStyle = '#2F5F8F'; g.fill(); const sa = Math.atan2(SUN[0], SUN[1]); g.beginPath(); g.arc(cx, cy, R * k, sa, sa + Math.PI); g.fillStyle = 'rgba(5,10,20,.55)'; g.fill();
+      g.beginPath(); g.arc(cx, cy, R * k, 0, TAU); g.fillStyle = '#2F5F8F'; g.fill(); const rr = R * k, nx = -SUN[0] * rr, ny = SUN[1] * rr, dusk = g.createLinearGradient(cx - nx, cy - ny, cx + nx, cy + ny); dusk.addColorStop(0.35, 'rgba(5,10,20,0)'); dusk.addColorStop(0.75, 'rgba(5,10,20,.72)'); g.beginPath(); g.arc(cx, cy, rr, 0, TAU); g.fillStyle = dusk; g.fill();
       if (big > 1) { g.beginPath(); g.arc(cx, cy, (R + 400 * big) * k, 0, TAU); g.setLineDash([4, 5]); g.strokeStyle = SOFT; g.lineWidth = 1; g.stroke(); g.setLineDash([]); g.fillStyle = SOFT; g.textAlign = 'center'; g.fillText('400 km', cx, cy + 4 - R * k * 0.5); g.beginPath(); g.moveTo(cx, cy - R * k * 0.62); g.lineTo(cx, cy - (R + 400 * big) * k + 2); g.strokeStyle = 'rgba(185,196,208,.5)'; g.stroke(); }
       if (L.sma > 0) { const T = TAU * Math.sqrt(L.sma ** 3 / PHYS.MU), s = { x: S.x, y: S.y, vx: S.vx, vy: S.vy }; g.beginPath(); for (let i = 0; i <= 90; i++) { if (i) A.kepler(s, T / 90); const p = sc(s.x, s.y); g.lineTo(...p); } g.strokeStyle = GREEN; g.lineWidth = 1.6; g.stroke(); }
-      const [x, y] = sc(S.x, S.y); g.beginPath(); g.arc(x, y, 4, 0, TAU); g.fillStyle = OR; g.fill(); g.fillStyle = INK; g.textAlign = 'center'; g.fillText(isFinite(L.apo) ? tf('Orbit: {a} to {b} km', { a: nf(Math.max(0, L.peri / 1000)), b: nf(L.apo / 1000) }) : t('Leaving the Earth'), w / 2, h - 7);
+      const [x, y] = sc(S.x, S.y); g.beginPath(); g.arc(x, y, 4, 0, TAU); g.fillStyle = OR; g.fill(); g.fillStyle = INK; g.textAlign = 'center'; g.fillText(isFinite(L.apo) ? tf('Orbit: {a} to {b} km', { a: nf(Math.max(0, L.peri / 1000)), b: nf(L.apo / 1000) }) : t('Leaving the Earth'), w / 2, h - 7, w - 8);
     } else { // height against distance, with the way it would fly on without its engines
       const a0 = (x, y, q) => R * A.wrap(Math.atan2(x, y) - A.OMP * q), pts = [], s = { x: S.x, y: S.y, vx: S.vx, vy: S.vy }; let at = S.t;
       if (S.phase !== 'pad' && L.sma > 0) for (let i = 0; i < 60; i++) { const H = Math.hypot(s.x, s.y) - RE; if (H < 0 && i) break; pts.push([a0(s.x, s.y, at), H / 1000]); A.kepler(s, 12); at += 12; }
@@ -352,15 +361,15 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     const own = G.ex === 'own';
     return {
       ground: () => [t('It came back down'), t('The rocket tipped over too far and fell back to the ground. Fly straight up at first, then tip over only a little.')],
-      air: () => [t('It fell back into the air'), t('It was not fast enough sideways to stay up. Tip over a little less at the start, drop empty stages at once, and keep the nose on the green mark.')],
-      dry: () => [t('Out of fuel'), own && A.verdict(G.o).say !== 'orbit' ? tf('It got to {v} km/s, but a low orbit needs 7.8. This rocket cannot do it, not even with a perfect flight. Change it in the Rocket builder.', { v: nf(L.vh / 1e3, 1) }) : L.vh > L.vc - 30 ? t('It is fast enough, but its path still dips into the air. Keep the nose closer to the green mark next time.') : tf('At {v} km/s it is too slow to stay up. Keep the nose closer to the green mark next time, so that no fuel is wasted.', { v: nf(L.vh / 1e3, 1) })],
+      air: () => [t('It fell back into the air'), t('It was not fast enough sideways to stay up. Tip over a little less at the start, drop empty stages at once, and keep the nose on the green gate.')],
+      dry: () => [t('Out of fuel'), own && A.verdict(G.o).say !== 'orbit' ? tf('It got to {v} km/s, but a low orbit needs 7.8. This rocket cannot do it, not even with a perfect flight. Change it in the Rocket builder.', { v: nf(L.vh / 1e3, 1) }) : L.vh > L.vc - 30 ? t('It is fast enough, but its path still dips into the air. Keep the nose closer to the green gate next time.') : tf('At {v} km/s it is too slow to stay up. Keep the nose closer to the green gate next time, so that no fuel is wasted.', { v: nf(L.vh / 1e3, 1) })],
       heavy: () => [t('It does not move'), t('The engines push with all they have, but the rocket weighs more than that. It needs more engines or less fuel.')],
       slow: () => [t('The clamps do not let go'), t('The engines push hardly more than the rocket weighs. It would rise so slowly that the wind could blow it against the tower. It needs more engines or less fuel.')],
       steep: () => [t('Too steep'), t('The first stage is empty, but the rocket flies almost straight up. It will fall back before it is fast enough sideways. Tip over a little more next time.')],
       flat: () => [t('Too flat'), t('The rocket tipped over too far, and is still deep in the air. It cannot get out from here. Tip over less next time.')],
       late: () => [t('You waited too long'), tf('For 40 seconds the rocket has carried {a} t of empty tanks, without any engine running. Gravity has slowed it down all that time. Drop the stage as soon as it is empty.', { a: nf(S.st[0].dry / 1e3) })],
-      low: () => [t('Its orbit dips into the air'), t('You pushed backwards, or up and down. That lowers the other side of the orbit. Point the nose the way you fly, on the green mark, and push again.')],
-      stuck: () => [t('It stays in orbit'), t('The fuel is gone, and the orbit does not reach down into the air. Turn the engine against the way you fly, on the green mark, before you start it.')],
+      low: () => [t('Its orbit dips into the air'), t('You pushed backwards, or up and down. That lowers the other side of the orbit. Point the nose the way you fly, on the green gate, and push again.')],
+      stuck: () => [t('It stays in orbit'), t('The fuel is gone, and the orbit does not reach down into the air. Turn the engine against the way you fly, on the green gate, before you start it.')],
       module: () => [t('The shield was still covered'), t('The heat shield sits under the service module. Drop the module before the air gets thick, or the heat reaches the capsule from the wrong side.')],
       torn: () => [t('The parachutes tore'), t('The capsule was still too fast. Wait until it falls slower than 1,000 km/h. The air does that by itself.')],
       splash: () => [t('Without parachutes'), tf('The capsule hit the sea at {v} km/h. The air alone cannot make it slower than that. Open the parachutes below 10 km.', { v: nf(L.V * 3.6) })],
@@ -381,7 +390,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
         return off > 0.25 ? t('Turn around first: the engine must push against the way you fly.') : t('Now start the engine. It takes away a little of your speed.');
       }
       if (S.open) return L.h > 3000 ? t('Small parachutes first. They make the capsule slow enough for the large ones.') : t('Three large parachutes. Each is wider than a tennis court is long.');
-      if (L.h > 135000) return t('Now you fall towards the air. Let time run faster.');
+      if (L.h > 135000) return t('Now you fall towards the air.');
       if (L.h > 90000) return t('Here the air is still so thin that it hardly brakes.');
       if (L.V > 1500) return t('The shield glows. The capsule leans a little and glides, and so it brakes gently.');
       return L.V > 300 ? t('Still too fast for parachutes. Wait.') : L.h > 11000 ? t('Slow enough. Open the parachutes below 10 km.') : t('Open the parachutes.');
@@ -399,7 +408,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
       const up = L.apo > 380000;
       if (S.on) return !up || L.peri > 380000 ? t('Every second adds 1 m/s, and the other side of the orbit rises.') : L.apo > 420000 ? t('That is higher than 400 km. Stop the engine.') : L.h > 300000 ? t('Now the low side rises. Stop at 400 km.') : t('Stop when the highest point reaches 400 km.');
       if (L.apo > 420000) return t('Too high. Turn around, and push backwards for a moment when you are on the low side.');
-      return !up ? t('Start the engine, with the nose the way you fly.') : L.h < 395000 ? t('Now wait until you are at the top, half a turn from here. Let time run faster.') : t('You are at the top. Push forwards once more.');
+      return !up ? t('Start the engine, with the nose the way you fly.') : L.apo - L.h > 200 ? t('Now wait until you are at the top, half a turn from here.') : t('You are at the top. Push forwards once more.');
     }
     if (S.phase === 'pad') return S.count ? t('Engines on. The clamps hold until they push at full strength.') : auto ? '' : { lift: t('Press Launch.'), tip: t('Press Launch. After 12 seconds, tip over a little to the right.') }[G.ex] || t('Your aim: 200 km up, and 7.8 km every second sideways.');
     if (S.phase === 'up') {
@@ -407,7 +416,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
       if (G.ex === 'lift') return S.t < 8 ? t('The engines push harder than the rocket weighs, so it goes up.') : t('Straight up, out of the thick air. You need not steer.');
       if (G.ex === 'stage') return t('The first stage is almost empty. Get ready.');
       if (S.t < S.t1) return t('Straight up first, out of the thick air.');
-      if (!S.tipped || S.t < S.t1 + 12) return auto ? t('Now it tips over a little, to the east.') : S.help ? t('Tip over a little to the right, to the green mark.') : tf('Tip over a little to the right: about {d} degrees.', { d: nf(S.tip * 180 / Math.PI) });
+      if (!S.tipped || S.t < S.t1 + 12) return auto ? t('Now it tips over a little, to the east.') : S.help ? t('Tip over a little to the right, to the green gate.') : tf('Tip over a little to the right: about {d} degrees.', { d: nf(S.tip * 180 / Math.PI) });
       return S.help ? t('Hands off now: the nose follows the wind, and gravity bends the path.') : t('Keep the nose in the wind: on the white ring.');
     }
     if (S.phase === 'coast') return t('The empty stage falls away. The next engine starts in a moment.');
@@ -416,33 +425,83 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
       if (S.prop[S.k] <= 0) return last ? t('No fuel left, and not fast enough to stay up.') : auto ? t('This stage is empty.') : t('This stage is empty: drop it.');
       if (!S.on) return t('Engine off. You are not in orbit yet.');
       if (L.peri > A.SAFE) return t('You are in orbit: stop the engine!');
-      return S.help ? (auto ? t('Now mostly sideways: speed keeps you up, not height.') : t('Keep the nose on the green mark. Now it is speed you need.')) : t('Push sideways. Stop the engine once the lowest point passes 150 km.');
+      return S.help ? (auto ? t('Now mostly sideways: speed keeps you up, not height.') : t('Keep the nose on the green gate. Now it is speed you need.')) : t('Push sideways. Stop the engine once the lowest point passes 150 km.');
     }
     return '';
   }
+  // the steps of an exercise, and how far along it is: [names, number]
+  function steps(S, L) {
+    const first = t('Launch'), tip = t('Tip over'), drop = t('Drop the stage');
+    if (G.ex === 'lift') return [[first, t('Climb to 10 km')], S.phase === 'pad' ? 0 : 1];
+    if (G.ex === 'tip') return [[first, tip, t('Until the stage is empty')], S.phase === 'pad' ? 0 : S.t < S.t1 + 12 ? 1 : 2];
+    if (G.ex === 'stage') return [[drop, t('Reach 4 km/s')], S.k ? 1 : 0];
+    if (G.ex === 'higher') { const up = L.apo > 380000; return [[t('First push'), t('Half a turn'), t('Second push')], !up ? 0 : L.peri > 210000 || L.h > 392000 ? 2 : S.on ? 0 : 1]; }
+    if (G.ex === 'home') return [[t('Turn around'), t('Brake'), t('Drop the module'), t('Through the air'), t('Parachutes')], S.k ? (S.open || (L.h < 11000 && L.V < 300) ? 4 : 3) : L.peri < 90000 && !S.on ? 2 : S.on || Math.abs(A.wrap(B0.back(L) - L.tilt)) < 0.25 ? 1 : 0];
+    if (G.ex === 'land') return [[t('First braking'), t('Through the air'), t('Land')], !B0.high(L) ? (S.on || B0.stops(S, 0.74) < 60 ? 2 : 1) : S.used && S.used[3] > 0.5 && !S.on ? 1 : 0];
+    if (S.seen) return [[first, tip].concat(Array(S.n - 1).fill(drop), t('Reach orbit'), t('Stop the engine')), S.n + 3]; const list = [first, tip].concat(Array(S.n - 1).fill(drop), t('Reach orbit'), t('Stop the engine')); return [list, S.phase === 'pad' ? 0 : S.phase === 'up' ? (S.t < S.t1 + 12 ? 1 : 2) : L.peri > A.SAFE ? S.n + 2 : S.k + 2];
+  }
+  // Is there nothing to do for a while? Then [how fast time may run, seconds of flight until the next decision]
+  function ahead(S, L) {
+    const fuel = G.rate.fuel > 1 ? S.prop[S.k] / G.rate.fuel : 0; if (!G.go || G.over || G.wait || ['pad', 'coast', 'end'].includes(S.phase)) return null;
+    if (G.ex === 'lift') return [6, 1e9];
+    if (G.ex === 'home') {
+      if (!S.k) return S.on && G.rate.peri < -1 && L.peri > 60000 ? [6, (L.peri - 60000) / -G.rate.peri] : null;
+      if (S.open) return L.h > 60 ? [20, (L.h - 45) / Math.max(5, -L.vr)] : null; if (L.h > 136000) return [200, (L.h - 135000) / Math.max(20, -L.vr)]; return L.h > 11000 ? [20, (L.h - 10500) / Math.max(20, -L.vr)] : null;
+    }
+    if (G.ex === 'higher') { const up = L.apo > 380000; if (S.on) return !up ? (G.rate.apo > 1 ? [6, (380000 - L.apo) / G.rate.apo] : null) : L.h > 300000 && G.rate.peri > 1 && L.peri < 370000 ? [6, (370000 - L.peri) / G.rate.peri] : null; return up && L.apo < 420000 && L.apo - L.h > 200 ? [200, A.toTop(S) - 6] : null; }
+    if (G.ex === 'land') return S.on ? (B0.high(L) ? [3, (L.V - 1130) / Math.max(5, S.acc - 8)] : null) : B0.high(L) ? (S.used && S.used[3] > 0.5 ? [4, (L.h - 7500) / Math.max(50, -L.vr)] : L.h > 67500 ? [3, (L.h - 67000) / Math.max(50, -L.vr)] : null) : [3, B0.stops(S, 0.74) / Math.max(50, -L.vr) - 4];
+    if (S.phase === 'up') { if (G.ex === 'stage' || S.t > S.t1 + 14) return S.prop[0] > 0 ? [G.ex === 'stage' ? 3 : 10, fuel - 3] : null; return S.t < S.t1 - 3 ? [4, S.t1 - 2.5 - S.t] : null; }
+    if (!S.on || S.seen || L.peri > A.SAFE) return null; const w = S.help ? 10 : 4; return S.k < S.n - 1 ? [w, fuel - 3] : [w, G.ex === 'stage' ? 1e9 : (L.vc - L.vh) / Math.max(1, S.acc) - 7];
+  }
+  // a short word when something is reached; only the first time in a flight
+  function tell(k, s) { if (G.told[k]) return; G.told[k] = 1; set(el.toast, s); el.toast.classList.remove('in'); void el.toast.offsetWidth; el.toast.classList.add('in'); }
+  function news(S, L) {
+    if (S.phase === 'pad') return; if (!back() && !['higher', 'stage'].includes(G.ex)) { tell('off', t('Lift-off!')); if (L.V > L.air.c && S.phase === 'up') tell('mach', t('Faster than sound')); if (L.h > 100000) tell('space', t('100 km up: you are in space')); }
+    if (S.k && !back()) tell('drop' + S.k, t('The empty stage is off')); if (S.fair === false && !back() && G.ex !== 'higher' && L.h > 110000) tell('fair', t('The fairing falls away')); if (G.ex === 'home' && S.k) { tell('mod', t('The service module is off')); if (L.h < 122000) tell('air', t('The first air')); if (B0.temp(S.hot) > 1000) tell('hot', t('The shield glows at 1,000 °C')); if (S.open) tell('chute', t('Parachutes!')); }
+    if (G.ex === 'land' && S.legs > 0) tell('legs', t('The legs fold out'));
+  }
+  // The camera looks for the best place by itself, until someone turns the picture
+  function direct(S, L, dt) {
+    if (G.hand) return; let tip = G.ex === 'higher' ? 0.45 : 0.02;
+    if (G.ex === 'home') tip = S.open ? 0.12 : 0.4; else if (G.ex === 'land') tip = L.h > 9000 ? 0.08 : L.h > 700 ? 1.1 : mix(0.22, 1.1, L.h / 700); else if (G.ex !== 'higher') tip = L.h < 300 ? 0.02 : L.h < 60000 ? 0.12 : 0.22;
+    const e = 1 - Math.exp(-dt * (G.ex === 'land' && L.h < 700 ? 2.5 : 0.7)); G.tip += (tip - G.tip) * e; if (G.v === 0) G.yaw += (0.35 - G.yaw) * e;
+  }
+  // how much of the picture the instruments leave free, and where its middle is
+  function room() {
+    const H = root.clientHeight || 1, top = root.getBoundingClientRect().top, still = el.ui.classList.contains('still'), narrow = root.clientWidth < 760; G.tiny = narrow; G.slim = root.clientWidth < 1060; let a = el.head.getBoundingClientRect().bottom - top + 6, b = el.bar.getBoundingClientRect().top - top - 6;
+    el.map.style.top = narrow ? a - 2 - (el.ui.getBoundingClientRect().top - top) + 'px' : '';
+    if (still && narrow) { const c = el.card.hidden ? el.intro : el.card; a = 56; b = c.hidden ? b : c.getBoundingClientRect().top - top - 6; } else if (still) a = 20; if (!(b - a > 90)) { a = 0; b = H; }
+    G.gap = b - a; G.want = [1 - (a + b) / H, clamp(0.66 * H / G.gap, 0.85, 2.1)]; if (!G.placed) { [G.shift, G.fit] = G.want; G.placed = true; }
+  }
   const set = (e, s) => { if (e.textContent !== s) e.textContent = s; }, wide = (e, x) => { e.style.width = clamp(x * 100, 0, 100).toFixed(1) + '%'; };
+  const quick = (v) => (v < 1000 ? nf(v) + ' m/s' : nf(v / 1000, G.tiny ? 1 : 2) + ' km/s');
   function panel() {
-    const S = G.S, L = A.look(S), n = by().next(S), cap = S.st[S.k].prop, high = G.ex === 'higher'; dial(L); map(L); const bk = back(), cap2 = G.ex === 'home';
-    set(el.time, S.phase === 'pad' ? (S.count ? 'T − ' + Math.ceil(3 - S.count) : t('Ready')) : cap2 ? mm(S.t - S.t0) : high ? mm(S.t) : 'T + ' + mm(S.t)); set(el.hv, km(Math.max(0, L.h)) + ' km'); set(el.vv, nf(L.vh / 1000, high ? 2 : 1) + ' km/s'); set(el.fv, nf(S.prop[S.k] / cap * 100) + '%'); set(el.fl, S.n === 1 || cap2 ? t('Fuel') : tf('Fuel, stage {n}', { n: S.k + 1 }));
-    set(el.tv, S.thr > 0 && S.acc ? tf('{x} × weight', { x: nf(S.acc / PHYS.G0, S.acc < 5 ? 2 : 1) }) : t('off'));
-    if (bk) {
-      const rate = (v) => (v < 1000 ? nf(v) + ' m/s' : nf(v / 1000, 1) + ' km/s'), g = Math.max(S.brake, S.acc / PHYS.G0), v = cap2 && !L.air.rho ? L.vh : L.V; set(el.sl, t('Speed')); set(el.vv, rate(v)); wide(el.vb, v / (cap2 ? 7700 : 2200)); wide(el.hb, L.h / (cap2 ? 400000 : 75000)); if (L.h < 1000) set(el.hv, nf(Math.max(0, L.h)) + ' m');
-      if (cap2 && S.k) { set(el.tl, t('Braking')); set(el.tv, tf('{x} × weight', { x: nf(S.brake, 1) })); wide(el.tb, S.brake / 5); set(el.fl, t('Shield')); set(el.fv, tf('about {c} °C', { c: nf(Math.round(B0.temp(S.hot) / 20) * 20) })); wide(el.fb, B0.temp(S.hot) / 1500); } else { set(el.tl, t('Thrust')); wide(el.fb, S.prop[S.k] / cap); wide(el.tb, S.thr > 0 ? g / 5 : 0); }
-    } else { set(el.sl, t('Sideways')); set(el.tl, t('Thrust')); }
-    if (!bk) { wide(el.hb, L.h / (high ? 400000 : A.GOAL)); wide(el.vb, L.vh / L.vc); wide(el.fb, S.prop[S.k] / cap); wide(el.tb, S.thr > 0 ? S.acc / A.MOST : 0); }
-    set(el.say, G.go && !G.over ? coach(L) : ''); el.go.hidden = !G.go || !n || G.auto || !el.card.hidden; if (n) set(el.go, { launch: t('Launch'), chute: t('Open the parachutes'), drop: cap2 ? t('Drop the service module') : S.n > 2 && S.k ? t('Drop the second stage') : t('Drop the first stage'), engine: G.ex === 'land' && B0.high(L) ? (S.on ? t('Stop the engines') : t('Start three engines')) : G.ex === 'land' && !S.on ? t('Start the landing engine') : S.on ? t('Stop the engine') : t('Start the engine') }[n]); el.go.classList.toggle('quiet', (n === 'engine' && !(high || bk || (S.on && L.peri > A.SAFE))) || (n === 'chute' && L.V > 300));
-    set(el.speed, tf('Time ×{n}', { n: G.speed })); set(el.pause, G.pause ? t('Go on') : t('Pause')); el.help.setAttribute('aria-pressed', S.help); set(el.help, S.help ? t('Help: on') : t('Help: off')); el.help.disabled = G.auto; el.show.setAttribute('aria-pressed', G.auto); set(el.show, G.auto ? t('Let me fly') : t('Show me'));
-    set(el.sound, G.sound ? t('Sound: on') : t('Sound: off')); el.sound.setAttribute('aria-pressed', G.sound); set(el.full, full() ? t('Small again') : t('Full screen'));
+    if (!el.time) return; const S = G.S, L = A.look(S), n = by().next(S), cap = S.st[S.k].prop, high = G.ex === 'higher', home = G.ex === 'home', up = S.phase === 'pad' || S.phase === 'up', g = (S.acc || 0) / PHYS.G0;
+    room(); const plot = S.phase !== 'pad' && (back() || high || L.h > 1500 || S.phase !== 'up'); el.map.hidden = !plot; if (plot) map(L);
+    set(el.time, S.phase === 'pad' ? '0:00' : mm(home ? S.t - S.t0 : S.t)); set(el.hv, L.h < 1000 ? nf(Math.max(0, L.h)) + ' m' : km(L.h) + ' km'); wide(el.hb, L.h / (high || home ? 400000 : G.ex === 'land' ? 75000 : G.ex === 'lift' ? 10000 : A.GOAL));
+    const v = up || G.ex === 'land' || (home && L.air.rho) ? L.V : L.vh; set(el.sl, up || back() ? t('Speed') : t('Sideways')); set(el.vv, quick(v)); wide(el.vb, v / (home ? 7700 : G.ex === 'land' ? 2200 : L.vc));
+    const air = home && S.k, push = (q) => (G.slim ? nf(q, 1) + ' ×' : tf('{x} × weight', { x: nf(q, 1) })); set(el.tl, air ? t('Braking') : t('Thrust')); set(el.tv, air ? push(S.brake) : S.thr > 0 && g ? push(g) : t('off')); wide(el.tb, (air ? S.brake : S.thr > 0 ? g : 0) / 5);
+    if (air) { const T = B0.temp(S.hot); set(el.fl, t('Shield')); set(el.fv, nf(Math.round(T / 20) * 20) + ' °C'); wide(el.fb, T / 1500); } else { set(el.fl, t('Fuel')); set(el.fv, nf(S.prop[S.k] / cap * 100) + '%'); wide(el.fb, S.prop[S.k] / cap); } el.fb.parentNode.classList.toggle('low', !air && S.prop[S.k] / cap < 0.1);
+    const [list, i] = steps(S, L), key = G.ex + list.length + '/' + i; if (G.step !== key) { G.step = key; el.steps.innerHTML = list.map((x, j) => `<li class="${j < i ? 'was' : j === i ? 'now' : ''}"${j === i ? ' aria-current="step"' : ''}><i>${j < i ? '✓' : j + 1}</i><span></span></li>`).join(''); el.steps.querySelectorAll('span').forEach((e, j) => { e.textContent = list[j]; }); }
+    set(el.say, G.go && !G.over && !G.wait ? coach(L) : ''); const live = G.go && !G.over && !G.wait && !G.pause && !(S.seen && !back() && !high && !G.free);
+    el.go.hidden = !live || !n || G.auto; if (n) set(el.go, { launch: t('Launch'), chute: t('Open the parachutes'), drop: home ? t('Drop the service module') : S.n > 2 && S.k ? t('Drop the second stage') : t('Drop the first stage'), engine: G.ex === 'land' && B0.high(L) ? (S.on ? t('Stop the engines') : t('Start three engines')) : G.ex === 'land' && !S.on ? t('Start the landing engine') : S.on ? t('Stop the engine') : t('Start the engine') }[n]);
+    const now = n === 'launch' || n === 'drop' || (n === 'chute' && L.V < 300 && L.h < 11000) || (n === 'engine' && (S.on && !back() && !high ? L.peri > A.SAFE : (home && !S.k && (S.on ? L.peri < B0.DIP + 4000 : L.peri > 90000 && Math.abs(A.wrap(B0.back(L) - L.tilt)) < 0.25)) || (G.ex === 'land' && (B0.high(L) ? (S.on ? L.V < 1080 : L.h < 67000 && !(S.used && S.used[3] > 0.5)) : !S.on && B0.stops(S, 0.74) < 60)) || (high && (S.on ? (L.h < 300000 ? L.apo > 399000 : L.peri > 388000 || L.apo > 410000) : L.apo < 380000 || (L.apo - L.h < 200 && L.peri < 380000))))); el.go.classList.toggle('quiet', !now);
+    const a = live && !G.auto ? ahead(S, L) : null; el.ff.hidden = !(G.ff && live && !G.auto) && !(a && a[1] > 4); el.ff.setAttribute('aria-label', t('Skip ahead')); el.ff.title = t('Skip ahead'); set(el.fft, G.ff ? tf('Time ×{n}', { n: Math.max(1, Math.round(G.speed)) }) : t('Skip ahead')); el.ff.setAttribute('aria-pressed', G.ff);
+    const st = steered(S) && live && !G.auto; el.left.hidden = el.right.hidden = !st; el.bar.classList.toggle('both', st && !el.go.hidden); el.left.disabled = el.right.disabled = S.phase === 'pad'; set(el.auto, G.auto && live ? (G.speed > 1.5 ? tf('Flying by itself, time ×{n}', { n: Math.round(G.speed) }) : t('Flying by itself')) : ''); el.mine.hidden = !(G.auto && live);
+    set(el.big, S.phase === 'pad' && S.count ? String(Math.max(1, Math.ceil(3 - S.count))) : ''); set(el.helpt, S.help ? t('Help: on') : t('Help: off')); el.help.setAttribute('aria-pressed', S.help); el.pcard.hidden = !G.pause || !!G.over;
+    for (const [e, on, x, y] of [[el.sound, G.sound, t('Sound: on'), t('Sound: off')], [el.full, full(), t('Small again'), t('Full screen')]]) { e.classList.toggle('on', !!on); e.setAttribute('aria-label', on ? x : y); e.title = on ? x : y; }
+    root.classList.toggle('play', !!live); root.classList.toggle('rest', !!G.pause);
   }
   // has the exercise ended? Then the flight waits behind the card.
   function look() {
-    if (!G.go || G.over || G.free) return; const S = G.S, L = A.look(S), c = EX[G.ex].check(S, L); if (!c) return;
-    G.over = c; G.speed = 1; S.cmd.turn = 0; const [a, b] = verdict(c, S, L), ok = c === 'ok'; set(el.ct, ok && G.shown ? t('That is how it goes') : a); set(el.cp, b); card('end');
+    if (!G.go || G.over || G.free) return; const S = G.S, L = A.look(S);
+    if (!G.wait) { const c = EX[G.ex].check(S, L); if (!c) return; G.res = [c, ...verdict(c, S, L)]; G.wait = 1.6; G.speed = 1; G.ff = false; S.cmd.turn = 0; G.auto = false; chime(c === 'ok'); tell('end', G.res[1]); return; } // a moment to see what happened, then the card
+    if (G.wait > 0.01) return; const [c, a, b] = G.res, ok = c === 'ok'; G.over = c; set(el.ct, ok && G.shown ? t('That is how it goes') : a); set(el.cp, b); card('end');
     el.on.hidden = !ok || !['orbit', 'own'].includes(G.ex); el.on.textContent = t('Look around'); el.again.textContent = ok ? (G.shown ? t('Now you') : t('Fly again')) : t('Try again'); el.again.classList.toggle('go2', !ok || G.shown); if (el.link) el.card.querySelector('div').removeChild(el.link); el.link = null;
     const to = ok && !G.shown ? G.o0.next : G.ex === 'own' ? G.o0.change : null; if (to) { const x = document.createElement('a'); x.href = to[0]; x.textContent = to[1]; if (ok) x.className = 'go2'; el.link = x; el.card.querySelector('div').append(x); }
-    chime(ok); if (ok && !G.shown && G.o0.done) G.o0.done(G.ex); panel(); el.again.focus({ preventScroll: true });
+    if (ok && !G.shown && G.o0.done) G.o0.done(G.ex); panel(); el.again.focus({ preventScroll: true });
   }
-  function card(k) { el.card.hidden = k !== 'end'; el.intro.hidden = k !== 'intro'; el.ui.classList.toggle('still', k === 'intro'); }
+  function card(k) { el.card.hidden = k !== 'end'; el.intro.hidden = k !== 'intro'; el.ui.classList.toggle('still', k === 'intro' || k === 'end'); G.step = ''; }
 
   // ---------------- sound: only what the air carries. The higher, the quieter, and in space there is nothing to hear.
   let au = null;
@@ -460,37 +519,39 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
 
   // ---------------- running
   const mid = () => (G.S ? G.ship.aim[G.S.k] + (G.S.open ? 17 : 0) : 28), size = () => (G.ship.size ? G.ship.size : G.ship.key === 'sat' ? 0.24 : Math.max(0.5, G.ship.len / 57));
-  const VIEWS = [[0.35, 0.02, 150], [-1.35, 0.14, 120], [0.6, 0.9, 160], [0.2, -0.35, 110]];
+  const VIEWS = [[0.35, 0.02, 150], [1.25, 0.12, 125], [0.6, 0.9, 170], [2.5, 0.25, 140]];
   function reset(start) { // start: straight into the exercise, without its first card
-    G.S = EX[G.ex].begin(); G.S.help = G.help !== false; G.speed = 1; G.smoke = []; G.k = 1; G.v = 0; [G.yaw, G.tip, G.dist] = [VIEWS[0][0], G.ex === 'higher' || G.ex === 'home' ? 0.45 : VIEWS[0][1], VIEWS[0][2] * size()]; G.aim = mid(); G.near = 1; G.map = null; G.pause = false; G.auto = false; G.shown = false; G.over = ''; G.free = false; G.keys = {}; G.touch = 0; G.arm = G.S.phase === 'pad' ? 0 : 1; G.go = !!start;
+    G.S = EX[G.ex].begin(); G.S.help = G.help !== false; G.speed = 1; G.smoke = []; G.k = 1; G.v = 0; [G.yaw, G.tip, G.dist] = [VIEWS[0][0], G.ex === 'higher' || G.ex === 'home' ? 0.42 : G.ex === 'stage' ? 0.2 : VIEWS[0][1], VIEWS[0][2] * size()]; G.aim = mid(); G.near = 1; G.map = null; G.pause = false; G.auto = false; G.shown = false; G.over = ''; G.free = false; G.hand = false; G.ff = false; G.wait = 0; G.res = null; G.rate = {}; G.told = {}; G.jolt = 0; G.step = ''; SUN = sunFor(G.S, { higher: 78, home: 108 }[G.ex]); if (el.toast) el.toast.classList.remove('in'); G.keys = {}; G.touch = 0; G.arm = G.S.phase === 'pad' ? 0 : 1; G.go = !!start;
     const L = A.look(G.S); G.org = back() ? L.up - A.OMP * G.S.t : 0; G.low = false; if (back()) { G.path = [[0, L.h / 1000]]; if (el.card) { card(start ? '' : 'intro'); panel(); } return; } G.path = G.S.phase === 'pad' ? [[0, 0]] : []; if (G.ex === 'stage') { const q = A.start(); for (let i = 0; q.t < G.S.t; i++) { A.pilot(q); A.step(q); if (i % 240 === 0) { const l = A.look(q); G.path.push([R * A.wrap(l.up - A.OMP * q.t), l.h / 1000]); } } } G.path.push([R * A.wrap(L.up - A.OMP * G.S.t), L.h / 1000]);
     if (el.card) { card(start ? '' : 'intro'); panel(); }
   }
-  function begin(show) { reset(true); if (show) { G.auto = G.shown = true; } panel(); el.view.focus({ preventScroll: true }); }
-  function press() { if (!el.intro.hidden) return begin(); if (!G.go || G.over || G.auto) return; if (G.pause) { G.pause = false; return panel(); } const n = by().next(G.S); if (n) by().act[n](G.S); if (G.speed > 10) G.speed = 1; panel(); }
-  const speeds = () => (A.coasting(G.S) ? [1, 10, 100, 500] : [1, 4, 10]);
-  const faster = () => { const l = speeds(); G.speed = l[(l.indexOf(G.speed) + 1) % l.length]; panel(); };
-  const view = () => { G.v = ((G.v || 0) + 1) % 4; [G.yaw, G.tip, G.dist] = VIEWS[G.v]; G.dist *= size(); };
-  const pause = () => { if (G.go && !G.over) { G.pause = !G.pause; panel(); } };
+  const near = () => { if (innerHeight < 500) el.view.scrollIntoView({ block: 'center' }); }; // a phone held sideways: the whole game on the screen
+  function begin(show) { reset(true); if (show) { G.auto = G.shown = true; } panel(); el.view.focus({ preventScroll: true }); near(); }
+  function press() { if (!el.intro.hidden) return begin(); if (!G.go || G.over || G.auto || G.wait) return; if (G.pause) return pause(); const n = by().next(G.S); if (n) by().act[n](G.S); G.ff = false; G.speed = 1; panel(); }
+  function skip() { if (!G.go || G.auto || G.pause) return; G.ff = !G.ff && !!ahead(G.S, A.look(G.S)); panel(); }
+  const view = () => { G.v = ((G.v || 0) + 1) % 4; [G.yaw, G.tip, G.dist] = VIEWS[G.v]; G.dist *= size(); G.hand = G.v > 0; };
+  const pause = () => { if (G.go && !G.over && !G.wait) { G.pause = !G.pause; G.keys = {}; panel(); if (G.pause) el.resume.focus({ preventScroll: true }); else el.view.focus({ preventScroll: true }); } };
+  // with help on, the computer keeps the nose on the mark while time runs ahead
+  const hold = (S) => { const L = A.look(S); S.cmd.turn = clamp(A.wrap(by().mark(S, L) - L.tilt) / 0.05, -1, 1); };
   function move(dt) {
-    const S = G.S; if (S.phase === 'pad') smoke(dt); if (!G.go || G.pause || G.over || S.phase === 'end') return; if (!speeds().includes(G.speed)) G.speed = S.on || !A.coasting(S) ? Math.min(G.speed, 10) : 10;
-    if (!S.on && G.speed === 4 && A.coasting(S)) G.speed = 10; if (S.on && G.speed > 10) G.speed = 10;
-    const hand = clamp((G.keys.right ? 1 : 0) - (G.keys.left ? 1 : 0) + G.touch + (G.pad || 0), -1, 1); if (!G.auto) S.cmd.turn = hand; if (hand && G.speed > 10) G.speed = 10;
-    let w = G.speed; const t0 = S.t + S.count;
-    if (G.ex === 'higher') { // time stops running fast 40 s before the top, so that nobody misses it
-      const L = A.look(S), left = L.apo - L.peri > 20000 ? A.toTop(S) - 40 : Infinity; if (G.auto) w = G.speed = S.on ? 4 : left < 1 || left === Infinity ? 1 : 100; if (w > 1 && left > 0 && left < dt * w) { w = Math.max(1, left / dt); G.speed = 1; } if (S.on && w > 4) w = G.speed = 4;
-    }
-    if (G.ex === 'home') { const l = A.look(S); if (G.auto) w = G.speed = S.on ? 4 : A.coasting(S) && S.k ? 100 : S.k ? (l.h < 150 ? 1 : 10) : 1; if (!G.low && l.h < 135000) { G.low = true; G.org = l.up - A.OMP * S.t; G.path = [[0, l.h / 1000]]; } if (S.k && w > 10 && l.h - 135000 < Math.max(0, -l.vr) * dt * w) w = G.speed = 10; }
-    G.k = A.advance(S, dt, w, G.auto ? demo[G.ex] || A.pilot : null); const ft = S.t + S.count - t0; if (G.auto && S.seen && !back() && G.ex !== 'higher') { G.auto = false; S.cmd.turn = 0; }
-    if (S.phase !== 'pad') smoke(Math.min(ft, 1)); if (S.count || S.t) G.arm += (1 - G.arm) * (1 - Math.exp(-dt * 1.6)); const L = A.look(S), a = R * A.wrap(L.up - A.OMP * S.t - G.org), z = G.path[G.path.length - 1]; if ((!S.seen || G.low) && (!back() || G.low || G.ex === 'land') && Math.hypot(a - z[0], L.h / 1000 - z[1]) > (G.ex === 'land' ? 0.3 : 1.5)) G.path.push([a, L.h / 1000]);
-    const ease = 1 - Math.exp(-dt * 0.8); G.aim += (mid() - G.aim) * ease; G.near += ((S.open ? 3.7 : G.ex === 'land' ? (L.h < 1500 ? 1.15 : 0.9) : S.k && S.t - S.sepT > 8 ? 0.55 : 1) - G.near) * ease; look();
+    const S = G.S; if (G.want) { const e = 1 - Math.exp(-dt * 3); G.shift += (G.want[0] - G.shift) * e; G.fit += (G.want[1] - G.fit) * e; } if (S.phase === 'pad') smoke(dt); if (!G.go && !G.still && !G.hand) G.yaw += dt * 0.025; if (!G.go || G.pause || G.over) return;
+    if (G.wait) { G.wait = Math.max(0.005, G.wait - dt); if (S.phase === 'end') return look(); }
+    const L0 = A.look(S), hand = G.wait ? 0 : clamp((G.keys.right ? 1 : 0) - (G.keys.left ? 1 : 0) + G.touch + (G.pad || 0), -1, 1); if (!G.auto) S.cmd.turn = hand; if (hand && !(S.phase === 'up' && S.help && S.t > S.t1 + 14)) G.ff = false;
+    const a = G.ff || G.auto ? ahead(S, L0) : null; let w = 1; if (a && a[1] > 0.2) w = Math.min(a[0], 1 + a[1] * 2); else if (G.ff) { G.ff = false; if (au && G.sound) chime(true); } G.speed = w += 0; const t0 = S.t + S.count, was = [S.prop[S.k], L0.peri, L0.apo, S.k];
+    if (G.ex === 'home' && !G.low && L0.h < 135000) { G.low = true; G.org = L0.up - A.OMP * S.t; G.path = [[0, L0.h / 1000]]; }
+    G.k = A.advance(S, dt, w, G.wait ? null : G.auto ? demo[G.ex] || A.pilot : w > 1.5 && S.help && S.on && (S.phase === 'push' || G.ex === 'home') && G.ex !== 'higher' ? hold : null); const ft = S.t + S.count - t0; if (G.auto && S.seen && !back() && G.ex !== 'higher') { G.auto = false; S.cmd.turn = 0; }
+    if (S.phase !== 'pad') smoke(Math.min(ft, 1)); if (S.count || S.t) G.arm += (1 - G.arm) * (1 - Math.exp(-dt * 1.6)); const L = A.look(S);
+    if (ft > 0 && was[3] === S.k) { const e = G.rate.fuel === undefined || !S.on ? 1 : 0.15, f = (k, v) => { G.rate[k] = (G.rate[k] || 0) + (v / ft - (G.rate[k] || 0)) * e; }; f('fuel', was[0] - S.prop[S.k]); f('peri', L.peri - was[1]); f('apo', L.apo - was[2]); } else if (was[3] !== S.k) G.rate = {};
+    const d = R * A.wrap(L.up - A.OMP * S.t - G.org), z = G.path[G.path.length - 1]; if ((!S.seen || G.low) && (!back() || G.low || G.ex === 'land') && Math.hypot(d - z[0], L.h / 1000 - z[1]) > (G.ex === 'land' ? 0.3 : 1.5)) G.path.push([d, L.h / 1000]);
+    const roar = G.still ? 0 : (S.thr || 0) * Math.exp(-L.h / 9000) * 0.32 + clamp(L.q / 40000, 0, 1) * 0.16; G.jolt += ((['sat', 'cap'].includes(G.ship.key) ? 0 : roar) - G.jolt) * (1 - Math.exp(-dt * 4));
+    const ease = 1 - Math.exp(-dt * 0.8); G.aim += (mid() - G.aim) * ease; G.near += ((S.open ? 4.2 : G.ex === 'land' ? (L.h < 1500 ? 1.15 : 0.9) : S.k && S.t - S.sepT > 8 ? 0.55 : 1) - G.near) * ease; direct(S, L, dt); news(S, L); look();
   }
   // a game controller: left stick or cross steers, A presses the button, B changes the view, X the time, Start pauses
   let held = {};
   function controller() {
     let g = null; try { for (const x of (navigator.getGamepads && navigator.getGamepads()) || []) if (x && x.connected && x.axes.length > 1) { g = x; break; } } catch (e) { g = null; } if (!g) { G.pad = 0; return; }
     const x = g.axes[0], b = (i) => !!(g.buttons[i] && g.buttons[i].pressed); G.pad = (Math.abs(x) > 0.18 ? x : 0) + (b(15) ? 1 : 0) - (b(14) ? 1 : 0);
-    for (const [i, f] of [[0, () => (el.card.hidden ? press() : el.again.click())], [1, view], [2, faster], [9, pause]]) { if (b(i) && !held[i]) f(); held[i] = b(i); }
+    for (const [i, f] of [[0, () => (el.card.hidden ? press() : el.again.click())], [1, view], [2, skip], [9, pause]]) { if (b(i) && !held[i]) f(); held[i] = b(i); }
   }
   function tick(now) {
     if (!G.run) return; requestAnimationFrame(tick); const raw = now - last, dt = clamp(raw / 1000, 0, 0.1); last = now; if (!gl || gl.isContextLost()) return; G.time += dt;
@@ -504,43 +565,48 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
 
   let root = null;
   const CSS = /*CSS*/'';
+  const ICON = { menu: 'M8 5v14M16 5v14', view: 'M4 8h3l2-3h6l2 3h3v11H4zM12 16.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7z', mute: 'M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5', loud: 'M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.500 4.500 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11', big: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5', small: 'M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5', ff: 'M4 6l7 6-7 6zM13 6l7 6-7 6z', left: 'M15 5l-8 7 8 7', right: 'M9 5l8 7-8 7' };
   function page() {
-    root = document.createElement('div'); root.className = 'rkg'; const b = (k, c = '') => `<button data-e="${k}"${c}></button>`, x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), row = (l, v, r, f = '', w = '') => `<div class="line"${w}><span${typeof l === 'string' ? '>' + x(l) : ` data-e="${l[0]}">`}</span><span data-e="${v}"></span></div><div class="bar${f}"${w}><i data-e="${r}"></i></div>`;
-    root.innerHTML = `<style>${CSS}</style><canvas class="view" tabindex="0" data-e="view" aria-label="${x(t('The rocket, the Earth and the sky. Turn the view with a finger or the mouse.'))}"></canvas><div class="ui" data-e="ui">
-<section class="bars box" aria-label="${x(t('Instruments'))}"><div class="time" data-e="time"></div>${row(t('Height'), 'hv', 'hb')}${row(['sl'], 'vv', 'vb')}${row(['tl'], 'tv', 'tb', ' o')}${row(['fl'], 'fv', 'fb', ' f')}</section>
-<canvas class="map box" data-e="map" role="img" aria-label="${x(t('Map of the flight'))}"></canvas><div class="tell box" data-e="say" role="status"></div>
-<div class="deck"><div class="tools">${b('show')}${b('help')}${b('speed')}${b('viewb')}${b('pause')}${b('restart')}${b('sound')}${b('full')}</div><div class="mid">${b('go', ' class="go"')}<div class="steer"><button class="tilt" data-e="left" aria-label="${x(t('Tilt left'))}">◀</button><canvas class="dial" data-e="dial" role="img" aria-label="${x(t('Direction of the nose'))}"></canvas><button class="tilt" data-e="right" aria-label="${x(t('Tilt right'))}">▶</button></div></div><div class="gap"></div></div>
-<section class="card box first" data-e="intro" hidden><h2 data-e="it"></h2><p data-e="ip"></p><p class="how" data-e="ih"></p><div><button class="go2" data-e="start"></button><button data-e="demo"></button></div></section>
-<section class="card box" data-e="card" role="alert" hidden><h2 data-e="ct"></h2><p data-e="cp"></p><div><button data-e="again"></button><button data-e="on"></button></div></section>
-<section class="card box" data-e="none" hidden><h2>${x(t('No 3D here'))}</h2><p>${x(t('This browser cannot draw in 3D, and the launch needs that.'))}</p></section></div>`;
-    for (const e of root.querySelectorAll('[data-e]')) el[e.dataset.e] = e; cv = el.view; el.viewb.textContent = t('View'); el.restart.textContent = t('Restart'); el.start.textContent = t('Start'); el.demo.textContent = t('Show me');
+    root = document.createElement('div'); root.className = 'rkg'; const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), ic = (k, c = '') => `<svg viewBox="0 0 24 24" aria-hidden="true"${c && ` class="${c}"`}><path d="${ICON[k]}"/></svg>`, row = (l, v, r, k, c = '') => `<div class="v ${k}"><span class="k"${typeof l === 'string' ? '>' + x(l) : ` data-e="${l[0]}">`}</span><b data-e="${v}"></b><div class="line${c}"><i data-e="${r}"></i></div></div>`;
+    root.innerHTML = `<style>${CSS}</style><canvas class="view" tabindex="0" data-e="view" aria-label="${x(t('The rocket, the Earth and the sky. Turn the view with a finger or the mouse.'))}"></canvas><canvas class="hud" data-e="hud" aria-hidden="true"></canvas><div class="ui" data-e="ui">
+<div class="tl"><a class="up" href="#space"><span aria-hidden="true">‹</span> <span data-e="name"></span></a><canvas class="map box" data-e="map" role="img" aria-label="${x(t('Map of the flight'))}" hidden></canvas></div>
+<div class="head" data-e="head"><ol class="stp" data-e="steps"></ol><p class="tell" data-e="say" role="status"></p><div class="toast" data-e="toast" role="status"></div></div><div class="big" data-e="big" aria-hidden="true"></div>
+<div class="icons"><button data-e="sound">${ic('mute', 'a')}${ic('loud', 'b')}</button><button data-e="viewb" aria-label="${x(t('View'))}" title="${x(t('View'))}">${ic('view')}</button><button data-e="full">${ic('big', 'a')}${ic('small', 'b')}</button><button data-e="menu" class="mn" aria-label="${x(t('Pause'))}" title="${x(t('Pause'))}">${ic('menu')}</button></div>
+<div class="dash" data-e="bar"><button class="tilt" data-e="left" aria-label="${x(t('Tilt left'))}">${ic('left')}</button><section class="ins" aria-label="${x(t('Instruments'))}"><div class="v time"><span class="k">${x(t('Time'))}</span><b data-e="time"></b></div>${row(t('Height'), 'hv', 'hb', 'h')}${row(['sl'], 'vv', 'vb', 's')}${row(['tl'], 'tv', 'tb', 'th', ' o')}${row(['fl'], 'fv', 'fb', 'f', ' y')}</section>
+<div class="do"><button class="ff" data-e="ff">${ic('ff')}<span data-e="fft"></span></button><button class="go" data-e="go"></button><span class="auto" data-e="auto" role="status"></span><button data-e="mine">${x(t('Let me fly'))}</button></div><button class="tilt r" data-e="right" aria-label="${x(t('Tilt right'))}">${ic('right')}</button></div>
+<section class="card box first" data-e="intro" hidden><p class="no" data-e="no"></p><h2 data-e="it"></h2><p data-e="ip"></p><p class="how" data-e="ih"></p><div><button class="go2" data-e="start"></button><button data-e="demo"></button></div></section>
+<section class="card box mid" data-e="pcard" role="dialog" aria-label="${x(t('Pause'))}" hidden><h2>${x(t('Pause'))}</h2><div class="stack"><button class="go2" data-e="resume">${x(t('Go on'))}</button><button data-e="restart">${x(t('Start again'))}</button><button data-e="show">${x(t('Show me'))}</button><button data-e="help"><span data-e="helpt"></span></button></div><p class="how">${x(t('With help on, the green gate shows where the nose should point.'))}</p></section>
+<section class="card box last" data-e="card" role="alert" hidden><h2 data-e="ct"></h2><p data-e="cp"></p><div><button data-e="again"></button><button data-e="on"></button></div></section>
+<section class="card box mid" data-e="none" hidden><h2>${x(t('No 3D here'))}</h2><p>${x(t('This browser cannot draw in 3D, and the launch needs that.'))}</p></section></div>`;
+    for (const e of root.querySelectorAll('[data-e]')) el[e.dataset.e] = e; cv = el.view; el.start.textContent = t('Start'); el.demo.textContent = t('Show me');
     cv.addEventListener('webglcontextlost', (e) => { e.preventDefault(); G.pause = true; }); cv.addEventListener('webglcontextrestored', () => { setup(); });
     const K = { ArrowLeft: 'left', ArrowRight: 'right', a: 'left', d: 'right' };
     addEventListener('keydown', (e) => {
       if (!G.run || e.metaKey || e.ctrlKey || e.altKey || (e.target.matches && e.target.matches('input,select,textarea'))) return; const k = K[e.key], c = e.key.toLowerCase();
-      if (k && G.go) { G.keys[k] = true; e.preventDefault(); } else if (e.repeat) return; else if (e.key === ' ' && !(e.target.closest && e.target.closest('button,a'))) { if (el.card.hidden) press(); else el.again.click(); e.preventDefault(); } else if (c === 't') faster(); else if (c === 'p') pause(); else if (c === 'v') view(); else if (c === 'f') fullscreen(); else if (c === 'm') sound(); else if (e.key === 'Escape' && root.classList.contains('max')) fullscreen();
+      if (k && G.go) { G.keys[k] = true; e.preventDefault(); } else if (e.repeat) return; else if (e.key === ' ' && !(e.target.closest && e.target.closest('button,a'))) { if (el.card.hidden) press(); else (el.link || el.again).click(); e.preventDefault(); } else if (c === 't') skip(); else if (c === 'p') pause(); else if (c === 'v') view(); else if (c === 'f') fullscreen(); else if (c === 'm') sound(); else if (e.key === 'Escape') { if (root.classList.contains('max')) fullscreen(); else pause(); }
     });
-    addEventListener('keyup', (e) => { const k = K[e.key]; if (k) G.keys[k] = false; }); addEventListener('blur', () => { G.keys = {}; G.touch = 0; }); document.addEventListener('visibilitychange', () => { if (document.hidden && G.run && G.go && G.S.phase !== 'pad' && !G.over) G.pause = true; if (au && document.hidden) au.ctx.suspend(); else if (au && G.sound) au.ctx.resume(); });
+    addEventListener('keyup', (e) => { const k = K[e.key]; if (k) G.keys[k] = false; }); addEventListener('blur', () => { G.keys = {}; G.touch = 0; }); document.addEventListener('visibilitychange', () => { if (document.hidden && G.run && G.go && G.S.phase !== 'pad' && !G.over && !G.wait) { G.pause = true; panel(); } if (au && document.hidden) au.ctx.suspend(); else if (au && G.sound) au.ctx.resume(); });
     for (const ev of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(ev, () => { if (G.S) panel(); });
     for (const [e, d] of [[el.left, -1], [el.right, 1]]) { e.addEventListener('pointerdown', (ev) => { G.touch = d; e.setPointerCapture(ev.pointerId); ev.preventDefault(); }); for (const k of ['pointerup', 'pointercancel', 'lostpointercapture']) e.addEventListener(k, () => { if (G.touch === d) G.touch = 0; }); e.addEventListener('contextmenu', (ev) => ev.preventDefault()); e.addEventListener('keydown', (ev) => { if (ev.key === ' ' || ev.key === 'Enter') { G.touch = d; ev.preventDefault(); ev.stopPropagation(); } }); e.addEventListener('keyup', () => { if (G.touch === d) G.touch = 0; }); e.addEventListener('blur', () => { if (G.touch === d) G.touch = 0; }); }
-    el.go.onclick = press; el.speed.onclick = faster; el.pause.onclick = pause; el.viewb.onclick = view; el.sound.onclick = sound; el.full.onclick = fullscreen; el.help.onclick = () => { G.help = G.S.help = !G.S.help; panel(); }; el.restart.onclick = () => begin(); el.start.onclick = () => begin(); el.demo.onclick = () => begin(true); el.again.onclick = () => begin(); el.on.onclick = () => { card(''); G.over = ''; G.free = true; panel(); cv.focus({ preventScroll: true }); };
+    const off0 = (f) => () => { f(); cv.focus({ preventScroll: true }); }; // after a click the keys belong to the flight again
+    el.go.onclick = off0(press); el.ff.onclick = off0(skip); el.menu.onclick = pause; el.resume.onclick = pause; el.viewb.onclick = off0(view); el.sound.onclick = off0(sound); el.full.onclick = off0(fullscreen); el.help.onclick = () => { G.help = G.S.help = !G.S.help; panel(); }; el.restart.onclick = () => begin(); el.start.onclick = () => begin(); el.demo.onclick = () => begin(true); el.again.onclick = () => begin(); el.on.onclick = off0(() => { card(''); G.over = ''; G.wait = 0; G.free = true; panel(); });
+    el.mine.onclick = off0(() => { G.auto = false; G.shown = false; G.S.cmd.turn = 0; panel(); }); el.show.onclick = off0(() => { G.pause = false; G.auto = G.shown = G.S.help = true; panel(); });
     el.map.onclick = () => { G.map = G.map === null ? !(G.S.seen || A.look(G.S).peri > 0) : !G.map; panel(); };
-    el.show.onclick = () => { if (G.over || G.free) return begin(true); G.auto = !G.auto; if (G.auto) { G.shown = true; G.S.help = true; } G.S.cmd.turn = 0; panel(); };
     const P2 = new Map(); let pinch = 0; cv.addEventListener('pointerdown', (e) => { P2.set(e.pointerId, [e.clientX, e.clientY]); cv.setPointerCapture(e.pointerId); pinch = 0; }); const off = (e) => { P2.delete(e.pointerId); pinch = 0; }; cv.addEventListener('pointerup', off); cv.addEventListener('pointercancel', off);
     const zoom = (k) => { G.dist = clamp(G.dist * k, 45 * size(), 1200); };
-    cv.addEventListener('pointermove', (e) => { const p = P2.get(e.pointerId); if (!p) return; const dx = e.clientX - p[0], dy = e.clientY - p[1]; P2.set(e.pointerId, [e.clientX, e.clientY]); if (P2.size > 1) { const [a, b] = [...P2.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoom(pinch / d); pinch = d; } else { G.yaw -= dx * 0.006; G.tip = clamp(G.tip + dy * 0.005, -1.4, 1.5); } });
-    cv.addEventListener('wheel', (e) => { zoom(Math.exp(e.deltaY * 0.0012)); e.preventDefault(); }, { passive: false });
+    cv.addEventListener('pointermove', (e) => { const p = P2.get(e.pointerId); if (!p || (e.pointerType === 'touch' && !root.classList.contains('play') && !G.free)) return; const dx = e.clientX - p[0], dy = e.clientY - p[1]; P2.set(e.pointerId, [e.clientX, e.clientY]); if (P2.size > 1) { const [a, b] = [...P2.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoom(pinch / d); pinch = d; } else { G.hand = true; G.yaw -= dx * 0.006; G.tip = clamp(G.tip + dy * 0.005, -1.4, 1.5); } });
+    cv.addEventListener('wheel', (e) => { if (!root.classList.contains('play') && !full()) return; zoom(Math.exp(e.deltaY * 0.0012)); e.preventDefault(); }, { passive: false });
   }
   // Show an exercise inside host. o: ex, title, text, design (for the builder's rocket: o, look), next and change ([address, text]), done(ex)
   function open(host, o) {
     if (!root) page(); if (root.parentNode !== host) host.append(root); G.o0 = o; const key = o.ex + (o.look ? o.look.key : ''); if (G.key === key && G.run) return; G.key = key; G.ex = o.ex; G.free = false; G.o = o.design; G.R = o.ex === 'own' ? (o.look ? PHYS.build(o.design) : PHYS.ROCKET) : null;
     const ship = o.ex === 'home' ? capsule() : o.ex === 'land' ? stage1() : o.ex === 'higher' ? alone() : o.look ? built(G.R, o.look) : G.mine || (G.mine = ours()); G.ship = ship; if (gl) load(); reset(false); G.still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    set(el.it, o.title); set(el.ip, o.text); const steer = !['lift', 'stage', 'higher'].includes(o.ex), touch = matchMedia('(pointer: coarse)').matches; set(el.ih, o.ex === 'lift' ? '' : o.ex === 'land' ? t('With help on, the fins steer by themselves. You only start and stop the engines.') : steer || o.ex === 'stage' ? (touch ? t('Tilt with the two round buttons. The orange button does the rest.') : t('Tilt with the arrow keys ← and →. The space bar presses the orange button.')) : t('The nose already points the right way. You only start and stop the engine, and choose how fast time runs.')); el.ih.hidden = o.ex === 'lift';
-    if (!gl && !setup()) { el.none.hidden = false; el.intro.hidden = true; return; } last = performance.now(); if (!G.run) { G.run = true; requestAnimationFrame(tick); }
+    set(el.it, o.title); set(el.ip, o.text); set(el.name, o.title); set(el.no, o.no || ''); G.placed = false; const steer = !['lift', 'stage', 'higher'].includes(o.ex), touch = matchMedia('(pointer: coarse)').matches; set(el.ih, o.ex === 'lift' ? '' : o.ex === 'land' ? t('With help on, the fins steer by themselves. You only start and stop the engines.') : steer || o.ex === 'stage' ? (touch ? t('Tilt with the two arrows. The orange button does the rest.') : t('Tilt with the arrow keys ← and →. The space bar presses the orange button.')) : t('The nose already points the right way. You only start and stop the engine.')); el.ih.hidden = o.ex === 'lift';
+    if (!gl && !setup()) { el.none.hidden = false; el.intro.hidden = true; return; } last = performance.now(); if (!G.run) { G.run = true; requestAnimationFrame(tick); } setTimeout(near, 60);
   }
   function close() { G.run = false; G.key = ''; if (root) { if (isFull() && document.exitFullscreen) document.exitFullscreen(); cover(false); root.remove(); } if (au) au.ctx.suspend(); }
   // for tests and measuring: fly on by itself to a moment, and time the picture with the graphics chip made to finish each one
-  function fly(to) { G.go = true; card(''); while (G.S.t < to && G.S.phase !== 'end' && !G.S.seen) { A.pilot(G.S); A.step(G.S); if (G.path.length < 3000 && G.S.t % 1 < A.DT) { const L = A.look(G.S); G.path.push([R * A.wrap(L.up - A.OMP * G.S.t), L.h / 1000]); } } G.S.old = null; G.S.cmd.turn = 0; G.arm = 1; G.aim = mid(); G.near = G.S.k && G.S.t - G.S.sepT > 8 ? 0.55 : 1; return G.S.t; }
+  function fly(to) { G.go = true; card(''); while (G.S.t < to && G.S.phase !== 'end' && !G.S.seen) { A.pilot(G.S); A.step(G.S); if (G.path.length < 3000 && G.S.t % 1 < A.DT) { const L = A.look(G.S); G.path.push([R * A.wrap(L.up - A.OMP * G.S.t), L.h / 1000]); } } G.S.old = null; G.S.cmd.turn = 0; G.arm = 1; G.aim = mid(); G.near = G.S.k && G.S.t - G.S.sepT > 8 ? 0.55 : 1; G.told = { off: 1, mach: 1, space: 1, fair: 1, drop1: 1 }; return G.S.t; }
   function probe(n = 40) { const px = new Uint8Array(4), done = () => gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); draw(); done(); const q = performance.now(); for (let i = 0; i < n; i++) { G.time += 0.01; draw(); done(); } return { ms: +((performance.now() - q) / n).toFixed(2), w: cv.width, h: cv.height }; }
-  return { back: B0, open, close, G, EX, demo, verdict, coach, built, alone, fly, probe, scene, matrix, rel, LEVELS };
+  return { back: B0, open, close, G, EX, demo, verdict, coach, built, alone, fly, probe, scene, matrix, rel, LEVELS, el, reset, move, steps, ahead, capsule };
 })();

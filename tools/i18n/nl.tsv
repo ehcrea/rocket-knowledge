@@ -280,7 +280,6 @@ xv2to6	Afremmen: drie
 cn1rki	Eerste trap: vliegt terug en landt
 jfgfkz	Tweede trap
 fl4l6g	Welk onderdeel is dit?
-rccxzi	Bouw je eigen raket
 1kfsuk6	Raketbouwer
 1k8x9z9	Kies brandstof, motoren, trappen en materiaal, en ontdek of je raket een baan om de aarde haalt.
 e93scv	Kies de onderdelen en kijk of je raket een lage baan haalt. Elk getal wordt berekend terwijl je een schuif verplaatst.
@@ -1328,11 +1327,8 @@ l9zyyp	Hij draagt {p} t en vliegt tussen {a} en {b} km hoog. In de laatste trap 
 124s2br	Hij kwam weer naar beneden
 1egpksn	De raket kantelde te ver en viel terug op de grond. Vlieg eerst recht omhoog en kantel dan maar een beetje.
 1ccw1s9	Hij viel terug in de lucht
-i8sibm	Hij ging niet snel genoeg opzij om boven te blijven. Kantel in het begin iets minder, laat lege trappen meteen vallen en houd de neus op het groene teken.
 1rdfk4	Brandstof op
 5j07kb	Hij haalde {v} km/s, maar voor een lage baan is 7,8 nodig. Deze raket kan het niet, zelfs niet met een perfecte vlucht. Verander hem in de raketbouwer.
-at2ccm	Hij is snel genoeg, maar zijn baan loopt nog door de lucht. Houd de neus de volgende keer dichter bij het groene teken.
-1j8bfd2	Met {v} km/s is hij te langzaam om boven te blijven. Houd de neus de volgende keer dichter bij het groene teken, zodat je geen brandstof verspilt.
 1cxkeml	Hij komt niet van zijn plaats
 va0o6q	De motoren duwen zo hard ze kunnen, maar de raket weegt meer dan dat. Er zijn meer motoren nodig, of minder brandstof.
 8edbjt	De klemmen laten niet los
@@ -1344,7 +1340,6 @@ thg4hw	Te vlak
 1ri4ml8	Je wachtte te lang
 1ln1tn8	De raket draagt nu al 40 seconden {a} t lege tanks mee, terwijl er geen motor werkt. Al die tijd remde de zwaartekracht hem af. Laat de trap vallen zodra hij leeg is.
 2vehny	Zijn baan loopt door de lucht
-io25yq	Je duwde achteruit, of omhoog en omlaag. Dan zakt de andere kant van de baan. Richt de neus de kant op waarheen je vliegt, op het groene teken, en duw opnieuw.
 1sylom7	De satelliet kan zijn baan niet meer veranderen. Twee keer kort duwen is genoeg: één keer nu, en één keer een halve ronde later.
 eggax7	Elke seconde komt er 1 m/s bij, en de andere kant van de baan gaat omhoog.
 1hrqkjr	Dat is hoger dan 400 km. Zet de motor uit.
@@ -1352,7 +1347,6 @@ eggax7	Elke seconde komt er 1 m/s bij, en de andere kant van de baan gaat omhoog
 kdwpj	Stop als het hoogste punt op 400 km is.
 1gidkea	Te hoog. Draai om, en duw even achteruit als je aan de lage kant bent.
 1bdrnbw	Start de motor, met de neus de kant op waarheen je vliegt.
-ebjhep	Wacht nu tot je boven bent, een halve ronde verder. Laat de tijd sneller gaan.
 1o99jsv	Je bent boven. Duw nog één keer vooruit.
 ydl46y	Motoren aan. De klemmen houden vast tot ze op volle kracht duwen.
 1gcd68r	Druk op Lanceren.
@@ -1366,7 +1360,6 @@ arrw9q	De brandstof is op.
 jzdi0u	De eerste trap is bijna leeg. Houd je klaar.
 1ccqgy5	Eerst recht omhoog, uit de dikke lucht.
 1quztwu	Nu kantelt hij een beetje, naar het oosten.
-e2da1n	Kantel een beetje naar rechts, naar het groene teken.
 n1ysed	Kantel een beetje naar rechts: ongeveer {d} graden.
 zytbgg	Nu loslaten: de neus volgt de wind, en de zwaartekracht buigt de baan om.
 9vir2h	Houd de neus in de wind: op de witte ring.
@@ -1379,10 +1372,7 @@ tutn3q	Deze trap is leeg: laat hem vallen.
 1kl5wrp	Motor uit. Je bent nog niet in een baan om de aarde.
 16mves1	Je bent in een baan: zet de motor uit!
 vq6y5p	Nu vooral opzij: snelheid houdt je boven, niet hoogte.
-s1f26f	Houd de neus op het groene teken. Nu heb je snelheid nodig.
 1a0k39o	Duw opzij. Zet de motor uit zodra het laagste punt boven 150 km komt.
-39rjx0	Klaar
-1l3cnst	Brandstof, trap {n}
 ck2fkk	{x} × gewicht
 1bicsne	uit
 fhbsli	Lanceren
@@ -1408,15 +1398,10 @@ i3zeah	Instrumenten
 17ovdtu	Opzij
 42v1eh	Kaart van de vlucht
 fy80v3	Kantel naar links
-1ck6btj	Richting van de neus
 144ndlc	Kantel naar rechts
 1lg92qt	Geen 3D hier
 cq45zp	Deze browser kan niet in 3D tekenen, en dat is nodig voor de lancering.
-d45qj0	Opnieuw
-162axyh	Kantel met de twee ronde knoppen. De oranje knop doet de rest.
 h8tqft	Kantel met de pijltjestoetsen ← en →. De spatiebalk drukt op de oranje knop.
-14qwhew	De neus wijst al de goede kant op. Je zet alleen de motor aan en uit, en kiest hoe snel de tijd gaat.
-1wndr63	Lanceer onze raket en vlieg hem zelf naar een baan om de aarde, in zes oefeningen.
 mcz8ft	Opstijgen
 fyq0hq	Lanceer onze raket en laat hem naar 10 km klimmen. Eén knop is genoeg.
 5jqvvo	Kantelen
@@ -1429,12 +1414,10 @@ mamg8p	Vlieg van het lanceerplatform naar een baan om de aarde en zet de motor u
 1hgokhx	Breng een satelliet van 200 km naar 400 km hoogte, met twee keer kort duwen.
 7ueffz	Vlieg met je eigen raket
 dhouur	Lanceer de raket die je in de raketbouwer hebt gemaakt. Haalt hij de baan om de aarde?
-1jpqbvm	Op het lanceerplatform staat “Opzij” al op 0,4 km/s: de aarde draait en neemt de raket mee.
 1ycaqf9	Nieuw hier? Neem deze drie stappen
 usaf7m	Alles op deze site
 1juer2o	Gratis, zonder reclame en zonder tracking. Elke les noemt zijn bronnen.
 8wg7a2	Straalpijplab
-84odjq	Lessen
 nzp4vn	Maak de straalpijp wijder of nauwer, neem de motor mee omhoog door de lucht en kijk hoe de vlam en de stuwkracht veranderen.
 8hy5u7	Grootte van het uiteinde
 h9865g	Straalpijp van onze eerste trap
@@ -1751,7 +1734,6 @@ phaskc	25 t
 1exw0ry	150 °C
 quv0pe	820 °C
 gquxqz	1 m
-1bbjjj4	Acht oefeningen, van de eerste meters tot in een baan en weer terug. Je vliegt met twee pijlen en één knop. Kom je er niet uit, dan vliegt “Laat zien” het voor je.
 14zogjz	Rekenvoorbeeld: de landingsmotor
 150ainn	De trap weegt {m} t met de rest van zijn brandstof, en valt met {v} m/s
 ikg8vz	Eén motor op 70%: {F} kN ÷ {m} t − 9,81 = {a} m/s per seconde
@@ -1774,7 +1756,6 @@ ccmhen	Schip
 1k7424r	De eerste trap is terug
 9mdx3p	Hij landde met {v} km/u, {m} m van het midden van het schip, met nog {f} t brandstof en zuurstof. Nu kan hij weer vliegen.
 1kxgn2x	Hij blijft in zijn baan
-ta6g97	De brandstof is op, en de baan reikt niet tot in de lucht. Draai de motor tegen je vliegrichting in, op het groene teken, voordat je hem start.
 luhie4	Het schild was nog bedekt
 1uttxla	Het hitteschild zit onder de servicemodule. Laat de module los voordat de lucht dik wordt, anders komt de hitte van de verkeerde kant bij de capsule.
 cijtbk	De parachutes scheurden
@@ -1801,7 +1782,6 @@ qnquno	Draai eerst om: de motor moet tegen je vliegrichting in duwen.
 cthcw9	Start nu de motor. Hij neemt een beetje van je snelheid weg.
 3b1ual	Eerst kleine parachutes. Ze maken de capsule langzaam genoeg voor de grote.
 16e9jcu	Drie grote parachutes. Elk is breder dan een tennisbaan lang is.
-bu6ybi	Nu val je naar de lucht toe. Laat de tijd sneller gaan.
 pkyh7r	Hier is de lucht nog zo ijl dat hij bijna niet remt.
 1wos6r7	Het schild gloeit. De capsule helt een beetje en glijdt, en zo remt hij rustig af.
 7p45ib	Nog te snel voor parachutes. Wacht.
@@ -1817,7 +1797,6 @@ vk1npu	De motor regelt zelf zijn stuwkracht, zodat de val bij het dek ophoudt. L
 yvxfc5	Wacht. Te vroeg gestart zou de motor de trap weer optillen.
 nb3zzf	Remmen
 xq0xcg	Schild
-1ps22b8	ongeveer {c} °C
 m8i9we	Open de parachutes
 lnjw38	Laat de servicemodule los
 1qlzg5p	Stop de motoren
@@ -2099,3 +2078,46 @@ ub4g2v	114 km
 uyd4h3	10 km/u
 9vu1m8	368 t
 114nyjw	32 t
+jijaht	Haal een raket uit elkaar, ontdek wat elk onderdeel doet en leer stap voor stap wat ervoor nodig is om de ruimte te bereiken. Vlieg er daarna zelf heen.
+rv5gmr	Lanceer een raket
+y5yehk	Acht oefeningen, van de eerste meters tot in een baan en weer terug. Je vliegt met twee pijlen en één knop, en “Spoel vooruit” kort het wachten in. Kom je er niet uit, dan vliegt “Laat zien” het voor je.
+1hhha0z	Spoel vooruit
+nfwaoa	Letters
+1cxpfm4	Hij ging niet snel genoeg opzij om boven te blijven. Kantel in het begin iets minder, laat lege trappen meteen vallen en houd de neus in de groene poort.
+16sbhdc	Hij is snel genoeg, maar zijn baan loopt nog door de lucht. Houd de neus de volgende keer dichter bij de groene poort.
+7rkqi4	Met {v} km/s is hij te langzaam om boven te blijven. Houd de neus de volgende keer dichter bij de groene poort, zodat je geen brandstof verspilt.
+1nacikc	Je duwde achteruit, of omhoog en omlaag. Dan zakt de andere kant van de baan. Richt de neus de kant op waarheen je vliegt, in de groene poort, en duw opnieuw.
+vrlwlt	De brandstof is op, en de baan reikt niet tot in de lucht. Draai de motor tegen je vliegrichting in, met de neus in de groene poort, voordat je hem start.
+1ac4y3o	Nu val je naar de lucht toe.
+15kufd1	Wacht nu tot je boven bent, een halve ronde verder.
+1yo5n9	Kantel een beetje naar rechts, naar de groene poort.
+1vthb29	Houd de neus in de groene poort. Nu heb je snelheid nodig.
+132ip5p	Trap afwerpen
+1legqnw	Klim naar 10 km
+1lhe5e3	Tot de trap leeg is
+1n5tdu	Haal 4 km/s
+1dkji4n	Eerste duw
+lr1l1m	Halve ronde
+13lrnjn	Tweede duw
+5dm79f	Omdraaien
+tgexn4	Remmen
+khaqj1	Module afwerpen
+11l0lkh	Door de lucht
+1qvj8yp	Eerste keer remmen
+1u26zek	Landen
+1olgrcj	Los van de grond!
+1u11f78	Sneller dan het geluid
+si8gf5	100 km hoog: je bent in de ruimte
+y25t4w	De lege trap is los
+bbmgv2	De neuskegel valt weg
+1svvbra	De servicemodule is los
+18v540q	De eerste lucht
+1mmulw8	Het schild gloeit bij 1.000 °C
+180m9ys	Parachutes!
+3zagpo	De poten klappen uit
+68aeum	Vliegt vanzelf, tijd ×{n}
+1wqz5gu	Vliegt vanzelf
+1gdsyl2	Met hulp aan laat de groene poort zien waarheen de neus moet wijzen.
+dybyww	Kantel met de twee pijlen. De oranje knop doet de rest.
+4in94f	De neus wijst al de goede kant op. Je zet alleen de motor aan en uit.
+ey43ad	Lanceer onze raket, vlieg hem naar een baan om de aarde en breng hem thuis, in acht oefeningen.

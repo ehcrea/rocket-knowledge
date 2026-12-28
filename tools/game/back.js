@@ -77,7 +77,7 @@ const BACK = ((PHYS, A) => {
   const DIP = 50000; // braking from 400 km: aim for a lowest point 50 km up
   function pilot(S) {
     const L = look(S), n = next(S);
-    if (S.kind === 'home') { const e = wrap(back(L) - S.hold); S.cmd.turn = Math.abs(e) < 0.004 ? 0 : clamp(e / 0.05, -1, 1); if (!S.k) { if (n === 'engine' && S.on !== (L.peri > DIP && Math.abs(e) < 0.05)) act.engine(S); if (n === 'drop' && !S.on && L.h < 300000) act.drop(S); } else if (n === 'chute' && L.h < 8000 && L.V < 250) act.chute(S); return; }
+    if (S.kind === 'home') { const e = wrap(back(L) - S.hold); S.cmd.turn = Math.abs(e) < 0.004 ? 0 : clamp(e / 0.05, -1, 1); if (!S.k) { if (n === 'engine' && S.on !== (L.peri > DIP && Math.abs(e) < 0.05)) act.engine(S); if (n === 'drop' && !S.on && (S.rest = (S.rest || 0) + A.DT) > 4) act.drop(S); } else if (n === 'chute' && L.h < 8000 && L.V < 250) act.chute(S); return; }
     S.cmd.turn = 0; const want = high(L) ? L.h < 65000 && !S.did : S.on || (L.h < 6000 && stops(S, 0.7) < 20); if (high(L) && S.on && L.V < SLOW) S.did = true; if (n && S.on !== !!(want && !(high(L) && S.did))) act.engine(S);
   }
   const SLOW = 1050;

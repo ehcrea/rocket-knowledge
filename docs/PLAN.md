@@ -310,3 +310,17 @@ a launch, and Turkish space terms (find an official word list, as DHMİ's was fo
 - **Not checked:** a person flying it, a real phone, a real game controller, how the sound sounds, native speakers.
 - **Checked in a browser on this Mac:** both exercises flown to a good landing by a script with key events; four languages, wide and phone size; reduced motion; offline. Drawing takes as long as in the published version (compared side by side on a busy Mac).
 - **Left for later:** exercises 9 (dock) and 10 (Moon), and the other later pages and lessons.
+
+## Session 9: result (28 December 2026)
+
+A review of the interface, asked for by the owner, who saw many glitches in "Let's go to space!".
+
+- **What was wrong in the game:** eight equal grey buttons and a dial covered the lower half; two exercises were almost black; "Show me" of "Come home" waited about a quarter of an hour; messages and the last card covered the craft and the instruments; the player had to manage time; nothing showed progress.
+- **The game now:** one orange button for the next action, two arrows when they are needed, a ring round the craft with a green gate instead of the dial, numbered steps, one line of advice, short messages at milestones, a camera that keeps the craft clear of the instruments, "Skip ahead" that stops by itself before the next decision, and a pause card.
+- **What was wrong on the site:** cards with nothing but text, a front page that hardly showed the game, a quiz that opened empty, one endless glossary column.
+- **The site now:** pictures on the cards (`tools/pics.mjs`), a front page that leads with the launch, a glossary with letters and columns, a quiz that starts at once.
+- **Lost connections:** when a script failed to arrive, the page stayed on its plain text, or a lesson had no picture. `RK_GET` tries up to four times.
+- **Tests:** `play.test.mjs` runs "Show me" of seven exercises on the page's own clock: success, no step back, under 170 s, no more than 25 s without anything new.
+- **Checked in a browser on this Mac:** four languages, wide, upright and sideways phone size; overlaps and cut-off text; reduced motion; offline; every third script request cut off. Drawing takes as long as in the published version.
+- **Not checked:** a person flying it, a real phone, a real game controller, how the sound sounds, native speakers.
+- **Still long:** the history page.

@@ -280,7 +280,6 @@ xv2to6	Abbremsen: drei
 cn1rki	Erste Stufe: fliegt zurück und landet
 jfgfkz	Zweite Stufe
 fl4l6g	Welches Teil ist das?
-rccxzi	Bau deine eigene Rakete
 1kfsuk6	Raketenbaukasten
 1k8x9z9	Wähle Brennstoff, Triebwerke, Stufen und Material und finde heraus, ob deine Rakete die Umlaufbahn erreicht.
 e93scv	Wähle die Teile und sieh, ob deine Rakete eine niedrige Umlaufbahn erreicht. Jede Zahl wird berechnet, während du einen Regler bewegst.
@@ -1328,11 +1327,8 @@ l9zyyp	Sie trägt {p} t und fliegt zwischen {a} und {b} km hoch. In ihrer letzte
 124s2br	Sie kam wieder herunter
 1egpksn	Die Rakete kippte zu weit und fiel zurück auf den Boden. Flieg zuerst gerade nach oben und kipp sie dann nur ein wenig.
 1ccw1s9	Sie fiel in die Luft zurück
-i8sibm	Sie war zur Seite nicht schnell genug, um oben zu bleiben. Kipp sie am Anfang etwas weniger, wirf leere Stufen sofort ab und halte die Nase auf der grünen Marke.
 1rdfk4	Kein Brennstoff mehr
 5j07kb	Sie kam auf {v} km/s, aber für eine niedrige Umlaufbahn braucht es 7,8. Diese Rakete schafft es nicht, nicht einmal mit einem perfekten Flug. Ändere sie im Raketenbaukasten.
-at2ccm	Sie ist schnell genug, aber ihre Bahn führt noch durch die Luft. Halte die Nase beim nächsten Mal näher an der grünen Marke.
-1j8bfd2	Mit {v} km/s ist sie zu langsam, um oben zu bleiben. Halte die Nase beim nächsten Mal näher an der grünen Marke, damit kein Brennstoff verschwendet wird.
 1cxkeml	Sie bewegt sich nicht
 va0o6q	Die Triebwerke schieben, so stark sie können, aber die Rakete wiegt mehr. Sie braucht mehr Triebwerke oder weniger Brennstoff.
 8edbjt	Die Klammern lassen nicht los
@@ -1344,7 +1340,6 @@ thg4hw	Zu flach
 1ri4ml8	Du hast zu lange gewartet
 1ln1tn8	Seit 40 Sekunden schleppt die Rakete {a} t leere Tanks mit, ohne dass ein Triebwerk läuft. Die ganze Zeit hat die Schwerkraft sie gebremst. Wirf die Stufe ab, sobald sie leer ist.
 2vehny	Seine Bahn führt durch die Luft
-io25yq	Du hast nach hinten geschoben, oder nach oben und unten. Das senkt die andere Seite der Umlaufbahn. Richte die Nase dorthin, wohin du fliegst, auf die grüne Marke, und schieb noch einmal.
 1sylom7	Der Satellit kann seine Umlaufbahn nicht mehr ändern. Zwei kurze Schübe reichen: einer jetzt und einer eine halbe Runde später.
 eggax7	Jede Sekunde bringt 1 m/s mehr, und die andere Seite der Umlaufbahn steigt.
 1hrqkjr	Das ist höher als 400 km. Stopp das Triebwerk.
@@ -1352,7 +1347,6 @@ eggax7	Jede Sekunde bringt 1 m/s mehr, und die andere Seite der Umlaufbahn steig
 kdwpj	Stopp, wenn der höchste Punkt 400 km erreicht.
 1gidkea	Zu hoch. Dreh dich um und schieb kurz nach hinten, wenn du auf der niedrigen Seite bist.
 1bdrnbw	Starte das Triebwerk, mit der Nase in Flugrichtung.
-ebjhep	Warte jetzt, bis du oben bist, eine halbe Runde weiter. Lass die Zeit schneller laufen.
 1o99jsv	Du bist oben. Schieb noch einmal nach vorn.
 ydl46y	Triebwerke an. Die Klammern halten, bis sie mit voller Kraft schieben.
 1gcd68r	Drück auf Start.
@@ -1366,7 +1360,6 @@ arrw9q	Der Brennstoff ist leer.
 jzdi0u	Die erste Stufe ist fast leer. Mach dich bereit.
 1ccqgy5	Zuerst gerade nach oben, aus der dichten Luft.
 1quztwu	Jetzt kippt sie ein wenig nach Osten.
-e2da1n	Kipp sie ein wenig nach rechts, zur grünen Marke.
 n1ysed	Kipp sie ein wenig nach rechts: etwa {d} Grad.
 zytbgg	Jetzt loslassen: Die Nase folgt dem Wind, und die Schwerkraft krümmt die Bahn.
 9vir2h	Halte die Nase im Wind: auf dem weißen Ring.
@@ -1379,10 +1372,7 @@ tutn3q	Diese Stufe ist leer: Wirf sie ab.
 1kl5wrp	Triebwerk aus. Du bist noch nicht in der Umlaufbahn.
 16mves1	Du bist in der Umlaufbahn: Stopp das Triebwerk!
 vq6y5p	Jetzt vor allem zur Seite: Tempo hält dich oben, nicht Höhe.
-s1f26f	Halte die Nase auf der grünen Marke. Jetzt brauchst du Tempo.
 1a0k39o	Schieb zur Seite. Stopp das Triebwerk, sobald der tiefste Punkt über 150 km liegt.
-39rjx0	Bereit
-1l3cnst	Brennstoff, Stufe {n}
 ck2fkk	{x} × Gewicht
 1bicsne	aus
 fhbsli	Start
@@ -1408,15 +1398,10 @@ i3zeah	Instrumente
 17ovdtu	Zur Seite
 42v1eh	Karte des Flugs
 fy80v3	Nach links kippen
-1ck6btj	Richtung der Nase
 144ndlc	Nach rechts kippen
 1lg92qt	Kein 3D hier
 cq45zp	Dieser Browser kann nicht in 3D zeichnen, und das braucht der Start.
-d45qj0	Neustart
-162axyh	Kipp mit den zwei runden Knöpfen. Den Rest macht der orange Knopf.
 h8tqft	Kipp mit den Pfeiltasten ← und →. Die Leertaste drückt den orangen Knopf.
-14qwhew	Die Nase zeigt schon in die richtige Richtung. Du startest und stoppst nur das Triebwerk und bestimmst, wie schnell die Zeit läuft.
-1wndr63	Starte unsere Rakete und flieg sie selbst in die Umlaufbahn, in sechs Übungen.
 mcz8ft	Abheben
 fyq0hq	Starte unsere Rakete und lass sie auf 10 km steigen. Ein Knopf genügt.
 5jqvvo	Kippen
@@ -1429,12 +1414,10 @@ mamg8p	Flieg von der Startrampe in die Umlaufbahn und stopp das Triebwerk. Warum
 1hgokhx	Bring einen Satelliten mit zwei kurzen Schüben von 200 km auf 400 km.
 7ueffz	Flieg deine eigene Rakete
 dhouur	Starte die Rakete, die du im Raketenbaukasten gebaut hast. Erreicht sie die Umlaufbahn?
-1jpqbvm	Auf der Startrampe zeigt „Zur Seite“ schon 0,4 km/s: Die Erde dreht sich und nimmt die Rakete mit.
 1ycaqf9	Neu hier? Geh diese drei Schritte
 usaf7m	Alles auf dieser Seite
 1juer2o	Kostenlos, ohne Werbung und ohne Tracking. Jede Lektion nennt ihre Quellen.
 8wg7a2	Düsenlabor
-84odjq	Lektionen
 nzp4vn	Mach die Düse weiter oder enger, nimm das Triebwerk mit nach oben durch die Luft und sieh, wie sich Flamme und Schub ändern.
 8hy5u7	Größe des Düsenendes
 h9865g	Düse unserer ersten Stufe
@@ -1751,7 +1734,6 @@ phaskc	25 t
 1exw0ry	150 °C
 quv0pe	820 °C
 gquxqz	1 m
-1bbjjj4	Acht Übungen, von den ersten Metern bis in die Umlaufbahn und wieder zurück. Du fliegst mit zwei Pfeilen und einem Knopf. Wenn du nicht weiterkommst, fliegt „Zeig es mir“ für dich.
 14zogjz	Rechenbeispiel: das Landetriebwerk
 150ainn	Die Stufe wiegt mit dem Rest ihres Treibstoffs {m} t und fällt mit {v} m/s
 ikg8vz	Ein Triebwerk bei 70 %: {F} kN ÷ {m} t − 9,81 = {a} m/s in jeder Sekunde
@@ -1774,7 +1756,6 @@ ccmhen	Schiff
 1k7424r	Die erste Stufe ist zurück
 9mdx3p	Sie setzte mit {v} km/h auf, {m} m von der Mitte des Schiffs, mit {f} t Brennstoff und Sauerstoff übrig. Jetzt kann sie wieder fliegen.
 1kxgn2x	Sie bleibt in der Umlaufbahn
-ta6g97	Der Treibstoff ist leer, und die Umlaufbahn reicht nicht bis in die Luft hinab. Drehe das Triebwerk gegen die Flugrichtung, auf die grüne Marke, bevor du es startest.
 luhie4	Der Schild war noch verdeckt
 1uttxla	Der Hitzeschild sitzt unter dem Servicemodul. Wirf das Modul ab, bevor die Luft dicht wird, sonst erreicht die Hitze die Kapsel von der falschen Seite.
 cijtbk	Die Fallschirme sind gerissen
@@ -1801,7 +1782,6 @@ qnquno	Dreh dich erst um: Das Triebwerk muss gegen die Flugrichtung drücken.
 cthcw9	Starte jetzt das Triebwerk. Es nimmt dir ein wenig Geschwindigkeit.
 3b1ual	Erst kleine Fallschirme. Sie machen die Kapsel langsam genug für die großen.
 16e9jcu	Drei große Fallschirme. Jeder ist breiter, als ein Tennisplatz lang ist.
-bu6ybi	Jetzt fällst du auf die Luft zu. Lass die Zeit schneller laufen.
 pkyh7r	Hier ist die Luft noch so dünn, dass sie kaum bremst.
 1wos6r7	Der Schild glüht. Die Kapsel neigt sich ein wenig und gleitet, und so bremst sie sanft.
 7p45ib	Noch zu schnell für Fallschirme. Warte.
@@ -1817,7 +1797,6 @@ vk1npu	Das Triebwerk regelt seinen Schub selbst, sodass der Fall am Deck endet. 
 yvxfc5	Warte. Zu früh gestartet, würde das Triebwerk die Stufe wieder anheben.
 nb3zzf	Bremsen
 xq0xcg	Schild
-1ps22b8	etwa {c} °C
 m8i9we	Fallschirme öffnen
 lnjw38	Servicemodul abwerfen
 1qlzg5p	Triebwerke stoppen
@@ -2099,3 +2078,46 @@ ub4g2v	114 km
 uyd4h3	10 km/h
 9vu1m8	368 t
 114nyjw	32 t
+jijaht	Nimm eine Rakete auseinander, finde heraus, was jedes Teil macht, und lerne Schritt für Schritt, was man braucht, um ins All zu kommen. Dann flieg selbst hin.
+rv5gmr	Starte eine Rakete
+y5yehk	Acht Übungen, von den ersten Metern bis in die Umlaufbahn und wieder zurück. Du fliegst mit zwei Pfeilen und einem Knopf, und „Vorspulen“ verkürzt das Warten. Wenn du nicht weiterkommst, fliegt „Zeig es mir“ für dich.
+1hhha0z	Vorspulen
+nfwaoa	Buchstaben
+1cxpfm4	Sie war zur Seite nicht schnell genug, um oben zu bleiben. Kipp sie am Anfang etwas weniger, wirf leere Stufen sofort ab und halte die Nase im grünen Tor.
+16sbhdc	Sie ist schnell genug, aber ihre Bahn führt noch durch die Luft. Halte die Nase beim nächsten Mal näher am grünen Tor.
+7rkqi4	Mit {v} km/s ist sie zu langsam, um oben zu bleiben. Halte die Nase beim nächsten Mal näher am grünen Tor, damit kein Brennstoff verschwendet wird.
+1nacikc	Du hast nach hinten geschoben, oder nach oben und unten. Das senkt die andere Seite der Umlaufbahn. Richte die Nase dorthin, wohin du fliegst, ins grüne Tor, und schieb noch einmal.
+vrlwlt	Der Treibstoff ist leer, und die Umlaufbahn reicht nicht bis in die Luft hinab. Drehe das Triebwerk gegen die Flugrichtung, mit der Nase im grünen Tor, bevor du es startest.
+1ac4y3o	Jetzt fällst du auf die Luft zu.
+15kufd1	Warte jetzt, bis du oben bist, eine halbe Runde weiter.
+1yo5n9	Kipp sie ein wenig nach rechts, zum grünen Tor.
+1vthb29	Halte die Nase im grünen Tor. Jetzt brauchst du Tempo.
+132ip5p	Stufe abwerfen
+1legqnw	Steig auf 10 km
+1lhe5e3	Bis die Stufe leer ist
+1n5tdu	Erreiche 4 km/s
+1dkji4n	Erster Schub
+lr1l1m	Halbe Runde
+13lrnjn	Zweiter Schub
+5dm79f	Umdrehen
+tgexn4	Bremsen
+khaqj1	Modul abwerfen
+11l0lkh	Durch die Luft
+1qvj8yp	Erstes Bremsen
+1u26zek	Landen
+1olgrcj	Abgehoben!
+1u11f78	Schneller als der Schall
+si8gf5	100 km hoch: Du bist im All
+y25t4w	Die leere Stufe ist weg
+bbmgv2	Die Nutzlastverkleidung fällt ab
+1svvbra	Das Servicemodul ist weg
+18v540q	Die erste Luft
+1mmulw8	Der Schild glüht bei 1.000 °C
+180m9ys	Fallschirme!
+3zagpo	Die Beine klappen aus
+68aeum	Fliegt von selbst, Zeit ×{n}
+1wqz5gu	Fliegt von selbst
+1gdsyl2	Mit eingeschalteter Hilfe zeigt das grüne Tor, wohin die Nase zeigen soll.
+dybyww	Kipp mit den zwei Pfeilen. Den Rest macht der orange Knopf.
+4in94f	Die Nase zeigt schon in die richtige Richtung. Du startest und stoppst nur das Triebwerk.
+ey43ad	Starte unsere Rakete, flieg sie in die Umlaufbahn und bring sie nach Hause, in acht Übungen.

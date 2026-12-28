@@ -2,9 +2,7 @@
 // opens a model. model3d.py fills in the files and, for each model, its family and its last peel step.
 const H3D = (() => {
   const FILES = /*FILES*/, IDS = /*IDS*/, got = {}, busy = {}; let core = null;
-  const get = (f) => got[f] || (got[f] = new Promise((ok, no) => {
-    const s = document.createElement('script'); s.src = (window.RK_BASE || '../../') + FILES[f]; s.onload = ok; s.onerror = no; document.head.appendChild(s);
-  }));
+  const get = (f) => got[f] || (got[f] = grab(FILES[f]));
   const ready = (id) => !!core && core.has(id);
   function load(id) {
     const fam = IDS[id][0];

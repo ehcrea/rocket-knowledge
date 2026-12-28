@@ -280,7 +280,6 @@ xv2to6	Yavaşlama: üçü
 cn1rki	Birinci kademe: geri uçar ve iner
 jfgfkz	İkinci kademe
 fl4l6g	Bu hangi parça?
-rccxzi	Kendi roketini yap
 1kfsuk6	Roket yapıcı
 1k8x9z9	Yakıtı, motorları, kademeleri ve malzemeyi seç; roketin yörüngeye ulaşıyor mu, gör.
 e93scv	Parçaları seç ve roketinin alçak yörüngeye ulaşıp ulaşamadığını gör. Bir kaydırıcıyı oynattıkça bütün sayılar yeniden hesaplanır.
@@ -1328,11 +1327,8 @@ l9zyyp	{p} t yük taşıyor ve {a} ile {b} km arasında uçuyor. Son kademesinde
 124s2br	Geri düştü
 1egpksn	Roket fazla eğildi ve yere düştü. Önce dümdüz yukarı uç, sonra yalnızca biraz eğ.
 1ccw1s9	Havaya geri düştü
-i8sibm	Yukarıda kalacak kadar hızlı yana uçmuyordu. Başta biraz daha az eğ, boş kademeleri hemen bırak ve burnu yeşil işarette tut.
 1rdfk4	Yakıt bitti
 5j07kb	{v} km/s hıza ulaştı, ama alçak yörünge için 7,8 gerekir. Bu roket, kusursuz bir uçuşla bile bunu başaramaz. Onu Roket yapıcıda değiştir.
-at2ccm	Yeterince hızlı, ama yolu hâlâ havanın içine giriyor. Bir dahaki sefere burnu yeşil işarete daha yakın tut.
-1j8bfd2	{v} km/s, yukarıda kalmak için çok yavaş. Bir dahaki sefere burnu yeşil işarete daha yakın tut ki yakıt boşa gitmesin.
 1cxkeml	Yerinden kıpırdamıyor
 va0o6q	Motorlar var gücüyle itiyor, ama roketin ağırlığı bundan fazla. Daha çok motor ya da daha az yakıt gerekiyor.
 8edbjt	Kelepçeler bırakmıyor
@@ -1344,7 +1340,6 @@ thg4hw	Fazla yatık
 1ri4ml8	Çok bekledin
 1ln1tn8	Roket 40 saniyedir hiçbir motor çalışmadan {a} t boş depo taşıyor. Yerçekimi onu bu süre boyunca yavaşlattı. Kademeyi boşalır boşalmaz bırak.
 2vehny	Yörüngesi havaya giriyor
-io25yq	Geriye doğru ya da yukarı aşağı ittin. Bu, yörüngenin öbür tarafını alçaltır. Burnu uçtuğun yöne, yeşil işarete çevir ve yeniden it.
 1sylom7	Uydu artık yörüngesini değiştiremez. İki kısa itiş yeter: biri şimdi, biri de yarım tur sonra.
 eggax7	Her saniye 1 m/s ekler ve yörüngenin öbür tarafı yükselir.
 1hrqkjr	Bu 400 km’den yüksek. Motoru durdur.
@@ -1352,7 +1347,6 @@ eggax7	Her saniye 1 m/s ekler ve yörüngenin öbür tarafı yükselir.
 kdwpj	En yüksek nokta 400 km’ye ulaşınca durdur.
 1gidkea	Fazla yüksek. Geri dön ve alçak taraftayken kısa süre geriye doğru it.
 1bdrnbw	Burun uçtuğun yöne bakarken motoru çalıştır.
-ebjhep	Şimdi tepeye varana kadar, yarım tur bekle. Zamanı hızlandır.
 1o99jsv	Tepedesin. Bir kez daha ileri it.
 ydl46y	Motorlar çalışıyor. Tam güce ulaşana kadar kelepçeler roketi tutuyor.
 1gcd68r	Fırlat düğmesine bas.
@@ -1366,7 +1360,6 @@ arrw9q	Yakıt bitti.
 jzdi0u	Birinci kademe neredeyse boş. Hazır ol.
 1ccqgy5	Önce dümdüz yukarı, yoğun havanın dışına.
 1quztwu	Şimdi biraz doğuya eğiliyor.
-e2da1n	Biraz sağa, yeşil işarete doğru eğ.
 n1ysed	Biraz sağa eğ: yaklaşık {d} derece.
 zytbgg	Şimdi dokunma: burun rüzgârı izliyor, yerçekimi yolu büküyor.
 9vir2h	Burnu rüzgârda, beyaz halkanın üstünde tut.
@@ -1379,10 +1372,7 @@ tutn3q	Bu kademe boşaldı: bırak.
 1kl5wrp	Motor kapalı. Henüz yörüngede değilsin.
 16mves1	Yörüngedesin: motoru durdur!
 vq6y5p	Şimdi daha çok yana: seni yukarıda tutan yükseklik değil, hızdır.
-s1f26f	Burnu yeşil işarette tut. Artık gereken şey hız.
 1a0k39o	Yana doğru it. En alçak nokta 150 km’yi geçince motoru durdur.
-39rjx0	Hazır
-1l3cnst	Yakıt, kademe {n}
 ck2fkk	{x} × ağırlık
 1bicsne	kapalı
 fhbsli	Fırlat
@@ -1408,15 +1398,10 @@ i3zeah	Göstergeler
 17ovdtu	Yana doğru
 42v1eh	Uçuşun haritası
 fy80v3	Sola eğ
-1ck6btj	Burnun yönü
 144ndlc	Sağa eğ
 1lg92qt	Burada 3B yok
 cq45zp	Bu tarayıcı 3B çizemiyor, oysa fırlatma için bu gerekli.
-d45qj0	Baştan
-162axyh	İki yuvarlak düğmeyle eğ. Gerisini turuncu düğme yapar.
 h8tqft	← ve → ok tuşlarıyla eğ. Boşluk tuşu turuncu düğmeye basar.
-14qwhew	Burun zaten doğru yöne bakıyor. Sen yalnızca motoru çalıştırıp durduruyor ve zamanın ne kadar hızlı akacağını seçiyorsun.
-1wndr63	Roketimizi fırlat ve altı alıştırmada kendin yörüngeye uçur.
 mcz8ft	Kalkış
 fyq0hq	Roketimizi fırlat ve 10 km’ye kadar yükselmesine izin ver. Tek düğme yeter.
 5jqvvo	Eğilme
@@ -1429,12 +1414,10 @@ mamg8p	Rampadan yörüngeye uç ve motoru durdur. Neden düşmüyorsun?
 1hgokhx	Bir uyduyu iki kısa itişle 200 km’den 400 km’ye çıkar.
 7ueffz	Kendi roketini uçur
 dhouur	Roket yapıcıda yaptığın roketi fırlat. Yörüngeye ulaşıyor mu?
-1jpqbvm	Rampada “Yana doğru” zaten 0,4 km/s gösterir: Dünya döner ve roketi de birlikte taşır.
 1ycaqf9	Yeni misin? Şu üç adımı izle
 usaf7m	Bu sitedeki her şey
 1juer2o	Ücretsiz, reklamsız ve takipsiz. Her ders kaynaklarını gösterir.
 8wg7a2	Lüle laboratuvarı
-84odjq	Dersler
 nzp4vn	Lüleyi genişlet ya da daralt, motoru havanın içinde yukarı çıkar ve alevle itkinin nasıl değiştiğini izle.
 8hy5u7	Lüle ucunun büyüklüğü
 h9865g	Birinci kademe lülemiz
@@ -1751,7 +1734,6 @@ phaskc	25 t
 1exw0ry	150 °C
 quv0pe	820 °C
 gquxqz	1 m
-1bbjjj4	Sekiz alıştırma: ilk metrelerden yörüngeye ve geri. İki ok ve bir düğmeyle uçarsın. Takılırsan “Bana göster” senin yerine uçar.
 14zogjz	Çözümlü örnek: iniş motoru
 150ainn	Kademe, kalan yakıtıyla birlikte {m} t ağırlığında ve {v} m/s hızla düşüyor
 ikg8vz	Tek motor, %70 güçte: {F} kN ÷ {m} t − 9,81 = her saniye {a} m/s
@@ -1774,7 +1756,6 @@ ccmhen	Gemi
 1k7424r	Birinci kademe geri döndü
 9mdx3p	{v} km/sa hızla, geminin ortasından {m} m uzağa kondu; içinde {f} t yakıt ve oksijen kaldı. Artık yeniden uçabilir.
 1kxgn2x	Yörüngede kaldı
-ta6g97	Yakıt bitti ve yörünge havaya kadar inmiyor. Motoru çalıştırmadan önce onu uçuş yönünün tersine, yeşil işarete çevir.
 luhie4	Kalkan hâlâ kapalıydı
 1uttxla	Isı kalkanı servis modülünün altında. Hava yoğunlaşmadan modülü bırak; yoksa ısı kapsüle yanlış taraftan ulaşır.
 cijtbk	Paraşütler yırtıldı
@@ -1801,7 +1782,6 @@ qnquno	Önce dön: motor, uçuş yönünün tersine itmeli.
 cthcw9	Şimdi motoru çalıştır. Hızının birazını alır.
 3b1ual	Önce küçük paraşütler. Kapsülü, büyüklerin açılabileceği kadar yavaşlatırlar.
 16e9jcu	Üç büyük paraşüt. Her birinin genişliği bir tenis kortunun boyundan fazla.
-bu6ybi	Artık havaya doğru düşüyorsun. Zamanı hızlandır.
 pkyh7r	Burada hava hâlâ o kadar ince ki neredeyse hiç yavaşlatmıyor.
 1wos6r7	Kalkan parlıyor. Kapsül biraz yatık durup süzülüyor, böylece yumuşakça yavaşlıyor.
 7p45ib	Paraşütler için hâlâ çok hızlı. Bekle.
@@ -1817,7 +1797,6 @@ vk1npu	Motor, düşüş tam güvertede bitsin diye itkisini kendi ayarlar. Açı
 yvxfc5	Bekle. Çok erken çalışırsa motor kademeyi yeniden yukarı kaldırır.
 nb3zzf	Fren
 xq0xcg	Kalkan
-1ps22b8	yaklaşık {c} °C
 m8i9we	Paraşütleri aç
 lnjw38	Servis modülünü bırak
 1qlzg5p	Motorları durdur
@@ -2099,3 +2078,46 @@ ub4g2v	114 km
 uyd4h3	10 km/sa
 9vu1m8	368 t
 114nyjw	32 t
+jijaht	Bir roketi parçalarına ayır, her parçanın ne işe yaradığını gör ve uzaya ulaşmak için neler gerektiğini adım adım öğren. Sonra oraya kendin uç.
+rv5gmr	Roket fırlat
+y5yehk	Sekiz alıştırma: ilk metrelerden yörüngeye ve geri. İki ok ve bir düğmeyle uçarsın, “İleri sar” da beklemeyi kısaltır. Takılırsan “Bana göster” senin yerine uçar.
+1hhha0z	İleri sar
+nfwaoa	Harfler
+1cxpfm4	Yukarıda kalacak kadar hızlı yana uçmuyordu. Başta biraz daha az eğ, boş kademeleri hemen bırak ve burnu yeşil kapıda tut.
+16sbhdc	Yeterince hızlı, ama yolu hâlâ havanın içine giriyor. Bir dahaki sefere burnu yeşil kapıya daha yakın tut.
+7rkqi4	{v} km/s, yukarıda kalmak için çok yavaş. Bir dahaki sefere burnu yeşil kapıya daha yakın tut ki yakıt boşa gitmesin.
+1nacikc	Geriye doğru ya da yukarı aşağı ittin. Bu, yörüngenin öbür tarafını alçaltır. Burnu uçtuğun yöne, yeşil kapıya çevir ve yeniden it.
+vrlwlt	Yakıt bitti ve yörünge havaya kadar inmiyor. Motoru çalıştırmadan önce onu uçuş yönünün tersine, yeşil kapıya çevir.
+1ac4y3o	Artık havaya doğru düşüyorsun.
+15kufd1	Şimdi tepeye varana kadar, yarım tur bekle.
+1yo5n9	Biraz sağa, yeşil kapıya doğru eğ.
+1vthb29	Burnu yeşil kapıda tut. Artık gereken şey hız.
+132ip5p	Kademeyi bırak
+1legqnw	10 km’ye tırman
+1lhe5e3	Kademe boşalana kadar
+1n5tdu	4 km/s’ye ulaş
+1dkji4n	İlk itiş
+lr1l1m	Yarım tur
+13lrnjn	İkinci itiş
+5dm79f	Dön
+tgexn4	Frenle
+khaqj1	Modülü bırak
+11l0lkh	Havanın içinden
+1qvj8yp	İlk frenleme
+1u26zek	İniş
+1olgrcj	Kalkış!
+1u11f78	Sesten hızlı
+si8gf5	100 km yukarıda: uzaydasın
+y25t4w	Boş kademe ayrıldı
+bbmgv2	Yük kaportası düşüyor
+1svvbra	Servis modülü ayrıldı
+18v540q	İlk hava
+1mmulw8	Kalkan 1.000 °C’de parlıyor
+180m9ys	Paraşütler!
+3zagpo	Bacaklar açılıyor
+68aeum	Kendi uçuyor, zaman ×{n}
+1wqz5gu	Kendi uçuyor
+1gdsyl2	Yardım açıkken yeşil kapı, burnun nereye bakması gerektiğini gösterir.
+dybyww	İki okla eğ. Gerisini turuncu düğme yapar.
+4in94f	Burun zaten doğru yöne bakıyor. Sen yalnızca motoru çalıştırıp durduruyorsun.
+ey43ad	Roketimizi fırlat, yörüngeye uçur ve sekiz alıştırmada geri getir.

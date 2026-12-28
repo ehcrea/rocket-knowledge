@@ -12,6 +12,7 @@ Sister sites: [Ship Knowledge](https://ship.ehcrea.com/) and [Aircraft Knowledge
 | `tools/drawings/*.py`: one file for each rocket and each lesson | `draw/*.js`, fetched when a page needs them |
 | `tools/m3d/`: the 3D viewer and the models | `models/*.js`, fetched when a model is opened |
 | `tools/game/`: the flight up (`ascent.js`), the way back (`back.js`) and the exercises (`launch.js`, `launch.css`) | a block in the page, and `game/launch.js`, fetched when an exercise is opened |
+| `tools/pics.mjs`: takes the small pictures on the cards from the site itself (server on port 8767, Google Chrome) | `pics/*.webp` |
 | `tools/i18n/*.tsv`: the translations | `lang/*.js`; a page loads only its own language |
 
 Do not edit the files on the right. Needs Python 3 and Node, no packages.
