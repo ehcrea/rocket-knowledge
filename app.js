@@ -237,7 +237,7 @@ const ASCENT = ((PHYS) => {
   function advance(S, dt, w, pilot) {
     if (w > 10 && coasting(S)) { leap(S, dt * w); S.acc0 = 0; S.old = null; return 0; }
     S.acc0 = (S.acc0 || 0) + dt * Math.min(w, 20);
-    while (S.acc0 >= DT - 1e-9) { S.acc0 -= DT; S.old = { x: S.x, y: S.y, ang: S.ang, d: S.drops.map((d) => [d, d.x, d.y, d.ang]) }; if (pilot) pilot(S); (S.fly || step)(S); }
+    while (S.acc0 >= DT - 1e-9) { S.acc0 -= DT; S.old = { t: S.t, x: S.x, y: S.y, ang: S.ang, d: S.drops.map((d) => [d, d.x, d.y, d.ang]) }; if (pilot) pilot(S); (S.fly || step)(S); }
     return clamp(S.acc0 / DT, 0, 1);
   }
 
@@ -313,7 +313,7 @@ const H3D = (() => {
 })();
 /*end H3D*/
 /*GAME*/
-const GAME_FILE = 'game/launch.js?v=2da0acad0b';
+const GAME_FILE = 'game/launch.js?v=612e563134';
 /*end GAME*/
 // The exercises of "Let's go to space!" are a file of their own too. It needs the 3D model of our rocket.
 const GAME = { api: null, busy: null, load(){

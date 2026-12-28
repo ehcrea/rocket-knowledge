@@ -33,3 +33,14 @@ test('the picture does not shake: from one moment to the next the camera turns e
     assert.ok(n < 6, `${ex}: ${n} jerks, the largest ${worst}`); // a change of view may start and end; a shake would give hundreds
   }
 });
+// Real screens do not keep an even pace. Whatever stands on the ground must stay where it is, however the pictures fall between two steps.
+const uneven = (ex, sec, each) => { start(ex); let q = 7, clock = 0; while (clock < sec && !G.over) { q = q * 16807 % 2147483647; const dt = [1 / 60, 1 / 120, 1 / 144][q % 3] * (0.8 + 0.4 * q / 2147483647); clock += dt; L.move(dt); each(L.scene(2), clock, dt); } };
+test('on the pad nothing moves, however unevenly the pictures come', () => {
+  for (const ex of ['lift', 'tip', 'stage', 'orbit'].filter((x) => { start(x); return G.S.phase === 'pad'; })) uneven(ex, 5, (C) => { const gap = Math.hypot(C.at[0], C.at[1]) * A.wrap(Math.atan2(C.at[0], C.at[1]) - A.OMP * C.t); assert.ok(Math.abs(gap) < 0.001, `${ex}: the pad is ${gap} m from the rocket`); });
+});
+test('in flight the ground passes evenly, however unevenly the pictures come', () => {
+  for (const ex of ['lift', 'tip', 'land']) { let a = null, worst = 0; start(ex); if (G.S.phase === 'pad') A.act.launch(G.S);
+    let q = 7, sec = 0, seen = 0; while (sec < 40 && !G.wait) { q = q * 16807 % 2147483647; const dt = 1 / 60 * (0.6 + 0.8 * q / 2147483647); sec += dt; L.move(dt); const C = L.scene(2), at = [C.h, Math.hypot(C.at[0], C.at[1]) * A.wrap(Math.atan2(C.at[0], C.at[1]) - A.OMP * C.t)], S = G.S;
+      if (a && G.speed < 1.05 && C.t > a[2]) { const v = [0, 1].map((i) => (at[i] - a[i]) / (C.t - a[2])); if (a[3]) { worst = Math.max(worst, Math.hypot(v[0] - a[3][0], v[1] - a[3][1]) * dt); seen++; } a = [...at, C.t, v]; } else a = [...at, C.t, null]; }
+    assert.ok(seen > 200, `${ex}: only ${seen} pictures`); assert.ok(worst < 0.1, `${ex}: a jump of ${worst} m`); }
+});

@@ -261,7 +261,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   }
 
   function scene(asp) {
-    const S = G.S, o = S.old, k = o ? G.k : 1, x = o ? mix(o.x, S.x, k) : S.x, y = o ? mix(o.y, S.y, k) : S.y, ang = o ? mix(o.ang, S.ang, k) : S.ang, t = S.t - (o ? (1 - k) * A.DT : 0);
+    const S = G.S, o = S.old, k = o ? G.k : 1, x = o ? mix(o.x, S.x, k) : S.x, y = o ? mix(o.y, S.y, k) : S.y, ang = o ? mix(o.ang, S.ang, k) : S.ang, t = o ? mix(o.t, S.t, k) : S.t;
     const r = Math.hypot(x, y), U = [x / r, y / r, 0], E = [U[1], -U[0], 0], Z = [0, 0, 1], nose = [Math.sin(ang), Math.cos(ang), 0];
     const at = [x + U[0] * (PIVOT + MOUNT), y + U[1] * (PIVOT + MOUNT), 0], aim = add(at, nose, G.aim - PIVOT);
     const cp = Math.cos(G.tip), dir = add(add(add([0, 0, 0], Z, cp * Math.cos(G.yaw)), E, cp * Math.sin(G.yaw)), U, Math.sin(G.tip)); const far = G.dist * G.near * G.fit; let eye = add(aim, dir, far);

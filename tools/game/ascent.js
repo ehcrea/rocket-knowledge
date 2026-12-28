@@ -136,7 +136,7 @@ const ASCENT = ((PHYS) => {
   function advance(S, dt, w, pilot) {
     if (w > 10 && coasting(S)) { leap(S, dt * w); S.acc0 = 0; S.old = null; return 0; }
     S.acc0 = (S.acc0 || 0) + dt * Math.min(w, 20);
-    while (S.acc0 >= DT - 1e-9) { S.acc0 -= DT; S.old = { x: S.x, y: S.y, ang: S.ang, d: S.drops.map((d) => [d, d.x, d.y, d.ang]) }; if (pilot) pilot(S); (S.fly || step)(S); }
+    while (S.acc0 >= DT - 1e-9) { S.acc0 -= DT; S.old = { t: S.t, x: S.x, y: S.y, ang: S.ang, d: S.drops.map((d) => [d, d.x, d.y, d.ang]) }; if (pilot) pilot(S); (S.fly || step)(S); }
     return clamp(S.acc0 / DT, 0, 1);
   }
   // "Show me": flies with the same buttons and the same steering as a person
