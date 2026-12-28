@@ -10,7 +10,7 @@ const main = read('design/project/Main.dc.html'), logic = main.match(/<script[^>
 const ctx = { console, location: { hash: '' }, DCLogic: class { constructor() { this.state = {}; } setState(p) { Object.assign(this.state, typeof p === 'function' ? p(this.state) : p); } }, setInterval() {}, clearInterval() {} };
 ctx.window = ctx; vm.createContext(ctx);
 for (const l of ['tr', 'nl', 'de']) vm.runInContext(read(`lang/${l}.js`), ctx);
-vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, CALM, SCALE, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
+vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, CALM, SCALE, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
 const K = ctx.K, P = K.PHYS, A = K.ASCENT, R = P.ROCKET, m0 = P.launchMass(R), q = P.flow(R.s1.T0, R.s1.isp0);
 const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
@@ -88,6 +88,27 @@ test('the numbers in the lessons on the rocket equation and stages follow from p
   says('stages', '22 t', '7.9 km/s', '11.6', '422 t', '3.9 km/s', '112 t', '7.7 km/s', '3.7 km/s', '0.9');
 });
 
+test('the numbers in the lessons on fuels, materials and heat, and on the engine page, follow from phys.js', () => {
+  const ex = (k) => P.ve(R.s2.ispv * P.FUELS[k].isp) / 1e3, long = (k) => 1e5 / P.FUELS[k].rho / (Math.PI * R.d ** 2 / 4);
+  near(ex('kerosene'), 3.4, 0.1); near(ex('methane'), 3.5, 0.11); near(ex('hydrogen'), 4.4, 0.05); near(long('kerosene'), 6, 0.5); near(long('methane'), 8, 0.5); near(long('hydrogen'), 18, 0.5);
+  says('fuels', '4.4 km/s', '3.4 km/s', '6 m of our rocket', '18 m');
+  near(P.wall(P.WALL.p, R.d, P.WALL.s) * 1e3, 2.2, 0.01); near(0.1 * R.d * 1e3 / 66, 7, 0.4); const tanks = P.KT * (R.s1.prop + R.s2.prop) / P.FUELS.kerosene.rho / 1e3; near(tanks, 18, 0.5); near(tanks * P.MATS.steel, 25, 0.5); near(tanks * P.MATS.carbon, 13, 0.5);
+  says('light', '2.2 mm', '7 mm', '18 t', '25 t', '13 t');
+  const v = P.round(2e5); near(P.BOIL / 1e6, 2.6, 0.05); near(P.heat(v) / P.BOIL, 12, 0.5); near(P.heat(v) / 1e6, 30, 0.5); near(P.heat(2800) / 1e6, 4, 0.1); near(P.heat(v) / P.heat(2800), 8, 0.4); near(v / 2800, 3, 0.25); says('heat', '7.8 km/s', '12 litres', '2.8 km/s', '4 megajoules', 'instead of 30');
+  const e = JSON.stringify(K.ROCKETS.find((x) => x.id === 'motor')); near(R.s1.T0 / R.s1.n / 1e3, 1086, 0.5); near(R.s1.T0 / R.s1.n / P.G0 / 1e3, 110, 1); for (const x of ['1,086 kN', '110 tonnes', '393 kg', '9,800 kW']) assert.ok(e.includes(x), x);
+});
+
+test('the Nozzle lab: agrees with our engine, every goal can be reached, and none at the start', () => {
+  near(P.bell(P.BELL.pad, 0).F, R.s1.T0 / R.s1.n, 500); near(P.bell(P.BELL.pad, 2e5).F, R.s1.Tv / R.s1.n, 500);
+  for (let r = 4; r <= 150; r++) for (const h of [0, 5e3, 2e4, 8e4]) { const b = P.bell(r, h); assert.ok(b.F > 9e5 && b.F <= P.bestBell(h).F * 1.0001, `${r} at ${h}: ${b.F}`); }
+  ctx.location.hash = '#nozzle'; const c = new K.Component(); c.renderVals(); K.NOZ_GOALS.forEach(([name, ok]) => { assert.ok(!ok(c.state.nz), name); let n = 0; for (let r = 4; r <= 150; r++) for (let h = 0; h <= 80; h++) if (ok({ r, h })) n++; assert.ok(n > 0, name); });
+  ctx.location.hash = '';
+});
+
+test('the front page: every step and every lab leads to a page', () => {
+  for (const x of [...K.PATH, ...K.LABS]) { const h = x.find((y) => typeof y === 'string' && y[0] === '#'); assert.ok(h, x.join()); ctx.location.hash = h; const c = new K.Component(); c.renderVals(); assert.ok(K.hashOf(c.state).startsWith(h), h + ' ' + K.hashOf(c.state)); } ctx.location.hash = '';
+});
+
 test('the calculators of all lessons give sensible answers over their whole range', () => {
   for (const l of ['en', 'tr', 'nl', 'de']) { K.setLang(l); for (const D of Object.values(K.DEEP)) { assert.ok(D.title()); const mid = Object.fromEntries(D.calc.map((c) => [c[0], c[5]])); for (const x of [...D.ex(), ...D.calc.flatMap((c) => [c[2], c[3], c[5]].flatMap((v) => D.res({ ...mid, [c[0]]: v })))]) assert.ok(x && !/NaN|Infinity|undefined|\{/.test(x), x); } }
   K.setLang('en'); const N = K.DEEP.nozzle.res;
@@ -154,7 +175,7 @@ test('the quiz has ten questions with four or three different answers, one of th
 });
 
 test('every page can be worked out in every language, and links lead back to the same place', () => {
-  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#space', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
+  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#learn/fuels/4', '#learn/light/2', '#learn/heat/6', '#nozzle', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#space', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
   for (const l of ['en', 'tr', 'nl', 'de']) { K.setLang(l); for (const h of places) { ctx.location.hash = h; const c = new K.Component(); c.renderVals(); assert.equal(K.hashOf(c.state), h); } }
   for (const h of ['#rockets', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#space/nothing', '#space/own/a-b', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
   ctx.location.hash = ''; K.setLang('en');
@@ -167,15 +188,15 @@ test('translations are complete, keep the {holes} and the numbers', () => {
 });
 
 test('3D model: size, triangles, numbers', () => {
-  const w = {}; for (const f of ['core', 'rockets', 'classics']) new Function('window', read(`models/${f}.js`))(w);
-  const C = w.RK3D.core(); C.add(w.RK3D.rockets); C.add(w.RK3D.classics);
+  const w = {}; for (const f of ['core', 'rockets', 'classics', 'motor']) new Function('window', read(`models/${f}.js`))(w);
+  const C = w.RK3D.core(); C.add(w.RK3D.rockets); C.add(w.RK3D.classics); C.add(w.RK3D.motor);
   for (const r of K.ROCKETS) {
     let M, ms = 1e9; for (let i = 0; i < 3 && ms >= 400; i++) { const t0 = performance.now(); M = C.test.model(r.id); ms = Math.min(ms, performance.now() - t0); } // best of three: other programs may be busy
     const tri = M.polys.reduce((s, x) => s + x.p.length - 2, 0);
     assert.ok(tri <= 40000, tri + ' triangles'); assert.ok(ms < 400, ms + ' ms');
-    assert.equal(Object.keys(M.anch).length, r.list.length); assert.equal(M.maxPeel, K.PEEL.length - 1); assert.equal(K.H3D.peelMax(r.id), M.maxPeel);
+    assert.equal(Object.keys(M.anch).length, r.list.length); assert.equal(M.maxPeel, r.id === 'motor' ? 1 : K.PEEL.length - 1); assert.equal(K.H3D.peelMax(r.id), M.maxPeel);
     let lo = 1e9, hi = -1e9; for (const x of M.polys) for (const p of x.p) { assert.ok(p.every(Number.isFinite)); lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); }
-    const size = { reusable: [4, R.length], v2: [15.6, 14], saturn: [2.06, 110.6], soyuz: [4.55, 49.5] }[r.id]; near((hi - lo) / size[0], size[1], 0.13);
+    if (r.id !== 'motor') { const size = { reusable: [4, R.length], v2: [15.6, 14], saturn: [2.06, 110.6], soyuz: [4.55, 49.5] }[r.id]; near((hi - lo) / size[0], size[1], 0.13); }
     const parts = new Set(M.polys.map((x) => x.n0)); r.list.forEach((n, i) => assert.ok(parts.has(i + 1), n));
   }
 });

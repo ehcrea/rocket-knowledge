@@ -19,7 +19,6 @@ icvydn	Lagen weghalen
 198yjp	Zoom in op het onderdeel
 110wpq2	Uitzoomen
 19blqjd	Inzoomen
-1me42xw	Hele raket
 1t5jxvs	Vorige
 1padbm0	Volgende
 1prywzy	Alle onderdelen
@@ -55,7 +54,6 @@ mt4l53	Toename van de snelheid: {F} kN ÷ {m} t − 9.81 = {a} m/s per seconde
 d7vtac	Te zwaar: hij blijft op het platform staan.
 184x0wx	Stuwkracht {F} kN, dat is {w} keer het gewicht.
 1iuct1j	De tekening kon niet worden geladen. Controleer je verbinding en laad de pagina opnieuw.
-n6hn1l	Open
 1ss9mdg	Niet te zien in deze tekening. Zie: {views}.
 dikzww	Samenvoegen
 14mysx4	Uit elkaar halen
@@ -695,7 +693,6 @@ xw5yf2	Kijk erin: {x}
 e3alj	Les: {x}
 hmwy3m	Tien vragen over de onderdelen van de raketten, de lessen en de geschiedenis.
 1vlky3s	Een interactieve gids over raketten: haal vier raketten uit elkaar in tekeningen en in 3D, leer stap voor stap hoe ze de ruimte bereiken en lees hun geschiedenis. Gratis, in vier talen.
-1z0pyxx	Vier raketten, van buiten en van binnen, met uitleg bij elk onderdeel.
 1edltuw	Tien vragen over onderdelen, lessen en geschiedenis.
 1eapml6	V-2
 13gi1s8	Duitsland, 1944
@@ -927,7 +924,6 @@ c2uik3	Maak een ronde baan op ongeveer 1.000 km hoogte.
 e46a59	Bereik de geostationaire baan: rond, op ongeveer 35.800 km hoogte.
 didm4q	Kom thuis met duwen van samen hoogstens 150 m/s.
 h96x0e	Vuur het kanon van Newton af en duw daarna een satelliet in de baan die je wilt.
-1ejbkuy	Er komen nog meer lessen: brandstoffen en materialen.
 5m17mk	Vuur het kanon van Newton af, of duw een satelliet vooruit en achteruit, en kijk hoe de baan verandert. De aarde, de hoogtes en de snelheden zijn op schaal.
 1h34eia	Experiment
 1qsjhxz	Geostationaire baan
@@ -1437,3 +1433,325 @@ mamg8p	Vlieg van het lanceerplatform naar een baan om de aarde en zet de motor u
 7ueffz	Vlieg met je eigen raket
 dhouur	Lanceer de raket die je in de raketbouwer hebt gemaakt. Haalt hij de baan om de aarde?
 1jpqbvm	Op het lanceerplatform staat “Opzij” al op 0,4 km/s: de aarde draait en neemt de raket mee.
+1ycaqf9	Nieuw hier? Neem deze drie stappen
+usaf7m	Alles op deze site
+1juer2o	Gratis, zonder reclame en zonder tracking. Elke les noemt zijn bronnen.
+8wg7a2	Straalpijplab
+84odjq	Lessen
+nzp4vn	Maak de straalpijp wijder of nauwer, neem de motor mee omhoog door de lucht en kijk hoe de vlam en de stuwkracht veranderen.
+8hy5u7	Grootte van het uiteinde
+h9865g	Straalpijp van onze eerste trap
+101o86o	Straalpijp van onze tweede trap
+14oaasc	In cijfers
+1xh1c1l	Stuwkracht op weg omhoog
+sqqpma	Jouw straalpijp
+1vcako5	Een straalpijp die op elke hoogte steeds de beste is
+zd6tw	De motor is er een van onze eerste trap. Alleen de straalpijp verandert: elke seconde gaat er dezelfde 393 kg gas doorheen. Het gas is eenvoudiger voorgesteld dan het is, en de plek waar het loslaat van de wand is een vuistregel. De vorm van de vlam toont de richting, niet de precieze grootte.
+1wpgmel	Kijk in de motor
+n99g54	Rekenvoorbeeld: 100 ton in onze tweede trap
+9fhmqn	{f}: het gas haalt {v} m/s, en 100 t vult {V} m³, dat is {l} m van onze raket
+852i2u	100 t ervan geeft {d} km/s.
+1vfnn2n	Het vult {V} m³ en de tanks wegen ongeveer {m} t.
+17bxq6u	Rekenvoorbeeld: de wand van onze tanks
+mmjoho	Het gas in de tank drukt met {p} bar, dat is {q} Pa
+fpy0xh	Maal de breedte van {d} m, gedeeld door 2 × {s} Pa: {t} mm
+p8l9v5	Echte wanden zijn vaak iets dikker, omdat ze ook het gewicht erboven en het schudden van de lancering dragen
+16tn2gz	De wand moet {t} mm dik zijn.
+1u0sle0	1 MPa is 10 bar. Sterk staal draagt een paar keer zoveel als aluminium, maar het is bijna drie keer zo zwaar.
+f88z9i	Rekenvoorbeeld: 1 kg uit een baan om de aarde
+wd54vu	Snelheid in een lage baan: {v} m/s. De helft daarvan maal zichzelf: {e} megajoule
+cv28fj	1 liter water van 20 °C verwarmen en laten verdampen kost {b} megajoule
+2k8hy8	Dus het is genoeg voor {n} liter
+1pkw19b	De eerste trap, met {v} m/s: {e} megajoule, of {n} liter
+1cb9d1p	Elke kilogram moet {e} megajoule kwijt.
+si5q3e	Alles samen kan dat {n} t water laten verdampen.
+lh7paa	Het onderste deel van de straalpijp doet niets. In een echte motor zou het gas ook flapperen en de straalpijp laten schudden.
+160wgpe	De vlam wordt achter de straalpijp smaller. Ga omhoog, of maak de straalpijp kleiner.
+1frnfb2	Het gas en de lucht drukken even hard, dus de vlam is recht.
+1xm6v32	Het gas verspreidt zich ook na de straalpijp nog. Daar duwt het nergens meer tegen.
+1t7qxz6	Een motor met de straalpijp naar beneden, en zijn vlam. De tekst eronder zegt hoe goed de straalpijp past.
+1x23gx5	{n} × de keel
+755jao	Het best mogelijke op deze hoogte
+1kdqocw	Druk van het gas aan het uiteinde
+fu3s2n	Druk van de lucht buiten
+jfzy7g	Breedte van het uiteinde
+1kq9uvp	Stuwkracht van jouw straalpijp van de grond tot 80 km, naast de best mogelijke stuwkracht.
+1e4aurb	Haal op de grond de meeste stuwkracht die je kunt krijgen.
+1sokhrk	Haal boven 50 km meer dan 1.270 kN.
+vyh8pt	Vind één straalpijp die op de grond meer dan 1.060 kN geeft en op 40 km meer dan 1.205 kN.
+rgfac6	Kijk erin
+1n3nua0	Open onze raket en zie wat erin zit. Het meeste is tank.
+1kbfbsz	Leer waarom hij omhooggaat
+1r0vo9y	Zes bewegende plaatjes leggen uit wat een raket duwt, en waarom hij geen lucht nodig heeft.
+1bbb4es	Lanceer hem zelf
+1bkmg2p	Voor de eerste vlucht is één knop genoeg. Daarna leer je sturen.
+1uowh5x	Verander de straalpijp en de hoogte, en kijk naar de vlam en de stuwkracht.
+1pqltuf	Vier raketten en een motor, van binnen en van buiten, met uitleg bij elk onderdeel.
+11pbzpt	Raketmotor
+1xsvuao	Een van de zeven motoren van onze eerste trap. Hij is niet veel groter dan een mens, en toch zou hij 110 ton kunnen optillen: bijna drie volle vrachtwagens. Volg de brandstof van de leiding tot de vlam.
+1mx0u3p	Breedte van de straalpijp
+kqic5h	393 kg per seconde
+1jf9j30	Druk in de kamer
+14m8il7	Hitte in de kamer
+pzxwsb	3,0 km/s aan het eind van de straalpijp
+1agcygh	Draaischarnier
+gx8l9x	De motor hangt aan dit scharnier en kan een paar graden naar alle kanten kantelen. Zo wordt de raket gestuurd. Alle stuwkracht gaat hierdoor naar de raket.
+1y4u7ch	Stuurcilinders
+166diyu	Twee sterke cilinders die de motor opzij duwen en trekken. De boordcomputers sturen ze vele keren per seconde aan.
+hp8xi9	Brandstofinlaat
+bj1atd	Kerosine komt uit de tank door deze wijde leiding naar beneden, met maar ongeveer 3 bar.
+p8ro39	Zuurstofinlaat
+fk92hs	Vloeibare zuurstof komt hier aan met ongeveer −183 °C. De leiding heeft een buigzaam stuk, zodat de motor kan bewegen.
+1qizqt5	Een wiel met gebogen schoepen dat vele duizenden keren per minuut draait. Het slingert de kerosine naar buiten en brengt zo de druk boven 125 bar.
+1y4tbwl	Doet hetzelfde voor de zuurstof. Hij zit op dezelfde as als de brandstofpomp, dus één turbine drijft ze allebei aan.
+mqw62n	Een wiel met schoepen, rondgedraaid door heet gas. Het geeft de pompen 9.800 kW, zoveel als ongeveer 130 kleine auto’s.
+1fdhlrv	Gasgenerator
+1jmh74w	Een eigen kleine kamer. Een beetje brandstof verbrandt hier met te weinig zuurstof, zodat het gas koel genoeg blijft voor de turbine.
+1bpvw4u	Turbine-uitlaat
+1ul1dsz	Het gas uit de turbine verdwijnt door deze pijp. Het geeft nog een klein duwtje, maar veel minder dan de hoofdstraal.
+18op26r	Hoofdkleppen
+1g8jaj1	Een voor de brandstof en een voor de zuurstof. Bij de start gaan ze precies in de juiste volgorde open, en ze gaan dicht om de motor te stoppen.
+v76d38	Zuurstofkoepel
+1tlhvu1	Verdeelt de zuurstof gelijkmatig over de hele injector eronder.
+4y3wu8	Een plaat vol kleine gaatjes. Hij verdeelt brandstof en zuurstof in fijne stralen die elkaar raken, mengen en verbranden.
+5ih91b	Hier is het ongeveer 3.400 °C, bij een druk van 125 bar. Elke seconde verbrandt er 393 kg brandstof en zuurstof.
+y9umq7	De nauwste plek. Het gas bereikt hier de geluidssnelheid, en de wand wordt heter dan waar ook.
+zwemgb	De wand is hol. Kerosine stroomt er door smalle kanalen voordat ze verbrandt, en voert de warmte af.
+bs8536	Wordt naar het eind toe wijder, zodat het gas zich verspreidt en nog sneller wordt: 3,0 km/s. Aan het eind is hij 1,0 m breed.
+av77ui	Brandstoffen
+fts4jo	Een brandstof kiezen
+hac33b	Snel gas, kleine tanks of makkelijk te bewaren: geen brandstof heeft alles.
+1n8y5ym	Brandstof is maar de helft
+1xfri26	Zonder zuurstof brandt er niets. Een vuur haalt die uit de lucht. Een raket vliegt naar waar geen lucht is, dus neemt hij zijn eigen zuurstof mee in een tweede tank. Bij de meeste raketten weegt de zuurstof zelfs meer dan de brandstof.
+1lquqzw	Lichter gas is sneller
+nhlpq8	Hitte maakt het gas snel, en licht gas wordt sneller dan zwaar gas. Waterstof verbrandt tot stoom, en die is heel licht: in de ruimte verlaat ze de motor met 4,4 km/s. Met kerosine is dat 3,4 km/s en met methaan 3,5.
+15h7uz4	Maar waterstof heeft ruimte nodig
+1xn8d3o	Waterstof is de lichtste stof die er is, ook als vloeistof. 100 ton kerosine en zuurstof vult 6 m van onze raket. Met waterstof zou dat 18 m zijn. Een grotere tank weegt meer, en dat eet een deel van de winst op.
+nsztkq	Hoe koud?
+nyy2mz	Kerosine is vanzelf vloeibaar. Zuurstof moet kouder zijn dan −183 °C, methaan kouder dan −162 °C en waterstof kouder dan −253 °C. Er kookt voortdurend iets weg, dus deze tanks worden kort voor de lancering gevuld.
+vce8d7	Altijd klaar
+1dyyno	Sommige raketten moeten maanden of jaren wachten. In een vastebrandstofraket zijn brandstof en zuurstof gemengd tot één stevig blok. Dat geeft een sterke duw, maar je kunt het niet zomaar uitzetten. Ruimteschepen gebruiken vaak twee vloeistoffen die jaren goed blijven en branden zodra ze elkaar raken. Ze zijn erg giftig.
+1ljvodf	De juiste brandstof op de juiste plek
+16vox82	Onderaan tellen kleine tanks en een sterke duw het meest: dat past bij kerosine en methaan. Hogerop telt elke kilogram, en is snel gas een grote tank waard. Saturn V verbrandde kerosine in zijn eerste trap en waterstof in de andere twee.
+1w1xuei	De koudste brandstof
+neno5q	Eind jaren 1950 begonnen ingenieurs in de Verenigde Staten aan Centaur, de eerste rakettrap die vloeibare waterstof verbrandde. De brandstof kookte bij het kleinste beetje warmte en ontsnapte door de kleinste gaatjes. Op de eerste vlucht, in mei 1962, scheurde de tank open en ging de raket verloren. NASA ging door, en wat Centaur zijn bouwers leerde, hielp later om Saturn V naar de maan te brengen.
+g1aax	Waarom neemt een raket zuurstof mee?
+qbc9as	Zodat de bemanning kan ademen
+rrce4w	Omdat zijn brandstof er niet zonder kan branden
+3ajmc	Om de nuttige lading te koelen
+eufqhf	In de ruimte is geen lucht. De raket moet alles meenemen wat zijn vuur nodig heeft.
+zd1lg6	Wat is het grote voordeel van waterstof?
+1wpn2zr	Het heeft maar een kleine tank nodig
+mugyh2	Het is makkelijk te bewaren
+19f49q9	Het gas verlaat de motor het snelst
+1nt3k4t	Het verbrandt tot stoom, die heel licht is, en licht gas wordt sneller. De prijs is een heel grote en heel koude tank.
+1qy0zrn	Wat is er lastig aan een vastebrandstofraket?
+2y54i4	Eenmaal aangestoken kun je haar niet zomaar uitzetten
+1scami0	Ze moet heel koud blijven
+132nm6v	Ze geeft maar een zwakke duw
+cwcmtz	Brandstof en zuurstof zijn al gemengd. Er is geen klep om dicht te draaien.
+w0fx52	Waarom verbrandde Saturn V kerosine in zijn eerste trap?
+1jns8sh	Het gas ervan is het snelst
+bqwqcu	Het heeft kleine tanks nodig en geeft een sterke duw
+1ns5t0c	Het heeft geen zuurstof nodig
+ikx46j	Bij de lancering moet de hele raket omhoog. Met waterstof was de eerste trap nog veel groter geworden.
+deaozy	De snelheid van het gas. Hoe zwaarder de moleculen (M), hoe langzamer het is bij dezelfde hitte.
+1qj6a50	De ruimte die brandstof en zuurstof nodig hebben. Hoe lichter de vloeistof (ρ), hoe groter de tank.
+1uhcmdq	snelheid van het gas aan het eind van de straalpijp, in m/s
+1dqqzis	gasconstante, 8,314 J/(mol·K)
+11e8zum	gewicht van de moleculen, in kg/mol; stoom heeft 0,018
+1snfi5v	temperatuur in de kamer, in kelvin (K)
+35evf4	ruimte in de tanks, in m³
+1l72k7w	gewicht van brandstof en zuurstof, in kg
+1fgaxue	gewicht van 1 m³ brandstof en zuurstof samen, in kg
+17x1pez	Gewicht van 1 m³ brandstof en zuurstof
+1r9mb1v	Alles behalve tanks en brandstof
+1mrm2yx	Materialen
+idpuq5	Licht en sterk
+13i4ibx	Een raket is een heel groot, heel dun blikje. Waar is hij van gemaakt?
+jssbsn	Dunner dan een blikje
+1xwxjh0	Onze raket is 4,4 m breed. Om de druk in de tanks te houden is 2,2 mm aluminium genoeg. De wand van een drinkblikje is 0,1 mm dun, maar als het blikje zo breed was als onze raket, zou de wand 7 mm zijn. Voor zijn grootte heeft de raket dus de dunnere huid.
+1vgdxu4	Druk maakt hem stijf
+1fli3qd	Een leeg blikje knijp je zo fijn. Een dicht blikje, vol druk, is moeilijk in te deuken. Rakettanks gebruiken dezelfde truc: gas drukt van binnenuit en houdt de dunne wand strak, zodat die het gewicht erboven kan dragen.
+75cck8	Ribben in plaats van dikte
+yl71hf	Een dikke plaat is stijf, maar zwaar. Daarom beginnen veel tanks als een dikke plaat waar een machine het meeste metaal uit weghaalt. Wat blijft is een dunne huid met een patroon van ribben. Die is bijna even stijf en veel lichter.
+bc7d1h	Drie materialen
+xd8w9	Aluminium is licht en makkelijk te vormen, en de meeste raketten zijn ervan gemaakt. Staal is zwaarder. Koolstofvezel, dunne draden in harde lijm, is het lichtst, maar duur. Alle tanks van onze raket wegen in aluminium ongeveer 18 t. In onze Raketbouwer worden ze met staal 25 t en met koolstofvezel 13 t.
+1hz5k1s	Hitte en kou
+1ne2a5y	Gewicht is niet alles. Aluminium en koolstofvezel worden zwak boven ongeveer 150 °C, terwijl sommige staalsoorten het bij 820 °C nog houden. In grote kou, zoals naast vloeibare zuurstof, wordt dit staal zelfs sterker. Voor een raket die heet terugkomt kan staal dus een goede keuze zijn.
+qv3ncj	De oranje tank van de Space Shuttle vloog bijna tot in een baan om de aarde. In 1998 hielp een nieuw metaal, aluminium met een beetje lithium, om hem 3,4 t lichter te maken. Zoveel meer kon de Shuttle meenemen, en dat was nodig om het ruimtestation te bouwen.
+1o4fwsa	De raket die in elkaar zakte
+11jy98i	De Amerikaanse Atlas-raket had tanks van staal dunner dan 1 mm. Er zat geen frame in: alleen druk hield ze in vorm, zoals bij een ballon. Zelfs een lege Atlas moest onder druk blijven. In mei 1963 viel de druk weg tijdens een test in Californië, en de raket op de grond zakte langzaam in elkaar. De bovenste trap werd hersteld en vloog later.
+1ycty7o	Wat helpt de dunne wand van een tank om stijf te blijven?
+e0g94d	De druk van binnen
+lqjd53	De verf aan de buitenkant
+26t8hs	De koude lucht eromheen
+18cp5k8	Het gas drukt de wand naar alle kanten naar buiten en houdt hem strak, zoals in een dicht blikje.
+1v8eudp	Waarom maakt een machine uitsparingen in een tankwand?
+1pbwc4p	Om ruimte te maken voor meer brandstof
+19w8nby	Om de brandstof te koelen
+1q5qf88	Om gewicht te besparen en de wand toch stijf te houden
+b4e2t6	De ribben die overblijven doen het meeste werk. Het metaal ertussen zou vooral extra gewicht zijn.
+9gxwqw	Welk materiaal blijft het sterkst als het heet wordt?
+1y5otzy	Sommige staalsoorten houden het nog bij ongeveer 820 °C. Aluminium en koolstofvezel worden zwak boven ongeveer 150 °C.
+3d4ymw	Wat gebeurde er toen de Atlas-raket zijn druk verloor?
+vpk01i	Hij steeg vanzelf op
+1wl9o12	Niets, want staal is sterk
+1608tef	Hij zakte in elkaar
+o06xtu	Het staal was zo dun dat alleen de druk hem overeind hield.
+y0o6zt	Hoe dik de wand van een ronde tank moet zijn. Twee keer zo breed betekent twee keer zo dik.
+1vermej	dikte van de wand, in m
+ulzd3g	druk in de tank, in pascal (Pa); 1 bar is 100.000 Pa
+jobswx	breedte van de tank, in m
+tkyplv	hoeveel het materiaal mag dragen, in Pa; voor aluminium nemen we 300 miljoen
+16ar3cy	Druk in de tank
+v4ovxn	Wat het materiaal mag dragen
+1e6qm41	De hitte overleven
+116hnke	Vuur in de motor, gloeiende lucht buiten: hoe smelt een raket niet?
+10n7f3w	Gekoeld door de eigen brandstof
+mhgefl	In de verbrandingskamer is het ongeveer 3.400 °C. De wand is vaak van koper, dat bij 1.085 °C smelt. Hij houdt het vol omdat koele brandstof door smalle kanalen in de wand stroomt en de warmte afvoert, vlak voordat ze verbrandt.
+15ks6tv	Gloeien is koelen
+jxlu5s	Verderop in de straalpijp is het gas afgekoeld. In de ruimte heeft het eind van een grote straalpijp vaak helemaal geen kanalen. Het dunne metaal gloeit rood en geeft zijn warmte af als licht, zoals de draad van een broodrooster.
+1ih31ku	De weg terug is het zwaarst
+waipml	In een lage baan beweegt elke kilogram met 7,8 km/s. Om te landen moet hij dat allemaal kwijt. Omgezet in warmte zou de energie van 1 kg 12 liter water kunnen laten verdampen. Gelukkig gaat de meeste warmte naar de lucht en niet naar het ruimteschip.
+azfvma	Stomp is beter
+113vo5e	Een spitse vorm lijkt goed voor hoge snelheid, maar de hete lucht zou de punt raken en laten smelten. Een stompe vorm duwt een kussen van lucht voor zich uit. De heetste lucht blijft op afstand en stroomt langs de zijkanten weg.
+28ofbw	Twee soorten schilden
+9cmpbv	Sommige schilden branden met opzet langzaam weg, en wat loslaat neemt de hitte mee. Apollo had er zo een, en Sojoez heeft het nog steeds. De Space Shuttle had tegels die opnieuw gebruikt konden worden: ze waren voor 94% lucht en lieten bijna geen warmte door.
+1ieedg1	Waarom eerste trappen kunnen landen
+h35k4w	Onze eerste trap stopt bij ongeveer 2,8 km/s. Dat is een derde van de baansnelheid, maar slechts een achtste van de energie: 4 megajoule voor elke kilogram in plaats van 30. Dus zijn een korte remstoot en wat bescherming aan de onderkant genoeg.
+io9awg	Waarom ruimtecapsules stomp zijn
+10v1o4y	Rond 1950 dacht men dat iets wat uit de ruimte terugkomt een scherpe punt nodig had. Maar in proeven smolten de scherpe punten. In 1951 stelde Harry Julian Allen, die in een onderzoekscentrum in Californië werkte, het omgekeerde voor: een stompe vorm die de lucht de hitte laat opnemen. Het idee werd eerst gebruikt voor de springkoppen van raketwapens en bleef jaren geheim. Later bracht het de bemanningen van Mercury, Gemini en Apollo thuis.
+jpqwsu	Wat koelt de wand van de verbrandingskamer?
+x0ri0e	Brandstof die door kanalen in de wand stroomt
+1cpmkko	De wind rond de raket
+1mdxcqj	Blokken ijs
+196j5ln	De brandstof neemt de warmte op en verbrandt meteen daarna, dus er gaat niets verloren.
+1rgwqre	Waarom heeft een ruimtecapsule een stompe onderkant?
+ubwotq	Zodat hij op de grond kan staan
+19r6i03	Zodat de heetste lucht op afstand blijft
+1k345ds	Zodat hij sneller valt
+vzn6um	Ervoor ontstaat een kussen van lucht. De meeste hitte stroomt met de lucht voorbij.
+18ffsgw	Wat doet een schild dat wegbrandt met de hitte?
+4mixvp	Het bewaart die tot na de landing
+1c93404	Het maakt er elektriciteit van
+15zdpkv	Wat loslaat neemt de hitte mee
+sx29pm	Zo’n schild wordt tijdens de vlucht dunner. Het is er dik genoeg voor gemaakt.
+1df5tci	Waarom kan een eerste trap makkelijker terugkomen dan een satelliet?
+17kioex	Hij is veel langzamer
+1yoeuy3	Hij is lichter
+xbzqd9	Hij is van staal
+10to7hn	Bij een derde van de snelheid is er maar ongeveer een achtste van de energie om kwijt te raken.
+1vk62oy	De energie in elke kilogram die beweegt. Drie keer zo snel betekent negen keer zoveel energie.
+hve4pw	De warmte die gloeiend metaal afgeeft. Twee keer zo heet betekent 16 keer zoveel.
+1qoutep	energie per kilogram, in joule (J)
+rjtsry	snelheid, in m/s
+1rfl9dv	warmte die elke m² afgeeft, in watt (W)
+1xczz8p	een natuurconstante, 5,67 × 10⁻⁸ W/(m²·K⁴)
+1cohgjw	hoe goed het oppervlak warmte afgeeft, tussen 0 en 1
+mvtuzu	temperatuur van het oppervlak, in kelvin (K)
+1v6sqwh	Een heldere olie, bijna hetzelfde als de brandstof van straalvliegtuigen. Je kunt haar goed bewaren en ze neemt weinig ruimte in.
+ghbkyk	Het grootste deel van aardgas. Als vloeistof, kouder dan −162 °C, is het een raketbrandstof. In 2023 bereikte voor het eerst een raket met methaan een baan om de aarde.
+t66izk	Het lichtste van alle gassen. Als vloeistof, bij −253 °C, is het de brandstof met het snelste gas, maar het heeft een heel grote tank nodig.
+1yux9b8	Vastebrandstofraket
+ha7l6b	Een raket waarvan brandstof en oxidator gemengd zijn tot één stevig blok. Ze is eenvoudig en sterk, maar je kunt haar niet zomaar uitzetten.
+7ttilo	Bewaarbare stuwstof
+9dmzfw	Vloeistoffen die zonder koeling vloeibaar blijven en jaren goed blijven, bijvoorbeeld in een ruimteschip. De meeste zijn erg giftig.
+nzacjc	Legering
+1xftc6	Een metaal met een beetje van andere metalen erdoor om het beter te maken, bijvoorbeeld aluminium met lithium.
+1kbcdg6	Dunne draden van koolstof die door harde lijm bij elkaar worden gehouden. Voor haar gewicht is ze heel sterk.
+1pkmcbt	De laag die een ruimteschip beschermt tegen de hitte als het door de lucht terugkomt.
+i44zmq	Megajoule (MJ)
+185js26	Een miljoen joule, een eenheid van energie. Er is ongeveer 2,6 van nodig om een liter water te verwarmen en te laten verdampen.
+dph37h	Een vuur op de grond
+1gppl6e	Haalt zijn zuurstof uit de lucht
+1nd5qdt	Zuurstof
+lbw08c	Een raket
+1cfp22m	neemt hem mee
+xqzq8i	van hetzelfde gewicht: 100 t
+ppls6q	vanzelf
+qd0rhh	−162 °C
+1yjo24i	−183 °C
+1i4g51y	−253 °C
+14xtdn7	Onder de aangegeven temperatuur is elk vloeibaar
+o4uy6s	Vast
+pcmljd	Eenmaal aan brandt het tot het eind
+usholp	Vloeistoffen die jaren goed blijven
+7w4jba	Ze branden zodra ze elkaar raken
+1w3yln0	Boven: waterstof
+98792	Snel gas. De grote tank waard
+92j7qv	Onder: kerosine of methaan
+8cuylu	Kleine tanks en een sterke duw
+j384ft	Zo deed Saturn V het
+18cpr8m	Eenmaal aan brandt
+15n9usy	het tot het eind
+dtx1t	Vuur: 3.400 °C
+oofv6d	Koper smelt bij 1.085 °C
+fvw5h4	Kanalen met koele brandstof
+scyo8w	Ze voert de warmte af
+196owdr	Hierboven: gekoeld door brandstof
+mesnfh	Hieronder: gloeiend metaal
+3x3bh9	geeft zijn warmte af als licht
+xfddzc	laat 12 liter water verdampen
+1bllqui	Spits: de hete lucht
+urnpje	raakt de punt
+11jmpx6	Stomp: de hete lucht
+l0rp1e	blijft op afstand
+1l2cxes	Brandt weg en neemt de hitte mee
+1g7vaxd	Apollo, Sojoez, Orion
+flhz42	Tegels: 94% lucht, houden hitte tegen
+1kx0xfg	Hitte voor elke kilogram die terugkomt
+1t7tn2t	30 MJ
+260so1	Uit een baan
+1datw6a	4 MJ
+2ch0ez	Koper smelt
+8lqo21	bij 1.085 °C
+nitzuw	Koele brandstof
+ibl1pb	Ze voert
+k52bjs	de warmte af
+13k5iye	Spits:
+122vbjj	de hete lucht
+73jmli	Stomp:
+1cg206r	Hitte voor elke kilogram
+1b9clyg	die terugkomt
+12fgokt	Een drinkblikje
+1rsphzq	wand 0,1 mm
+175j44r	wand 2,2 mm
+qwmnx6	Zo breed als onze raket
+1suezm3	zou een blikje dit hebben
+11dq3bk	7 mm
+14iris0	Leeg: het knikt
+1rhm174	Onder druk: het blijft staan
+gv7p9p	Een dikke plaat
+u6lgdw	Dun, met ribben
+x3c8w4	Het meeste metaal gaat weg. De ribben houden het stijf
+ltiaxb	Alle tanks van onze raket
+603qut	Hoe heet het lang mag worden
+1j5ceh9	In grote kou wordt staal zelfs sterker
+65vnw6	Oudere legering
+1x2uxay	Aluminium met lithium
+1le4x4v	3,4 t lichter
+islmkt	Zoveel meer
+pbjpz2	kan mee omhoog
+hssnz0	Leeg:
+wej0ph	het knikt
+hilvfu	Onder druk:
+5goxtb	het blijft staan
+zns91p	Het meeste metaal gaat weg.
+1hd678e	De ribben houden het stijf
+j3k1yh	Heet gas
+1apqw7	2,1 m
+1jhwkdd	1,0 m
+kcn5nn	1.086 kN
+1ogdda3	3,5 km/s
+pt6tch	4,4 km/s
+1dsjq8i	6 m
+1upyp20	8 m
+1q1jkff	18 m
+1x4cf9v	2,8 km/s
+1rzgsa8	18 t
+phaskc	25 t
+16vgbqh	13 t
+1exw0ry	150 °C
+quv0pe	820 °C
+gquxqz	1 m

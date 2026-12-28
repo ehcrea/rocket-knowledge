@@ -10,6 +10,11 @@ ec049h	Explore the rocket
 o3cv2k	Start with the first lesson
 rccxzi	Build your own rocket
 ibtt44	Loading the drawing…
+1ycaqf9	New here? Take these three steps
+9tpfwc	Try it yourself
+usaf7m	Everything on this site
+1juer2o	Free, without advertising or tracking. Every lesson names its sources.
+popbel	About this site
 c653le	Rockets
 wiwy1x	Drawing
 17718	Swipe the drawing sideways to see all of it.
@@ -22,10 +27,10 @@ icvydn	Peel away
 198yjp	Zoom to the part
 110wpq2	Zoom out
 19blqjd	Zoom in
-1me42xw	Whole rocket
 1t5jxvs	Previous
 1padbm0	Next
 1prywzy	All parts
+8wg7a2	Nozzle lab
 1sluo5h	Its place in history
 195ydw1	Sources
 8qex5z	Drawn by us from published sizes, and simplified inside.
@@ -36,11 +41,8 @@ yugfpb	History
 bxc6wh	Sources:
 1lrzbkg	How it works
 54d9i6	Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.
+84odjq	Lessons
 1kfsuk6	Rocket builder
-1k8x9z9	Choose fuel, engines, stages and material, and find out whether your rocket reaches orbit.
-1aufmmk	Orbit lab
-h96x0e	Fire Newton’s cannon, then push a satellite into the orbit you want.
-1ejbkuy	More lessons are on the way: fuels and materials.
 e93scv	Choose the parts and see whether your rocket can reach a low orbit. Every number is worked out as you move a slider.
 1nowfor	Fly it
 v6t3hy	Your rocket
@@ -54,6 +56,7 @@ odh7wd	Why rockets have stages
 17deoam	Why the nozzle has that shape
 1udyd6x	National Space Society: Liquid fuels compared
 21iemf	NASA: Tests of a tank of carbon fibre
+1aufmmk	Orbit lab
 5m17mk	Fire Newton’s cannon, or push a satellite forwards and backwards, and watch the path change. The Earth, the heights and the speeds are to scale.
 1h34eia	Experiment
 1qsjhxz	Stationary orbit
@@ -73,13 +76,22 @@ huagef	The paths follow the same laws as real orbits, with only the Earth pullin
 eqzas6	Falling around the Earth
 1d3ga0i	Which orbit for what?
 119tjq2	Changing orbit
+nzp4vn	Make the nozzle wider or narrower, take the engine up through the air, and watch how the flame and the thrust change.
+7puwki	Height
+8hy5u7	Size of the nozzle’s end
+h9865g	Our first-stage nozzle
+101o86o	Our second-stage nozzle
+14oaasc	In numbers
+1xh1c1l	Thrust on the way up
+sqqpma	Your nozzle
+1vcako5	A nozzle that is always the best one for its height
+zd6tw	The engine is one of our first stage. Only the nozzle changes: every second the same 393 kg of gas goes through it. The gas is treated as simpler than it is, and the place where it leaves the wall is a rule of thumb. The shape of the flame shows the direction, not the exact size.
+1wpgmel	Look inside the engine
 cocq5o	Check yourself
 158puyo	Go deeper
 v5h1ma	What the letters mean
-9tpfwc	Try it yourself
 oj38q	Words
 18njoeb	Our rocket is our own design. Its numbers are worked out from the values shown on its page.
-vtjhse	Try it in the Orbit lab
 sh2icp	All lessons
 n2y3bk	Let's go to space!
 1dl1cdl	Six exercises, from the first metres to a higher orbit. You fly with two arrows and one button. If you get stuck, “Show me” flies it for you.
@@ -110,7 +122,6 @@ mbtrw5	Glossary
 q2wcam	Search a word
 1yzt3x0	No word matches. Try fewer letters.
 1m6nthw	Quiz
-popbel	About this site
 1ckldow	Rocket Knowledge explains rockets to anyone who is curious. It is free, has no advertising and does not track you.
 1vpkpzi	What you will not find here
 17pnq14	This site explains principles and history. It gives no recipes for propellants and no instructions for building motors.
@@ -144,6 +155,10 @@ duejga	In space, with the pressure at the end added, that would give {a} m/s. Ou
 1m9lbrp	Just right for this height.
 qheswj	Too narrow for this height: a wider nozzle would give more push.
 3q1ami	The gas leaves at {v} m/s with {p} bar. The air outside has {a} bar.
+n99g54	Worked example: 100 tonnes in our second stage
+9fhmqn	{f}: the gas does {v} m/s, and 100 t fill {V} m³, which is {l} m of our rocket
+852i2u	100 t of it gives {d} km/s.
+1vfnn2n	It fills {V} m³, and the tanks weigh about {m} t.
 1pngv6g	Worked example: our rocket in one piece
 1054nrt	Full: {a} t. Without its {p} t of fuel and oxygen: {b} t
 14aaf34	So it is {r} times as heavy when full, and ln {r} = {l}
@@ -168,6 +183,19 @@ q6x8ng	That is as if {t} t stood on every square metre
 vwrl5p	The air presses with {t} t on every square metre.
 13ub0ek	That is more than most rockets are made for.
 1oto8hj	The air here is {p}% as dense as at the ground.
+17bxq6u	Worked example: the wall of our tanks
+mmjoho	The gas in the tank presses with {p} bar, which is {q} Pa
+fpy0xh	Times the width of {d} m, divided by 2 × {s} Pa: {t} mm
+p8l9v5	Real walls are often a little thicker, because they also carry the weight above them and the shaking of the launch
+16tn2gz	The wall must be {t} mm thick.
+1u0sle0	1 MPa is 10 bar. Strong steel carries several times as much as aluminium, but it is almost three times as heavy.
+f88z9i	Worked example: 1 kg from orbit
+wd54vu	Speed in a low orbit: {v} m/s. Half of that times itself: {e} megajoules
+cv28fj	To warm 1 litre of water from 20 °C and boil it away takes {b} megajoules
+2k8hy8	So it is enough for {n} litres
+1pkw19b	The first stage, at {v} m/s: {e} megajoules, or {n} litres
+1cb9d1p	Every kilogram has to lose {e} megajoules.
+si5q3e	All together that could boil away {n} t of water.
 5wj40e	Worked example: the space station
 gyl5ba	From the middle of the Earth: {a} + {b} = {r} km
 su1xyk	Speed: √({m} / {r}) = {v} km/s
@@ -194,7 +222,6 @@ gcx45z	The way there takes {t}.
 4gswkk	{x} days
 43tabe	Next exercise
 1iuct1j	The drawing could not be loaded. Check your connection and reload the page.
-n6hn1l	Open
 e3alj	Lesson: {x}
 v082s3	Exercise {n} of {m}
 b05a98	Next: {x}
@@ -232,6 +259,18 @@ irb6fj	Together
 138rcd1	Empty stages
 ub9ypb	Most payload to low orbit
 1c6lasb	none
+lh7paa	The lower part of the nozzle does nothing. In a real engine the gas would also flutter and shake the nozzle.
+160wgpe	The flame gets narrower behind the nozzle. Go up, or make the nozzle smaller.
+1frnfb2	The gas and the air press equally hard, so the flame is straight.
+1xm6v32	The gas still spreads after the nozzle. There it no longer pushes against anything.
+1t7qxz6	An engine with its nozzle pointing down, and its flame. The text below says how well the nozzle fits.
+1x23gx5	{n} × the throat
+68cifn	Thrust
+755jao	Best possible at this height
+1kdqocw	Pressure of the gas at the end
+fu3s2n	Pressure of the air outside
+jfzy7g	Width of the nozzle’s end
+1kq9uvp	Thrust of your nozzle from the ground up to 80 km, beside the best possible thrust.
 1bqnwkk	Too slow: it falls back.
 uhnj93	It lands {d} km away. Try a little faster.
 t8pyvb	Almost: it dips into the air.
@@ -264,6 +303,7 @@ a98a71	Lowest point
 cn0305	in the air
 1jkotie	All pushes together
 1cyzehs	Next lesson: {x}
+vtjhse	Try it in the Orbit lab
 1pob5wr	Play again
 30xvgf	Start
 128cw1p	{n} of {all} right.
@@ -371,9 +411,7 @@ jddjg7	Look around
 3lorq6	Fly again
 6we7k6	The rocket, the Earth and the sky. Turn the view with a finger or the mouse.
 i3zeah	Instruments
-7puwki	Height
 17ovdtu	Sideways
-68cifn	Thrust
 42v1eh	Map of the flight
 fy80v3	Tilt left
 1ck6btj	Direction of the nose
@@ -384,6 +422,20 @@ d45qj0	Restart
 162axyh	Tilt with the two round buttons. The orange button does the rest.
 h8tqft	Tilt with the arrow keys ← and →. The space bar presses the orange button.
 14qwhew	The nose already points the right way. You only start and stop the engine, and choose how fast time runs.
+# nozzle lab
+1e4aurb	On the ground, get the most thrust you can.
+1sokhrk	Above 50 km, get more than 1,270 kN.
+vyh8pt	Find one nozzle that gives more than 1,060 kN on the ground and more than 1,205 kN at 40 km.
+# front page
+rgfac6	Look inside
+1n3nua0	Open our rocket and see what is in it. Most of it is tank.
+1kbfbsz	Learn why it goes up
+1r0vo9y	Six moving pictures explain what pushes a rocket, and why it needs no air.
+1bbb4es	Launch it yourself
+1bkmg2p	One button is enough for the first flight. After that you learn to steer.
+1k8x9z9	Choose fuel, engines, stages and material, and find out whether your rocket reaches orbit.
+1uowh5x	Change the nozzle and the height, and watch the flame and the thrust.
+h96x0e	Fire Newton’s cannon, then push a satellite into the orbit you want.
 # orbit lab
 c2uik3	Make a round orbit about 1,000 km up.
 e46a59	Reach the stationary orbit: round, about 35,800 km up.
@@ -427,7 +479,7 @@ dvi7s5	Closed
 jcn4kh	Without the skin
 g93c70	Without fuel and oxygen
 fl4l6g	Which part is this?
-1z0pyxx	Four rockets, inside and out, with every part explained.
+1pqltuf	Four rockets and an engine, inside and out, with every part explained.
 6656rv	Lessons with moving pictures, questions and sources.
 1ngmbqj	From fire arrows to today, with rockets drawn to one scale.
 1wndr63	Launch our rocket and fly it to orbit yourself, in six exercises.
@@ -644,6 +696,50 @@ daxmuz	Booster oxygen tank
 1s95dln	A small fin on each booster that helps with steering while there is air.
 1a2667r	Upper joint
 1hfnuje	The point of each booster rests in a socket on the core and pushes the rocket up from there. When the booster stops pushing, it slips out.
+# rocket motor
+11pbzpt	Rocket engine
+1xsvuao	One of the seven engines of our first stage. It is not much taller than a person, and yet it could lift 110 tonnes: almost three full trucks. Follow the fuel from the pipe to the flame.
+1apqw7	2.1 m
+1mx0u3p	Width of the nozzle
+1jhwkdd	1.0 m
+kcn5nn	1,086 kN
+kqic5h	393 kg every second
+1jf9j30	Pressure in the chamber
+k5obmw	125 bar
+14m8il7	Heat in the chamber
+8rwse8	about 3,400 °C
+1n5tlor	Speed of the gas
+pzxwsb	3.0 km/s at the end of the nozzle
+1agcygh	Swivel joint
+gx8l9x	The engine hangs from this joint and can tilt a few degrees to every side. That is how the rocket is steered. All the thrust goes through it into the rocket.
+1y4u7ch	Steering cylinders
+166diyu	Two strong cylinders that push and pull the engine to the side. The flight computers command them many times a second.
+hp8xi9	Fuel inlet
+bj1atd	Kerosene comes down from the tank through this wide pipe, at only about 3 bar.
+p8ro39	Oxygen inlet
+fk92hs	Liquid oxygen arrives here at about −183 °C. The pipe has a flexible piece, so that the engine can move.
+oryket	Fuel pump
+1qizqt5	A wheel with curved blades that spins many thousand times a minute. It throws the kerosene outward and so raises its pressure to more than 125 bar.
+10riswh	Oxygen pump
+1y4tbwl	Does the same for the oxygen. It sits on the same shaft as the fuel pump, so one turbine drives both.
+115tv5g	Turbine
+mqw62n	A wheel with blades, spun by hot gas. It gives the pumps 9,800 kW, as much as about 130 small cars.
+1fdhlrv	Gas generator
+1jmh74w	A small chamber of its own. A little fuel burns here with too little oxygen, so that the gas stays cool enough for the turbine.
+1bpvw4u	Turbine exhaust
+1ul1dsz	The gas from the turbine leaves through this pipe. It still gives a little push, but much less than the main jet.
+18op26r	Main valves
+1g8jaj1	One for the fuel and one for the oxygen. They open in exactly the right order at the start, and they close to stop the engine.
+v76d38	Oxygen dome
+1tlhvu1	Spreads the oxygen evenly over the whole injector below it.
+3cytd5	Injector
+4y3wu8	A plate full of small holes. It breaks fuel and oxygen into fine jets that meet, mix and burn.
+5ih91b	Here it is about 3,400 °C, at a pressure of 125 bar. Every second 393 kg of fuel and oxygen burn in it.
+t05ppz	Throat
+y9umq7	The narrowest place. The gas reaches the speed of sound here, and the wall gets hotter than anywhere else.
+cxmrzw	Cooling channels
+zwemgb	The wall is hollow. Kerosene flows through narrow channels in it before it is burned, and carries the heat away.
+bs8536	Gets wider towards the end, so that the gas spreads out and becomes faster still: 3.0 km/s. At the end it is 1.0 m wide.
 # lesson push
 2u540l	Why a rocket goes up
 1qvmg1u	A rocket does not push against the ground or the air. It throws gas down, and that pushes the rocket up.
@@ -696,7 +792,6 @@ pmr3l3	mass of the whole rocket at that moment, in kg
 1tsp9jq	gravity, 9.81 m/s²
 1e7ryld	gain in speed every second, in m/s²
 72z1p3	Gas per second
-1n5tlor	Speed of the gas
 l5n4pf	Weight of the rocket
 # lesson engine
 1j6zgg0	Inside a rocket engine
@@ -791,6 +886,55 @@ dh1p4s	speed of the gas at the end, in m/s
 fbfa9o	pressure in the chamber
 1b2rub	pressure at the end of the nozzle
 1rpgqzk	End, compared with the throat
+# lesson fuels
+av77ui	Fuels
+fts4jo	Choosing a fuel
+hac33b	Fast gas, small tanks or easy to store: no fuel has everything.
+1n8y5ym	Fuel is only half of it
+1xfri26	Nothing burns without oxygen. A fire takes it from the air. A rocket flies to where there is no air, so it carries its own oxygen in a second tank. On most rockets the oxygen even weighs more than the fuel.
+1lquqzw	Lighter gas is faster
+nhlpq8	Heat makes the gas fast, and light gas gets faster than heavy gas. Hydrogen burns to steam, which is very light: in space it leaves the engine at 4.4 km/s. With kerosene it is 3.4 km/s, and with methane 3.5.
+15h7uz4	But hydrogen needs room
+1xn8d3o	Hydrogen is the lightest stuff there is, even as a liquid. 100 tonnes of kerosene and oxygen fill 6 m of our rocket. With hydrogen it would be 18 m. A bigger tank weighs more, and that eats up part of the gain.
+nsztkq	How cold?
+nyy2mz	Kerosene is a liquid just as it is. Oxygen must be colder than −183 °C, methane colder than −162 °C, and hydrogen colder than −253 °C. Without a break some of it boils away, so these tanks are filled shortly before the launch.
+vce8d7	Always ready
+1dyyno	Some rockets must wait for months or years. In a solid rocket, fuel and oxygen are mixed into one firm block. It gives a strong push, but it cannot simply be switched off. Spacecraft often use two liquids that keep for years and burn as soon as they touch. They are very poisonous.
+1ljvodf	The right fuel in the right place
+16vox82	At the bottom, small tanks and a strong push count most: that suits kerosene and methane. Higher up, every kilogram counts, and fast gas is worth a big tank. Saturn V burned kerosene in its first stage and hydrogen in the other two.
+1w1xuei	The coldest fuel
+neno5q	In the late 1950s engineers in the United States began to build Centaur, the first rocket stage that burned liquid hydrogen. The fuel boiled at the slightest warmth and escaped through the smallest holes. On the first flight, in May 1962, the tank split open and the rocket was lost. NASA kept going, and what Centaur taught its builders later helped to bring Saturn V to the Moon.
+g1aax	Why does a rocket carry oxygen?
+qbc9as	For the crew to breathe
+rrce4w	Because its fuel cannot burn without it
+3ajmc	To cool the payload
+eufqhf	In space there is no air. The rocket must bring everything its fire needs.
+zd1lg6	What is the great advantage of hydrogen?
+1wpn2zr	It needs only a small tank
+mugyh2	It is easy to store
+19f49q9	Its gas leaves the engine fastest
+1nt3k4t	It burns to steam, which is very light, and light gas gets faster. The price is a very large and very cold tank.
+1qy0zrn	What is difficult about a solid rocket?
+2y54i4	Once lit, it cannot simply be switched off
+1scami0	It must be kept very cold
+132nm6v	It gives only a weak push
+cwcmtz	Fuel and oxygen are already mixed. There is no valve to close.
+w0fx52	Why did Saturn V burn kerosene in its first stage?
+1jns8sh	Its gas is the fastest
+bqwqcu	It needs small tanks and gives a strong push
+1ns5t0c	It needs no oxygen
+ikx46j	At launch the whole rocket has to be lifted. With hydrogen, the first stage would have been much larger still.
+deaozy	The speed of the gas. The heavier its molecules (M), the slower it is at the same heat.
+1qj6a50	The room that fuel and oxygen need. The lighter the liquid (ρ), the bigger the tank.
+1uhcmdq	speed of the gas at the end of the nozzle, in m/s
+1dqqzis	gas constant, 8.314 J/(mol·K)
+11e8zum	weight of the molecules, in kg/mol; steam has 0.018
+1snfi5v	temperature in the chamber, in kelvin (K)
+35evf4	room in the tanks, in m³
+1l72k7w	weight of fuel and oxygen, in kg
+1fgaxue	weight of 1 m³ of fuel and oxygen together, in kg
+17x1pez	Weight of 1 m³ of fuel and oxygen
+1r9mb1v	Everything except tanks and fuel
 # lesson equation
 1sivvfz	Design
 11iid8x	Why a rocket is almost all fuel, and why so little of it reaches space.
@@ -922,6 +1066,93 @@ xxyd92	An orbit needs speed along the Earth. Height alone would not keep the sat
 g21tza	pressure of the wind, in pascal; 10,000 Pa is like 1 t on each square metre
 142bdyo	density of the air, in kg/m³: 1.2 at the ground, less higher up
 170mx00	speed through the air, in m/s
+# lesson light
+1mrm2yx	Materials
+idpuq5	Light and strong
+13i4ibx	A rocket is a very large, very thin can. What is it made of?
+jssbsn	Thinner than a can
+1xwxjh0	Our rocket is 4.4 m wide. To hold the pressure in its tanks, 2.2 mm of aluminium is enough. The wall of a drinks can is 0.1 mm thin, but if the can were as wide as our rocket, its wall would be 7 mm. So, for its size, the rocket has the thinner skin.
+1vgdxu4	Pressure makes it stiff
+1fli3qd	An empty can is easy to crush. A closed one, full of pressure, is hard to dent. Rocket tanks use the same trick: gas presses from inside and keeps the thin wall tight, so that it can carry the weight above it.
+75cck8	Ribs instead of thickness
+yl71hf	A thick plate is stiff, but heavy. So many tanks begin as a thick plate from which a machine cuts away most of the metal. What stays is a thin skin with a pattern of ribs. It is almost as stiff and much lighter.
+bc7d1h	Three materials
+xd8w9	Aluminium is light and easy to shape, and most rockets are made of it. Steel is heavier. Carbon fibre, thin threads in hard glue, is the lightest, but it is expensive. All the tanks of our rocket weigh about 18 t in aluminium. In our builder, steel makes them 25 t and carbon fibre 13 t.
+1hz5k1s	Heat and cold
+1ne2a5y	Weight is not everything. Aluminium and carbon fibre become weak above about 150 °C, while some steels still hold at 820 °C. In great cold, such as next to liquid oxygen, this steel even gets stronger. For a rocket that comes back hot, steel can therefore be a good choice.
+qv3ncj	The orange tank of the Space Shuttle flew almost to orbit. In 1998 a new metal, aluminium with a little lithium, helped to make it 3.4 t lighter. The Shuttle could carry that much more, and it was needed to build the space station.
+1o4fwsa	The rocket that folded up
+11jy98i	The American Atlas rocket had tanks of steel less than 1 mm thin. They had no frame inside: only pressure kept them in shape, like a balloon. Even an empty Atlas had to be kept under pressure. In May 1963 the pressure was lost during a test in California, and the rocket on the ground slowly folded up. Its upper stage was repaired and flew later.
+1ycty7o	What helps the thin wall of a tank to stay stiff?
+e0g94d	The pressure inside
+lqjd53	The paint outside
+26t8hs	The cold air around it
+18cp5k8	The gas presses the wall outward from all sides and keeps it tight, as in a closed can.
+1v8eudp	Why does a machine cut pockets into a tank wall?
+1pbwc4p	To make room for more fuel
+19w8nby	To cool the fuel
+1q5qf88	To save weight and still keep the wall stiff
+b4e2t6	The ribs that remain do most of the work. The metal between them would mostly be extra weight.
+9gxwqw	Which material keeps its strength best when it gets hot?
+1y5otzy	Some steels still hold at about 820 °C. Aluminium and carbon fibre become weak above about 150 °C.
+3d4ymw	What happened when the Atlas rocket lost its pressure?
+vpk01i	It took off by itself
+1wl9o12	Nothing, because steel is strong
+1608tef	It folded up
+o06xtu	Its steel was so thin that only the pressure held it up.
+y0o6zt	How thick the wall of a round tank must be. Twice as wide means twice as thick.
+1vermej	thickness of the wall, in m
+ulzd3g	pressure in the tank, in pascal (Pa); 1 bar is 100,000 Pa
+jobswx	width of the tank, in m
+tkyplv	how much the material may carry, in Pa; we take 300 million for aluminium
+16ar3cy	Pressure in the tank
+v4ovxn	What the material may carry
+# lesson heat
+1e6qm41	Surviving the heat
+116hnke	Fire inside the engine, glowing air outside: how does a rocket not melt?
+10n7f3w	Cooled by its own fuel
+mhgefl	In the combustion chamber it is about 3,400 °C. The wall is often made of copper, which melts at 1,085 °C. It survives because cool fuel flows through narrow channels in the wall and carries the heat away, just before it is burned.
+15ks6tv	Glowing is cooling
+jxlu5s	Further down in the nozzle the gas has cooled. In space the end of a large nozzle often has no channels at all. The thin metal glows red and gives its heat away as light, like the wire of a toaster.
+1ih31ku	The way back is the hardest
+waipml	In a low orbit every kilogram moves at 7.8 km/s. To land, it has to lose all of that. Turned into heat, the energy of 1 kg could boil away 12 litres of water. Luckily, most of this heat goes into the air and not into the spacecraft.
+azfvma	Blunt is better
+113vo5e	A pointed shape seems right for high speed, but the hot air would touch its tip and melt it. A blunt shape pushes a cushion of air in front of it. The hottest air stays at a distance and flows around the sides.
+28ofbw	Two kinds of shield
+9cmpbv	Some shields burn away slowly on purpose, and what comes off takes the heat along. Apollo had one, and Soyuz still does. The Space Shuttle had tiles that could be used again: they were 94% air, and let almost no heat through.
+1ieedg1	Why first stages can land
+h35k4w	Our first stage stops at about 2.8 km/s. That is a third of orbit speed, but only an eighth of the energy: 4 megajoules for every kilogram instead of 30. So a short braking burn and a little protection at the bottom are enough.
+io9awg	Why space capsules are blunt
+10v1o4y	Around 1950 people expected that something coming back from space needed a sharp tip. But in tests the sharp tips melted. In 1951 Harry Julian Allen, who worked at a research centre in California, proposed the opposite: a blunt shape that lets the air take the heat. The idea was first used for the warheads of missiles and was kept secret for years. Later it brought the crews of Mercury, Gemini and Apollo home.
+jpqwsu	What cools the wall of the combustion chamber?
+x0ri0e	Fuel that flows through channels in the wall
+1cpmkko	The wind around the rocket
+1mdxcqj	Blocks of ice
+196j5ln	The fuel takes up the heat and is burned right after that, so nothing is lost.
+1rgwqre	Why does a space capsule have a blunt bottom?
+ubwotq	So that it can stand on the ground
+19r6i03	So that the hottest air stays at a distance
+1k345ds	So that it falls faster
+vzn6um	A cushion of air builds up in front of it. Most of the heat flows past in the air.
+18ffsgw	What does a shield that burns away do with the heat?
+4mixvp	It stores it until after the landing
+1c93404	It turns it into electricity
+15zdpkv	What comes off takes the heat along
+sx29pm	Such a shield gets thinner during the flight. It is made thick enough for that.
+1df5tci	Why is it easier for a first stage to come back than for a satellite?
+17kioex	It is much slower
+1yoeuy3	It is lighter
+xbzqd9	It is made of steel
+10to7hn	At a third of the speed there is only about an eighth of the energy to get rid of.
+1vk62oy	The energy in every kilogram that moves. Three times as fast means nine times the energy.
+hve4pw	The heat that glowing metal gives away. Twice as hot means 16 times as much.
+1qoutep	energy for every kilogram, in joules (J)
+rjtsry	speed, in m/s
+1rfl9dv	heat given away by every m², in watts (W)
+1xczz8p	a constant of nature, 5.67 × 10⁻⁸ W/(m²·K⁴)
+1cohgjw	how well the surface gives off heat, between 0 and 1
+mvtuzu	temperature of the surface, in kelvin (K)
+16i5exl	Weight
 # lesson fall
 1481zan	Orbit
 we98lx	Satellites do not hang in space, and gravity has not let go of them. They fall all the time, and keep missing the Earth.
@@ -1115,12 +1346,10 @@ abzmni	In April 2026 four people flew around the Moon with Artemis II. Nobody ha
 r5c4iy	Written in December 2026.
 # glossary
 e7bk5a	The push of an engine. It is measured in newtons.
-16i5exl	Weight
 em39dm	The pull of gravity on something. In daily life we give it in kilograms or tonnes; to compare it with thrust we use newtons.
 14ysnyf	Newton (N)
 bw3y51	The unit of force. The weight of a small apple is about 1 N. A kilonewton (kN) is a thousand newtons, a meganewton (MN) a million.
 12wpcay	The bell at the end of an engine. In it, hot gas spreads out and gains speed.
-t05ppz	Throat
 1kt9jxn	The narrowest place between the combustion chamber and the bell of the nozzle.
 144m5ks	The part of the engine where fuel and oxygen burn.
 3lc9i8	Propellant
@@ -1147,11 +1376,8 @@ dyalcz	The place a rocket takes off from.
 i2gam0	Tonne (t)
 1huz707	1,000 kilograms.
 ckftnr	The pumps of an engine together with the turbine that drives them.
-115tv5g	Turbine
 wrmox	A wheel with blades that is spun by a stream of gas.
-3cytd5	Injector
 143f3gt	The plate full of small holes through which fuel and oxygen enter the combustion chamber.
-cxmrzw	Cooling channels
 1ufngeu	Narrow channels in the wall of an engine. Cool fuel flows through them and carries the heat away.
 1oyvuey	Bar
 u20phe	A unit of pressure. The air around us presses with about 1 bar, and a car tyre holds about 2.5.
@@ -1187,6 +1413,19 @@ d6nony	Max q
 1oemxmk	The moment of a launch when the air presses hardest on the rocket.
 1ph3u3g	Gravity turn
 1q1sv34	The way a rocket turns from up to sideways: it tips a little, and gravity bends the path.
+1v6sqwh	A clear oil, much like the fuel of jet aircraft. It keeps well and takes little room.
+ghbkyk	The main part of natural gas. As a liquid, colder than −162 °C, it is a rocket fuel. In 2023 a rocket with methane reached orbit for the first time.
+t66izk	The lightest of all gases. As a liquid, at −253 °C, it is the fuel with the fastest exhaust, but it needs a very large tank.
+1yux9b8	Solid rocket
+ha7l6b	A rocket whose fuel and oxidiser are mixed into one firm block. It is simple and strong, but it cannot simply be switched off.
+7ttilo	Storable propellant
+9dmzfw	Liquids that stay liquid without cooling and keep for years, for example in a spacecraft. Most of them are very poisonous.
+nzacjc	Alloy
+1xftc6	A metal mixed with a little of other metals to make it better, for example aluminium with lithium.
+1kbcdg6	Thin threads of carbon held together by hard glue. For its weight it is very strong.
+1pkmcbt	The layer that protects a spacecraft from the heat when it comes back through the air.
+i44zmq	Megajoule (MJ)
+185js26	A million joules, a unit of energy. It takes about 2.6 of them to warm a litre of water and boil it away.
 # drawing change
 17alrv5	Push here
 1u9gg1k	400 km → 760 km
@@ -1250,16 +1489,12 @@ pkoww4	393 kg
 13mh6zt	Tank
 1y2iphn	Pump
 ppa69q	about 3 bar
-k5obmw	125 bar
 1o2ipjc	Small fire
-10riswh	Oxygen pump
-oryket	Fuel pump
 9h912a	9,800 kW
 1cr59r5	as strong as about 130 small cars
 1g4rm3p	a plate full of holes
 1h7ses4	Mixed well,
 1e55qvk	burns evenly
-8rwse8	about 3,400 °C
 69ni6h	Cool fuel flows
 10nlj9n	through the wall
 b968wc	Steel melts at
@@ -1331,6 +1566,68 @@ y3c0mm	4 m/s
 13xhynt	14 m/s
 1btl0s3	9 km/s: a long loop
 aeoega	11 km/s: gone for good
+# drawing fuels
+dph37h	A fire on the ground
+1gppl6e	Takes its oxygen from the air
+1nd5qdt	Oxygen
+lbw08c	A rocket
+1cfp22m	brings its own
+vysrye	3.4 km/s
+1ogdda3	3.5 km/s
+pt6tch	4.4 km/s
+1exfyvk	Speed of the gas in space
+1dsjq8i	6 m
+1upyp20	8 m
+1q1jkff	18 m
+xqzq8i	of the same weight: 100 t
+ppls6q	as it is
+qd0rhh	−162 °C
+1yjo24i	−183 °C
+1i4g51y	−253 °C
+14xtdn7	Below the marked temperature each one is a liquid
+o4uy6s	Solid
+pcmljd	Once lit, it burns to the end
+usholp	Liquids that keep for years
+7w4jba	They burn as soon as they touch
+1w3yln0	Above: hydrogen
+98792	Fast gas. The big tank is worth it
+92j7qv	Below: kerosene or methane
+8cuylu	Small tanks and a strong push
+j384ft	Saturn V did it this way
+18cpr8m	Once lit, it burns
+15n9usy	to the end
+# drawing heat
+dtx1t	Fire: 3,400 °C
+oofv6d	Copper melts at 1,085 °C
+fvw5h4	Channels with cool fuel
+scyo8w	It carries the heat away
+196owdr	Up here: cooled by fuel
+mesnfh	Down here: glowing metal
+3x3bh9	gives its heat away as light
+xfddzc	boils away 12 litres of water
+1bllqui	Pointed: the hot air
+urnpje	touches the tip
+11jmpx6	Blunt: the hot air
+l0rp1e	keeps its distance
+1l2cxes	Burns away, and takes the heat along
+1g7vaxd	Apollo, Soyuz, Orion
+flhz42	Tiles: 94% air, they keep the heat out
+1gr4j7c	Space Shuttle
+1kx0xfg	Heat for every kilogram that comes back
+1t7tn2t	30 MJ
+260so1	From orbit
+1x4cf9v	2.8 km/s
+1datw6a	4 MJ
+2ch0ez	Copper melts
+8lqo21	at 1,085 °C
+nitzuw	Cool fuel
+ibl1pb	It carries
+k52bjs	the heat away
+13k5iye	Pointed:
+122vbjj	the hot air
+73jmli	Blunt:
+1cg206r	Heat for every kilogram
+1b9clyg	that comes back
 # drawing history
 njdkpj	25 m
 q48d1z	50 m
@@ -1340,9 +1637,42 @@ h8d5nf	100 m
 ra68v1	Sputnik, 1957
 1564ijn	Our rocket
 192teli	Tower of Pisa
-1gr4j7c	Space Shuttle
 151wng0	Artemis II, 2026
 19eclud	Δv = u · ln (m₀ / m₁)
+# drawing light
+12fgokt	A drinks can
+1rsphzq	wall 0.1 mm
+175j44r	wall 2.2 mm
+qwmnx6	As wide as our rocket,
+1suezm3	a can would have
+11dq3bk	7 mm
+14iris0	Empty: it buckles
+1rhm174	Under pressure: it stands firm
+gv7p9p	A thick plate
+u6lgdw	Thin, with ribs
+x3c8w4	Most of the metal is cut away. The ribs keep it stiff
+ltiaxb	All the tanks of our rocket
+1rzgsa8	18 t
+phaskc	25 t
+16vgbqh	13 t
+603qut	How hot it may get in the long run
+1exw0ry	150 °C
+quv0pe	820 °C
+1j5ceh9	In great cold, steel even gets stronger
+65vnw6	Older alloy
+1x2uxay	Aluminium with lithium
+1le4x4v	3.4 t lighter
+islmkt	So much more
+pbjpz2	can go to orbit
+hssnz0	Empty:
+wej0ph	it buckles
+hilvfu	Under pressure:
+5goxtb	it stands firm
+zns91p	Most of the metal is cut away.
+1hd678e	The ribs keep it stiff
+# drawing motor
+gquxqz	1 m
+j3k1yh	Hot gas
 # drawing nozzle
 1tufrdt	Closed: it presses on all sides
 is9kc2	and goes nowhere
@@ -1368,12 +1698,10 @@ dywuxu	The gas flows straight out
 rknjrg	1.0 m wide
 1udkgkq	2.1 m wide
 pv0r1a	Speed of the gas in space:
-vysrye	3.4 km/s
 1ntd2i	+14% push
 yfbpw	from each kilogram
 35xhna	Wider:
 18xe8va	faster still
-1exfyvk	Speed of the gas in space
 # drawing orbits
 1jfw9k9	Once around: 92 minutes
 10i1nvc	Space station, many satellites

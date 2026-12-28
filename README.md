@@ -27,6 +27,7 @@ Do not edit the files on the right. Needs Python 3 and Node, no packages.
 - **Numbers:** a number in a text or drawing comes from `phys.js` or has a source, and has a test.
 - **The Rocket builder** (`#build`) works everything out with `PHYS.build` in `phys.js`, and flies each design with `ASCENT.verdict` to see whether it reaches orbit; its address holds the design.
 - **The Orbit lab** (`#orbit`, `#orbit/push`) moves everything with `PHYS.coast`, `push` and `orbit`; `tools/tests/orbit.test.mjs` checks these against small steps.
+- **The Nozzle lab** (`#nozzle`) works out the thrust with `PHYS.bell`; its goals are in `NOZ_GOALS`.
 - **A lesson** has steps, questions, a story, formulas, a calculator, words and sources, and each picture twice: wide (1000 × 440) and upright for phones (500 × 560).
 - **An animation** ends in the resting position, so that with reduced motion each step shows its end.
 - **A rocket** is drawn lying down, in metres above the nozzle ends, the same metres as its 3D model.

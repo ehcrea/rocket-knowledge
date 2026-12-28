@@ -19,7 +19,6 @@ icvydn	Katmanları kaldır
 198yjp	Parçaya yaklaş
 110wpq2	Uzaklaş
 19blqjd	Yaklaş
-1me42xw	Roketin tamamı
 1t5jxvs	Önceki
 1padbm0	Sonraki
 1prywzy	Tüm parçalar
@@ -55,7 +54,6 @@ mt4l53	Hız artışı: {F} kN ÷ {m} t − 9.81 = saniyede {a} m/s
 d7vtac	Çok ağır: rampada kalıyor.
 184x0wx	İtki {F} kN, yani ağırlığın {w} katı.
 1iuct1j	Çizim yüklenemedi. Bağlantını kontrol et ve sayfayı yenile.
-n6hn1l	Açık
 1ss9mdg	Bu çizimde görünmüyor. Şuraya bak: {views}.
 dikzww	Birleştir
 14mysx4	Parçalara ayır
@@ -695,7 +693,6 @@ xw5yf2	İçine bak: {x}
 e3alj	Ders: {x}
 hmwy3m	Roketlerin parçaları, dersler ve tarih hakkında on soru.
 1vlky3s	Roketler için etkileşimli bir rehber: dört roketi çizimlerde ve 3B olarak parçalarına ayır, uzaya nasıl ulaştıklarını adım adım öğren ve tarihlerini oku. Ücretsiz, dört dilde.
-1z0pyxx	Dışıyla ve içiyle dört roket; her parçası açıklanıyor.
 1edltuw	Parçalar, dersler ve tarih hakkında on soru.
 1eapml6	V-2
 13gi1s8	Almanya, 1944
@@ -927,7 +924,6 @@ c2uik3	Yaklaşık 1.000 km yükseklikte yuvarlak bir yörünge kur.
 e46a59	Yer sabit yörüngeye ulaş: yuvarlak, yaklaşık 35.800 km yükseklikte.
 didm4q	Toplamı en fazla 150 m/s olan itişlerle eve dön.
 h96x0e	Newton’un topunu ateşle, sonra bir uyduyu istediğin yörüngeye it.
-1ejbkuy	Yeni dersler yolda: yakıtlar ve malzemeler.
 5m17mk	Newton’un topunu ateşle ya da bir uyduyu ileri geri it ve yolun nasıl değiştiğini izle. Dünya, yükseklikler ve hızlar ölçeklidir.
 1h34eia	Deney
 1qsjhxz	Yer sabit yörünge
@@ -1437,3 +1433,325 @@ mamg8p	Rampadan yörüngeye uç ve motoru durdur. Neden düşmüyorsun?
 7ueffz	Kendi roketini uçur
 dhouur	Roket yapıcıda yaptığın roketi fırlat. Yörüngeye ulaşıyor mu?
 1jpqbvm	Rampada “Yana doğru” zaten 0,4 km/s gösterir: Dünya döner ve roketi de birlikte taşır.
+1ycaqf9	Yeni misin? Şu üç adımı izle
+usaf7m	Bu sitedeki her şey
+1juer2o	Ücretsiz, reklamsız ve takipsiz. Her ders kaynaklarını gösterir.
+8wg7a2	Lüle laboratuvarı
+84odjq	Dersler
+nzp4vn	Lüleyi genişlet ya da daralt, motoru havanın içinde yukarı çıkar ve alevle itkinin nasıl değiştiğini izle.
+8hy5u7	Lüle ucunun büyüklüğü
+h9865g	Birinci kademe lülemiz
+101o86o	İkinci kademe lülemiz
+14oaasc	Sayılarla
+1xh1c1l	Yukarı çıkarken itki
+sqqpma	Senin lülen
+1vcako5	Her yükseklikte hep en iyisi olan bir lüle
+zd6tw	Motor, birinci kademe motorlarımızdan biri. Yalnızca lüle değişir: içinden her saniye aynı 393 kg gaz geçer. Gaz, gerçekte olduğundan daha basit ele alınır; duvardan ayrıldığı yer de kabaca bir kurala göre bulunur. Alevin biçimi yönü gösterir, tam boyutunu değil.
+1wpgmel	Motorun içine bak
+n99g54	Örnek hesap: ikinci kademede 100 ton
+9fhmqn	{f}: gaz {v} m/s hıza ulaşır; 100 t {V} m³ yer tutar, bu da roketimizin {l} metresi demektir
+852i2u	100 tonu {d} km/s kazandırır.
+1vfnn2n	{V} m³ yer tutar ve tanklar yaklaşık {m} t gelir.
+17bxq6u	Örnek hesap: tanklarımızın duvarı
+mmjoho	Tanktaki gaz {p} bar ile bastırır, yani {q} Pa
+fpy0xh	{d} m genişlikle çarp, 2 × {s} Pa ile böl: {t} mm
+p8l9v5	Gerçek duvarlar çoğu zaman biraz daha kalındır, çünkü üstlerindeki ağırlığı ve kalkıştaki sarsıntıyı da taşırlar
+16tn2gz	Duvar {t} mm kalın olmalı.
+1u0sle0	1 MPa 10 bardır. Güçlü çelik alüminyumun birkaç katını taşır, ama neredeyse üç kat ağırdır.
+f88z9i	Örnek hesap: yörüngeden gelen 1 kg
+wd54vu	Alçak yörüngede hız: {v} m/s. Kendisiyle çarpımının yarısı: {e} megajul
+cv28fj	1 litre suyu 20 °C’den ısıtıp tamamen buharlaştırmak {b} megajul ister
+2k8hy8	Yani {n} litreye yeter
+1pkw19b	Birinci kademe, {v} m/s hızla: {e} megajul, yani {n} litre
+1cb9d1p	Her kilogram {e} megajul kaybetmek zorunda.
+si5q3e	Hepsi birlikte {n} t suyu buharlaştırabilir.
+lh7paa	Lülenin alt bölümü hiçbir işe yaramaz. Gerçek bir motorda gaz ayrıca çırpınır ve lüleyi sarsar.
+160wgpe	Alev lüleden sonra daralır. Yukarı çık ya da lüleyi küçült.
+1frnfb2	Gaz ile hava eşit güçle bastırır, bu yüzden alev düzdür.
+1xm6v32	Gaz lüleden sonra da yayılmaya devam eder. Orada artık hiçbir şeyi itmez.
+1t7qxz6	Lülesi aşağı bakan bir motor ve alevi. Aşağıdaki metin lülenin ne kadar uygun olduğunu söyler.
+1x23gx5	boğazın {n} katı
+755jao	Bu yükseklikte olabilecek en iyi
+1kdqocw	Uçtaki gazın basıncı
+fu3s2n	Dışarıdaki havanın basıncı
+jfzy7g	Lüle ucunun genişliği
+1kq9uvp	Lülenin yerden 80 km’ye kadar verdiği itki, olabilecek en iyi itkinin yanında.
+1e4aurb	Yerde alabileceğin en büyük itkiyi al.
+1sokhrk	50 km’nin üstünde 1.270 kN’dan fazlasını al.
+vyh8pt	Yerde 1.060 kN’dan, 40 km’de 1.205 kN’dan fazlasını veren tek bir lüle bul.
+rgfac6	İçine bak
+1n3nua0	Roketimizi aç ve içinde ne olduğunu gör. Çoğu tanktır.
+1kbfbsz	Neden yükseldiğini öğren
+1r0vo9y	Altı hareketli resim, roketi neyin ittiğini ve neden havaya ihtiyacı olmadığını anlatır.
+1bbb4es	Kendin fırlat
+1bkmg2p	İlk uçuş için tek düğme yeter. Sonra yön vermeyi öğrenirsin.
+1uowh5x	Lüleyi ve yüksekliği değiştir, alevi ve itkiyi izle.
+1pqltuf	Dört roket ve bir motor; içi, dışı ve açıklanan her parçasıyla.
+11pbzpt	Roket motoru
+1xsvuao	Birinci kademimizin yedi motorundan biri. Boyu bir insandan pek uzun değil, ama 110 ton kaldırabilir: neredeyse üç dolu kamyon. Yakıtı borudan aleve kadar izle.
+1mx0u3p	Lülenin genişliği
+kqic5h	saniyede 393 kg
+1jf9j30	Yanma odasında basınç
+14m8il7	Yanma odasında sıcaklık
+pzxwsb	lülenin ucunda 3,0 km/s
+1agcygh	Döner bağlantı
+gx8l9x	Motor bu bağlantıya asılıdır ve her yöne birkaç derece eğilebilir. Roket böyle yönlendirilir. Bütün itki buradan rokete geçer.
+1y4u7ch	Yön silindirleri
+166diyu	Motoru yana itip çeken iki güçlü silindir. Uçuş bilgisayarları onlara saniyede birçok kez komut verir.
+hp8xi9	Yakıt girişi
+bj1atd	Gazyağı tanktan bu geniş borudan iner; basıncı yalnızca yaklaşık 3 bardır.
+p8ro39	Oksijen girişi
+fk92hs	Sıvı oksijen buraya yaklaşık −183 °C’de gelir. Boruda esnek bir parça vardır, böylece motor hareket edebilir.
+1qizqt5	Dakikada binlerce kez dönen, kıvrık kanatlı bir çark. Gazyağını dışa savurur ve böylece basıncını 125 barın üstüne çıkarır.
+1y4tbwl	Aynısını oksijen için yapar. Yakıt pompasıyla aynı mil üzerindedir, bu yüzden tek türbin ikisini de çevirir.
+mqw62n	Sıcak gazın döndürdüğü kanatlı bir çark. Pompalara 9.800 kW verir; yaklaşık 130 küçük otomobil kadar.
+1fdhlrv	Gaz üreteci
+1jmh74w	Kendine ait küçük bir oda. Biraz yakıt burada çok az oksijenle yanar; böylece gaz türbin için yeterince serin kalır.
+1bpvw4u	Türbin egzozu
+1ul1dsz	Türbinden çıkan gaz bu borudan gider. Yine de biraz iter, ama ana gazdan çok daha az.
+18op26r	Ana vanalar
+1g8jaj1	Biri yakıt, biri oksijen için. Başlangıçta tam doğru sırayla açılır, motoru durdurmak için kapanırlar.
+v76d38	Oksijen kubbesi
+1tlhvu1	Oksijeni altındaki enjektörün her yerine eşit dağıtır.
+4y3wu8	Küçük deliklerle dolu bir plaka. Yakıtı ve oksijeni ince huzmelere böler; bunlar buluşur, karışır ve yanar.
+5ih91b	Burası yaklaşık 3.400 °C, basınç 125 bar. Her saniye 393 kg yakıt ve oksijen burada yanar.
+y9umq7	En dar yer. Gaz burada ses hızına ulaşır ve duvar başka her yerden daha çok ısınır.
+zwemgb	Duvarın içi boştur. Gazyağı yanmadan önce içindeki dar kanallardan akar ve ısıyı alıp götürür.
+bs8536	Uca doğru genişler; böylece gaz yayılır ve daha da hızlanır: 3,0 km/s. Ucunda 1,0 m geniştir.
+av77ui	Yakıtlar
+fts4jo	Yakıt seçmek
+hac33b	Hızlı gaz, küçük tank ya da kolay saklama: hiçbir yakıtta hepsi yok.
+1n8y5ym	Yakıt işin yalnızca yarısı
+1xfri26	Oksijen olmadan hiçbir şey yanmaz. Ateş onu havadan alır. Roket havanın olmadığı yere uçar, bu yüzden kendi oksijenini ikinci bir tankta taşır. Çoğu rokette oksijen yakıttan bile ağırdır.
+1lquqzw	Hafif gaz daha hızlıdır
+nhlpq8	Isı gazı hızlandırır ve hafif gaz ağır gazdan daha hızlı olur. Hidrojen yanınca su buharı olur, o da çok hafiftir: uzayda motordan 4,4 km/s ile çıkar. Gazyağıyla bu 3,4 km/s, metanla 3,5’tir.
+15h7uz4	Ama hidrojen yer ister
+1xn8d3o	Hidrojen, sıvıyken bile var olan en hafif maddedir. 100 ton gazyağı ve oksijen roketimizin 6 metresini doldurur. Hidrojenle bu 18 m olurdu. Daha büyük tank daha ağırdır ve kazancın bir kısmını yer.
+nsztkq	Ne kadar soğuk?
+nyy2mz	Gazyağı olduğu gibi sıvıdır. Oksijen −183 °C’den, metan −162 °C’den, hidrojen −253 °C’den daha soğuk olmalıdır. Bir kısmı durmadan kaynayıp gider, bu yüzden bu tanklar kalkıştan kısa süre önce doldurulur.
+vce8d7	Her an hazır
+1dyyno	Bazı roketler aylarca ya da yıllarca beklemek zorundadır. Katı yakıtlı rokette yakıt ve oksijen tek bir sert blok hâlinde karışıktır. Güçlü iter, ama öylece kapatılamaz. Uzay araçları çoğu zaman yıllarca dayanan ve birbirine değer değmez yanan iki sıvı kullanır. Bunlar çok zehirlidir.
+1ljvodf	Doğru yerde doğru yakıt
+16vox82	Altta en önemlisi küçük tanklar ve güçlü itkidir: bu gazyağına ve metana uyar. Yukarıda her kilogram önemlidir ve hızlı gaz büyük bir tanka değer. Saturn V birinci kademesinde gazyağı, diğer ikisinde hidrojen yaktı.
+1w1xuei	En soğuk yakıt
+neno5q	1950’lerin sonunda ABD’li mühendisler, sıvı hidrojen yakan ilk roket kademesi olan Centaur’u yapmaya başladı. Yakıt en ufak sıcaklıkta kaynıyor ve en küçük deliklerden kaçıyordu. Mayıs 1962’deki ilk uçuşta tank yarıldı ve roket kaybedildi. NASA vazgeçmedi; Centaur’un onu yapanlara öğrettikleri sonradan Saturn V’i Ay’a götürmeye yardım etti.
+g1aax	Roket neden oksijen taşır?
+qbc9as	Mürettebat nefes alsın diye
+rrce4w	Yakıtı onsuz yanamadığı için
+3ajmc	Faydalı yükü soğutmak için
+eufqhf	Uzayda hava yoktur. Roket, ateşinin ihtiyaç duyduğu her şeyi yanında getirmelidir.
+zd1lg6	Hidrojenin büyük üstünlüğü nedir?
+1wpn2zr	Yalnızca küçük bir tank ister
+mugyh2	Saklaması kolaydır
+19f49q9	Gazı motordan en hızlı çıkar
+1nt3k4t	Yanınca çok hafif olan su buharına dönüşür ve hafif gaz daha hızlı olur. Bedeli çok büyük ve çok soğuk bir tanktır.
+1qy0zrn	Katı yakıtlı rokette zor olan nedir?
+2y54i4	Bir kez yanınca öylece kapatılamaz
+1scami0	Çok soğuk tutulmalıdır
+132nm6v	Yalnızca zayıf iter
+cwcmtz	Yakıt ve oksijen zaten karışıktır. Kapatılacak bir vana yoktur.
+w0fx52	Saturn V birinci kademesinde neden gazyağı yaktı?
+1jns8sh	Gazı en hızlısıdır
+bqwqcu	Küçük tank ister ve güçlü iter
+1ns5t0c	Oksijene ihtiyacı yoktur
+ikx46j	Kalkışta bütün roketin kaldırılması gerekir. Hidrojenle birinci kademe daha da büyük olurdu.
+deaozy	Gazın hızı. Molekülleri (M) ne kadar ağırsa, aynı sıcaklıkta o kadar yavaştır.
+1qj6a50	Yakıt ve oksijenin ihtiyaç duyduğu yer. Sıvı (ρ) ne kadar hafifse tank o kadar büyüktür.
+1uhcmdq	lülenin ucunda gazın hızı, m/s
+1dqqzis	gaz sabiti, 8,314 J/(mol·K)
+11e8zum	moleküllerin ağırlığı, kg/mol; su buharında 0,018
+1snfi5v	yanma odasındaki sıcaklık, kelvin (K)
+35evf4	tanklardaki yer, m³
+1l72k7w	yakıt ve oksijenin ağırlığı, kg
+1fgaxue	1 m³ yakıt ve oksijenin birlikte ağırlığı, kg
+17x1pez	1 m³ yakıt ve oksijenin ağırlığı
+1r9mb1v	Tanklar ve yakıt dışındaki her şey
+1mrm2yx	Malzemeler
+idpuq5	Hafif ve sağlam
+13i4ibx	Roket çok büyük ve çok ince bir teneke kutudur. Neyden yapılır?
+jssbsn	Kutudan daha ince
+1xwxjh0	Roketimiz 4,4 m geniştir. Tanklarındaki basıncı tutmak için 2,2 mm alüminyum yeter. Bir içecek kutusunun duvarı 0,1 mm’dir, ama kutu roketimiz kadar geniş olsaydı duvarı 7 mm olurdu. Yani boyuna göre roketin derisi daha incedir.
+1vgdxu4	Basınç onu sertleştirir
+1fli3qd	Boş bir kutuyu ezmek kolaydır. Kapalı ve basınç dolu bir kutuyu çökertmek zordur. Roket tankları aynı numarayı kullanır: gaz içeriden bastırır ve ince duvarı gergin tutar, böylece duvar üstündeki ağırlığı taşıyabilir.
+75cck8	Kalınlık yerine kaburga
+yl71hf	Kalın bir plaka serttir ama ağırdır. Bu yüzden birçok tank, bir makinenin metalin çoğunu kesip aldığı kalın bir plaka olarak başlar. Geriye kaburga desenli ince bir deri kalır. Neredeyse o kadar sert ve çok daha hafiftir.
+bc7d1h	Üç malzeme
+xd8w9	Alüminyum hafiftir, kolay şekil alır ve çoğu roket ondan yapılır. Çelik daha ağırdır. Karbon fiber, yani sert yapıştırıcı içindeki ince iplikler, en hafifidir ama pahalıdır. Roketimizin bütün tankları alüminyumdan yaklaşık 18 t gelir. Roket yapıcımızda çelikle 25 t, karbon fiberle 13 t olurlar.
+1hz5k1s	Sıcak ve soğuk
+1ne2a5y	Ağırlık her şey değildir. Alüminyum ve karbon fiber yaklaşık 150 °C’nin üstünde zayıflar, bazı çelikler ise 820 °C’de hâlâ dayanır. Büyük soğukta, örneğin sıvı oksijenin yanında, bu çelik daha da güçlenir. Bu yüzden sıcak dönen bir roket için çelik iyi bir seçim olabilir.
+qv3ncj	Uzay Mekiği’nin turuncu tankı neredeyse yörüngeye kadar uçardı. 1998’de yeni bir metal, içinde biraz lityum olan alüminyum, onu 3,4 t hafifletmeye yardım etti. Mekik o kadar fazla yük taşıyabildi ve bu, uzay istasyonunu kurmak için gerekliydi.
+1o4fwsa	Katlanıp çöken roket
+11jy98i	Amerikan Atlas roketinin tankları 1 mm’den ince çelikti. İçlerinde iskelet yoktu: onları bir balon gibi yalnızca basınç biçiminde tutuyordu. Boş bir Atlas bile basınç altında tutulmalıydı. Mayıs 1963’te Kaliforniya’daki bir denemede basınç kayboldu ve yerdeki roket yavaşça çöküp katlandı. Üst kademesi onarıldı ve sonra uçtu.
+1ycty7o	Tankın ince duvarının sert kalmasına ne yardım eder?
+e0g94d	İçerideki basınç
+lqjd53	Dışarıdaki boya
+26t8hs	Çevresindeki soğuk hava
+18cp5k8	Gaz duvarı her yönden dışa bastırır ve kapalı bir kutudaki gibi gergin tutar.
+1v8eudp	Makine tank duvarına neden cepler açar?
+1pbwc4p	Daha çok yakıta yer açmak için
+19w8nby	Yakıtı soğutmak için
+1q5qf88	Ağırlıktan kazanıp duvarı yine de sert tutmak için
+b4e2t6	İşin çoğunu kalan kaburgalar yapar. Aralarındaki metal çoğunlukla fazladan ağırlık olurdu.
+9gxwqw	Isınınca gücünü en iyi hangi malzeme korur?
+1y5otzy	Bazı çelikler yaklaşık 820 °C’de hâlâ dayanır. Alüminyum ve karbon fiber yaklaşık 150 °C’nin üstünde zayıflar.
+3d4ymw	Atlas roketi basıncını kaybedince ne oldu?
+vpk01i	Kendi kendine havalandı
+1wl9o12	Hiçbir şey, çünkü çelik güçlüdür
+1608tef	Çöküp katlandı
+o06xtu	Çeliği o kadar inceydi ki onu yalnızca basınç ayakta tutuyordu.
+y0o6zt	Yuvarlak bir tankın duvarı ne kadar kalın olmalı. İki kat geniş, iki kat kalın demektir.
+1vermej	duvarın kalınlığı, m
+ulzd3g	tanktaki basınç, paskal (Pa); 1 bar 100.000 Pa’dır
+jobswx	tankın genişliği, m
+tkyplv	malzemenin taşıyabileceği yük, Pa; alüminyum için 300 milyon alıyoruz
+16ar3cy	Tanktaki basınç
+v4ovxn	Malzemenin taşıyabileceği yük
+1e6qm41	Isıya dayanmak
+116hnke	Motorun içinde ateş, dışarıda parlayan hava: roket nasıl erimez?
+10n7f3w	Kendi yakıtıyla soğur
+mhgefl	Yanma odası yaklaşık 3.400 °C’dir. Duvar çoğu zaman bakırdandır ve bakır 1.085 °C’de erir. Dayanır, çünkü serin yakıt yanmadan hemen önce duvardaki dar kanallardan akar ve ısıyı alıp götürür.
+15ks6tv	Parlamak soğutur
+jxlu5s	Lülenin daha aşağısında gaz soğumuştur. Uzayda büyük bir lülenin ucunda çoğu zaman hiç kanal yoktur. İnce metal kızarır ve ısısını ışık olarak verir, tıpkı ekmek kızartma makinesinin teli gibi.
+1ih31ku	En zoru dönüş yolu
+waipml	Alçak yörüngede her kilogram 7,8 km/s hızla gider. İnmek için bunun hepsini kaybetmesi gerekir. Isıya çevrilse 1 kg’ın enerjisi 12 litre suyu buharlaştırabilirdi. Neyse ki bu ısının çoğu uzay aracına değil, havaya gider.
+azfvma	Küt olan daha iyi
+113vo5e	Yüksek hız için sivri bir biçim doğru görünür, ama sıcak hava ucuna değer ve onu eritirdi. Küt bir biçim önünde bir hava yastığı iter. En sıcak hava uzakta kalır ve yanlardan akıp gider.
+28ofbw	İki tür kalkan
+9cmpbv	Bazı kalkanlar bilerek yavaşça yanar ve kopan parçalar ısıyı da götürür. Apollo’da böyle bir kalkan vardı, Soyuz’da hâlâ var. Uzay Mekiği’nde ise yeniden kullanılabilen karolar vardı: %94’ü havaydı ve neredeyse hiç ısı geçirmezlerdi.
+1ieedg1	Birinci kademeler neden inebilir
+h35k4w	Birinci kademimiz yaklaşık 2,8 km/s’de durur. Bu, yörünge hızının üçte biri, ama enerjinin yalnızca sekizde biridir: her kilogram için 30 yerine 4 megajul. Bu yüzden kısa bir frenleme ateşlemesi ve altta biraz koruma yeter.
+io9awg	Uzay kapsülleri neden küttür
+10v1o4y	1950 dolaylarında insanlar uzaydan dönen bir şeyin sivri bir uca ihtiyacı olduğunu sanıyordu. Ama denemelerde sivri uçlar eridi. 1951’de Kaliforniya’daki bir araştırma merkezinde çalışan Harry Julian Allen tersini önerdi: ısıyı havanın almasını sağlayan küt bir biçim. Bu fikir önce füzelerin savaş başlıklarında kullanıldı ve yıllarca gizli tutuldu. Sonra Mercury, Gemini ve Apollo mürettebatını eve getirdi.
+jpqwsu	Yanma odasının duvarını ne soğutur?
+x0ri0e	Duvardaki kanallardan akan yakıt
+1cpmkko	Roketin çevresindeki rüzgâr
+1mdxcqj	Buz kalıpları
+196j5ln	Yakıt ısıyı alır ve hemen ardından yanar, böylece hiçbir şey boşa gitmez.
+1rgwqre	Uzay kapsülünün altı neden küttür?
+ubwotq	Yerde durabilsin diye
+19r6i03	En sıcak hava uzakta kalsın diye
+1k345ds	Daha hızlı düşsün diye
+vzn6um	Önünde bir hava yastığı oluşur. Isının çoğu havayla birlikte yandan geçip gider.
+18ffsgw	Yanıp giden bir kalkan ısıyı ne yapar?
+4mixvp	İnişten sonrasına kadar saklar
+1c93404	Elektriğe çevirir
+15zdpkv	Kopan parçalar ısıyı da götürür
+sx29pm	Böyle bir kalkan uçuş sırasında incelir. Bunun için yeterince kalın yapılır.
+1df5tci	Birinci kademenin dönmesi neden bir uydununkinden kolaydır?
+17kioex	Çok daha yavaştır
+1yoeuy3	Daha hafiftir
+xbzqd9	Çelikten yapılmıştır
+10to7hn	Hızın üçte birinde, kurtulunacak enerji yalnızca yaklaşık sekizde birdir.
+1vk62oy	Hareket eden her kilogramdaki enerji. Üç kat hız, dokuz kat enerji demektir.
+hve4pw	Kızgın metalin verdiği ısı. İki kat sıcak, 16 kat fazla demektir.
+1qoutep	her kilogram için enerji, jul (J)
+rjtsry	hız, m/s
+1rfl9dv	her m²’nin verdiği ısı, vat (W)
+1xczz8p	bir doğa sabiti, 5,67 × 10⁻⁸ W/(m²·K⁴)
+1cohgjw	yüzeyin ısıyı ne kadar iyi verdiği, 0 ile 1 arası
+mvtuzu	yüzeyin sıcaklığı, kelvin (K)
+1v6sqwh	Berrak bir yağ; jet uçaklarının yakıtına çok benzer. İyi saklanır ve az yer tutar.
+ghbkyk	Doğal gazın ana bölümü. −162 °C’den soğuk bir sıvıyken roket yakıtıdır. 2023’te metanlı bir roket ilk kez yörüngeye ulaştı.
+t66izk	Gazların en hafifi. −253 °C’de sıvıyken gazı en hızlı çıkan yakıttır, ama çok büyük bir tank ister.
+1yux9b8	Katı yakıtlı roket
+ha7l6b	Yakıtı ve oksitleyicisi tek bir sert blok hâlinde karışık olan roket. Basit ve güçlüdür, ama öylece kapatılamaz.
+7ttilo	Saklanabilir yakıtlar
+9dmzfw	Soğutulmadan sıvı kalan ve yıllarca dayanan sıvılar, örneğin bir uzay aracında. Çoğu çok zehirlidir.
+nzacjc	Alaşım
+1xftc6	Daha iyi olsun diye içine biraz başka metal karıştırılmış metal, örneğin lityumlu alüminyum.
+1kbcdg6	Sert yapıştırıcıyla tutulan ince karbon iplikler. Ağırlığına göre çok sağlamdır.
+1pkmcbt	Uzay aracını, havanın içinden geri dönerken oluşan ısıdan koruyan katman.
+i44zmq	Megajul (MJ)
+185js26	Bir milyon jul; bir enerji birimi. Bir litre suyu ısıtıp buharlaştırmak için yaklaşık 2,6 megajul gerekir.
+dph37h	Yerdeki bir ateş
+1gppl6e	Oksijenini havadan alır
+1nd5qdt	Oksijen
+lbw08c	Roket
+1cfp22m	kendi getirir
+xqzq8i	aynı ağırlıkta: 100 t
+ppls6q	olduğu gibi
+qd0rhh	−162 °C
+1yjo24i	−183 °C
+1i4g51y	−253 °C
+14xtdn7	İşaretli sıcaklığın altında her biri sıvıdır
+o4uy6s	Katı
+pcmljd	Bir kez yanınca sonuna kadar yanar
+usholp	Yıllarca dayanan sıvılar
+7w4jba	Birbirine değer değmez yanarlar
+1w3yln0	Üstte: hidrojen
+98792	Hızlı gaz. Büyük tanka değer
+92j7qv	Altta: gazyağı ya da metan
+8cuylu	Küçük tanklar ve güçlü itki
+j384ft	Saturn V böyle yaptı
+18cpr8m	Bir kez yanınca
+15n9usy	sonuna kadar yanar
+dtx1t	Ateş: 3.400 °C
+oofv6d	Bakır 1.085 °C’de erir
+fvw5h4	Serin yakıt kanalları
+scyo8w	Isıyı alıp götürür
+196owdr	Yukarısı: yakıtla soğur
+mesnfh	Aşağısı: kızgın metal
+3x3bh9	ısısını ışık olarak verir
+xfddzc	12 litre suyu buharlaştırır
+1bllqui	Sivri: sıcak hava
+urnpje	uca değer
+11jmpx6	Küt: sıcak hava
+l0rp1e	uzak durur
+1l2cxes	Yanıp gider, ısıyı da götürür
+1g7vaxd	Apollo, Soyuz, Orion
+flhz42	Karolar: %94 hava, ısıyı geçirmez
+1kx0xfg	Geri dönen her kilogram için ısı
+1t7tn2t	30 MJ
+260so1	Yörüngeden
+1datw6a	4 MJ
+2ch0ez	Bakır
+8lqo21	1.085 °C’de erir
+nitzuw	Serin yakıt
+ibl1pb	Isıyı
+k52bjs	alıp götürür
+13k5iye	Sivri:
+122vbjj	sıcak hava
+73jmli	Küt:
+1cg206r	Her kilogram için ısı,
+1b9clyg	geri dönerken
+12fgokt	İçecek kutusu
+1rsphzq	duvar 0,1 mm
+175j44r	duvar 2,2 mm
+qwmnx6	Roketimiz kadar geniş
+1suezm3	bir kutuda duvar
+11dq3bk	7 mm
+14iris0	Boş: bükülür
+1rhm174	Basınç altında: sağlam durur
+gv7p9p	Kalın bir plaka
+u6lgdw	İnce, kaburgalı
+x3c8w4	Metalin çoğu kesilip alınır. Kaburgalar sert tutar
+ltiaxb	Roketimizin bütün tankları
+603qut	Uzun sürede ne kadar ısınabilir
+1j5ceh9	Büyük soğukta çelik daha da güçlenir
+65vnw6	Eski alaşım
+1x2uxay	Lityumlu alüminyum
+1le4x4v	3,4 t daha hafif
+islmkt	O kadar fazlası
+pbjpz2	yörüngeye gider
+hssnz0	Boş:
+wej0ph	bükülür
+hilvfu	Basınç altında:
+5goxtb	sağlam durur
+zns91p	Metalin çoğu kesilip alınır.
+1hd678e	Kaburgalar sert tutar
+j3k1yh	Sıcak gaz
+1apqw7	2,1 m
+1jhwkdd	1,0 m
+kcn5nn	1.086 kN
+1ogdda3	3,5 km/s
+pt6tch	4,4 km/s
+1dsjq8i	6 m
+1upyp20	8 m
+1q1jkff	18 m
+1x4cf9v	2,8 km/s
+1rzgsa8	18 t
+phaskc	25 t
+16vgbqh	13 t
+1exw0ry	150 °C
+quv0pe	820 °C
+gquxqz	1 m

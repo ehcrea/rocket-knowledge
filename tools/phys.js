@@ -27,6 +27,17 @@ const PHYS = (() => {
   // our two nozzles: the first from the thrust that is gained without air and the gas each engine burns, the second is typical
   const throat = (q) => q / (GAS.pc * Math.sqrt(GAS.g / (GAS.Rg * GAS.T)) * Math.pow(2 / (GAS.g + 1), (GAS.g + 1) / (2 * (GAS.g - 1))));
   const BELL = { pad: (ROCKET.s1.Tv - ROCKET.s1.T0) / P0 / throat(flow(ROCKET.s1.T0, ROCKET.s1.isp0)), space: 90 };
+  const airp0 = (h) => P0 * Math.exp(-h / 7000);
+  // One of our first-stage engines with another nozzle, at a height: the thrust, and what the gas does at the end. Where the air is far
+  // stronger than the gas, the gas leaves the wall (near 0.35 times the air's pressure) and the rest of the nozzle does nothing.
+  const Q1 = flow(ROCKET.s1.T0, ROCKET.s1.isp0) / ROCKET.s1.n, LOSS = nozzle(BELL.pad).push(0) - ve(ROCKET.s1.ispv);
+  function bell(ratio, h) {
+    const pa = airp0(h), n = nozzle(ratio), u = n.p / pa; let used = ratio;
+    if (u < 0.35) { let a = 1.2, b = ratio; for (let i = 0; i < 40; i++) { const m = (a + b) / 2; if (nozzle(m).p > 0.35 * pa) a = m; else b = m; } used = a; }
+    return { n, pa, u, used, F: Q1 * (nozzle(used).push(pa) - LOSS) };
+  }
+  // the best nozzle for a height, up to 150 times the throat
+  const bestBell = (h) => { let a = 2, b = 150; for (let i = 0; i < 40; i++) { const m = (a + b) / 2; if (nozzle(m).p > airp0(h)) a = m; else b = m; } return Object.assign(bell(a, h), { ratio: a }); };
   const airp = (h) => P0 * Math.exp(-h / 7000);       // pressure of the air at a height in metres, roughly
   // Pumps: flow in kg/s, pressure in Pa, density in kg/m3, share of the power that ends up in the liquid
   const PUMP = { dp: 1.8e7, eta: 0.7 }, pump = (q, dp, rho, eta) => q * dp / rho / eta;
@@ -82,5 +93,9 @@ const PHYS = (() => {
   const push = (s, dv) => { const v = Math.hypot(s.vx, s.vy); return { x: s.x, y: s.y, vx: s.vx * (1 + dv / v), vy: s.vy * (1 + dv / v) }; }; // forwards, or backwards if below 0
   const ring = (h, v) => ({ x: 0, y: RE + h, vx: v == null ? round(h) : v, vy: 0 });
   const dense = (h) => (h < 11000 ? 1.225 * Math.pow(1 - h / 44331, 4.256) : 0.3639 * Math.exp((11000 - h) / 6342)); // air, kg/m3: the standard atmosphere, good to about 30 km
-  return { G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv, GAS, nozzle, BELL, throat, airp, PUMP, pump, FUELS, MATS, NEED, OURS, build, speed, AIR, DAY, round, period, away, hop, orbit, coast, push, ring, dense };
+  // Materials and heat. wall: how thick a round tank must be to hold its pressure; WALL: 3 bar, and what aluminium may carry (300 MPa, a round value)
+  const WALL = { p: 3e5, s: 3e8 }, wall = (p, d, s) => p * d / 2 / s;
+  // heat: the energy of one kilogram at speed v; BOIL: what one litre of water at 20 degrees needs to become steam
+  const BOIL = 4186 * 80 + 2.257e6, heat = (v) => v * v / 2;
+  return { bell, bestBell, KT, WALL, wall, BOIL, heat, G0, MU, RE, P0, ROCKET, launchMass, ve, thrust, flow, twr, accel, dv, GAS, nozzle, BELL, throat, airp, PUMP, pump, FUELS, MATS, NEED, OURS, build, speed, AIR, DAY, round, period, away, hop, orbit, coast, push, ring, dense };
 })();

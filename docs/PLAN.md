@@ -215,6 +215,12 @@ Each one ends with something you can look at, and stops for your "Ship it".
 - **Simplified:** no air at the height of the cannon; for the satellite the air begins at 80 km; a push happens in one moment. The page says so. The orbits in "Changing orbit" are drawn too large, and the picture's description says so.
 - **For session 6:** `PHYS.orbit`, `coast` and `push` can serve the exercises in orbit.
 
+**Session 7 was built on 28 December 2026:** the lessons "Choosing a fuel" (`fuels`), "Light and strong" (`light`) and "Surviving the heat" (`heat`), the engine page (`#rockets/motor`, 16 parts, 2D and 3D), the Nozzle lab (`#nozzle`) and the front page. First visit 174 kB; the new lessons 12 to 18 kB each.
+- **Nozzle lab:** one engine of our first stage with any nozzle, from the ground to 80 km. It agrees with the engine's own thrust on the ground and in space. Where the gas leaves the wall is a rule of thumb (0.35 times the air pressure); the page says so.
+- **Review:** all pages in four languages, wide and phone; keyboard, reduced motion and offline for the new pages. Two dead source links were replaced. German now uses "Brennstoff" for fuel and "Treibstoff" only for fuel and oxygen together.
+- **Not done before going public:** a real phone, a real game controller, the sound, a flight steered by a person, and native speakers for Dutch and German.
+- **The address:** GitHub shows no verification of `ehcrea.com` (28 December 2026).
+
 Session 1 decides the look and the method; session 2 decides whether the game is possible as described. If session 2 disappoints, the game
 becomes a side view with the same physics, and the rest of the plan stays as it is.
 
@@ -249,7 +255,16 @@ becomes a side view with the same physics, and the rest of the plan stays as it 
 | Syncom 3 | Launched on 19 August 1964, first geostationary satellite: [CelesTrak](https://celestrak.org/columns/v04n07/). Carried the Tokyo Olympics, but was not the first television across the Pacific: [Wikipedia](https://en.wikipedia.org/wiki/Syncom) |
 | Kinds of orbits | [ESA](https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits), [NASA](https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/) |
 
-**Still to check before building:** sizes and weights of later rockets, fuel and material values, typical losses during
+**Checked on 28 December 2026 for session 7:**
+
+| Subject | What was found |
+|---|---|
+| Methane | Zhuque-2 was the first rocket with methane to reach orbit, on 12 July 2023 |
+| Centaur, Atlas | Centaur's first flight failed in May 1962; an Atlas lost its pressure and collapsed in May 1963 (the latter rests on Wikipedia alone) |
+| Shuttle | The new tank of 1998 was 7,500 lb (3.4 t) lighter; the tiles were 94% air: NASA |
+| Tank wall, 2.2 mm | Our own calculation: 3 bar, 300 MPa, 4.4 m wide |
+
+**Still to check before building:** sizes and weights of later rockets, typical losses during
 a launch, and Turkish space terms (find an official word list, as DHMİ's was for aircraft).
 
 ## 10. Checks
