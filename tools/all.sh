@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")/.."
 python3 tools/phys.py
-for f in tools/drawings/reusable.py tools/drawings/v2.py tools/drawings/saturn.py tools/drawings/soyuz.py tools/drawings/motor.py tools/drawings/history.py tools/drawings/lesson_*.py; do python3 "$f"; done
+for f in tools/drawings/reusable.py tools/drawings/v2.py tools/drawings/saturn.py tools/drawings/soyuz.py tools/drawings/falcon.py tools/drawings/capsule.py tools/drawings/motor.py tools/drawings/history.py tools/drawings/lesson_*.py; do python3 "$f"; done
 python3 tools/m3d/model3d.py
 python3 tools/game/launch.py
 python3 tools/i18n/extract.py

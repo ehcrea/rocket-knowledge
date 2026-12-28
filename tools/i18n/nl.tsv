@@ -692,7 +692,6 @@ bxc6wh	Bronnen:
 xw5yf2	Kijk erin: {x}
 e3alj	Les: {x}
 hmwy3m	Tien vragen over de onderdelen van de raketten, de lessen en de geschiedenis.
-1vlky3s	Een interactieve gids over raketten: haal vier raketten uit elkaar in tekeningen en in 3D, leer stap voor stap hoe ze de ruimte bereiken en lees hun geschiedenis. Gratis, in vier talen.
 1edltuw	Tien vragen over onderdelen, lessen en geschiedenis.
 1eapml6	V-2
 13gi1s8	Duitsland, 1944
@@ -875,7 +874,6 @@ qar4jn	Op 1 februari 2003 brak de shuttle Columbia op de terugweg uit elkaar, en
 195nfis	China stuurt een mens naar de ruimte
 rwzmhp	Op 15 oktober 2003 vloog Yang Liwei met Shenzhou 5 14 keer om de aarde. China was het derde land dat zelf mensen naar de ruimte stuurde.
 ug78dw	Een eerste trap komt terug
-rbikle	Op 21 december 2015 landde de eerste trap van een Falcon 9 rechtop op de grond, nadat hij had geholpen satellieten in een baan te brengen. Daarvoor werd bijna elke eerste trap maar één keer gebruikt. De raket op deze site komt op dezelfde manier terug.
 gm3dn7	India landt bij de zuidpool van de maan
 90pivs	Op 23 augustus 2023 landde Chandrayaan-3 op de maan, dichter bij de zuidpool dan elke lander ervoor. India was het vierde land dat daar een zachte landing maakte.
 i95yru	De eerste astronaut van Türkiye
@@ -1288,7 +1286,6 @@ h2s68n	20.200 km
 1vp5fmq	35.786 km
 1jt16aj	39.000 km
 1nowfor	Vlieg ermee
-1dl1cdl	Zes oefeningen, van de eerste meters tot een hogere baan. Je vliegt met twee pijlen en één knop. Kom je er niet uit, dan vliegt “Laat zien” het voor je.
 1nau15f	De vlucht volgt dezelfde natuurkunde als de lessen: stuwkracht, gewicht, lucht en zwaartekracht worden 60 keer per seconde uitgerekend. Het land en de wolken kloppen maar ongeveer.
 114csen	Alle oefeningen
 21ejtr	De raket wordt klaargemaakt…
@@ -1486,7 +1483,6 @@ rgfac6	Kijk erin
 1bbb4es	Lanceer hem zelf
 1bkmg2p	Voor de eerste vlucht is één knop genoeg. Daarna leer je sturen.
 1uowh5x	Verander de straalpijp en de hoogte, en kijk naar de vlam en de stuwkracht.
-1pqltuf	Vier raketten en een motor, van binnen en van buiten, met uitleg bij elk onderdeel.
 11pbzpt	Raketmotor
 1xsvuao	Een van de zeven motoren van onze eerste trap. Hij is niet veel groter dan een mens, en toch zou hij 110 ton kunnen optillen: bijna drie volle vrachtwagens. Volg de brandstof van de leiding tot de vlam.
 1mx0u3p	Breedte van de straalpijp
@@ -1755,3 +1751,351 @@ phaskc	25 t
 1exw0ry	150 °C
 quv0pe	820 °C
 gquxqz	1 m
+1bbjjj4	Acht oefeningen, van de eerste meters tot in een baan en weer terug. Je vliegt met twee pijlen en één knop. Kom je er niet uit, dan vliegt “Laat zien” het voor je.
+14zogjz	Rekenvoorbeeld: de landingsmotor
+150ainn	De trap weegt {m} t met de rest van zijn brandstof, en valt met {v} m/s
+ikg8vz	Eén motor op 70%: {F} kN ÷ {m} t − 9,81 = {a} m/s per seconde
+1ry8fpy	{v} ÷ {a} = {t} seconden om te stoppen
+55jz1h	Onderweg valt hij {h} m. De motor moet dus ongeveer zo hoog boven het schip starten; de lucht helpt een beetje mee
+7abglu	Met deze stuwkracht stopt hij nooit: de motor duwt niet harder dan het gewicht.
+1jhkudl	De motor moet {h} m boven het dek starten.
+ptvj56	Daarna brandt hij {t} seconden. Eén seconde te laat, en de trap raakt het dek met {k} km/u.
+zxr91i	Rekenvoorbeeld: van 400 km omlaag de lucht in
+1pjev0t	In zijn baan gaat hij {v} m/s
+1gz7xm3	De andere kant moet tot 50 km zakken: {r} km van het midden van de aarde
+16q5u3y	De formule geeft {d} m/s die eraf moet, {p}% van zijn snelheid
+n6oxg2	Een halve ronde later, na {t} minuten, is hij daar
+zs9h92	Hij moet {d} m/s afremmen.
+13aosc1	Een halve ronde duurt {t} minuten.
+1goqod4	Een interactieve gids over raketten: haal vijf raketten uit elkaar in tekeningen en in 3D, leer stap voor stap hoe ze de ruimte bereiken en lees hun geschiedenis. Gratis, in vier talen.
+ccmhen	Schip
+1er76ka	Weer thuis
+1q4isys	De capsule daalt aan zijn parachutes met {v} km/u. De motor nam maar {a} m/s van zijn snelheid weg. De lucht deed de rest: op zijn hardst duwde die met {g} keer het gewicht, en het schild werd ongeveer {c} °C heet.
+1k7424r	De eerste trap is terug
+9mdx3p	Hij landde met {v} km/u, {m} m van het midden van het schip, met nog {f} t brandstof en zuurstof. Nu kan hij weer vliegen.
+1kxgn2x	Hij blijft in zijn baan
+ta6g97	De brandstof is op, en de baan reikt niet tot in de lucht. Draai de motor tegen je vliegrichting in, op het groene teken, voordat je hem start.
+luhie4	Het schild was nog bedekt
+1uttxla	Het hitteschild zit onder de servicemodule. Laat de module los voordat de lucht dik wordt, anders komt de hitte van de verkeerde kant bij de capsule.
+cijtbk	De parachutes scheurden
+1ltyh1k	De capsule ging nog te snel. Wacht tot hij langzamer valt dan 1.000 km/u. Dat doet de lucht vanzelf.
+1m0j2fd	Zonder parachutes
+1rw4iyj	De capsule raakte de zee met {v} km/u. Alleen de lucht kan hem niet verder afremmen. Open de parachutes onder de 10 km.
+tf7o5m	Te heet
+aioq2z	Hij viel te snel de dikke lucht in, en de hitte werd de trap te veel. Start de drie motoren op ongeveer 65 km hoogte, en stop ze bij ongeveer 1.000 m/s.
+7zj8ct	Te snel
+1o3u0z9	De brandstof was op voordat hij beneden was. Stop de drie motoren eerder, en start de landingsmotor later.
+nn3m9f	Hij raakte het schip met {v} km/u. De landingsmotor werd te laat gestart om de val te stoppen.
+1d7lpce	Hij kwam neer met {v} km/u. Zonder de landingsmotor kan alleen de lucht hem niet stoppen.
+1dfmquw	Naast het schip
+181cpzh	Een zachte landing, maar {m} m van het midden van het schip: in zee. {x}
+nrygsr	Hij vloog te ver. Rem iets eerder of langer met de drie motoren.
+1mdtplu	Hij kwam te vroeg neer. Rem iets later of korter met de drie motoren.
+87xlav	Hij gaat weer omhoog
+irll4s	De landingsmotor werd te vroeg gestart. Zelfs op zijn laagst duwt hij harder dan de lege trap weegt, dus de trap kan niet zweven. De val moet precies bij het dek ophouden.
+xkqkvn	Hier ga je sneller van. Stop, en draai eerst om.
+l5ftim	De motor remt. Aan de andere kant van de aarde zakt je baan. Stop als hij tot 50 km reikt.
+17qreju	Laag genoeg: stop de motor.
+hluzpl	Laat de servicemodule los. Het hitteschild zit eronder.
+qnquno	Draai eerst om: de motor moet tegen je vliegrichting in duwen.
+cthcw9	Start nu de motor. Hij neemt een beetje van je snelheid weg.
+3b1ual	Eerst kleine parachutes. Ze maken de capsule langzaam genoeg voor de grote.
+16e9jcu	Drie grote parachutes. Elk is breder dan een tennisbaan lang is.
+bu6ybi	Nu val je naar de lucht toe. Laat de tijd sneller gaan.
+pkyh7r	Hier is de lucht nog zo ijl dat hij bijna niet remt.
+1wos6r7	Het schild gloeit. De capsule helt een beetje en glijdt, en zo remt hij rustig af.
+7p45ib	Nog te snel voor parachutes. Wacht.
+1awycs5	Langzaam genoeg. Open de parachutes onder de 10 km.
+1o6eln4	Open de parachutes.
+hv9qab	Drie motoren remmen, zodat de lucht niet te heet wordt. Stop bij 1.000 m/s.
+1qrol06	Langzaam genoeg: stop de motoren, en bewaar de rest voor de landing.
+wshqur	Nu remt alleen de lucht. De vinnen sturen naar het schip.
+1osw7eu	De lege trap valt, met de motoren naar voren, sneller en sneller. Maak je klaar.
+qkx9cp	Start de drie motoren: er komt dikke lucht aan.
+vk1npu	De motor regelt zelf zijn stuwkracht, zodat de val bij het dek ophoudt. Laat hem aan.
+5he5tq	Nu! Start de landingsmotor.
+yvxfc5	Wacht. Te vroeg gestart zou de motor de trap weer optillen.
+nb3zzf	Remmen
+xq0xcg	Schild
+1ps22b8	ongeveer {c} °C
+m8i9we	Open de parachutes
+lnjw38	Laat de servicemodule los
+1qlzg5p	Stop de motoren
+15b8d04	Start drie motoren
+1cpqd7f	Start de landingsmotor
+1tweuky	Met hulp aan sturen de vinnen vanzelf. Jij start en stopt alleen de motoren.
+1o8jt9n	Vijf raketten, een capsule en een motor, van binnen en van buiten, met uitleg bij elk onderdeel.
+qpv3vk	Kom thuis
+y64y3r	Een lege capsule vliegt op 400 km hoogte. Draai hem om, rem met de motor, laat de servicemodule los en laat de lucht de rest doen. Open daarna de parachutes.
+sylfb3	Land de eerste trap
+xou4fx	De eerste trap van onze raket valt terug uit de ruimte, met nog een beetje brandstof. Rem met drie motoren, daarna met één, en zet hem neer op een schip op zee.
+1vajs0j	Falcon 9
+ug0bx5	Verenigde Staten, sinds 2010. Vliegt nu
+hf1lol	De eerste raket waarvan de eerste trap terugkwam van een vlucht naar een baan om de aarde en landde, in december 2015. Sindsdien is landen gewoon geworden, en vliegen dezelfde trappen steeds opnieuw.
+1ikhyhs	3,7 m, neuskegel 5,2 m
+14n7kd3	tot 22,8 t; minder als de eerste trap landt
+jhzqxo	2, de eerste landt en vliegt opnieuw
+lmhqiw	4 juni 2010
+1fa5dq	Meeste vluchten van één eerste trap
+17kx6cr	37 (augustus 2026)
+ajyz2o	De neuskegel, 5,2 m breed. Hij beschermt de nuttige lading onderweg omhoog tegen de lucht, en gaat dan in twee helften open. De helften dalen aan parachutes, worden uit zee gevist en opnieuw gebruikt.
+11tv85m	Waar de raket voor dient. Vaak is het een hele stapel platte satellieten. Op andere vluchten staat hier een capsule met vracht of mensen, zonder de neuskegel.
+ciaf63	De ring tussen de raket en zijn nuttige lading. In de baan laat hij de lading los.
+1rn1ovb	Bovenste zuurstoftank
+134l27v	Vloeibare zuurstof voor de tweede trap, gekoeld tot ver onder het kookpunt. Zo past er meer in dezelfde tank.
+o7578x	Bovenste kerosinetank
+1w1boxz	Kerosine voor de tweede trap. De twee tanks delen één wand, en dat scheelt gewicht.
+1ub9vug	Eén motor uit dezelfde familie als de negen eronder, maar met een veel grotere straalpijp voor de lege ruimte. Hij kan in de baan opnieuw starten. Deze trap wordt maar één keer gebruikt.
+14ols8v	Ring tussen de trappen
+g3yd9s	Bedekt de bovenste motor en houdt de trappen bij elkaar. Duwers erin drukken ze uit elkaar, zonder springstof. Hij blijft op de eerste trap zitten en komt mee terug.
+ritjaf	Vier vinnen als metalen wafels. Ze liggen plat op de weg omhoog, en klappen uit op de weg omlaag om de vallende trap te sturen.
+ydq1yw	Kleine straaltjes koud gas. Ze draaien de trap om boven de lucht, waar vinnen niets doen.
+tmeb47	Zuurstoftank
+1u2bnay	Vloeibare zuurstof voor de eerste trap. Zuurstof is het grootste en zwaarste deel van wat de raket meeneemt.
+zuzbtd	Kerosinetank
+1yd3lfa	Kerosine voor de eerste trap. Net als de zuurstof wordt hij voor de lancering gekoeld, zodat er meer in past.
+hp2xwx	Loopt van de zuurstoftank dwars door de kerosine naar de motoren.
+i6qiyf	Bevatten helium onder zeer hoge druk. Dat vult de ruimte in de tanks als ze leeglopen. In juni 2015 brak in de tweede trap een steun die zo’n fles vasthield, en ging de raket verloren.
+10sbqh2	Negen motoren
+bmmo0l	Acht in een cirkel en één in het midden. Met negen kan de raket er één verliezen en toch doorgaan: in oktober 2012 bereikte hij een baan met maar acht.
+1jqeq22	Middelste motor
+136en1i	De motor die de trap laat landen. Zelfs op zijn laagst duwt hij harder dan de lege trap weegt, dus de trap kan niet zweven.
+y4y8jp	Vier poten van koolstofvezel en aluminium. Ze liggen tegen de trap aan en klappen vlak voor de landing uit.
+1whl8tu	Motorframe
+46dr6i	Houdt de negen motoren vast en geeft hun duw door aan de tanks. Wanden tussen de motoren beschermen ze tegen elkaar, en tegen de hitte op de terugweg.
+g5ysqf	Bemande capsule
+54z8th	Een klein ruimteschip voor vier mensen. Het brengt hen in een baan en door de hete lucht weer thuis. Dit is de capsule die je vliegt in de oefening “Kom thuis”. Vorm en maat lijken op die van capsules die nu vliegen.
+1bj3hc3	Hoogte van de capsule
+1so2jxq	Gewicht van de capsule
+1crpvqo	Servicemodule met brandstof
+634tco	Bemanning
+n93bn6	4 mensen
+1iorxhc	Hoogste snelheid door de lucht
+mw25zc	Hardste afremming op weg naar huis
+1b36eac	2,6 keer het gewicht
+tyqarg	Landing
+i51jd7	in zee, met 29 km/u
+1p3pkh4	Koppelring
+1hzbx2j	Hier kan de capsule vastkoppelen aan een ruimtestation. In het midden zit een luik waar de bemanning doorheen zweeft.
+uan8gt	Parachutes
+d1q3df	Strak ingepakt rond de tunnel bovenin. Kleine gaan open op 8 km, drie grote op 3 km. Daarmee raakt de capsule de zee met 29 km/u.
+1etkqiw	Een luchtdichte ruimte met lucht van dezelfde druk als op de grond. De buitenste schil eromheen vangt de hitte op, zodat de cabine dat niet hoeft te doen.
+13srswx	Stoelen
+1qtdp2u	Vier stoelen. De bemanning ligt op de rug, want mensen verdragen hard afremmen het best als het hen van borst naar rug in de stoel duwt.
+fl59vn	Schermen en bediening
+fcwg94	De capsule vliegt vanzelf. De bemanning kijkt mee op de schermen en kan het overnemen.
+1qfh56	Ramen
+yjelu9	Een paar dikke ruiten achter elkaar. De buitenste vangt de hitte op, de binnenste houden de lucht vast.
+hoq88	Zijluik
+som5ns	De deur om op het platform in te stappen, en om na de landing uit te stappen.
+1sysasm	Kleine stuurraketten
+1fivb51	Draaien de capsule in de ruimte. In de lucht rollen ze hem naar de ene of de andere kant, en sturen zo waar hij heen glijdt.
+14fml95	Bescherming opzij
+2tfg3l	De zijkanten blijven in de schaduw van de hete lucht, maar hebben toch een laag nodig die de hitte buiten houdt.
+1xkjxhs	De stompe onderkant raakt de lucht als eerste. In onze vlucht wordt hij ongeveer 1.250 °C. De buitenste laag verkoolt langzaam en neemt warmte mee.
+16mje27	Bevat wat de bemanning in de ruimte nodig heeft, maar niet op weg naar huis. Hij wordt losgelaten voordat de capsule de lucht raakt, en verbrandt.
+y0e5co	Brandstoftanks
+19lzsfq	Bevatten 800 kg brandstof voor de motor. De remstoot voor de thuisreis gebruikt daar ongeveer een derde van.
+bkms0r	Zuurstof en water
+6ag7t7	Tanks met zuurstof om te ademen en met drinkwater. Voor het laatste uur heeft de capsule een eigen kleine voorraad.
+1u89a89	Zonnepanelen
+c71vkw	Zetten zonlicht om in stroom. Ze zijn ingeklapt bij de lancering en gaan open in de baan. Op weg naar huis nemen accu’s het over.
+1f2oy0q	Hoofdmotor
+1loouwf	Klein, maar 8 kN, en toch is dat in de ruimte genoeg. Om thuis te komen brandt hij 101 seconden tegen de vliegrichting van de capsule in.
+koqbz4	Verbindingsbouten
+y2ld5f	Houden de capsule en de servicemodule bij elkaar tot het tijd is om te scheiden. In 2008 weigerde er één bij een Sojoez, en had de bemanning een ruwe reis naar huis.
+crbhpf	Een raket laten landen
+14aystr	De eerste trap is het grootste en duurste deel van een raket. Waarom zou je hem dan weggooien?
+mrfuvl	Bewaar een beetje voor de terugweg
+140j46u	Onze eerste trap bevat 400 ton brandstof en zuurstof. Om terug te komen bewaart hij daarvan 32 ton, maar 8%. Dat maakt de raket iets zwakker, en hij kan minder meenemen. In ruil daarvoor vliegt zijn duurste deel steeds opnieuw.
+17i4289	Omhoog en eroverheen
+130k3wv	De trappen scheiden op 59 km hoogte, bij 2,2 km/s. De eerste vliegt door zonder motoren, over een top van 114 km, en valt. Intussen draaien kleine gasstraaltjes hem om, zodat zijn motoren naar voren wijzen. Ons schip wacht op zee, 582 km van het lanceerplatform. Helemaal terugvliegen naar het platform zou veel meer brandstof kosten.
+1dy8hs0	Rem voordat de lucht dik wordt
+1nfs7my	Op weg omlaag zou hij de dikke lucht raken met meer dan 2 km/s, en dat is te heet voor een kale trap. Daarom ontsteken op 65 km hoogte drie van de zeven motoren, en die halveren de snelheid. Bij de halve snelheid verhit dezelfde lucht de trap nog maar een achtste zo sterk.
+4uaec3	De lucht doet het werk
+91eud4	Nu blijven de motoren uit, en remt de lucht de trap van ongeveer 1.000 naar 250 m/s. Bovenaan klappen vier roostervinnen uit. Ze lijken op metalen wafels. Er stroomt lucht doorheen, en als ze een beetje draaien, sturen ze de vallende trap naar het schip.
+2anlgf	Eén motor, één moment
+mpge8s	Het laatste stuk is voor één enkele motor. Zelfs op zijn laagst duwt die harder dan de bijna lege trap weegt. De trap kan dus niet zweven en wachten. De motor moet precies op het juiste moment starten, zodat de snelheid precies bij het dek nul wordt.
+fgmabr	Op eigen poten
+43bxlm	In de laatste seconden klappen vier poten uit, 21 m van voet tot voet. De trap landt met een snelheid tussen wandelen en rennen, 10 km/u. Daarna wordt hij nagekeken, weer gevuld en weer gelanceerd. In augustus 2026 vloog één eerste trap van een Falcon 9 voor de 37e keer.
+xoynq4	Een jaar van net niet
+1i0kvwk	In januari 2015 vond de eerste trap van een Falcon 9 zijn schip op de Atlantische Oceaan, maar hij kwam te hard neer en brak op het dek. In april landde de volgende, viel om en ontplofte. Toen, op 21 december 2015, landde er een rechtop aan de kust van Florida. Op 8 april 2016 stond er voor het eerst een op een schip op zee. Elke mislukking was gefilmd en gemeten, en liet zien wat er anders moest.
+1poho36	Waarom remt de trap met drie motoren voordat hij dikke lucht bereikt?
+cbunbr	Zodat de lucht hem veel minder verhit
+13ezmdf	Zodat hij het schip kan zien
+1qrlofi	Om zijn brandstof op te maken
+1weep1u	Hitte neemt heel snel toe met de snelheid. Bij de halve snelheid verhit dezelfde lucht hem maar een achtste zo sterk.
+tfdqph	Wat neemt de meeste snelheid weg tussen 40 km en 2 km?
+a1tldl	De poten
+pjujzn	De landingsmotor
+1w12s3n	De lucht is gratis: er hoeft geen brandstof voor mee.
+1m6vmz5	Waarom kan onze trap niet boven het schip zweven?
+iwyjrv	Zijn motor is te zwak
+193915p	Zijn poten zijn te zwaar
+14wubxo	Zelfs op zijn laagst tilt één motor meer dan de trap weegt
+1fy02ig	Met de motor aan zou hij al snel weer stijgen. Dus moet de val precies bij het dek eindigen.
+1hwxjar	Wat is de prijs van terugkomen?
+1i60lj2	De raket kan minder meenemen
+1kkhaf2	De raket vliegt voortaan altijd langzamer
+hrwls2	De tweede trap moet ook landen
+1d9f9t	De brandstof voor de terugweg, de poten en de vinnen wegen iets. Dat gewicht gaat af van de nuttige lading.
+s5h6fh	Hoe snel de motor snelheid wegneemt terwijl de trap valt: zijn duw per kilogram, min de zwaartekracht.
+gn6dp0	Hoe hoog boven het dek de motor moet starten. Twee keer zo snel betekent vier keer zo hoog.
+tvmi4m	Hoe sterk de lucht de trap verhit. Twee keer zo snel betekent acht keer zoveel hitte.
+rnispk	snelheid die er elke seconde af gaat, in m/s²
+1fpulih	stuwkracht, in newton (N)
+g9cksq	massa van de trap, in kg
+h53r2x	hoogte boven het dek, in m
+1uagu6x	warmte per m² en per seconde
+15vv1e7	dichtheid van de lucht, in kg/m³
+a0zanv	Stuwkracht van de motor
+d0pzs7	Gewicht van de trap
+dzrryx	Thuiskomen
+w1os09	Om in een baan te komen heb je een enorme raket nodig. Om terug te komen is een klein duwtje genoeg.
+cy2jnt	Een klein duwtje is genoeg
+1sijb6h	Een capsule op 400 km hoogte gaat 7,7 km/s. Om thuis te komen draait hij om, zodat zijn motor tegen de vliegrichting in duwt. Onze capsule remt 101 seconden en verliest maar 103 m/s. Dat is iets meer dan 1% van zijn snelheid.
+1h97qgv	Omlaag aan de andere kant
+1xkyfoc	Het duwtje laat hem niet recht naar beneden vallen. Het verlaagt de baan aan de andere kant van de aarde, zo ver dat die in de lucht duikt. Na 31 minuten, meer dan een derde van de weg rond, raakt de capsule de eerste lucht. Daarvoor laat hij de servicemodule met de motor los, die dan verbrandt.
+j3zth9	Niet te steil, niet te vlak
+1ldt2vh	De weg de lucht in moet de juiste hoek hebben. Te steil, en de lucht remt te hard en wordt te heet. Te vlak, en de capsule kan de lucht weer uit gaan en ver weg neerkomen. Op de terugweg van de maan moesten de Apollo-bemanningen een hoek treffen binnen ongeveer twee graden.
+rn5kw7	Een kussen van gloeiende lucht
+w8q7pi	De capsule valt met zijn stompe kant naar voren en drukt de lucht voor zich samen. Die lucht wordt zo heet dat hij gloeit. Het hitteschild van een Sojoez wordt tot 1.600 °C heet. Een paar minuten lang kan de gloeiende lucht zelfs de radio blokkeren.
+1yaday9	Hellen om te glijden
+bia893	De capsule valt niet helemaal recht: hij helt een beetje. Zo duwt de lucht hem niet alleen terug, maar ook omhoog. Hij blijft langer hoog, waar de lucht ijl is, en remt rustiger af. In onze vlucht voelt hij hoogstens 2,6 keer zijn gewicht. Zonder te hellen zou het 7,7 keer zijn.
+1qykfy8	Parachutes voor het laatste stuk
+a4bfu	De lucht alleen remt hem af tot ongeveer 435 km/u. Op 8 km hoogte gaan kleine parachutes open, en op 3 km drie grote. Hij raakt de zee met 29 km/u. Een Sojoez landt op vaste grond, en ontsteekt daarom vlak voor de landing kleine raketten.
+zj8v0g	Een ruwe reis naar huis
+1o9qxn1	Op 19 april 2008 bracht een Sojoez Peggy Whitson, Joeri Malentsjenko en Yi So-yeon terug van het ruimtestation. De servicemodule kwam niet goed los, en de capsule raakte de lucht verkeerd om. Toen de module eindelijk afbrak, draaide de capsule dankzij zijn vorm vanzelf het schild naar voren. Maar hij kon niet meer glijden en viel steil. De bemanning voelde meer dan acht keer haar gewicht, en landde ruim 400 km van de geplande plek. Alle drie overleefden het.
+1sp4kdz	Hoe begint een capsule aan zijn weg naar huis?
+180sz0g	Hij richt zijn neus op de grond en duwt
+56r04t	Hij duwt tegen zijn vliegrichting in
+m5lrqo	Hij wacht tot de zwaartekracht sterker is
+1uwpeae	Een beetje snelheid verliezen verlaagt de baan aan de andere kant van de aarde, tot in de lucht.
+oubg6c	Wat neemt de meeste snelheid weg?
+162994u	De motor
+v7j69w	De parachutes
+1b5ik2l	De motor neemt ongeveer 0,1 km/s weg en de parachutes nog minder. De lucht neemt meer dan 7 km/s weg.
+69bwiw	Waarom helt de capsule een beetje op zijn weg door de lucht?
+1q2269y	Zodat hij glijdt en rustiger afremt
+xwvikx	Zodat de bemanning de zee kan zien
+kv85nv	Zodat de parachutes opengaan
+uf1idt	Door te hellen tilt de lucht hem ook op. Hij blijft langer in ijle lucht.
+a9h9id	Waarom opent hij zijn parachutes niet op 50 km hoogte?
+2cznuv	Parachutes hebben regenwolken nodig
+19xl0kr	Hij gaat nog veel te snel, en ze zouden scheuren
+1pca91j	De bemanning is nog niet wakker
+d5xvxa	Daar gaat hij nog ongeveer 4 km/s. Eerst moet de lucht hem afremmen.
+vej2pk	De duw die de andere kant van een ronde baan verlaagt van r naar p.
+f5sn8l	Hoe hard de lucht remt, geteld in keren het gewicht.
+9yh6qv	verandering van snelheid, in m/s
+1mdreb9	aantrekking van de aarde, 3,986 × 10¹⁴ m³/s²
+3c80pi	afstand van de baan tot het midden van de aarde, in m
+1pskykf	de nieuwe kleinste afstand tot het midden van de aarde, in m
+hpjhmv	afremming, in keren het gewicht (g)
+1f953lf	duw van de lucht, in newton (N)
+1gkvroh	massa van de capsule, in kg
+1dud42s	Hoogte van de baan
+1x3drqn	De andere kant zakt tot
+1do4ju3	Op 21 december 2015 landde de eerste trap van een Falcon 9 rechtop op de grond, nadat hij had geholpen satellieten in een baan te brengen. Daarvoor werd bijna elke eerste trap maar één keer gebruikt. Onze eigen raket op deze site komt op dezelfde manier terug.
+9y4dws	Capsule
+nzc8rz	Een klein ruimteschip voor mensen of vracht dat met een stompe kant naar voren naar de aarde terugkomt en aan parachutes landt.
+189niid	Het deel achter een capsule met zijn motor, brandstof en zonnepanelen. Het wordt voor de terugreis losgelaten en verbrandt.
+1qpxati	g
+1gotiv6	Hoe hard iets wordt afgeremd of geduwd, vergeleken met zijn gewicht. Bij 3 g voel je je drie keer zo zwaar als normaal.
+uovznv	Vinnen als een rooster van metaal. Er stroomt lucht doorheen, en ze sturen een trap of ruimteschip dat valt.
+k6uws	Remstoot voor de lucht
+17rq02g	Een korte stoot van de motoren die een terugkerende trap afremt voordat hij de dikke lucht raakt.
+kraf69	Landingsstoot
+119s4ak	De laatste stoot van een motor, die de val vlak boven de grond stopt.
+1nfo14g	Water
+1yr61s9	Servicemodule: verbrandt
+f01w3a	Capsule: komt thuis
+qwrk39	Lancering: alle negen
+1mmvc52	Hij vliegt deze kant op: 7,7 km/s
+1ipaqsf	De motor haalt er 103 m/s af
+14fnx8u	Hier remmen
+gilnh1	101 seconden lang
+7snlpl	Hier beneden
+19g882v	raakt hij de lucht
+xvoycj	te hard, te heet
+ewlg43	lang en rustig
+110wlwj	de lucht weer uit
+786jfv	Een kussen van hete lucht
+3kz2zf	Het gloeit, en blijft ervoor
+1bcoodi	bij Sojoez tot 1.600 °C
+1qpkc9n	bij de onze ongeveer 1.250 °C
+1yr668o	Hij helt en glijdt
+1f8xo9o	Hij valt alleen
+a39dgi	Op zijn hardst duwt de lucht
+pj55l8	zoveel keer het gewicht
+1sn8drs	2,6 g
+wc27n4	7,7 g
+q78ab	hellend
+tl4zfs	vallend
+1e03yei	8 km hoog
+4o2pdg	435 km/u: kleine
+1gi2mf	3 km hoog
+5tafl9	drie grote
+1bpk8c0	29 km/u bij de zee
+1il9288	De motor haalt eraf:
+cgwt44	368 t voor de weg omhoog
+1xdo0l6	32 t voor de terugweg
+14ci3fj	maar 8% van alles
+5dpxt	Trappen los:
+14fd0tq	59 km hoog
+o7cb93	Hij vliegt door zonder motoren
+afx2tj	Drie motoren remmen
+l7xy73	Schip, 582 km van het platform
+1byjecb	65 km hoog: 2,2 km/s
+1ejq2x0	Drie motoren, 29 seconden
+1q8xl7i	43 km hoog: 1,0 km/s
+ka46y6	De halve snelheid betekent
+761z7b	maar een achtste van de hitte
+kixg	in even dikke lucht
+1wltr6s	Roostervin
+6mk8ei	Er stroomt lucht doorheen.
+46e1hl	Een beetje gedraaid stuurt hij.
+3q01pk	De lucht remt het meest:
+1qbrbea	van 1.050 naar 254 m/s
+5bschy	zonder een druppel brandstof
+1vaqtqi	Te vroeg
+1hxy8o6	hij stijgt weer
+3osu3a	hij stopt bij het dek
+1klmrdr	Te laat
+1f2cvp9	hij raakt het schip
+dnvwhs	Eén motor op zijn laagst duwt met 434 kN
+1s0xxvt	De lege trap weegt maar 303 kN: hij kan niet zweven
+1nrcjle	Hij landt met
+17uqyvx	9 t brandstof en zuurstof over
+3l71i3	Poten uit: 21 m van voet tot voet
+1m473st	voor de weg omhoog
+7mefwr	voor de terugweg
+1py2vwe	Hij vliegt door
+pfh7uq	zonder motoren
+psznu2	Schip, 582 km verderop
+1l81o9c	Een beetje gedraaid
+p0yzw6	stuurt hij
+1iwhgkr	hij stopt daar
+dst5co	Eén motor op zijn laagst
+evv4ml	duwt met 434 kN
+1ybhx4y	De lege trap weegt maar
+swwb0c	303 kN: hij kan niet zweven
+1lgmhq7	9 t brandstof
+dyz9wl	en zuurstof over
+1vpz2dy	Uit elkaar
+j73m8c	Hele ruimteschip
+1yncpjm	Vlieg hem naar huis
+1me42xw	Hele raket
+12o2e2e	Hele motor
+1gdu5pd	70 m
+or0zmz	549 t
+1niktqb	3,8 m
+16wcxwm	3,3 m
+1d0gu4o	5,6 t
+8jmw8b	2,4 t
+17wccdz	7,5 km/s
+1k0shxk	103 m/s
+ub4g2v	114 km
+uyd4h3	10 km/u
+9vu1m8	368 t
+114nyjw	32 t

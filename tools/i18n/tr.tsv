@@ -692,7 +692,6 @@ bxc6wh	Kaynaklar:
 xw5yf2	İçine bak: {x}
 e3alj	Ders: {x}
 hmwy3m	Roketlerin parçaları, dersler ve tarih hakkında on soru.
-1vlky3s	Roketler için etkileşimli bir rehber: dört roketi çizimlerde ve 3B olarak parçalarına ayır, uzaya nasıl ulaştıklarını adım adım öğren ve tarihlerini oku. Ücretsiz, dört dilde.
 1edltuw	Parçalar, dersler ve tarih hakkında on soru.
 1eapml6	V-2
 13gi1s8	Almanya, 1944
@@ -875,7 +874,6 @@ qar4jn	1 Şubat 2003’te Columbia mekiği dönüş yolunda parçalandı ve yedi
 195nfis	Çin uzaya insan gönderiyor
 rwzmhp	Yang Liwei 15 Ekim 2003’te Shenzhou 5 ile Dünya’nın çevresini 14 kez dolandı. Çin, insanları kendi başına uzaya gönderen üçüncü ülke oldu.
 ug78dw	Bir ilk kademe geri dönüyor
-rbikle	21 Aralık 2015’te bir Falcon 9’un ilk kademesi, uyduların yörüngeye taşınmasına yardım ettikten sonra yere dik olarak indi. O güne kadar neredeyse her ilk kademe yalnızca bir kez kullanılıyordu. Bu sitedeki roket de aynı şekilde geri döner.
 gm3dn7	Hindistan Ay’ın güney kutbu yakınına iniyor
 90pivs	Chandrayaan-3 23 Ağustos 2023’te Ay’a indi; daha önce hiçbir araç Ay’ın güney kutbuna bu kadar yakın inmemişti. Hindistan orada yumuşak iniş yapan dördüncü ülke oldu.
 i95yru	Türkiye’nin ilk astronotu
@@ -1288,7 +1286,6 @@ h2s68n	20.200 km
 1vp5fmq	35.786 km
 1jt16aj	39.000 km
 1nowfor	Uçur
-1dl1cdl	Altı alıştırma: ilk metrelerden daha yüksek bir yörüngeye kadar. İki okla ve tek bir düğmeyle uçuyorsun. Takılırsan “Bana göster” senin yerine uçar.
 1nau15f	Uçuş, derslerdeki fiziğe uyar: itki, ağırlık, hava ve yerçekimi saniyede 60 kez hesaplanır. Karalar ve bulutlar ise yalnızca kabaca doğrudur.
 114csen	Tüm alıştırmalar
 21ejtr	Roket hazırlanıyor…
@@ -1486,9 +1483,8 @@ rgfac6	İçine bak
 1bbb4es	Kendin fırlat
 1bkmg2p	İlk uçuş için tek düğme yeter. Sonra yön vermeyi öğrenirsin.
 1uowh5x	Lüleyi ve yüksekliği değiştir, alevi ve itkiyi izle.
-1pqltuf	Dört roket ve bir motor; içi, dışı ve açıklanan her parçasıyla.
 11pbzpt	Roket motoru
-1xsvuao	Birinci kademimizin yedi motorundan biri. Boyu bir insandan pek uzun değil, ama 110 ton kaldırabilir: neredeyse üç dolu kamyon. Yakıtı borudan aleve kadar izle.
+1xsvuao	Birinci kadememizin yedi motorundan biri. Boyu bir insandan pek uzun değil, ama 110 ton kaldırabilir: neredeyse üç dolu kamyon. Yakıtı borudan aleve kadar izle.
 1mx0u3p	Lülenin genişliği
 kqic5h	saniyede 393 kg
 1jf9j30	Yanma odasında basınç
@@ -1619,7 +1615,7 @@ azfvma	Küt olan daha iyi
 28ofbw	İki tür kalkan
 9cmpbv	Bazı kalkanlar bilerek yavaşça yanar ve kopan parçalar ısıyı da götürür. Apollo’da böyle bir kalkan vardı, Soyuz’da hâlâ var. Uzay Mekiği’nde ise yeniden kullanılabilen karolar vardı: %94’ü havaydı ve neredeyse hiç ısı geçirmezlerdi.
 1ieedg1	Birinci kademeler neden inebilir
-h35k4w	Birinci kademimiz yaklaşık 2,8 km/s’de durur. Bu, yörünge hızının üçte biri, ama enerjinin yalnızca sekizde biridir: her kilogram için 30 yerine 4 megajul. Bu yüzden kısa bir frenleme ateşlemesi ve altta biraz koruma yeter.
+h35k4w	Birinci kadememiz yaklaşık 2,8 km/s’de durur. Bu, yörünge hızının üçte biri, ama enerjinin yalnızca sekizde biridir: her kilogram için 30 yerine 4 megajul. Bu yüzden kısa bir frenleme ateşlemesi ve altta biraz koruma yeter.
 io9awg	Uzay kapsülleri neden küttür
 10v1o4y	1950 dolaylarında insanlar uzaydan dönen bir şeyin sivri bir uca ihtiyacı olduğunu sanıyordu. Ama denemelerde sivri uçlar eridi. 1951’de Kaliforniya’daki bir araştırma merkezinde çalışan Harry Julian Allen tersini önerdi: ısıyı havanın almasını sağlayan küt bir biçim. Bu fikir önce füzelerin savaş başlıklarında kullanıldı ve yıllarca gizli tutuldu. Sonra Mercury, Gemini ve Apollo mürettebatını eve getirdi.
 jpqwsu	Yanma odasının duvarını ne soğutur?
@@ -1755,3 +1751,351 @@ phaskc	25 t
 1exw0ry	150 °C
 quv0pe	820 °C
 gquxqz	1 m
+1bbjjj4	Sekiz alıştırma: ilk metrelerden yörüngeye ve geri. İki ok ve bir düğmeyle uçarsın. Takılırsan “Bana göster” senin yerine uçar.
+14zogjz	Çözümlü örnek: iniş motoru
+150ainn	Kademe, kalan yakıtıyla birlikte {m} t ağırlığında ve {v} m/s hızla düşüyor
+ikg8vz	Tek motor, %70 güçte: {F} kN ÷ {m} t − 9,81 = her saniye {a} m/s
+1ry8fpy	{v} ÷ {a} = durmak için {t} saniye
+55jz1h	Bu sırada {h} m düşer. Yani motor, geminin yaklaşık bu kadar üstünde çalışmaya başlamalı; hava da biraz yardım eder
+7abglu	Bu itkiyle hiç durmaz: motor, ağırlıktan daha güçlü itmiyor.
+1jhkudl	Motor, güvertenin {h} m üstünde çalışmaya başlamalı.
+ptvj56	Sonra {t} saniye çalışır. Bir saniye gecikirse kademe güverteye {k} km/sa hızla çarpar.
+zxr91i	Çözümlü örnek: 400 km’den havaya iniş
+1pjev0t	Yörüngede hızı {v} m/s
+1gz7xm3	Öbür taraf 50 km’ye kadar inmeli: Dünya’nın merkezinden {r} km
+16q5u3y	Formüle göre {d} m/s azaltmak gerekir: hızının %{p} kadarı
+n6oxg2	Yarım tur sonra, {t} dakika içinde, oraya varır
+zs9h92	{d} m/s yavaşlaması gerekir.
+13aosc1	Yarım tur {t} dakika sürer.
+1goqod4	Etkileşimli bir roket rehberi: beş roketi çizimlerde ve 3B olarak parçalarına ayır, uzaya nasıl ulaştıklarını adım adım öğren ve tarihlerini oku. Ücretsiz, dört dilde.
+ccmhen	Gemi
+1er76ka	Yine evde
+1q4isys	Kapsül paraşütleriyle {v} km/sa hızla indi. Motor hızının yalnızca {a} m/s kadarını aldı. Gerisini hava yaptı: en sert anında ağırlığının {g} katıyla itti ve kalkan yaklaşık {c} °C’ye ısındı.
+1k7424r	Birinci kademe geri döndü
+9mdx3p	{v} km/sa hızla, geminin ortasından {m} m uzağa kondu; içinde {f} t yakıt ve oksijen kaldı. Artık yeniden uçabilir.
+1kxgn2x	Yörüngede kaldı
+ta6g97	Yakıt bitti ve yörünge havaya kadar inmiyor. Motoru çalıştırmadan önce onu uçuş yönünün tersine, yeşil işarete çevir.
+luhie4	Kalkan hâlâ kapalıydı
+1uttxla	Isı kalkanı servis modülünün altında. Hava yoğunlaşmadan modülü bırak; yoksa ısı kapsüle yanlış taraftan ulaşır.
+cijtbk	Paraşütler yırtıldı
+1ltyh1k	Kapsül hâlâ çok hızlıydı. 1.000 km/sa’ten yavaş düşene kadar bekle. Hava bunu kendiliğinden yapar.
+1m0j2fd	Paraşütsüz
+1rw4iyj	Kapsül denize {v} km/sa hızla çarptı. Hava tek başına onu daha fazla yavaşlatamaz. Paraşütleri 10 km’nin altında aç.
+tf7o5m	Çok sıcak
+aioq2z	Yoğun havaya çok hızlı girdi ve ısı kademeye fazla geldi. Üç motoru yaklaşık 65 km yükseklikte çalıştır, yaklaşık 1.000 m/s’de durdur.
+7zj8ct	Çok hızlı
+1o3u0z9	İnmeden yakıt bitti. Üç motoru daha erken durdur, iniş motorunu daha geç çalıştır.
+nn3m9f	Gemiye {v} km/sa hızla çarptı. İniş motoru, düşüşü durdurmak için çok geç çalıştırıldı.
+1d7lpce	{v} km/sa hızla indi. İniş motoru olmadan hava tek başına onu durduramaz.
+1dfmquw	Geminin yanına
+181cpzh	Yumuşak bir iniş, ama geminin ortasından {m} m uzağa: denize. {x}
+nrygsr	Fazla uzağa uçtu. Üç motorla biraz daha erken ya da daha uzun fren yap.
+1mdtplu	Kısa düştü. Üç motorla biraz daha geç ya da daha kısa fren yap.
+87xlav	Yeniden yükseliyor
+irll4s	İniş motoru çok erken çalıştırıldı. En düşük gücünde bile boş kademenin ağırlığından güçlü iter, bu yüzden kademe havada asılı kalamaz. Düşüş tam güvertede bitmelidir.
+xkqkvn	Bu seni hızlandırıyor. Dur ve önce dön.
+l5ftim	Motor fren yapıyor. Dünya’nın öbür tarafında yörüngen alçalıyor. 50 km’ye inince durdur.
+17qreju	Yeterince alçak: motoru durdur.
+hluzpl	Servis modülünü bırak. Isı kalkanı onun altında.
+qnquno	Önce dön: motor, uçuş yönünün tersine itmeli.
+cthcw9	Şimdi motoru çalıştır. Hızının birazını alır.
+3b1ual	Önce küçük paraşütler. Kapsülü, büyüklerin açılabileceği kadar yavaşlatırlar.
+16e9jcu	Üç büyük paraşüt. Her birinin genişliği bir tenis kortunun boyundan fazla.
+bu6ybi	Artık havaya doğru düşüyorsun. Zamanı hızlandır.
+pkyh7r	Burada hava hâlâ o kadar ince ki neredeyse hiç yavaşlatmıyor.
+1wos6r7	Kalkan parlıyor. Kapsül biraz yatık durup süzülüyor, böylece yumuşakça yavaşlıyor.
+7p45ib	Paraşütler için hâlâ çok hızlı. Bekle.
+1awycs5	Yeterince yavaş. Paraşütleri 10 km’nin altında aç.
+1o6eln4	Paraşütleri aç.
+hv9qab	Hava çok ısınmasın diye üç motor fren yapıyor. 1.000 m/s’de durdur.
+1qrol06	Yeterince yavaş: motorları durdur, gerisini inişe sakla.
+wshqur	Artık yalnızca hava fren yapıyor. Kanatçıklar gemiye doğru yön veriyor.
+1osw7eu	Boş kademe, motorları önde, gittikçe hızlanarak düşüyor. Hazırlan.
+qkx9cp	Üç motoru çalıştır: yoğun hava yaklaşıyor.
+vk1npu	Motor, düşüş tam güvertede bitsin diye itkisini kendi ayarlar. Açık bırak.
+5he5tq	Şimdi! İniş motorunu çalıştır.
+yvxfc5	Bekle. Çok erken çalışırsa motor kademeyi yeniden yukarı kaldırır.
+nb3zzf	Fren
+xq0xcg	Kalkan
+1ps22b8	yaklaşık {c} °C
+m8i9we	Paraşütleri aç
+lnjw38	Servis modülünü bırak
+1qlzg5p	Motorları durdur
+15b8d04	Üç motoru çalıştır
+1cpqd7f	İniş motorunu çalıştır
+1tweuky	Yardım açıkken kanatçıklar kendiliğinden yön verir. Sen yalnızca motorları çalıştırıp durdurursun.
+1o8jt9n	İçiyle dışıyla beş roket, bir kapsül ve bir motor; her parçası açıklanmış.
+qpv3vk	Eve dön
+y64y3r	Boş bir kapsül 400 km yükseklikte uçuyor. Onu döndür, motorla fren yap, servis modülünü bırak ve gerisini havaya bırak. Sonra paraşütleri aç.
+sylfb3	Birinci kademeyi indir
+xou4fx	Roketimizin birinci kademesi, içinde biraz yakıtla uzaydan geri düşüyor. Önce üç motorla, sonra tek motorla fren yap ve onu denizdeki bir gemiye indir.
+1vajs0j	Falcon 9
+ug0bx5	Amerika Birleşik Devletleri, 2010’dan beri. Bugün uçuyor
+hf1lol	Birinci kademesi yörünge uçuşundan dönüp inen ilk roket: Aralık 2015. O zamandan beri iniş olağan hâle geldi ve aynı kademeler tekrar tekrar uçuyor.
+1ikhyhs	3,7 m, burun kaplaması 5,2 m
+14n7kd3	en çok 22,8 t; birinci kademe inerse daha az
+jhzqxo	2; birincisi iner ve yeniden uçar
+lmhqiw	4 Haziran 2010
+1fa5dq	Bir birinci kademenin en çok uçuşu
+17kx6cr	37 (Ağustos 2026)
+ajyz2o	5,2 m genişliğindeki burun konisi. Yükselirken faydalı yükü havadan korur, sonra iki yarım hâlinde açılır. Yarımlar paraşütle süzülerek iner, denizden toplanır ve yeniden kullanılır.
+11tv85m	Roketin asıl amacı. Çoğu zaman üst üste dizilmiş yassı uydulardır. Başka uçuşlarda burada, burun kaplaması olmadan, yük ya da insan taşıyan bir kapsül durur.
+ciaf63	Roketle faydalı yük arasındaki halka. Yörüngede yükü bırakır.
+1rn1ovb	Üst oksijen tankı
+134l27v	İkinci kademe için sıvı oksijen; kaynama noktasının çok altına soğutulur. Böylece aynı tanka daha fazlası sığar.
+o7578x	Üst kerosen tankı
+1w1boxz	İkinci kademe için kerosen. İki tankın arasında tek bir ortak duvar vardır; bu da ağırlıktan kazandırır.
+1ub9vug	Alttaki dokuz motorla aynı aileden tek bir motor, ama boşluk için çok daha büyük bir lülesi var. Yörüngede yeniden çalışabilir. Bu kademe yalnızca bir kez kullanılır.
+14ols8v	Kademeler arası halka
+g3yd9s	Üst motoru örter ve kademeleri bir arada tutar. İçindeki iticiler, patlayıcı kullanmadan kademeleri ayırır. Birinci kademede kalır ve onunla geri döner.
+ritjaf	Metal waffle’a benzeyen dört kanatçık. Yükselirken yatık durur, inerken açılıp düşen kademeye yön verirler.
+ydq1yw	Küçük soğuk gaz püskürtücüleri. Kanatçıkların işe yaramadığı yerde, havanın üstünde kademeyi döndürürler.
+tmeb47	Oksijen tankı
+1u2bnay	Birinci kademe için sıvı oksijen. Roketin taşıdıklarının daha büyük ve daha ağır kısmı oksijendir.
+zuzbtd	Kerosen tankı
+1yd3lfa	Birinci kademe için kerosen. Oksijen gibi o da fırlatmadan önce soğutulur, böylece daha fazlası sığar.
+hp2xwx	Oksijen tankından, kerosenin tam içinden geçerek motorlara iner.
+i6qiyf	Çok yüksek basınçlı helyum taşırlar. Tanklar boşaldıkça helyum boşluğu doldurur. Haziran 2015’te ikinci kademede böyle bir tüpü tutan destek kırıldı ve roket kaybedildi.
+10sbqh2	Dokuz motor
+bmmo0l	Sekizi çember hâlinde, biri ortada. Dokuz motorla roket birini kaybetse de yola devam edebilir: Ekim 2012’de yalnızca sekiz motorla yörüngeye ulaştı.
+1jqeq22	Ortadaki motor
+136en1i	Kademeyi indiren motor. En düşük gücünde bile boş kademenin ağırlığından güçlü iter; bu yüzden kademe havada asılı kalamaz.
+y4y8jp	Karbon fiber ve alüminyumdan dört ayak. Kademeye yaslı durur, inişten hemen önce açılırlar.
+1whl8tu	Motor çatısı
+46dr6i	Dokuz motoru tutar ve itişlerini tanklara aktarır. Motorların arasındaki duvarlar onları birbirinden ve dönüş yolundaki ısıdan korur.
+g5ysqf	Mürettebat kapsülü
+54z8th	Dört kişilik küçük bir uzay aracı. Onları yörüngeye taşır ve sıcak havanın içinden eve getirir. “Eve dön” alıştırmasında uçurduğun kapsül budur. Biçimi ve boyutu, bugün uçan kapsüllere benzer.
+1bj3hc3	Kapsülün yüksekliği
+1so2jxq	Kapsülün ağırlığı
+1crpvqo	Yakıtıyla servis modülü
+634tco	Mürettebat
+n93bn6	4 kişi
+1iorxhc	Havanın içindeki en yüksek hız
+mw25zc	Dönüşte en sert yavaşlama
+1b36eac	ağırlığın 2,6 katı
+tyqarg	İniş
+i51jd7	denize, 29 km/sa hızla
+1p3pkh4	Kenetlenme halkası
+1hzbx2j	Kapsül burada bir uzay istasyonuna bağlanabilir. Ortasında, mürettebatın süzülerek geçtiği bir kapak vardır.
+uan8gt	Paraşütler
+d1q3df	Tepedeki tünelin çevresine sıkıca katlanmışlardır. Küçükler 8 km’de, üç büyük paraşüt 3 km’de açılır. Onlarla kapsül denize 29 km/sa hızla iner.
+1etkqiw	İçindeki hava yerdekiyle aynı basınçta olan, hava sızdırmaz bir oda. Isıyı çevresindeki dış kabuk alır; kabin buna dayanmak zorunda kalmaz.
+13srswx	Koltuklar
+1qtdp2u	Dört koltuk. Mürettebat sırtüstü yatar; çünkü insan sert yavaşlamaya en iyi, göğüsten sırta doğru koltuğa bastırıldığında dayanır.
+fl59vn	Ekranlar ve kumandalar
+fcwg94	Kapsül kendi kendine uçar. Mürettebat ekranlardan izler ve gerekirse kumandayı alır.
+1qfh56	Pencereler
+yjelu9	Art arda birkaç kalın cam. Dıştaki ısıyı karşılar, içtekiler havayı tutar.
+hoq88	Yan kapak
+som5ns	Rampada içeri girmek, inişten sonra dışarı çıkmak için kapı.
+1sysasm	Küçük iticiler
+1fivb51	Kapsülü uzayda döndürürler. Havada onu bir yana ya da öbür yana yuvarlar, böylece süzüldüğü yönü belirlerler.
+14fml95	Yan koruma
+2tfg3l	Yanlar sıcak havanın gölgesinde kalır, ama yine de ısıyı dışarıda tutan bir katmana ihtiyaç duyar.
+1xkjxhs	Havayla ilk karşılaşan, küt tabandır. Uçuşumuzda yaklaşık 1.250 °C’ye ulaşır. Dış katmanı yavaşça kömürleşir ve ısıyı da yanında götürür.
+16mje27	Mürettebatın uzayda ihtiyaç duyduğu ama dönüşte gerekmeyen şeyleri taşır. Kapsül havaya girmeden önce bırakılır ve yanıp yok olur.
+y0e5co	Yakıt tankları
+19lzsfq	Motor için 800 kg yakıt taşır. Dönüş için yapılan fren yaklaşık üçte birini kullanır.
+bkms0r	Oksijen ve su
+6ag7t7	Solumak için oksijen ve içme suyu tankları. Son bir saat için kapsülün kendi küçük deposu vardır.
+1u89a89	Güneş panelleri
+c71vkw	Güneş ışığını elektriğe çevirir. Fırlatmada katlıdır, yörüngede açılır. Dönüş yolunda işi piller devralır.
+1f2oy0q	Ana motor
+1loouwf	Küçük, yalnızca 8 kN; ama uzayda bu yeter. Eve dönmek için, kapsülün uçuş yönüne karşı 101 saniye çalışır.
+koqbz4	Tutma cıvataları
+y2ld5f	Ayrılma zamanı gelene kadar kapsülle servis modülünü bir arada tutarlar. 2008’de bir Soyuz’da biri arızalandı ve mürettebat zorlu bir dönüş yaşadı.
+crbhpf	Bir kademeyi indirmek
+14aystr	Birinci kademe, roketin en büyük ve en pahalı parçasıdır. Öyleyse neden atalım?
+mrfuvl	Dönüş için biraz ayır
+140j46u	Birinci kadememiz 400 ton yakıt ve oksijen taşır. Dönmek için bunun 32 tonunu, yani yalnızca %8’ini ayırır. Bu, roketi biraz güçsüzleştirir ve daha az yük taşır. Karşılığında en pahalı parçası tekrar tekrar uçar.
+17i4289	Yukarı ve öteye
+130k3wv	Kademeler 59 km yükseklikte, 2,2 km/s hızda ayrılır. Birincisi motorsuz uçmaya devam eder, 114 km’lik tepeyi aşar ve düşer. Bu arada küçük gaz iticileri, motorları öne gelsin diye onu döndürür. Gemimiz denizde, rampadan 582 km ötede bekler. Rampaya kadar geri uçmak çok daha fazla yakıt isterdi.
+1dy8hs0	Hava yoğunlaşmadan fren yap
+1nfs7my	İnerken yoğun havaya 2 km/s’den hızlı çarpardı; bu, çıplak bir kademe için çok sıcaktır. Bu yüzden 65 km yükseklikte yedi motorun üçü ateşlenir ve hızı yarıya indirir. Yarı hızda aynı hava kademeyi yalnızca sekizde biri kadar ısıtır.
+4uaec3	İşi hava yapıyor
+91eud4	Şimdi motorlar kapalı kalır ve hava kademeyi yaklaşık 1.000 m/s’den 250 m/s’ye yavaşlatır. Tepede dört ızgara kanatçık açılır. Metal waffle’a benzerler. İçlerinden hava geçer; biraz döndüklerinde düşen kademeyi gemiye doğru yönlendirirler.
+2anlgf	Tek motor, tek an
+mpge8s	Son bölüm tek bir motora aittir. En düşük gücünde bile neredeyse boş kademenin ağırlığından güçlü iter. Bu yüzden kademe havada asılı kalıp bekleyemez. Motor tam doğru anda çalışmalı ki hız tam güvertede sıfıra insin.
+fgmabr	Kendi ayaklarının üstünde
+43bxlm	Son saniyelerde dört ayak açılır; uçtan uca 21 m. Kademe, yürüme ile koşma arası bir hızla, 10 km/sa ile konar. Sonra denetlenir, yeniden doldurulur ve yeniden fırlatılır. Ağustos 2026’da bir Falcon 9 kademesi 37. kez uçtu.
+xoynq4	Kıl payı kaçırılan bir yıl
+1i0kvwk	Ocak 2015’te bir Falcon 9 kademesi Atlantik’teki gemisini buldu, ama çok sert indi ve güvertede parçalandı. Nisanda bir sonraki kondu, devrildi ve patladı. Sonra 21 Aralık 2015’te bir kademe Florida kıyısına dik olarak indi. 8 Nisan 2016’da ilk kez biri denizdeki bir geminin üstünde ayakta kaldı. Her başarısızlık filme alınmış ve ölçülmüştü; her biri neyin değişmesi gerektiğini gösterdi.
+1poho36	Kademe neden yoğun havaya varmadan üç motorla fren yapar?
+cbunbr	Hava onu çok daha az ısıtsın diye
+13ezmdf	Gemiyi görebilsin diye
+1qrlofi	Yakıtını bitirmek için
+1weep1u	Isınma hızla birlikte çok çabuk artar. Yarı hızda aynı hava onu yalnızca sekizde biri kadar ısıtır.
+tfdqph	40 km ile 2 km arasında hızın çoğunu ne alır?
+a1tldl	Ayaklar
+pjujzn	İniş motoru
+1w12s3n	Hava bedavadır: onun için yakıt taşımak gerekmez.
+1m6vmz5	Kademimiz neden geminin üstünde asılı kalamaz?
+iwyjrv	Motoru çok zayıf
+193915p	Ayakları çok ağır
+14wubxo	En düşük gücünde bile tek motor, kademenin ağırlığından fazlasını kaldırır
+1fy02ig	Motor açıkken kısa sürede yeniden yükselirdi. Bu yüzden düşüş tam güvertede bitmeli.
+1hwxjar	Geri dönmenin bedeli nedir?
+1i60lj2	Roket daha az yük taşıyabilir
+1kkhaf2	Roket artık hep daha yavaş uçar
+hrwls2	İkinci kademe de inmek zorundadır
+1d9f9t	Dönüş yakıtının, ayakların ve kanatçıkların ağırlığı vardır. Bu ağırlık faydalı yükten eksilir.
+s5h6fh	Kademe düşerken motorun hızı ne kadar çabuk azalttığı: her kilograma düşen itiş, eksi yerçekimi.
+gn6dp0	Motorun, güvertenin ne kadar üstünde çalışması gerektiği. İki kat hız, dört kat yükseklik demektir.
+tvmi4m	Havanın kademeyi ne kadar güçlü ısıttığı. İki kat hız, sekiz kat ısı demektir.
+rnispk	her saniye azalan hız, m/s²
+1fpulih	itki, newton (N)
+g9cksq	kademenin kütlesi, kg
+h53r2x	güverteden yükseklik, m
+1uagu6x	her m² ve her saniye için ısı
+15vv1e7	havanın yoğunluğu, kg/m³
+a0zanv	Motorun itkisi
+d0pzs7	Kademenin ağırlığı
+dzrryx	Eve dönüş
+w1os09	Yörüngeye çıkmak için dev bir roket gerekir. Dönmek için küçücük bir itiş yeter.
+cy2jnt	Küçük bir itiş yeter
+1sijb6h	400 km yükseklikteki bir kapsül 7,7 km/s hızla uçar. Eve dönmek için döner; motoru artık uçuş yönünün tersine iter. Kapsülümüz 101 saniye fren yapar ve yalnızca 103 m/s kaybeder. Bu, hızının %1’inden biraz fazladır.
+1h97qgv	Öbür taraftan aşağı
+1xkyfoc	Bu itiş onu dümdüz aşağı düşürmez. Yörüngeyi Dünya’nın öbür tarafında o kadar alçaltır ki kapsül havaya dalar. 31 dakika sonra, turun üçte birinden fazlasını dönmüşken, ilk havayla karşılaşır. Bundan önce motorun bulunduğu servis modülünü bırakır; modül yanıp yok olur.
+j3zth9	Ne çok dik ne çok yatık
+1ldt2vh	Havaya giriş açısı doğru olmalı. Çok dik olursa hava çok sert yavaşlatır ve çok ısınır. Çok yatık olursa kapsül havadan yeniden çıkıp çok uzağa inebilir. Apollo mürettebatları Ay’dan dönerken açıyı yaklaşık iki derecelik bir aralıkta tutturmak zorundaydı.
+rn5kw7	Parlayan havadan bir yastık
+w8q7pi	Kapsül, küt tarafı önde düşer ve önündeki havayı sıkıştırır. Bu hava parlayacak kadar ısınır. Bir Soyuz’un ısı kalkanı 1.600 °C’ye kadar çıkar. Parlayan hava birkaç dakika telsizi bile kesebilir.
+1yaday9	Süzülmek için yatmak
+bia893	Kapsül tam düz düşmez; biraz yatık durur. Böylece hava onu yalnızca geriye değil, yukarıya da iter. Havanın ince olduğu yüksekte daha uzun kalır ve daha yumuşak yavaşlar. Uçuşumuzda en çok ağırlığının 2,6 katını hisseder. Yatmasaydı 7,7 katı olurdu.
+1qykfy8	Son bölüm için paraşütler
+a4bfu	Hava tek başına onu yaklaşık 435 km/sa’e yavaşlatır. 8 km yükseklikte küçük paraşütler, 3 km’de üç büyük paraşüt açılır. Denize 29 km/sa hızla iner. Soyuz ise karaya iner; bu yüzden yere değmeden hemen önce küçük roketler ateşler.
+zj8v0g	Zorlu bir dönüş
+1o9qxn1	19 Nisan 2008’de bir Soyuz, Peggy Whitson, Yuri Malençenko ve Yi So-yeon’u uzay istasyonundan geri getirdi. Servis modülü düzgün ayrılmadı ve kapsül havaya ters yönde girdi. Modül sonunda kopunca kapsül, biçimi sayesinde kalkanını kendiliğinden öne çevirdi. Ama artık süzülemiyordu ve dik düştü. Mürettebat ağırlığının sekiz katından fazlasını hissetti ve planlanan yerden 400 km’den fazla uzağa indi. Üçü de kurtuldu.
+1sp4kdz	Bir kapsül dönüş yoluna nasıl başlar?
+180sz0g	Burnunu yere çevirip iter
+56r04t	Uçuş yönünün tersine iter
+m5lrqo	Yerçekimi güçlenene kadar bekler
+1uwpeae	Biraz hız kaybetmek, yörüngeyi Dünya’nın öbür tarafında havaya kadar alçaltır.
+oubg6c	Hızın çoğunu ne alır?
+162994u	Motor
+v7j69w	Paraşütler
+1b5ik2l	Motor yaklaşık 0,1 km/s alır, paraşütler daha da az. Hava ise 7 km/s’den fazlasını alır.
+69bwiw	Kapsül havadan geçerken neden biraz yatık durur?
+1q2269y	Süzülsün ve daha yumuşak yavaşlasın diye
+xwvikx	Mürettebat denizi görebilsin diye
+kv85nv	Paraşütler açılsın diye
+uf1idt	Yatık durunca hava onu yukarı da kaldırır. İnce havada daha uzun kalır.
+a9h9id	Neden paraşütlerini 50 km yükseklikte açmaz?
+2cznuv	Paraşütlere yağmur bulutu gerekir
+19xl0kr	Hâlâ çok hızlıdır, paraşütler yırtılırdı
+1pca91j	Mürettebat henüz uyanmamıştır
+d5xvxa	Orada hızı hâlâ yaklaşık 4 km/s’dir. Önce havanın onu yavaşlatması gerekir.
+vej2pk	Yuvarlak bir yörüngenin öbür tarafını r’den p’ye indiren itiş.
+f5sn8l	Havanın ne kadar sert yavaşlattığı, ağırlığın katı olarak.
+9yh6qv	hız değişimi, m/s
+1mdreb9	Dünya’nın çekimi, 3,986 × 10¹⁴ m³/s²
+3c80pi	yörüngenin Dünya’nın merkezine uzaklığı, m
+1pskykf	Dünya’nın merkezine yeni en kısa uzaklık, m
+hpjhmv	yavaşlama, ağırlığın katı olarak (g)
+1f953lf	havanın itişi, newton (N)
+1gkvroh	kapsülün kütlesi, kg
+1dud42s	Yörüngenin yüksekliği
+1x3drqn	Öbür tarafın ineceği yükseklik
+1do4ju3	21 Aralık 2015’te bir Falcon 9’un birinci kademesi, uyduları yörüngeye taşımaya yardım ettikten sonra yere dik olarak indi. Ondan önce neredeyse her birinci kademe yalnızca bir kez kullanılırdı. Bu sitedeki kendi roketimiz de aynı şekilde geri döner.
+9y4dws	Kapsül
+nzc8rz	Dünya’ya küt tarafı önde dönen ve paraşütle inen, insan ya da yük taşıyan küçük uzay aracı.
+189niid	Kapsülün arkasındaki, motoru, yakıtı ve güneş panelleri olan bölüm. Dönüşten önce bırakılır ve yanıp yok olur.
+1qpxati	g
+1gotiv6	Bir şeyin, ağırlığına göre ne kadar sert yavaşlatıldığı ya da itildiği. 3 g’de kendini normalden üç kat ağır hissedersin.
+uovznv	Metal ızgara biçiminde kanatçıklar. İçlerinden hava geçer; düşen bir kademeye ya da uzay aracına yön verirler.
+k6uws	Giriş freni
+17rq02g	Dönen bir kademeyi yoğun havaya girmeden önce yavaşlatan kısa motor çalışması.
+kraf69	İniş freni
+119s4ak	Motorun, düşüşü yerin hemen üstünde durduran son çalışması.
+1nfo14g	Su
+1yr61s9	Servis modülü: yanıp yok olur
+f01w3a	Kapsül: eve döner
+qwrk39	Kalkış: dokuzu da
+1mmvc52	Bu yöne uçuyor: 7,7 km/s
+1ipaqsf	Motor 103 m/s azaltır
+14fnx8u	Burada fren
+gilnh1	101 saniye boyunca
+7snlpl	Burada aşağıda
+19g882v	havayla karşılaşır
+xvoycj	çok sert, çok sıcak
+ewlg43	uzun ve yumuşak
+110wlwj	havadan yeniden çıkar
+786jfv	Sıcak havadan yastık
+3kz2zf	Parlar ve önde kalır
+1bcoodi	Soyuz’da 1.600 °C’ye kadar
+1qpkc9n	bizimkinde yaklaşık 1.250 °C
+1yr668o	Yatık durur, süzülür
+1f8xo9o	Yalnızca düşer
+a39dgi	En sert anında havanın itişi,
+pj55l8	gösterilen kadar kat ağırlık
+1sn8drs	2,6 g
+wc27n4	7,7 g
+q78ab	yatık
+tl4zfs	düşerek
+1e03yei	8 km yükseklik
+4o2pdg	435 km/sa: küçükler
+1gi2mf	3 km yükseklik
+5tafl9	üç büyük paraşüt
+1bpk8c0	denizde 29 km/sa
+1il9288	Motorun azalttığı hız:
+cgwt44	Çıkış için 368 t
+1xdo0l6	Dönüş için 32 t
+14ci3fj	hepsinin yalnızca %8’i
+5dpxt	Ayrılma:
+14fd0tq	59 km yükseklikte
+o7cb93	Motorsuz uçmaya devam eder
+afx2tj	Üç motor fren yapar
+l7xy73	Gemi, rampadan 582 km uzakta
+1byjecb	65 km yükseklikte: 2,2 km/s
+1ejq2x0	Üç motor, 29 saniye
+1q8xl7i	43 km yükseklikte: 1,0 km/s
+ka46y6	Yarı hız demek
+761z7b	yalnızca sekizde bir ısı
+kixg	aynı yoğunluktaki havada
+1wltr6s	Izgara kanatçık
+6mk8ei	İçinden hava geçer.
+46e1hl	Biraz dönünce yön verir.
+3q01pk	Frenin çoğunu hava yapar:
+1qbrbea	1.050 m/s’den 254 m/s’ye
+5bschy	bir damla yakıt harcamadan
+1vaqtqi	Çok erken
+1hxy8o6	yeniden yükselir
+3osu3a	tam güvertede durur
+1klmrdr	Çok geç
+1f2cvp9	gemiye çarpar
+dnvwhs	Tek motor en düşük gücünde 434 kN ile iter
+1s0xxvt	Boş kademe yalnızca 303 kN ağırlığında: asılı kalamaz
+1nrcjle	Konma hızı
+17uqyvx	9 t yakıt ve oksijen kalır
+3l71i3	Ayaklar açık: uçtan uca 21 m
+1m473st	çıkış için
+7mefwr	dönüş için
+1py2vwe	Motorsuz uçmaya
+pfh7uq	devam eder
+psznu2	Gemi, 582 km uzakta
+1l81o9c	Biraz dönünce
+p0yzw6	yön verir
+1iwhgkr	orada durur
+dst5co	Tek motor en düşük gücünde
+evv4ml	434 kN ile iter
+1ybhx4y	Boş kademe yalnızca
+swwb0c	303 kN: asılı kalamaz
+1lgmhq7	9 t yakıt
+dyz9wl	ve oksijen kalır
+1vpz2dy	Parçalarına ayrılmış
+j73m8c	Uzay aracının tamamı
+1yncpjm	Eve uçur
+1me42xw	Roketin tamamı
+12o2e2e	Motorun tamamı
+1gdu5pd	70 m
+or0zmz	549 t
+1niktqb	3,8 m
+16wcxwm	3,3 m
+1d0gu4o	5,6 t
+8jmw8b	2,4 t
+17wccdz	7,5 km/s
+1k0shxk	103 m/s
+ub4g2v	114 km
+uyd4h3	10 km/sa
+9vu1m8	368 t
+114nyjw	32 t

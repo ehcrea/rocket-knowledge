@@ -4,7 +4,7 @@
 // shake and no far end. Then the rocket and the pad with a depth range of their own, in metres from the camera. Places are double precision
 // in here; the graphics chip only ever gets small numbers. Frames: world as in ascent.js with z south; L (east, up, south) under the camera.
 const LAUNCH = (() => {
-  const A = ASCENT, { RE, P0 } = PHYS, clamp = A.clamp, R = RE / 1000, TAU = 2 * Math.PI, ROUND = TAU * R;
+  const A = ASCENT, B0 = BACK, { RE, P0 } = PHYS, clamp = A.clamp, R = RE / 1000, TAU = 2 * Math.PI, ROUND = TAU * R;
   const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
   const norm = (a) => { const l = Math.hypot(a[0], a[1], a[2]) || 1; return [a[0] / l, a[1] / l, a[2] / l]; }, add = (a, b, k = 1) => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
   const mod = (a, b) => a - b * Math.floor(a / b), mix = (a, b, t) => a + (b - a) * t;
@@ -111,7 +111,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     const box = (x0, y0, z0, x1, y1, z1, h) => { const c = hex(h); quad([x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1], [0, 0, 1], c); quad([x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [0, 0, -1], c); quad([x1, y0, z0], [x1, y0, z1], [x1, y1, z1], [x1, y1, z0], [1, 0, 0], c); quad([x0, y0, z0], [x0, y0, z1], [x0, y1, z1], [x0, y1, z0], [-1, 0, 0], c); quad([x0, y1, z0], [x1, y1, z0], [x1, y1, z1], [x0, y1, z1], [0, 1, 0], c); };
     const bar = (a, b, r, h) => { const d = norm(add(b, a, -1)), s = norm(cross(d, Math.abs(d[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0])), t = cross(d, s), c = hex(h); for (let i = 0; i < 4; i++) { const an = (k) => { const q = k * TAU / 4 + 0.785; return add(add([0, 0, 0], s, Math.cos(q) * r), t, Math.sin(q) * r); }, u = an(i), w = an(i + 1); quad(add(a, u), add(a, w), add(b, w), add(b, u), norm(add(u, w)), c); } };
     const round = (x, z, prof, h, sg = 20, from = 0, turn = TAU) => { const c = hex(h); for (let i = 1; i < prof.length; i++) for (let j = 0; j < sg; j++) { const [y0, r0] = prof[i - 1], [y1, r1] = prof[i], a = from + j / sg * turn, b = from + (j + 1) / sg * turn, P = (r, q, y) => [x + r * Math.cos(q), y, z + r * Math.sin(q)], n = (q) => norm([Math.cos(q) * (y1 - y0), r0 - r1, Math.sin(q) * (y1 - y0)]), A0 = P(r0, a, y0), B0 = P(r0, b, y0), B1 = P(r1, b, y1), A1 = P(r1, a, y1); tri(A0, B0, B1, n(a), n(b), n(b), c); tri(A0, B1, A1, n(a), n(b), n(a), c); } };
-    return { v, tri, box, bar, round };
+    return { v, tri, quad, box, bar, round };
   }
   function pad(r0, len) { // our own launch pad, made to fit the rocket (r0 its radius). Metres; x east, y up, z south
     const m = mesh(), arms = mesh(), g = Math.max(2.6, r0 + 0.4), w = g + 3.9, tx = -Math.max(10, r0 + 6), top = Math.max(48, Math.ceil((len + 15) / 6) * 6), S = '#8B949B', D = '#5C666E';
@@ -130,12 +130,35 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     for (let i = 0; i < 60; i++) { const a = i * 2.4, r = 170 + (i * 47) % 260, x = Math.cos(a) * r, z = Math.sin(a) * r; if (x > -170 && x < -20 && z > 40) continue; const h = 5 + (i * 7) % 5; m.round(x, z, [[0, 0.5], [h * 0.4, 0.4], [h * 0.4, 3.2], [h, 0]], i % 3 ? '#3F5B36' : '#4C6B3A', 7); }
     return { pad: m.v, arms: arms.v };
   }
+  // the ship the first stage lands on. Its deck lies where the feet of the legs come down
+  function barge() {
+    const m = mesh(), D = MOUNT - 1.15; m.box(-45, -3, -24, 45, D - 0.6, 24, '#39444E'); m.box(-48, D - 0.6, -27, 48, D, 27, '#59646B');
+    for (const [r, w, c] of [[17, 1, '#F1EFE8'], [9, 0.8, '#F08A3C']]) for (let i = 0; i < 40; i++) { const p = (j, q) => [Math.cos(j / 40 * TAU) * q, D + 0.06, Math.sin(j / 40 * TAU) * q], n = parseInt(c.slice(1), 16), co = [(n >> 16) / 255, (n >> 8 & 255) / 255, (n & 255) / 255, 0]; m.quad(p(i, r), p(i + 1, r), p(i + 1, r + w), p(i, r + w), [0, 1, 0], co); }
+    for (const x of [-44, 40]) for (const z of [-24, 14]) m.box(x, D, z, x + 5, D + 3.4, z + 10, x < 0 ? '#C9CFD2' : '#3E6A94'); for (const z of [-26.6, 26.4]) m.box(-48, D, z, 48, D + 1.1, z + 0.2, '#8B949B'); m.round(-43, -8, [[D, 0.3], [D + 12, 0.15]], '#D5D8D4', 6);
+    return m.v;
+  }
+  // the four legs of the first stage, q from 0 (folded) to 1 (out)
+  function legs(q) {
+    const m = mesh(), a = q * 1.93, w = '#2B4356'; for (let i = 0; i < 4; i++) { const c = Math.cos(i / 4 * TAU), s = Math.sin(i / 4 * TAU), P = (r, y) => [r * c, y, r * s], foot = [2.35 + Math.sin(a) * 8.9, 1.9 + Math.cos(a) * 8.9]; m.bar(P(2.35, 1.9), P(...foot), 0.42, w); if (q > 0.05) { m.bar(P(2.2, 8.5), P(...foot), 0.2, '#A9B4BA'); m.box(...P(foot[0], 0).map((v, k) => (k === 1 ? foot[1] - 0.3 : v - 0.8)), ...P(foot[0], 0).map((v, k) => (k === 1 ? foot[1] + 0.05 : v + 0.8)), '#3A4650'); } }
+    lower(m.v); return m.v;
+  }
+  function stage1() { const o = ours(true); return { mesh: { s0: o.mesh.s0, ship: barge() }, base: [0], fire: [1.1], bells: 1, r: 2.2, len: 37, aim: [18], key: 'back', size: 0.75 }; }
+  // our own capsule for four people, behind it the service module; the middle of the capsule is what the camera turns about
+  function capsule() {
+    const c = mesh(), m = mesh(), y = 23.4; m.round(0, 0, [[18.4, 0.75], [19.2, 0.45], [19.6, 0.2]], '#8D6D52', 18); m.round(0, 0, [[19.6, 0], [19.6, 1.8], [y - 0.1, 1.8], [y - 0.1, 0]], '#E7E4DA', 32); m.round(0, 0, [[20.4, 1.82], [20.9, 1.82]], '#2B4356', 32);
+    for (const w of [-1, 1]) for (let i = 0; i < 3; i++) { const a = w * (2.1 + i * 2), b = w * (3.95 + i * 2); m.box(Math.min(a, b), 20.6, -0.05, Math.max(a, b), 22.6, 0.05, '#27477E'); } m.box(-2.2, 21.5, -0.1, 2.2, 21.7, 0.1, '#A9B4BA');
+    c.round(0, 0, [[y, 0], [y + 0.06, 0.8], [y + 0.22, 1.4], [y + 0.42, 1.8], [y + 0.6, 1.9]], '#5A4032', 36); c.round(0, 0, [[y + 0.6, 1.9], [y + 0.75, 1.88], [y + 2.9, 0.85]], '#F1EFE8', 36); c.round(0, 0, [[y + 2.9, 0.85], [y + 3.3, 0.8], [y + 3.3, 0]], '#A9B4BA', 28);
+    for (const q of [0.5, 1.25, 2.6, 3.7, 5.2]) { const P = (dq, h) => { const r = 1.9 - (h - 0.7) * 0.468 + 0.02; return [Math.cos(q + dq) * r, y + h, Math.sin(q + dq) * r]; }; c.quad(P(-0.16, 1.4), P(0.16, 1.4), P(0.14, 2), P(-0.14, 2), norm([Math.cos(q), 0.45, Math.sin(q)]), [0.09, 0.14, 0.2, 1]); }
+    const u = mesh(); for (let k = 0; k < 3; k++) { const a = k / 3 * TAU + 0.4, x = Math.cos(a) * 11, z = Math.sin(a) * 11, R0 = 10.5, top = 66; const prof = Array.from({ length: 7 }, (_, i) => { const e = i / 6 * 1.45; return [top + R0 * 0.62 * Math.sin(e), R0 * Math.cos(e)]; });
+      for (let j = 0; j < 12; j++) u.round(x, z, prof, j % 2 ? '#F1EFE8' : '#F08A3C', 3, j / 12 * TAU, TAU / 12); for (let j = 0; j < 12; j++) { const e = j / 12 * TAU; u.bar([x + Math.cos(e) * R0, top, z + Math.sin(e) * R0], [0, 27, 0], 0.045, '#D5D8D4'); } }
+    for (const q of [c, m, u]) lower(q.v); return { mesh: { s0: m.v, s1: c.v, chute: u.v }, base: [18.4, 23.4], fire: [0.3, 1], bells: 0, r: 1.9, len: 9, aim: [23.5, 25], key: 'cap', size: 0.2 };
+  }
   // What flies: its meshes and, for each stage, the flame's place and size and the height the camera looks at. Heights from the nozzle ends.
   // Our own rocket comes from the same model as in "Rockets": two stages, the satellite, and the two halves of the fairing.
-  function ours() {
+  function ours(bare) { // bare: only the first stage, without its folded legs
     const core = window.RK3D.core(); if (!core.has('reusable')) core.add(window.RK3D.rockets); const out = { s0: [], s1: [], f1: [], f2: [] };
     for (const q of core.test.model('reusable').polys) {
-      const n = q.n0, z = q.c[1] / 4; if (q.tag === 3 || [14, 15, 16, 23].includes(n) || (n === 17 && !q.cut)) continue;
+      const n = q.n0, z = q.c[1] / 4; if (q.tag === 3 || [14, 15, 16, 23].includes(n) || (n === 17 && !q.cut) || (bare && n === 20)) continue;
       const to = n === 1 ? (q.c[0] > 0 ? out.f1 : out.f2) : z > 37 || n === 7 || n === 8 ? out.s1 : out.s0, k = q.p.length;
       const put = (i) => { const p = q.p[i], v = q.vn ? q.vn[i] : q.n; to.push(p[0] / 4, p[1] / 4 - PIVOT, p[2] / 4, v[0], v[1], v[2], q.co[0] / 255, q.co[1] / 255, q.co[2] / 255, q.mt === 1 ? 1 : 0); };
       for (let i = 1; i < k - 1; i++) { put(0); put(i); put(i + 1); }
@@ -170,7 +193,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
 
   const buf = (a) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(a), gl.STATIC_DRAW); return [b, a.length]; };
   // the pad and what flies, on the graphics chip
-  function load() { const all = Object.assign({}, G.ship.mesh, G.ship.key === 'sat' ? {} : pad(G.ship.r, G.ship.len)); for (const k of ['pad', 'arms', 's0', 's1', 's2', 'f1', 'f2']) { if (B[k]) gl.deleteBuffer(B[k][0]); B[k] = all[k] ? buf(all[k]) : null; } }
+  function load() { const all = Object.assign({}, G.ship.mesh, ['sat', 'cap', 'back'].includes(G.ship.key) ? {} : pad(G.ship.r, G.ship.len)); for (const k of ['pad', 'arms', 's0', 's1', 's2', 'f1', 'f2', 'ship', 'legs', 'chute']) { if (B[k]) gl.deleteBuffer(B[k][0]); B[k] = all[k] ? buf(all[k]) : null; } G.legs = -1; }
   function setup() {
     gl = cv.getContext('webgl', { antialias: true, alpha: false, powerPreference: 'high-performance' }); if (!gl) return false;
     const prog = (vs, fs, at) => { const p = gl.createProgram(); [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]].forEach(([t, s]) => { const x = gl.createShader(t); gl.shaderSource(x, 'precision highp float;' + s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS) && !gl.isContextLost()) throw new Error(gl.getShaderInfoLog(x)); gl.attachShader(p, x); }); at.forEach((a, i) => gl.bindAttribLocation(p, i, a)); gl.linkProgram(p); const u = {}; for (let i = 0, n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i < n; i++) { const k = gl.getActiveUniform(p, i).name; u[k] = gl.getUniformLocation(p, k); } return { p, u }; };
@@ -216,18 +239,22 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     gl.enable(gl.DEPTH_TEST); gl.clear(gl.DEPTH_BUFFER_BIT); const VP = matrix(C, Math.max(0.5, G.dist * 0.02), 40000), m = dot(C.U, SUN), sun = light(C.h, m), day = clamp((m + 0.12) / 0.5, 0, 1), thin = Math.exp(-C.h / 12000);
     G.sun = sun; const base = add(C.at, C.nose, G.ship.base[S.k] - PIVOT);
     u = P.solid.u; gl.useProgram(P.solid.p); gl.uniformMatrix4fv(u.VP, false, VP); gl.uniform3fv(u.S, SUN); gl.uniform3fv(u.sun, sun); gl.uniform3fv(u.sky, [0.9 * thin + 0.05, 1.5 * thin + 0.06, 2.6 * thin + 0.08].map((v) => v * day * 1.3 + 0.10)); gl.uniform3fv(u.low, [1.1, 1.2, 1.3].map((v) => v * day * 0.9 + 0.06));
-    gl.uniform3f(u.glow, 9, 5, 2); gl.uniform4f(u.fire, ...rel(add(base, C.nose, -8), C), S.thr && !S.k && G.ship.key !== 'sat' ? 1 : 0);
+    gl.uniform3f(u.glow, 9, 5, 2); gl.uniform4f(u.fire, ...rel(add(base, C.nose, -8), C), S.thr && !S.k && !['sat', 'cap'].includes(G.ship.key) ? 1 : 0);
     const solid = (k, M, o) => { if (!B[k]) return; gl.uniformMatrix3fv(u.M, false, M); gl.uniform3fv(u.o, o); attr(B[k][0], [[3, 0], [3, 12], [4, 24]], 40); gl.drawArrays(gl.TRIANGLES, 0, B[k][1] / 10); };
     const pa = A.OMP * C.t, pp = [Math.sin(pa) * RE, Math.cos(pa) * RE, 0], dp = Math.hypot(...rel(pp, C)); if (dp < 30000) { solid('pad', about(pa), rel(pp, C)); const c = Math.cos(pa), q = Math.sin(pa), d = G.arm * 9; solid('arms', about(pa), rel([pp[0] - c * d, pp[1] + q * d, 0], C)); }
+    if (B.ship) { const a = S.site + A.OMP * C.t, o = rel([Math.sin(a) * RE, Math.cos(a) * RE, 0], C); if (Math.hypot(...o) < 30000) solid('ship', about(a), o); if (G.legs !== S.legs) { G.legs = S.legs; if (B.legs) gl.deleteBuffer(B.legs[0]); B.legs = buf(legs(S.legs)); } solid('legs', about(C.ang), rel(C.at, C)); }
+    if (S.open && B.chute) { const q = Math.sqrt((S.wide || 1) / B0.CAP.chute); solid('chute', about(C.ang).map((v, i) => v * (i > 2 && i < 6 ? 0.55 + 0.45 * q : Math.max(0.04, q))), rel(C.at, C)); }
     const M = about(C.ang), or = rel(C.at, C); for (let i = S.k; i < S.n; i++) solid('s' + i, M, or); if (S.fair) { solid('f1', M, or); solid('f2', M, or); }
     for (const d of S.drops) { const p = S.old && S.old.d.find((e) => e[0] === d), K = p ? C.k : 1, dx = p ? mix(p[1], d.x, K) : d.x, dy = p ? mix(p[2], d.y, K) : d.y, da = p ? mix(p[3], d.ang, K) : d.ang, r = Math.hypot(dx, dy), o = rel([dx + dx / r * (PIVOT + MOUNT), dy + dy / r * (PIVOT + MOUNT), 0], C); if (Math.hypot(...o) < 30000) solid(d.kind === 'booster' ? 's' + d.k : d.side > 0 ? 'f1' : 'f2', about(da), o); }
     // smoke, then fire
     gl.depthMask(false); gl.enable(gl.BLEND); puffs(C, VP);
-    if (S.thr > 0) {
+    const glow = S.hot ? clamp((S.hot - 25000) / 180000, 0, 1) : 0;
+    if (S.thr > 0 || glow) {
       u = P.flame.u; gl.useProgram(P.flame.p); gl.blendFunc(gl.ONE, gl.ONE); gl.uniformMatrix4fv(u.VP, false, VP); gl.uniformMatrix3fv(u.M, false, M); gl.uniform3fv(u.o, or); gl.uniform1f(u.time, G.still ? 0 : G.time % 100); attr(B.flame[0], [[2, 0]], 8);
       const p = A.air(C.h).p / P0, one = (x, z, r, len, wide, y, co, pw) => { gl.uniform3f(u.sz, r, len, wide); gl.uniform2f(u.xy, x, z); gl.uniform1f(u.y0, y - PIVOT); gl.uniform3fv(u.co, co); gl.uniform1f(u.pw, pw); gl.drawArrays(gl.TRIANGLES, 0, B.flame[1] / 2); }, v = 1 - p;
       const f = G.ship.fire[S.k], y = G.ship.base[S.k], z = f / 2.1, n = G.ship.bells;
-      if (G.ship.key === 'sat') one(0, 0, f, 5, 3, y, [0.45, 0.5, 0.8], 0.6);
+      if (glow) { gl.uniformMatrix3fv(u.M, false, about(C.ang + Math.PI)); const y0 = 2 * PIVOT - y, w = G.ship.r * 1.12; one(0, 0, w, w * 7, 1.5, y0 + 0.5, [1, 0.36, 0.12], glow * 0.6); one(0, 0, w * 0.9, w * 2.2, 1.1, y0 + 0.4, [1, 0.62, 0.4], glow * 0.45); gl.uniformMatrix3fv(u.M, false, M); } // the hot air in front of the base streams past
+      if (!S.thr); else if (['sat', 'cap'].includes(G.ship.key)) one(0, 0, f, 5, 3, y, [0.45, 0.5, 0.8], 0.6);
       else if (!S.k) { one(0, 0, f, (38 + 60 * v * v) * z, 1.15 + 7 * v ** 6, y, [1, 0.42, 0.10], S.thr * (0.9 - 0.45 * v ** 4)); for (let i = 0; i < n; i++) { const a = i / Math.max(1, n - 1) * TAU, e = i < n - 1 ? f * 0.68 : 0; one(e * Math.sin(a), e * Math.cos(a), f * 0.24, (9 + 6 * v) * z, 1.2 + v, y, [1, 0.6, 0.25], S.thr * 0.7); } }
       else { one(0, 0, f, 34 * f, 7, y, [0.35, 0.42, 0.75], 0.32); one(0, 0, f * 0.95, 9 * f, 2.2, y, [1, 0.6, 0.3], 0.8); }
     }
@@ -250,19 +277,29 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   // ---------------- instruments
   const pen = (c) => { const r = Math.min(2, window.devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight, W = Math.round(w * r), H = Math.round(h * r); if (c.width !== W || c.height !== H) { c.width = W; c.height = H; } const g = c.getContext('2d'); g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h); return [g, w, h]; };
   const OR = '#F08A3C', GREEN = '#7ADA8E', INK = '#F3F0E8', SOFT = '#B9C4D0';
-  const aimed = (S, L) => (G.ex === 'higher' ? L.path : A.mark(S, L));
+  const back = () => G.ex === 'home' || G.ex === 'land', by = () => (back() ? B0 : A);
+  const aimed = (S, L) => (G.ex === 'higher' ? L.path : by().mark(S, L));
   function dial(L) { // up is up and right is east, as in the picture: where the nose points, where it should, and which way the rocket flies
     const [g, w] = pen(el.dial), c = w / 2, r = c - 13, on = (a, q) => [c + Math.sin(a) * q, c - Math.cos(a) * q], S = G.S;
     g.beginPath(); g.arc(c, c, r, 0, TAU); g.fillStyle = 'rgba(10,19,34,.78)'; g.fill(); g.strokeStyle = '#43546C'; g.lineWidth = 1.5; g.stroke();
     g.beginPath(); g.moveTo(c - r, c); g.lineTo(c + r, c); g.strokeStyle = '#6F8199'; g.stroke(); g.beginPath(); g.arc(c, c, r, 0, Math.PI); g.fillStyle = 'rgba(70,110,150,.28)'; g.fill();
     for (let i = -6; i <= 6; i++) { const a = i * Math.PI / 12, [x, y] = on(a, r), [u, v] = on(a, r - (i % 2 ? 5 : 9)); g.beginPath(); g.moveTo(x, y); g.lineTo(u, v); g.stroke(); }
     if (L.V > 20) { const a = S.phase === 'up' ? L.wind : L.path, [x, y] = on(a, r - 16); g.beginPath(); g.arc(x, y, 4.5, 0, TAU); g.strokeStyle = INK; g.lineWidth = 2; g.stroke(); }
-    if (S.help && S.phase !== 'pad' && S.phase !== 'end' && (!S.seen || G.ex === 'higher')) { const a = aimed(S, L); g.beginPath(); g.arc(c, c, r, a - Math.PI / 2 - 0.06, a - Math.PI / 2 + 0.06); g.strokeStyle = GREEN; g.lineWidth = 7; g.stroke(); g.beginPath(); g.moveTo(...on(a, r + 1)); g.lineTo(...on(a - 0.13, r + 13)); g.lineTo(...on(a + 0.13, r + 13)); g.fillStyle = GREEN; g.fill(); }
+    if (S.help && S.phase !== 'pad' && S.phase !== 'end' && (!S.seen || G.ex === 'higher' || back())) { const a = aimed(S, L); g.beginPath(); g.arc(c, c, r, a - Math.PI / 2 - 0.06, a - Math.PI / 2 + 0.06); g.strokeStyle = GREEN; g.lineWidth = 7; g.stroke(); g.beginPath(); g.moveTo(...on(a, r + 1)); g.lineTo(...on(a - 0.13, r + 13)); g.lineTo(...on(a + 0.13, r + 13)); g.fillStyle = GREEN; g.fill(); }
     g.save(); g.translate(c, c); g.rotate(L.tilt); g.beginPath(); g.moveTo(0, -r + 3); g.quadraticCurveTo(7, -r + 16, 7, -r + 26); g.lineTo(7, 16); g.lineTo(12, 26); g.lineTo(-12, 26); g.lineTo(-7, 16); g.lineTo(-7, -r + 26); g.quadraticCurveTo(-7, -r + 16, 0, -r + 3); g.fillStyle = OR; g.fill(); g.strokeStyle = '#0A1322'; g.lineWidth = 1.5; g.stroke(); g.restore();
   }
+  // the way back, height against distance: the path so far, where it would come down without its engines, and the ship
+  function chart(g, w, h, L) {
+    const S = G.S, land = G.ex === 'land', x0 = G.path[0][0], x1 = land ? S.site * R - G.org * R : 0, here = G.path.length ? way(L) : 0, near = land && L.h < 7000, X0 = near ? x1 - 2.5 : x0 - 5, X1 = near ? x1 + 2.5 : land ? x1 + 40 : Math.max(x0 + 1500, here + 400), Y = near ? 7 : land ? 84 : 145; g.font = '600 11px Inter,sans-serif'; g.lineJoin = 'round';
+    const sx = (x) => 8 + (x - X0) / (X1 - X0) * (w - 16), sy = (y) => h - 16 - y / Y * (h - 28); g.fillStyle = 'rgba(70,110,150,.35)'; g.fillRect(0, sy(land ? 60 : 100), w, h); g.fillStyle = '#1F4A72'; g.fillRect(0, sy(0), w, h);
+    const line = (pts, co, dash) => { g.beginPath(); for (const p of pts) g.lineTo(sx(p[0]), sy(p[1])); g.setLineDash(dash || []); g.strokeStyle = co; g.lineWidth = dash ? 1.3 : 2; g.stroke(); g.setLineDash([]); };
+    line(G.path.concat([[here, L.h / 1000]]), OR); if (land) { if (L.h > 300 && S.phase !== 'end') { const p = []; B0.ahead(S, p); line(p.map(([a, y]) => [(a - G.org) * R, y / 1000]), INK, [3, 4]); } g.fillStyle = GREEN; const a = sx(x1), b = sy(0); g.fillRect(a - 9, b - 3, 18, 5); g.textAlign = near ? 'left' : 'right'; g.fillText(t('Ship'), near ? a + 13 : a - 13, b - 4); }
+    else { g.fillStyle = SOFT; g.textAlign = 'right'; g.fillText('100 km', w - 8, sy(100) - 5); } g.beginPath(); g.arc(sx(here), sy(Math.max(0, L.h / 1000)), 4, 0, TAU); g.fillStyle = OR; g.fill();
+  }
+  const way = (L) => R * A.wrap(L.up - A.OMP * G.S.t - G.org); // how far round the turning Earth from where the map begins, km
   const km = (m) => nf(m / 1000, Math.abs(m) < 9950 ? 1 : 0);
   function map(L) {
-    const [g, w, h] = pen(el.map), S = G.S, whole = G.map === null ? !!S.seen || (S.phase === 'push' && L.peri > 0) : G.map; g.font = '600 11px Inter,sans-serif'; g.lineJoin = 'round';
+    const [g, w, h] = pen(el.map), S = G.S; if (G.ex === 'land' || (G.ex === 'home' && G.low)) return chart(g, w, h, L); const whole = G.map === null ? !!S.seen || (S.phase === 'push' && L.peri > 0) : G.map; g.font = '600 11px Inter,sans-serif'; g.lineJoin = 'round';
     if (whole) { // the Earth and the orbit from the side, to scale
       const big = G.ex === 'higher' ? 8 : 1, swell = (r) => (big > 1 ? R + Math.max(0, r - R) * big : r); // between 200 and 400 km there is little to see, so there heights are drawn 8 times as large
       const far = Math.max(R + 700, isFinite(L.apo) ? swell(Math.min(L.apo / 1000, 60000) + R) : 3 * R, big > 1 ? R + 440 * big : 0), k = Math.min(w, h - 26) / 2 * 0.93 / far, cx = w / 2, cy = (h - 24) / 2 + 2, sc = (x, y) => { const q = Math.hypot(x, y) / 1000, z = swell(q) / q; return [cx + x / 1000 * z * k, cy - y / 1000 * z * k]; };
@@ -292,10 +329,13 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     orbit: { begin: () => Object.assign(A.start(), { byHand: true }), check: toOrbit },
     higher: { goal: 400000, begin: () => A.ring(200000), check: (S, L) => (S.phase === 'end' || L.peri < 100000 ? 'low' : !S.on && L.peri > 380000 && L.apo < 420000 ? 'ok' : S.prop[0] <= 0 ? 'spent' : '') },
     own: { begin: () => A.start(G.R), check: toOrbit },
+    home: { begin: () => B0.home(), check: (S, L) => (S.phase === 'end' ? (S.end === 'home' ? 'ok' : S.end) : !S.k && S.prop[0] <= 0 && L.peri > 100000 ? 'stuck' : '') },
+    land: { begin: () => B0.land(), check: (S) => (S.phase === 'end' ? (S.end === 'landed' ? 'ok' : S.end) : '') },
   };
   // "Show me", where it is not simply the pilot of the whole flight
-  const demo = { lift: (S) => { A.pilot(S); S.cmd.turn = 0; }, higher: (S) => A.hop(S, EX.higher.goal + 1000) };
+  const demo = { home: B0.pilot, land: B0.pilot, lift: (S) => { A.pilot(S); S.cmd.turn = 0; }, higher: (S) => A.hop(S, EX.higher.goal + 1000) };
   const mm = (x) => Math.floor(x / 60) + ':' + String(Math.floor(x % 60)).padStart(2, '0'), once = (L) => Math.round(TAU * Math.sqrt(L.sma ** 3 / PHYS.MU) / 60);
+  const st0 = (S) => S.st[0].prop - S.prop[0];
   // the card at the end of an exercise: [title, text]
   function verdict(c, S, L) {
     const st = S.st[S.k];
@@ -306,6 +346,8 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
       orbit: () => [t('You are in orbit!'), tf('The engine is off, and yet you don’t fall down. You do fall, all the time. But you fly sideways at {v} km/s, so fast that the Earth curves away below you just as quickly. You are now between {a} and {b} km up, and go around once every {m} minutes.', { v: nf(L.vh / 1e3, 1), a: nf(L.peri / 1e3), b: nf(L.apo / 1e3), m: once(L) })],
       higher: () => [t('A higher orbit'), tf('The satellite now flies between {a} and {b} km up. Both pushes were forwards, and {f} kg of fuel was enough. And yet it is slower than before: {v} km/s in place of 7.8. The higher the orbit, the slower.', { a: nf(L.peri / 1e3), b: nf(L.apo / 1e3), f: nf(S.st[0].prop - S.prop[0]), v: nf(L.vh / 1e3, 1) })],
       own: () => [t('Your rocket is in orbit!'), tf('It carries {p} t and flies between {a} and {b} km up. {f}% of the fuel in its last stage is left.', { p: nf(S.R.payload / 1e3, S.R.payload % 1e3 ? 1 : 0), a: nf(L.peri / 1e3), b: nf(L.apo / 1e3), f: nf(S.prop[S.k] / st.prop * 100) })],
+      home: () => [t('Home again'), tf('The capsule comes down under its parachutes at {v} km/h. The engine took away only {a} m/s of its speed. The air did all the rest: at its hardest it pushed with {g} times the weight, and the shield became about {c} °C hot.', { v: nf(L.V * 3.6), a: nf(310 * PHYS.G0 * Math.log(S.m0 / (S.m0 - st0(S)))), g: nf(S.gmax, 1), c: nf(Math.round(B0.temp(S.hotmax) / 50) * 50) })],
+      land: () => [t('The first stage is back'), tf('It touched down at {v} km/h, {m} m from the middle of the ship, with {f} t of fuel and oxygen left. Now it can fly again.', { v: nf(S.hit * 3.6), m: nf(Math.abs(S.miss)), f: nf(S.prop[0] / 1e3, 1) })],
     }[G.ex]();
     const own = G.ex === 'own';
     return {
@@ -318,11 +360,41 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
       flat: () => [t('Too flat'), t('The rocket tipped over too far, and is still deep in the air. It cannot get out from here. Tip over less next time.')],
       late: () => [t('You waited too long'), tf('For 40 seconds the rocket has carried {a} t of empty tanks, without any engine running. Gravity has slowed it down all that time. Drop the stage as soon as it is empty.', { a: nf(S.st[0].dry / 1e3) })],
       low: () => [t('Its orbit dips into the air'), t('You pushed backwards, or up and down. That lowers the other side of the orbit. Point the nose the way you fly, on the green mark, and push again.')],
+      stuck: () => [t('It stays in orbit'), t('The fuel is gone, and the orbit does not reach down into the air. Turn the engine against the way you fly, on the green mark, before you start it.')],
+      module: () => [t('The shield was still covered'), t('The heat shield sits under the service module. Drop the module before the air gets thick, or the heat reaches the capsule from the wrong side.')],
+      torn: () => [t('The parachutes tore'), t('The capsule was still too fast. Wait until it falls slower than 1,000 km/h. The air does that by itself.')],
+      splash: () => [t('Without parachutes'), tf('The capsule hit the sea at {v} km/h. The air alone cannot make it slower than that. Open the parachutes below 10 km.', { v: nf(L.V * 3.6) })],
+      hot: () => [t('Too hot'), t('It fell into the thick air too fast, and the heat was too much for the stage. Start the three engines about 65 km up, and stop them at about 1,000 m/s.')],
+      crash: () => [t('Too fast'), S.prop[0] <= 0 ? t('The fuel ran out before it was down. Stop the three engines sooner, and start the landing engine later.') : S.used && S.used[1] > 1 ? tf('It hit the ship at {v} km/h. The landing engine was started too late to stop the fall.', { v: nf(S.hit * 3.6) }) : tf('It came down at {v} km/h. Without the landing engine the air alone cannot stop it.', { v: nf(S.hit * 3.6) })],
+      beside: () => [t('Next to the ship'), tf('A soft landing, but {m} m from the middle of the ship: in the sea. {x}', { m: nf(Math.abs(S.miss)), x: S.miss > 0 ? t('It flew too far. Brake a little earlier or longer with the three engines.') : t('It came down short. Brake a little later or shorter with the three engines.') })],
+      early: () => [t('It goes up again'), t('The landing engine was started too early. Even at its lowest it pushes harder than the empty stage weighs, so the stage cannot hover. It must stop falling exactly at the deck.')],
       spent: () => [t('Out of fuel'), t('The satellite cannot change its orbit any more. Two short pushes are enough: one now, and one half a turn later.')],
     }[c]();
   }
   function coach(L) {
     const S = G.S, auto = G.auto, last = S.k === S.n - 1;
+    if (G.ex === 'home') {
+      const off = Math.abs(A.wrap(B0.back(L) - L.tilt));
+      if (!S.k) {
+        if (S.on) return off > 1 ? t('This makes you faster. Stop, and turn around first.') : L.peri > B0.DIP + 4000 ? t('The engine brakes. On the other side of the Earth your orbit sinks. Stop when it reaches down to 50 km.') : t('Low enough: stop the engine.');
+        if (L.peri < 90000) return t('Drop the service module. The heat shield is under it.');
+        return off > 0.25 ? t('Turn around first: the engine must push against the way you fly.') : t('Now start the engine. It takes away a little of your speed.');
+      }
+      if (S.open) return L.h > 3000 ? t('Small parachutes first. They make the capsule slow enough for the large ones.') : t('Three large parachutes. Each is wider than a tennis court is long.');
+      if (L.h > 135000) return t('Now you fall towards the air. Let time run faster.');
+      if (L.h > 90000) return t('Here the air is still so thin that it hardly brakes.');
+      if (L.V > 1500) return t('The shield glows. The capsule leans a little and glides, and so it brakes gently.');
+      return L.V > 300 ? t('Still too fast for parachutes. Wait.') : L.h > 11000 ? t('Slow enough. Open the parachutes below 10 km.') : t('Open the parachutes.');
+    }
+    if (G.ex === 'land') {
+      const first = S.used && S.used[3] > 0.5;
+      if (B0.high(L)) {
+        if (S.on) return L.V > 1080 ? t('Three engines brake, so that the air does not get too hot. Stop at 1,000 m/s.') : t('Slow enough: stop the engines, and save the rest for the landing.');
+        return first ? t('Only the air brakes now. The fins steer towards the ship.') : L.h > 67000 ? t('The empty stage falls, engines first, faster and faster. Get ready.') : t('Start the three engines: thick air is coming.');
+      }
+      if (S.on) return t('The engine sets its thrust by itself, so that the fall ends at the deck. Leave it on.');
+      return L.h < 8000 && B0.stops(S, 0.74) < 60 ? t('Now! Start the landing engine.') : L.h < 8000 ? t('Wait. Started too early, the engine would lift the stage up again.') : t('Only the air brakes now. The fins steer towards the ship.');
+    }
     if (G.ex === 'higher') {
       const up = L.apo > 380000;
       if (S.on) return !up || L.peri > 380000 ? t('Every second adds 1 m/s, and the other side of the orbit rises.') : L.apo > 420000 ? t('That is higher than 400 km. Stop the engine.') : L.h > 300000 ? t('Now the low side rises. Stop at 400 km.') : t('Stop when the highest point reaches 400 km.');
@@ -350,11 +422,15 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   }
   const set = (e, s) => { if (e.textContent !== s) e.textContent = s; }, wide = (e, x) => { e.style.width = clamp(x * 100, 0, 100).toFixed(1) + '%'; };
   function panel() {
-    const S = G.S, L = A.look(S), n = A.next(S), cap = S.st[S.k].prop, high = G.ex === 'higher'; dial(L); map(L);
-    set(el.time, S.phase === 'pad' ? (S.count ? 'T − ' + Math.ceil(3 - S.count) : t('Ready')) : high ? mm(S.t) : 'T + ' + mm(S.t)); set(el.hv, km(Math.max(0, L.h)) + ' km'); set(el.vv, nf(L.vh / 1000, high ? 2 : 1) + ' km/s'); set(el.fv, nf(S.prop[S.k] / cap * 100) + '%'); set(el.fl, S.n === 1 ? t('Fuel') : tf('Fuel, stage {n}', { n: S.k + 1 }));
+    const S = G.S, L = A.look(S), n = by().next(S), cap = S.st[S.k].prop, high = G.ex === 'higher'; dial(L); map(L); const bk = back(), cap2 = G.ex === 'home';
+    set(el.time, S.phase === 'pad' ? (S.count ? 'T − ' + Math.ceil(3 - S.count) : t('Ready')) : cap2 ? mm(S.t - S.t0) : high ? mm(S.t) : 'T + ' + mm(S.t)); set(el.hv, km(Math.max(0, L.h)) + ' km'); set(el.vv, nf(L.vh / 1000, high ? 2 : 1) + ' km/s'); set(el.fv, nf(S.prop[S.k] / cap * 100) + '%'); set(el.fl, S.n === 1 || cap2 ? t('Fuel') : tf('Fuel, stage {n}', { n: S.k + 1 }));
     set(el.tv, S.thr > 0 && S.acc ? tf('{x} × weight', { x: nf(S.acc / PHYS.G0, S.acc < 5 ? 2 : 1) }) : t('off'));
-    wide(el.hb, L.h / (high ? 400000 : A.GOAL)); wide(el.vb, L.vh / L.vc); wide(el.fb, S.prop[S.k] / cap); wide(el.tb, S.thr > 0 ? S.acc / A.MOST : 0);
-    set(el.say, G.go && !G.over ? coach(L) : ''); el.go.hidden = !G.go || !n || G.auto || !el.card.hidden; if (n) set(el.go, { launch: t('Launch'), drop: S.n > 2 && S.k ? t('Drop the second stage') : t('Drop the first stage'), engine: S.on ? t('Stop the engine') : t('Start the engine') }[n]); el.go.classList.toggle('quiet', n === 'engine' && !(high || (S.on && L.peri > A.SAFE)));
+    if (bk) {
+      const rate = (v) => (v < 1000 ? nf(v) + ' m/s' : nf(v / 1000, 1) + ' km/s'), g = Math.max(S.brake, S.acc / PHYS.G0), v = cap2 && !L.air.rho ? L.vh : L.V; set(el.sl, t('Speed')); set(el.vv, rate(v)); wide(el.vb, v / (cap2 ? 7700 : 2200)); wide(el.hb, L.h / (cap2 ? 400000 : 75000)); if (L.h < 1000) set(el.hv, nf(Math.max(0, L.h)) + ' m');
+      if (cap2 && S.k) { set(el.tl, t('Braking')); set(el.tv, tf('{x} × weight', { x: nf(S.brake, 1) })); wide(el.tb, S.brake / 5); set(el.fl, t('Shield')); set(el.fv, tf('about {c} °C', { c: nf(Math.round(B0.temp(S.hot) / 20) * 20) })); wide(el.fb, B0.temp(S.hot) / 1500); } else { set(el.tl, t('Thrust')); wide(el.fb, S.prop[S.k] / cap); wide(el.tb, S.thr > 0 ? g / 5 : 0); }
+    } else { set(el.sl, t('Sideways')); set(el.tl, t('Thrust')); }
+    if (!bk) { wide(el.hb, L.h / (high ? 400000 : A.GOAL)); wide(el.vb, L.vh / L.vc); wide(el.fb, S.prop[S.k] / cap); wide(el.tb, S.thr > 0 ? S.acc / A.MOST : 0); }
+    set(el.say, G.go && !G.over ? coach(L) : ''); el.go.hidden = !G.go || !n || G.auto || !el.card.hidden; if (n) set(el.go, { launch: t('Launch'), chute: t('Open the parachutes'), drop: cap2 ? t('Drop the service module') : S.n > 2 && S.k ? t('Drop the second stage') : t('Drop the first stage'), engine: G.ex === 'land' && B0.high(L) ? (S.on ? t('Stop the engines') : t('Start three engines')) : G.ex === 'land' && !S.on ? t('Start the landing engine') : S.on ? t('Stop the engine') : t('Start the engine') }[n]); el.go.classList.toggle('quiet', (n === 'engine' && !(high || bk || (S.on && L.peri > A.SAFE))) || (n === 'chute' && L.V > 300));
     set(el.speed, tf('Time ×{n}', { n: G.speed })); set(el.pause, G.pause ? t('Go on') : t('Pause')); el.help.setAttribute('aria-pressed', S.help); set(el.help, S.help ? t('Help: on') : t('Help: off')); el.help.disabled = G.auto; el.show.setAttribute('aria-pressed', G.auto); set(el.show, G.auto ? t('Let me fly') : t('Show me'));
     set(el.sound, G.sound ? t('Sound: on') : t('Sound: off')); el.sound.setAttribute('aria-pressed', G.sound); set(el.full, full() ? t('Small again') : t('Full screen'));
   }
@@ -383,15 +459,15 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   function chime(ok) { if (!au || !G.sound) return; (ok ? [523, 659, 784] : [330, 262]).forEach((f, i) => { const o = au.ctx.createOscillator(), g = au.ctx.createGain(), n = au.ctx.currentTime + i * 0.14; o.frequency.value = f; g.gain.setValueAtTime(0.0001, n); g.gain.linearRampToValueAtTime(0.09, n + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, n + 0.5); o.connect(g); g.connect(au.ctx.destination); o.start(n); o.stop(n + 0.55); }); }
 
   // ---------------- running
-  const mid = () => (G.S ? G.ship.aim[G.S.k] : 28), size = () => (G.ship.key === 'sat' ? 0.24 : Math.max(0.5, G.ship.len / 57));
+  const mid = () => (G.S ? G.ship.aim[G.S.k] + (G.S.open ? 17 : 0) : 28), size = () => (G.ship.size ? G.ship.size : G.ship.key === 'sat' ? 0.24 : Math.max(0.5, G.ship.len / 57));
   const VIEWS = [[0.35, 0.02, 150], [-1.35, 0.14, 120], [0.6, 0.9, 160], [0.2, -0.35, 110]];
   function reset(start) { // start: straight into the exercise, without its first card
-    G.S = EX[G.ex].begin(); G.S.help = G.help !== false; G.speed = 1; G.smoke = []; G.k = 1; G.v = 0; [G.yaw, G.tip, G.dist] = [VIEWS[0][0], G.ex === 'higher' ? 0.45 : VIEWS[0][1], VIEWS[0][2] * size()]; G.aim = mid(); G.near = 1; G.map = null; G.pause = false; G.auto = false; G.shown = false; G.over = ''; G.free = false; G.keys = {}; G.touch = 0; G.arm = G.S.phase === 'pad' ? 0 : 1; G.go = !!start;
-    const L = A.look(G.S); G.path = G.S.phase === 'pad' ? [[0, 0]] : []; if (G.ex === 'stage') { const q = A.start(); for (let i = 0; q.t < G.S.t; i++) { A.pilot(q); A.step(q); if (i % 240 === 0) { const l = A.look(q); G.path.push([R * A.wrap(l.up - A.OMP * q.t), l.h / 1000]); } } } G.path.push([R * A.wrap(L.up - A.OMP * G.S.t), L.h / 1000]);
+    G.S = EX[G.ex].begin(); G.S.help = G.help !== false; G.speed = 1; G.smoke = []; G.k = 1; G.v = 0; [G.yaw, G.tip, G.dist] = [VIEWS[0][0], G.ex === 'higher' || G.ex === 'home' ? 0.45 : VIEWS[0][1], VIEWS[0][2] * size()]; G.aim = mid(); G.near = 1; G.map = null; G.pause = false; G.auto = false; G.shown = false; G.over = ''; G.free = false; G.keys = {}; G.touch = 0; G.arm = G.S.phase === 'pad' ? 0 : 1; G.go = !!start;
+    const L = A.look(G.S); G.org = back() ? L.up - A.OMP * G.S.t : 0; G.low = false; if (back()) { G.path = [[0, L.h / 1000]]; if (el.card) { card(start ? '' : 'intro'); panel(); } return; } G.path = G.S.phase === 'pad' ? [[0, 0]] : []; if (G.ex === 'stage') { const q = A.start(); for (let i = 0; q.t < G.S.t; i++) { A.pilot(q); A.step(q); if (i % 240 === 0) { const l = A.look(q); G.path.push([R * A.wrap(l.up - A.OMP * q.t), l.h / 1000]); } } } G.path.push([R * A.wrap(L.up - A.OMP * G.S.t), L.h / 1000]);
     if (el.card) { card(start ? '' : 'intro'); panel(); }
   }
   function begin(show) { reset(true); if (show) { G.auto = G.shown = true; } panel(); el.view.focus({ preventScroll: true }); }
-  function press() { if (!el.intro.hidden) return begin(); if (!G.go || G.over || G.auto) return; if (G.pause) { G.pause = false; return panel(); } const n = A.next(G.S); if (n) A.act[n](G.S); if (G.speed > 10) G.speed = 1; panel(); }
+  function press() { if (!el.intro.hidden) return begin(); if (!G.go || G.over || G.auto) return; if (G.pause) { G.pause = false; return panel(); } const n = by().next(G.S); if (n) by().act[n](G.S); if (G.speed > 10) G.speed = 1; panel(); }
   const speeds = () => (A.coasting(G.S) ? [1, 10, 100, 500] : [1, 4, 10]);
   const faster = () => { const l = speeds(); G.speed = l[(l.indexOf(G.speed) + 1) % l.length]; panel(); };
   const view = () => { G.v = ((G.v || 0) + 1) % 4; [G.yaw, G.tip, G.dist] = VIEWS[G.v]; G.dist *= size(); };
@@ -404,9 +480,10 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
     if (G.ex === 'higher') { // time stops running fast 40 s before the top, so that nobody misses it
       const L = A.look(S), left = L.apo - L.peri > 20000 ? A.toTop(S) - 40 : Infinity; if (G.auto) w = G.speed = S.on ? 4 : left < 1 || left === Infinity ? 1 : 100; if (w > 1 && left > 0 && left < dt * w) { w = Math.max(1, left / dt); G.speed = 1; } if (S.on && w > 4) w = G.speed = 4;
     }
-    G.k = A.advance(S, dt, w, G.auto ? demo[G.ex] || A.pilot : null); const ft = S.t + S.count - t0; if (G.auto && S.seen && G.ex !== 'higher') { G.auto = false; S.cmd.turn = 0; }
-    if (S.phase !== 'pad') smoke(Math.min(ft, 1)); if (S.count || S.t) G.arm += (1 - G.arm) * (1 - Math.exp(-dt * 1.6)); const L = A.look(S), a = R * A.wrap(L.up - A.OMP * S.t), z = G.path[G.path.length - 1]; if (!S.seen && Math.hypot(a - z[0], L.h / 1000 - z[1]) > 1.5) G.path.push([a, L.h / 1000]);
-    const ease = 1 - Math.exp(-dt * 0.8); G.aim += (mid() - G.aim) * ease; G.near += ((S.k && S.t - S.sepT > 8 ? 0.55 : 1) - G.near) * ease; look();
+    if (G.ex === 'home') { const l = A.look(S); if (G.auto) w = G.speed = S.on ? 4 : A.coasting(S) && S.k ? 100 : S.k ? (l.h < 150 ? 1 : 10) : 1; if (!G.low && l.h < 135000) { G.low = true; G.org = l.up - A.OMP * S.t; G.path = [[0, l.h / 1000]]; } if (S.k && w > 10 && l.h - 135000 < Math.max(0, -l.vr) * dt * w) w = G.speed = 10; }
+    G.k = A.advance(S, dt, w, G.auto ? demo[G.ex] || A.pilot : null); const ft = S.t + S.count - t0; if (G.auto && S.seen && !back() && G.ex !== 'higher') { G.auto = false; S.cmd.turn = 0; }
+    if (S.phase !== 'pad') smoke(Math.min(ft, 1)); if (S.count || S.t) G.arm += (1 - G.arm) * (1 - Math.exp(-dt * 1.6)); const L = A.look(S), a = R * A.wrap(L.up - A.OMP * S.t - G.org), z = G.path[G.path.length - 1]; if ((!S.seen || G.low) && (!back() || G.low || G.ex === 'land') && Math.hypot(a - z[0], L.h / 1000 - z[1]) > (G.ex === 'land' ? 0.3 : 1.5)) G.path.push([a, L.h / 1000]);
+    const ease = 1 - Math.exp(-dt * 0.8); G.aim += (mid() - G.aim) * ease; G.near += ((S.open ? 3.7 : G.ex === 'land' ? (L.h < 1500 ? 1.15 : 0.9) : S.k && S.t - S.sepT > 8 ? 0.55 : 1) - G.near) * ease; look();
   }
   // a game controller: left stick or cross steers, A presses the button, B changes the view, X the time, Start pauses
   let held = {};
@@ -430,7 +507,7 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   function page() {
     root = document.createElement('div'); root.className = 'rkg'; const b = (k, c = '') => `<button data-e="${k}"${c}></button>`, x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), row = (l, v, r, f = '', w = '') => `<div class="line"${w}><span${typeof l === 'string' ? '>' + x(l) : ` data-e="${l[0]}">`}</span><span data-e="${v}"></span></div><div class="bar${f}"${w}><i data-e="${r}"></i></div>`;
     root.innerHTML = `<style>${CSS}</style><canvas class="view" tabindex="0" data-e="view" aria-label="${x(t('The rocket, the Earth and the sky. Turn the view with a finger or the mouse.'))}"></canvas><div class="ui" data-e="ui">
-<section class="bars box" aria-label="${x(t('Instruments'))}"><div class="time" data-e="time"></div>${row(t('Height'), 'hv', 'hb')}${row(t('Sideways'), 'vv', 'vb')}${row(t('Thrust'), 'tv', 'tb', ' o')}${row(['fl'], 'fv', 'fb', ' f')}</section>
+<section class="bars box" aria-label="${x(t('Instruments'))}"><div class="time" data-e="time"></div>${row(t('Height'), 'hv', 'hb')}${row(['sl'], 'vv', 'vb')}${row(['tl'], 'tv', 'tb', ' o')}${row(['fl'], 'fv', 'fb', ' f')}</section>
 <canvas class="map box" data-e="map" role="img" aria-label="${x(t('Map of the flight'))}"></canvas><div class="tell box" data-e="say" role="status"></div>
 <div class="deck"><div class="tools">${b('show')}${b('help')}${b('speed')}${b('viewb')}${b('pause')}${b('restart')}${b('sound')}${b('full')}</div><div class="mid">${b('go', ' class="go"')}<div class="steer"><button class="tilt" data-e="left" aria-label="${x(t('Tilt left'))}">◀</button><canvas class="dial" data-e="dial" role="img" aria-label="${x(t('Direction of the nose'))}"></canvas><button class="tilt" data-e="right" aria-label="${x(t('Tilt right'))}">▶</button></div></div><div class="gap"></div></div>
 <section class="card box first" data-e="intro" hidden><h2 data-e="it"></h2><p data-e="ip"></p><p class="how" data-e="ih"></p><div><button class="go2" data-e="start"></button><button data-e="demo"></button></div></section>
@@ -457,13 +534,13 @@ void main(){vec3 v=normalize(-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;vec3 a=pow
   // Show an exercise inside host. o: ex, title, text, design (for the builder's rocket: o, look), next and change ([address, text]), done(ex)
   function open(host, o) {
     if (!root) page(); if (root.parentNode !== host) host.append(root); G.o0 = o; const key = o.ex + (o.look ? o.look.key : ''); if (G.key === key && G.run) return; G.key = key; G.ex = o.ex; G.free = false; G.o = o.design; G.R = o.ex === 'own' ? (o.look ? PHYS.build(o.design) : PHYS.ROCKET) : null;
-    const ship = o.ex === 'higher' ? alone() : o.look ? built(G.R, o.look) : G.mine || (G.mine = ours()); G.ship = ship; if (gl) load(); reset(false); G.still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    set(el.it, o.title); set(el.ip, o.text); const steer = !['lift', 'stage', 'higher'].includes(o.ex), touch = matchMedia('(pointer: coarse)').matches; set(el.ih, o.ex === 'lift' ? '' : steer || o.ex === 'stage' ? (touch ? t('Tilt with the two round buttons. The orange button does the rest.') : t('Tilt with the arrow keys ← and →. The space bar presses the orange button.')) : t('The nose already points the right way. You only start and stop the engine, and choose how fast time runs.')); el.ih.hidden = o.ex === 'lift';
+    const ship = o.ex === 'home' ? capsule() : o.ex === 'land' ? stage1() : o.ex === 'higher' ? alone() : o.look ? built(G.R, o.look) : G.mine || (G.mine = ours()); G.ship = ship; if (gl) load(); reset(false); G.still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    set(el.it, o.title); set(el.ip, o.text); const steer = !['lift', 'stage', 'higher'].includes(o.ex), touch = matchMedia('(pointer: coarse)').matches; set(el.ih, o.ex === 'lift' ? '' : o.ex === 'land' ? t('With help on, the fins steer by themselves. You only start and stop the engines.') : steer || o.ex === 'stage' ? (touch ? t('Tilt with the two round buttons. The orange button does the rest.') : t('Tilt with the arrow keys ← and →. The space bar presses the orange button.')) : t('The nose already points the right way. You only start and stop the engine, and choose how fast time runs.')); el.ih.hidden = o.ex === 'lift';
     if (!gl && !setup()) { el.none.hidden = false; el.intro.hidden = true; return; } last = performance.now(); if (!G.run) { G.run = true; requestAnimationFrame(tick); }
   }
   function close() { G.run = false; G.key = ''; if (root) { if (isFull() && document.exitFullscreen) document.exitFullscreen(); cover(false); root.remove(); } if (au) au.ctx.suspend(); }
   // for tests and measuring: fly on by itself to a moment, and time the picture with the graphics chip made to finish each one
   function fly(to) { G.go = true; card(''); while (G.S.t < to && G.S.phase !== 'end' && !G.S.seen) { A.pilot(G.S); A.step(G.S); if (G.path.length < 3000 && G.S.t % 1 < A.DT) { const L = A.look(G.S); G.path.push([R * A.wrap(L.up - A.OMP * G.S.t), L.h / 1000]); } } G.S.old = null; G.S.cmd.turn = 0; G.arm = 1; G.aim = mid(); G.near = G.S.k && G.S.t - G.S.sepT > 8 ? 0.55 : 1; return G.S.t; }
   function probe(n = 40) { const px = new Uint8Array(4), done = () => gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); draw(); done(); const q = performance.now(); for (let i = 0; i < n; i++) { G.time += 0.01; draw(); done(); } return { ms: +((performance.now() - q) / n).toFixed(2), w: cv.width, h: cv.height }; }
-  return { open, close, G, EX, demo, verdict, coach, built, alone, fly, probe, scene, matrix, rel, LEVELS };
+  return { back: B0, open, close, G, EX, demo, verdict, coach, built, alone, fly, probe, scene, matrix, rel, LEVELS };
 })();

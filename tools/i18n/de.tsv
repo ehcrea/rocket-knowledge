@@ -692,7 +692,6 @@ bxc6wh	Quellen:
 xw5yf2	Schau hinein: {x}
 e3alj	Lektion: {x}
 hmwy3m	Zehn Fragen zu den Teilen der Raketen, den Lektionen und der Geschichte.
-1vlky3s	Ein interaktiver Führer zu Raketen: Zerlege vier Raketen in Zeichnungen und in 3D, lerne Schritt für Schritt, wie sie den Weltraum erreichen, und lies ihre Geschichte. Kostenlos, in vier Sprachen.
 1edltuw	Zehn Fragen zu Teilen, Lektionen und Geschichte.
 1eapml6	V-2
 13gi1s8	Deutschland, 1944
@@ -875,7 +874,6 @@ qar4jn	Am 1. Februar 2003 zerbrach die Raumfähre Columbia auf dem Heimweg, und 
 195nfis	China schickt einen Menschen ins All
 rwzmhp	Am 15. Oktober 2003 flog Yang Liwei mit Shenzhou 5 14-mal um die Erde. China war das dritte Land, das selbst Menschen ins All schickte.
 ug78dw	Eine erste Stufe kommt zurück
-rbikle	Am 21. Dezember 2015 landete die erste Stufe einer Falcon 9 aufrecht am Boden, nachdem sie geholfen hatte, Satelliten in eine Umlaufbahn zu bringen. Davor wurde fast jede erste Stufe nur einmal benutzt. Die Rakete auf dieser Seite kommt auf dieselbe Weise zurück.
 gm3dn7	Indien landet nahe dem Südpol des Mondes
 90pivs	Am 23. August 2023 landete Chandrayaan-3 auf dem Mond, näher am Südpol als jede Landesonde zuvor. Indien war das vierte Land, dem dort eine weiche Landung gelang.
 i95yru	Der erste Astronaut der Türkei
@@ -1288,7 +1286,6 @@ h2s68n	20.200 km
 1vp5fmq	35.786 km
 1jt16aj	39.000 km
 1nowfor	Flieg los
-1dl1cdl	Sechs Übungen, von den ersten Metern bis in eine höhere Umlaufbahn. Du fliegst mit zwei Pfeilen und einem Knopf. Wenn du nicht weiterkommst, fliegt „Zeig es mir“ für dich.
 1nau15f	Der Flug folgt derselben Physik wie die Lektionen: Schub, Gewicht, Luft und Schwerkraft werden 60-mal in jeder Sekunde berechnet. Das Land und die Wolken stimmen nur ungefähr.
 114csen	Alle Übungen
 21ejtr	Die Rakete wird vorbereitet …
@@ -1486,7 +1483,6 @@ rgfac6	Schau hinein
 1bbb4es	Starte sie selbst
 1bkmg2p	Für den ersten Flug genügt ein Knopf. Danach lernst du steuern.
 1uowh5x	Verändere Düse und Höhe und beobachte Flamme und Schub.
-1pqltuf	Vier Raketen und ein Triebwerk, innen und außen, mit Erklärung zu jedem Teil.
 11pbzpt	Raketentriebwerk
 1xsvuao	Eines der sieben Triebwerke unserer ersten Stufe. Es ist nicht viel größer als ein Mensch und könnte doch 110 Tonnen heben: fast drei volle Lastwagen. Folge dem Brennstoff vom Rohr bis zur Flamme.
 1mx0u3p	Breite der Düse
@@ -1755,3 +1751,351 @@ phaskc	25 t
 1exw0ry	150 °C
 quv0pe	820 °C
 gquxqz	1 m
+1bbjjj4	Acht Übungen, von den ersten Metern bis in die Umlaufbahn und wieder zurück. Du fliegst mit zwei Pfeilen und einem Knopf. Wenn du nicht weiterkommst, fliegt „Zeig es mir“ für dich.
+14zogjz	Rechenbeispiel: das Landetriebwerk
+150ainn	Die Stufe wiegt mit dem Rest ihres Treibstoffs {m} t und fällt mit {v} m/s
+ikg8vz	Ein Triebwerk bei 70 %: {F} kN ÷ {m} t − 9,81 = {a} m/s in jeder Sekunde
+1ry8fpy	{v} ÷ {a} = {t} Sekunden bis zum Stillstand
+55jz1h	Dabei fällt sie {h} m. Also muss das Triebwerk etwa so hoch über dem Schiff starten; die Luft hilft ein wenig mit
+7abglu	Mit diesem Schub hält sie nie an: Das Triebwerk drückt nicht stärker als das Gewicht.
+1jhkudl	Das Triebwerk muss {h} m über dem Deck starten.
+ptvj56	Dann läuft es {t} Sekunden. Eine Sekunde zu spät, und die Stufe trifft mit {k} km/h auf das Deck.
+zxr91i	Rechenbeispiel: aus 400 km hinab in die Luft
+1pjev0t	In der Umlaufbahn fliegt sie {v} m/s
+1gz7xm3	Die andere Seite soll bis auf 50 km hinabreichen: {r} km vom Mittelpunkt der Erde
+16q5u3y	Die Formel ergibt {d} m/s, die weg müssen, {p} % der Geschwindigkeit
+n6oxg2	Eine halbe Runde später, nach {t} Minuten, ist sie dort
+zs9h92	Sie muss um {d} m/s bremsen.
+13aosc1	Eine halbe Runde dauert {t} Minuten.
+1goqod4	Ein interaktiver Führer zu Raketen: Nimm fünf Raketen in Zeichnungen und in 3D auseinander, lerne Schritt für Schritt, wie sie den Weltraum erreichen, und lies ihre Geschichte. Kostenlos, in vier Sprachen.
+ccmhen	Schiff
+1er76ka	Wieder zu Hause
+1q4isys	Die Kapsel sinkt an ihren Fallschirmen mit {v} km/h. Das Triebwerk nahm ihr nur {a} m/s. Den Rest hat die Luft erledigt: Am stärksten drückte sie mit dem {g}-Fachen des Gewichts, und der Schild wurde etwa {c} °C heiß.
+1k7424r	Die erste Stufe ist zurück
+9mdx3p	Sie setzte mit {v} km/h auf, {m} m von der Mitte des Schiffs, mit {f} t Brennstoff und Sauerstoff übrig. Jetzt kann sie wieder fliegen.
+1kxgn2x	Sie bleibt in der Umlaufbahn
+ta6g97	Der Treibstoff ist leer, und die Umlaufbahn reicht nicht bis in die Luft hinab. Drehe das Triebwerk gegen die Flugrichtung, auf die grüne Marke, bevor du es startest.
+luhie4	Der Schild war noch verdeckt
+1uttxla	Der Hitzeschild sitzt unter dem Servicemodul. Wirf das Modul ab, bevor die Luft dicht wird, sonst erreicht die Hitze die Kapsel von der falschen Seite.
+cijtbk	Die Fallschirme sind gerissen
+1ltyh1k	Die Kapsel war noch zu schnell. Warte, bis sie langsamer als 1.000 km/h fällt. Das macht die Luft von allein.
+1m0j2fd	Ohne Fallschirme
+1rw4iyj	Die Kapsel traf mit {v} km/h auf das Meer. Die Luft allein kann sie nicht weiter abbremsen. Öffne die Fallschirme unter 10 km.
+tf7o5m	Zu heiß
+aioq2z	Sie fiel zu schnell in die dichte Luft, und die Hitze war zu viel für die Stufe. Starte die drei Triebwerke in etwa 65 km Höhe und stoppe sie bei etwa 1.000 m/s.
+7zj8ct	Zu schnell
+1o3u0z9	Der Treibstoff war leer, bevor sie unten war. Stoppe die drei Triebwerke früher und starte das Landetriebwerk später.
+nn3m9f	Sie traf mit {v} km/h auf das Schiff. Das Landetriebwerk wurde zu spät gestartet, um den Fall zu stoppen.
+1d7lpce	Sie kam mit {v} km/h herunter. Ohne das Landetriebwerk kann die Luft allein sie nicht stoppen.
+1dfmquw	Neben dem Schiff
+181cpzh	Eine sanfte Landung, aber {m} m von der Mitte des Schiffs: im Meer. {x}
+nrygsr	Sie flog zu weit. Bremse mit den drei Triebwerken etwas früher oder länger.
+1mdtplu	Sie kam zu kurz herunter. Bremse mit den drei Triebwerken etwas später oder kürzer.
+87xlav	Sie steigt wieder
+irll4s	Das Landetriebwerk wurde zu früh gestartet. Selbst auf kleinster Stufe drückt es stärker, als die leere Stufe wiegt, also kann sie nicht schweben. Der Fall muss genau am Deck enden.
+xkqkvn	Das macht dich schneller. Stopp, und dreh dich erst um.
+l5ftim	Das Triebwerk bremst. Auf der anderen Seite der Erde sinkt deine Umlaufbahn. Stoppe, wenn sie bis auf 50 km hinabreicht.
+17qreju	Tief genug: Stoppe das Triebwerk.
+hluzpl	Wirf das Servicemodul ab. Darunter sitzt der Hitzeschild.
+qnquno	Dreh dich erst um: Das Triebwerk muss gegen die Flugrichtung drücken.
+cthcw9	Starte jetzt das Triebwerk. Es nimmt dir ein wenig Geschwindigkeit.
+3b1ual	Erst kleine Fallschirme. Sie machen die Kapsel langsam genug für die großen.
+16e9jcu	Drei große Fallschirme. Jeder ist breiter, als ein Tennisplatz lang ist.
+bu6ybi	Jetzt fällst du auf die Luft zu. Lass die Zeit schneller laufen.
+pkyh7r	Hier ist die Luft noch so dünn, dass sie kaum bremst.
+1wos6r7	Der Schild glüht. Die Kapsel neigt sich ein wenig und gleitet, und so bremst sie sanft.
+7p45ib	Noch zu schnell für Fallschirme. Warte.
+1awycs5	Langsam genug. Öffne die Fallschirme unter 10 km.
+1o6eln4	Öffne die Fallschirme.
+hv9qab	Drei Triebwerke bremsen, damit die Luft nicht zu heiß wird. Stoppe bei 1.000 m/s.
+1qrol06	Langsam genug: Stoppe die Triebwerke und spare den Rest für die Landung.
+wshqur	Jetzt bremst nur die Luft. Die Flossen steuern zum Schiff.
+1osw7eu	Die leere Stufe fällt, Triebwerke voran, schneller und schneller. Mach dich bereit.
+qkx9cp	Starte die drei Triebwerke: Dichte Luft kommt.
+vk1npu	Das Triebwerk regelt seinen Schub selbst, sodass der Fall am Deck endet. Lass es an.
+5he5tq	Jetzt! Starte das Landetriebwerk.
+yvxfc5	Warte. Zu früh gestartet, würde das Triebwerk die Stufe wieder anheben.
+nb3zzf	Bremsen
+xq0xcg	Schild
+1ps22b8	etwa {c} °C
+m8i9we	Fallschirme öffnen
+lnjw38	Servicemodul abwerfen
+1qlzg5p	Triebwerke stoppen
+15b8d04	Drei Triebwerke starten
+1cpqd7f	Landetriebwerk starten
+1tweuky	Mit eingeschalteter Hilfe steuern die Flossen von allein. Du startest und stoppst nur die Triebwerke.
+1o8jt9n	Fünf Raketen, eine Kapsel und ein Triebwerk, von innen und außen, mit jedem Teil erklärt.
+qpv3vk	Komm nach Hause
+y64y3r	Eine leere Kapsel fliegt in 400 km Höhe. Dreh sie um, bremse mit dem Triebwerk, wirf das Servicemodul ab und lass die Luft den Rest machen. Öffne dann die Fallschirme.
+sylfb3	Lande die erste Stufe
+xou4fx	Die erste Stufe unserer Rakete fällt aus dem All zurück, mit etwas Treibstoff übrig. Bremse mit drei Triebwerken, dann mit einem, und setze sie auf ein Schiff im Meer.
+1vajs0j	Falcon 9
+ug0bx5	USA, seit 2010. Fliegt heute
+hf1lol	Die erste Rakete, deren erste Stufe von einem Flug in die Umlaufbahn zurückkam und landete, im Dezember 2015. Seitdem ist das Landen normal geworden, und dieselben Stufen fliegen immer wieder.
+1ikhyhs	3,7 m, Nutzlastverkleidung 5,2 m
+14n7kd3	bis zu 22,8 t; weniger, wenn die erste Stufe landet
+jhzqxo	2, die erste landet und fliegt wieder
+lmhqiw	4. Juni 2010
+1fa5dq	Meiste Flüge einer ersten Stufe
+17kx6cr	37 (August 2026)
+ajyz2o	Die Nase, 5,2 m breit. Sie schützt die Nutzlast auf dem Weg nach oben vor der Luft und öffnet sich dann in zwei Hälften. Die Hälften gleiten an Fallschirmen hinab, werden aus dem Meer gefischt und wieder benutzt.
+11tv85m	Wofür die Rakete da ist. Oft ist es ein ganzer Stapel flacher Satelliten. Bei anderen Flügen steht hier eine Kapsel mit Fracht oder Menschen, ohne die Verkleidung.
+ciaf63	Der Ring zwischen der Rakete und ihrer Nutzlast. In der Umlaufbahn lässt er die Nutzlast los.
+1rn1ovb	Oberer Sauerstofftank
+134l27v	Flüssiger Sauerstoff für die zweite Stufe, weit unter seinen Siedepunkt gekühlt. So passt mehr davon in denselben Tank.
+o7578x	Oberer Kerosintank
+1w1boxz	Kerosin für die zweite Stufe. Die beiden Tanks teilen sich eine Wand, das spart Gewicht.
+1ub9vug	Ein einzelnes Triebwerk aus derselben Familie wie die neun unten, aber mit einer viel größeren Düse für den leeren Raum. Es kann in der Umlaufbahn neu starten. Diese Stufe wird nur einmal benutzt.
+14ols8v	Ring zwischen den Stufen
+g3yd9s	Umhüllt das obere Triebwerk und hält die Stufen zusammen. Stößel darin drücken sie auseinander, ganz ohne Sprengstoff. Er bleibt an der ersten Stufe und kommt mit ihr zurück.
+ritjaf	Vier Flossen wie Waffeln aus Metall. Auf dem Weg nach oben liegen sie an, auf dem Weg nach unten klappen sie aus und steuern die fallende Stufe.
+ydq1yw	Kleine Strahlen aus kaltem Gas. Sie drehen die Stufe über der Luft um, wo Flossen nichts bewirken.
+tmeb47	Sauerstofftank
+1u2bnay	Flüssiger Sauerstoff für die erste Stufe. Sauerstoff ist der größere und schwerere Teil dessen, was die Rakete mitnimmt.
+zuzbtd	Kerosintank
+1yd3lfa	Kerosin für die erste Stufe. Wie der Sauerstoff wird es vor dem Start gekühlt, damit mehr hineinpasst.
+hp2xwx	Führt vom Sauerstofftank mitten durch das Kerosin zu den Triebwerken.
+i6qiyf	Enthalten Helium unter sehr hohem Druck. Es füllt den Raum in den Tanks, wenn sie sich leeren. Im Juni 2015 brach in der zweiten Stufe eine Strebe, die eine solche Flasche hielt, und die Rakete ging verloren.
+10sbqh2	Neun Triebwerke
+bmmo0l	Acht im Kreis und eines in der Mitte. Mit neun kann die Rakete eines verlieren und weiterfliegen: Im Oktober 2012 erreichte sie die Umlaufbahn mit nur acht.
+1jqeq22	Mittleres Triebwerk
+136en1i	Das Triebwerk, das die Stufe landet. Selbst auf kleinster Stufe drückt es stärker, als die leere Stufe wiegt, also kann sie nicht schweben.
+y4y8jp	Vier Beine aus Kohlefaser und Aluminium. Sie liegen an der Stufe an und klappen kurz vor der Landung aus.
+1whl8tu	Triebwerksrahmen
+46dr6i	Hält die neun Triebwerke und gibt ihren Schub an die Tanks weiter. Wände zwischen den Triebwerken schützen sie voreinander und vor der Hitze auf dem Rückweg.
+g5ysqf	Mannschaftskapsel
+54z8th	Ein kleines Raumschiff für vier Menschen. Es bringt sie in die Umlaufbahn und durch die heiße Luft wieder nach Hause. Diese Kapsel fliegst du in der Übung „Komm nach Hause“. Form und Größe sind typisch für Kapseln, die heute fliegen.
+1bj3hc3	Höhe der Kapsel
+1so2jxq	Gewicht der Kapsel
+1crpvqo	Servicemodul mit Treibstoff
+634tco	Besatzung
+n93bn6	4 Menschen
+1iorxhc	Höchste Geschwindigkeit in der Luft
+mw25zc	Stärkstes Bremsen auf dem Heimweg
+1b36eac	das 2,6-Fache des Gewichts
+tyqarg	Landung
+i51jd7	im Meer, mit 29 km/h
+1p3pkh4	Kopplungsring
+1hzbx2j	Hier kann die Kapsel an eine Raumstation andocken. In der Mitte ist eine Luke, durch die die Besatzung hinüberschwebt.
+uan8gt	Fallschirme
+d1q3df	Dicht um den Tunnel an der Spitze gepackt. Kleine öffnen sich in 8 km Höhe, drei große bei 3 km. Mit ihnen trifft die Kapsel mit 29 km/h auf das Meer.
+1etkqiw	Ein luftdichter Raum mit Luft vom gleichen Druck wie am Boden. Die äußere Hülle nimmt die Hitze auf, damit die Kabine es nicht muss.
+13srswx	Sitze
+1qtdp2u	Vier Sitze. Die Besatzung liegt auf dem Rücken, denn Menschen halten starkes Bremsen am besten aus, wenn es sie von der Brust zum Rücken in den Sitz drückt.
+fl59vn	Bildschirme und Steuerung
+fcwg94	Die Kapsel fliegt von allein. Die Besatzung schaut auf den Bildschirmen zu und kann übernehmen.
+1qfh56	Fenster
+yjelu9	Mehrere dicke Scheiben hintereinander. Die äußere nimmt die Hitze auf, die inneren halten die Luft.
+hoq88	Seitenluke
+som5ns	Die Tür zum Einsteigen auf der Startrampe und zum Aussteigen nach der Landung.
+1sysasm	Kleine Steuerdüsen
+1fivb51	Drehen die Kapsel im All. In der Luft rollen sie sie zur einen oder anderen Seite und steuern so, wohin sie gleitet.
+14fml95	Seitenschutz
+2tfg3l	Die Seiten bleiben im Schatten der heißen Luft, brauchen aber trotzdem eine Schicht, die die Hitze draußen hält.
+1xkjxhs	Der stumpfe Boden trifft zuerst auf die Luft. Bei unserem Flug wird er etwa 1.250 °C heiß. Seine äußere Schicht verkohlt langsam und trägt Hitze mit fort.
+16mje27	Trägt, was die Besatzung im All braucht, aber nicht auf dem Heimweg. Es wird abgeworfen, bevor die Kapsel auf die Luft trifft, und verglüht.
+y0e5co	Treibstofftanks
+19lzsfq	Enthalten 800 kg Treibstoff für das Triebwerk. Das Bremsen für den Heimweg braucht etwa ein Drittel davon.
+bkms0r	Sauerstoff und Wasser
+6ag7t7	Tanks mit Sauerstoff zum Atmen und mit Trinkwasser. Für die letzte Stunde hat die Kapsel einen kleinen eigenen Vorrat.
+1u89a89	Solarpaneele
+c71vkw	Machen aus Sonnenlicht Strom. Beim Start sind sie gefaltet, in der Umlaufbahn öffnen sie sich. Auf dem Heimweg übernehmen Batterien.
+1f2oy0q	Haupttriebwerk
+1loouwf	Klein, nur 8 kN, aber im All reicht das. Für den Heimweg brennt es 101 Sekunden lang gegen die Flugrichtung der Kapsel.
+koqbz4	Haltebolzen
+y2ld5f	Halten Kapsel und Servicemodul zusammen, bis es Zeit ist, sich zu trennen. 2008 versagte einer davon an einer Sojus, und die Besatzung hatte einen rauen Heimweg.
+crbhpf	Eine Raketenstufe landen
+14aystr	Die erste Stufe ist der größte und teuerste Teil einer Rakete. Warum also wegwerfen?
+mrfuvl	Ein wenig für den Rückweg aufheben
+140j46u	Unsere erste Stufe fasst 400 Tonnen Brennstoff und Sauerstoff. Um zurückzukommen, hebt sie 32 Tonnen davon auf, nur 8 %. Das macht die Rakete etwas schwächer, und sie kann weniger tragen. Dafür fliegt ihr teuerster Teil immer wieder.
+17i4289	Hinauf und hinüber
+130k3wv	Die Stufen trennen sich in 59 km Höhe, bei 2,2 km/s. Die erste fliegt ohne Triebwerke weiter, über einen Gipfel von 114 km, und fällt. Dabei drehen kleine Gasdüsen sie um, sodass ihre Triebwerke nach vorn zeigen. Unser Schiff wartet auf dem Meer, 582 km von der Startrampe entfernt. Ganz zur Rampe zurückzufliegen, würde viel mehr Treibstoff kosten.
+1dy8hs0	Bremsen, bevor die Luft dicht wird
+1nfs7my	Auf dem Weg hinab würde sie mit mehr als 2 km/s auf die dichte Luft treffen, und das ist zu heiß für eine nackte Stufe. Darum zünden in 65 km Höhe drei der sieben Triebwerke und halbieren die Geschwindigkeit. Bei halber Geschwindigkeit heizt dieselbe Luft die Stufe nur ein Achtel so stark.
+4uaec3	Die Luft macht die Arbeit
+91eud4	Jetzt bleiben die Triebwerke aus, und die Luft bremst die Stufe von etwa 1.000 auf 250 m/s. Oben klappen vier Gitterflossen aus. Sie sehen aus wie Waffeln aus Metall. Luft strömt hindurch, und wenn sie sich ein wenig drehen, steuern sie die fallende Stufe zum Schiff.
+2anlgf	Ein Triebwerk, ein Moment
+mpge8s	Das letzte Stück gehört einem einzigen Triebwerk. Selbst auf kleinster Stufe drückt es stärker, als die fast leere Stufe wiegt. Darum kann sie nicht schweben und warten. Das Triebwerk muss genau im richtigen Moment starten, damit die Geschwindigkeit genau am Deck null erreicht.
+fgmabr	Auf eigenen Beinen
+43bxlm	In den letzten Sekunden klappen vier Beine aus, 21 m von Fuß zu Fuß. Die Stufe setzt mit einem Tempo zwischen Gehen und Laufen auf, 10 km/h. Dann wird sie geprüft, wieder gefüllt und wieder gestartet. Im August 2026 flog eine erste Stufe der Falcon 9 zum 37. Mal.
+xoynq4	Ein Jahr des Beinahe
+1i0kvwk	Im Januar 2015 fand die erste Stufe einer Falcon 9 ihr Schiff im Atlantik, kam aber zu hart auf und zerbrach auf dem Deck. Im April setzte die nächste auf, kippte um und explodierte. Dann, am 21. Dezember 2015, landete eine Stufe aufrecht an der Küste Floridas. Am 8. April 2016 stand zum ersten Mal eine auf einem Schiff im Meer. Jeder Fehlschlag war gefilmt und gemessen worden, und jeder hatte gezeigt, was zu ändern war.
+1poho36	Warum bremst die Stufe mit drei Triebwerken, bevor sie dichte Luft erreicht?
+cbunbr	Damit die Luft sie viel weniger aufheizt
+13ezmdf	Damit sie das Schiff sehen kann
+1qrlofi	Um ihren Treibstoff zu verbrauchen
+1weep1u	Die Hitze wächst sehr schnell mit der Geschwindigkeit. Bei halber Geschwindigkeit heizt dieselbe Luft sie nur ein Achtel so stark.
+tfdqph	Was nimmt zwischen 40 km und 2 km die meiste Geschwindigkeit weg?
+a1tldl	Die Beine
+pjujzn	Das Landetriebwerk
+1w12s3n	Die Luft kostet nichts: Für sie muss kein Treibstoff mitfliegen.
+1m6vmz5	Warum kann unsere Stufe nicht über dem Schiff schweben?
+iwyjrv	Ihr Triebwerk ist zu schwach
+193915p	Ihre Beine sind zu schwer
+14wubxo	Selbst auf kleinster Stufe hebt ein Triebwerk mehr, als die Stufe wiegt
+1fy02ig	Mit laufendem Triebwerk würde sie bald wieder steigen. Darum muss der Fall genau am Deck enden.
+1hwxjar	Was ist der Preis für die Rückkehr?
+1i60lj2	Die Rakete kann weniger tragen
+1kkhaf2	Die Rakete fliegt für immer langsamer
+hrwls2	Die zweite Stufe muss auch landen
+1d9f9t	Der Treibstoff für den Rückweg, die Beine und die Flossen haben Gewicht. Dieses Gewicht fehlt der Nutzlast.
+s5h6fh	Wie schnell das Triebwerk Geschwindigkeit wegnimmt, während die Stufe fällt: sein Schub je Kilogramm minus Schwerkraft.
+gn6dp0	Wie hoch über dem Deck das Triebwerk starten muss. Doppelt so schnell heißt viermal so hoch.
+tvmi4m	Wie stark die Luft die Stufe aufheizt. Doppelt so schnell heißt achtmal so viel Hitze.
+rnispk	Geschwindigkeit, die jede Sekunde wegfällt, in m/s²
+1fpulih	Schub, in Newton (N)
+g9cksq	Masse der Stufe, in kg
+h53r2x	Höhe über dem Deck, in m
+1uagu6x	Wärme je m² und Sekunde
+15vv1e7	Dichte der Luft, in kg/m³
+a0zanv	Schub des Triebwerks
+d0pzs7	Gewicht der Stufe
+dzrryx	Nach Hause kommen
+w1os09	Um die Umlaufbahn zu erreichen, braucht es eine riesige Rakete. Für die Rückkehr genügt ein winziger Schubs.
+cy2jnt	Ein kleiner Schubs genügt
+1sijb6h	Eine Kapsel in 400 km Höhe fliegt 7,7 km/s. Um nach Hause zu kommen, dreht sie sich um, sodass ihr Triebwerk gegen die Flugrichtung drückt. Unsere Kapsel bremst 101 Sekunden lang und verliert nur 103 m/s. Das ist kaum mehr als 1 % ihrer Geschwindigkeit.
+1h97qgv	Auf der anderen Seite hinab
+1xkyfoc	Der Schubs lässt sie nicht senkrecht fallen. Er senkt die Umlaufbahn auf der anderen Seite der Erde so weit, dass sie in die Luft eintaucht. Nach 31 Minuten, mehr als einem Drittel der Runde, trifft die Kapsel auf die erste Luft. Vorher wirft sie das Servicemodul mit dem Triebwerk ab, das dann verglüht.
+j3zth9	Nicht zu steil, nicht zu flach
+1ldt2vh	Der Weg in die Luft braucht den richtigen Winkel. Zu steil, und die Luft bremst zu stark und wird zu heiß. Zu flach, und die Kapsel kann die Luft wieder verlassen und weit entfernt herunterkommen. Auf dem Rückweg vom Mond mussten die Apollo-Besatzungen einen Winkel auf etwa zwei Grad genau treffen.
+rn5kw7	Ein Kissen aus glühender Luft
+w8q7pi	Die Kapsel fällt mit der stumpfen Seite voran und drückt die Luft vor sich zusammen. Diese Luft wird so heiß, dass sie glüht. Der Hitzeschild einer Sojus wird bis zu 1.600 °C heiß. Einige Minuten lang kann die glühende Luft sogar den Funk blockieren.
+1yaday9	Neigen, um zu gleiten
+bia893	Die Kapsel fällt nicht ganz gerade: Sie neigt sich ein wenig. So drückt die Luft sie nicht nur zurück, sondern auch nach oben. Sie bleibt länger oben, wo die Luft dünn ist, und bremst sanfter. Bei unserem Flug spürt sie höchstens das 2,6-Fache ihres Gewichts. Ohne Neigung wäre es das 7,7-Fache.
+1qykfy8	Fallschirme für das letzte Stück
+a4bfu	Die Luft allein bremst sie auf etwa 435 km/h. In 8 km Höhe öffnen sich kleine Fallschirme, in 3 km drei große. Sie trifft mit 29 km/h auf das Meer. Eine Sojus landet auf festem Boden, darum zündet sie kurz vor dem Aufsetzen kleine Raketen.
+zj8v0g	Ein rauer Heimweg
+1o9qxn1	Am 19. April 2008 brachte eine Sojus Peggy Whitson, Juri Malentschenko und Yi So-yeon von der Raumstation zurück. Das Servicemodul löste sich nicht richtig, und die Kapsel traf verkehrt herum auf die Luft. Als das Modul endlich abbrach, drehte die Kapsel dank ihrer Form den Schild von allein nach vorn. Aber sie konnte nicht mehr gleiten und fiel steil. Die Besatzung spürte mehr als das Achtfache ihres Gewichts und landete über 400 km vom geplanten Ort entfernt. Alle drei überlebten.
+1sp4kdz	Wie beginnt eine Kapsel ihren Heimweg?
+180sz0g	Sie richtet die Nase auf den Boden und schiebt
+56r04t	Sie drückt gegen ihre Flugrichtung
+m5lrqo	Sie wartet, bis die Schwerkraft stärker ist
+1uwpeae	Ein wenig Geschwindigkeit zu verlieren, senkt die Umlaufbahn auf der anderen Seite der Erde bis in die Luft.
+oubg6c	Was nimmt die meiste Geschwindigkeit weg?
+162994u	Das Triebwerk
+v7j69w	Die Fallschirme
+1b5ik2l	Das Triebwerk nimmt etwa 0,1 km/s weg, die Fallschirme noch weniger. Die Luft nimmt mehr als 7 km/s.
+69bwiw	Warum neigt sich die Kapsel auf ihrem Weg durch die Luft ein wenig?
+1q2269y	Damit sie gleitet und sanfter bremst
+xwvikx	Damit die Besatzung das Meer sehen kann
+kv85nv	Damit sich die Fallschirme öffnen
+uf1idt	Durch die Neigung hebt die Luft sie auch an. Sie bleibt länger in dünner Luft.
+a9h9id	Warum öffnet sie ihre Fallschirme nicht in 50 km Höhe?
+2cznuv	Fallschirme brauchen Regenwolken
+19xl0kr	Sie ist noch viel zu schnell, und sie würden reißen
+1pca91j	Die Besatzung ist noch nicht wach
+d5xvxa	Dort fliegt sie noch etwa 4 km/s. Erst muss die Luft sie abbremsen.
+vej2pk	Der Schubs, der die andere Seite einer runden Umlaufbahn von r auf p senkt.
+f5sn8l	Wie stark die Luft bremst, gezählt in Vielfachen des Gewichts.
+9yh6qv	Änderung der Geschwindigkeit, in m/s
+1mdreb9	Anziehung der Erde, 3,986 × 10¹⁴ m³/s²
+3c80pi	Abstand der Umlaufbahn vom Mittelpunkt der Erde, in m
+1pskykf	der neue kleinste Abstand vom Mittelpunkt der Erde, in m
+hpjhmv	Bremsen, in Vielfachen des Gewichts (g)
+1f953lf	Druck der Luft, in Newton (N)
+1gkvroh	Masse der Kapsel, in kg
+1dud42s	Höhe der Umlaufbahn
+1x3drqn	Die andere Seite reicht hinab bis
+1do4ju3	Am 21. Dezember 2015 landete die erste Stufe einer Falcon 9 aufrecht auf dem Boden, nachdem sie geholfen hatte, Satelliten in die Umlaufbahn zu bringen. Davor wurde fast jede erste Stufe nur einmal benutzt. Unsere eigene Rakete auf dieser Website kommt auf dieselbe Weise zurück.
+9y4dws	Kapsel
+nzc8rz	Ein kleines Raumschiff für Menschen oder Fracht, das mit einer stumpfen Seite voran zur Erde zurückkommt und an Fallschirmen landet.
+189niid	Der Teil hinter einer Kapsel mit Triebwerk, Treibstoff und Solarpaneelen. Er wird vor dem Heimweg abgeworfen und verglüht.
+1qpxati	g
+1gotiv6	Wie stark etwas gebremst oder geschoben wird, verglichen mit seinem Gewicht. Bei 3 g fühlst du dich dreimal so schwer wie normal.
+uovznv	Flossen wie ein Gitter aus Metall. Luft strömt hindurch, und sie steuern eine fallende Stufe oder ein fallendes Raumschiff.
+k6uws	Eintrittsbremsung
+17rq02g	Ein kurzer Lauf der Triebwerke, der eine zurückkehrende Stufe abbremst, bevor sie auf die dichte Luft trifft.
+kraf69	Landebremsung
+119s4ak	Der letzte Lauf eines Triebwerks, der den Fall kurz über dem Boden stoppt.
+1nfo14g	Wasser
+1yr61s9	Servicemodul: verglüht
+f01w3a	Kapsel: kommt nach Hause
+qwrk39	Start: alle neun
+1mmvc52	Sie fliegt hierhin: 7,7 km/s
+1ipaqsf	Das Triebwerk nimmt 103 m/s weg
+14fnx8u	Hier bremsen
+gilnh1	101 Sekunden lang
+7snlpl	Hier unten
+19g882v	trifft sie auf Luft
+xvoycj	zu hart, zu heiß
+ewlg43	lang und sanft
+110wlwj	wieder aus der Luft hinaus
+786jfv	Ein Kissen aus heißer Luft
+3kz2zf	Es glüht und bleibt davor
+1bcoodi	bei Sojus bis zu 1.600 °C
+1qpkc9n	bei unserer etwa 1.250 °C
+1yr668o	Geneigt gleitet sie
+1f8xo9o	Sie fällt nur
+a39dgi	Am stärksten drückt die Luft
+pj55l8	mit so viel Mal dem Gewicht
+1sn8drs	2,6 g
+wc27n4	7,7 g
+q78ab	geneigt
+tl4zfs	fallend
+1e03yei	8 km hoch
+4o2pdg	435 km/h: kleine
+1gi2mf	3 km hoch
+5tafl9	drei große
+1bpk8c0	29 km/h am Meer
+1il9288	Das Triebwerk nimmt weg:
+cgwt44	368 t für den Weg nach oben
+1xdo0l6	32 t für den Rückweg
+14ci3fj	nur 8 % von allem
+5dpxt	Trennung:
+14fd0tq	59 km hoch
+o7cb93	Sie fliegt ohne Triebwerke weiter
+afx2tj	Drei Triebwerke bremsen
+l7xy73	Schiff, 582 km von der Startrampe
+1byjecb	65 km hoch: 2,2 km/s
+1ejq2x0	Drei Triebwerke, 29 Sekunden
+1q8xl7i	43 km hoch: 1,0 km/s
+ka46y6	Halbe Geschwindigkeit heißt
+761z7b	nur ein Achtel der Hitze
+kixg	in gleich dichter Luft
+1wltr6s	Gitterflosse
+6mk8ei	Luft strömt hindurch.
+46e1hl	Etwas gedreht, steuert sie.
+3q01pk	Die Luft bremst am meisten:
+1qbrbea	von 1.050 auf 254 m/s
+5bschy	ohne einen Tropfen Treibstoff
+1vaqtqi	Zu früh
+1hxy8o6	sie steigt wieder
+3osu3a	sie hält am Deck
+1klmrdr	Zu spät
+1f2cvp9	sie trifft das Schiff
+dnvwhs	Ein Triebwerk auf kleinster Stufe drückt mit 434 kN
+1s0xxvt	Die leere Stufe wiegt nur 303 kN: Sie kann nicht schweben
+1nrcjle	Sie setzt auf mit
+17uqyvx	9 t Brennstoff und Sauerstoff übrig
+3l71i3	Beine aus: 21 m von Fuß zu Fuß
+1m473st	für den Weg nach oben
+7mefwr	für den Rückweg
+1py2vwe	Sie fliegt ohne
+pfh7uq	Triebwerke weiter
+psznu2	Schiff, 582 km entfernt
+1l81o9c	Etwas gedreht,
+p0yzw6	steuert sie
+1iwhgkr	sie hält dort
+dst5co	Ein Triebwerk auf kleinster Stufe
+evv4ml	drückt mit 434 kN
+1ybhx4y	Die leere Stufe wiegt nur
+swwb0c	303 kN: Sie kann nicht schweben
+1lgmhq7	9 t Brennstoff
+dyz9wl	und Sauerstoff übrig
+1vpz2dy	Zerlegt
+j73m8c	Ganzes Raumschiff
+1yncpjm	Flieg sie nach Hause
+1me42xw	Ganze Rakete
+12o2e2e	Ganzes Triebwerk
+1gdu5pd	70 m
+or0zmz	549 t
+1niktqb	3,8 m
+16wcxwm	3,3 m
+1d0gu4o	5,6 t
+8jmw8b	2,4 t
+17wccdz	7,5 km/s
+1k0shxk	103 m/s
+ub4g2v	114 km
+uyd4h3	10 km/h
+9vu1m8	368 t
+114nyjw	32 t

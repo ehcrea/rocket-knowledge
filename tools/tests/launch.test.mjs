@@ -1,7 +1,7 @@
 // The launch: the physics, the pilots and the arithmetic of the picture. node --test tools/tests/*.mjs
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import { person } from '../game/people.mjs';
 const read = (f) => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
-const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
+const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
 const show = (stop = (S) => S.seen) => { const S = A.start(); while (!stop(S) && S.phase !== 'end' && S.t < 1500) { A.pilot(S); A.step(S); } return S; };
 
 test('the first stage: thrust, gas speed and flow agree at the ground and in space', () => {
@@ -43,7 +43,7 @@ test('nothing shakes: a bolt on the rocket, worked out as the graphics chip does
   console.log(`   shake: ${worst.toFixed(6)} points; without the trick ${naive.toFixed(1)}`); assert.ok(worst < 0.1); assert.ok(naive > 1);
 });
 // ---------------- the exercises of "Let's go to space!"
-const play = (id, fly, max = 9000) => { const E = L.EX[id], S = E.begin(); S.help = true; let c = '', n = 0; while (!(c = E.check(S, A.look(S))) && S.t < max && n++ < 6e5) { if (id === 'higher' && !S.on && A.toTop(S) > 90) { A.advance(S, 1 / 60, 1000, (q) => fly(q)); fly(S); } else { fly(S); A.step(S); } } return { c, S, l: A.look(S) }; };
+const play = (id, fly, max = 9000) => { const E = L.EX[id], S = E.begin(); S.help = true; const t0 = S.t; let c = '', n = 0; while (!(c = E.check(S, A.look(S))) && S.t - t0 < max && n++ < 6e5) { if (id === 'higher' && !S.on && A.toTop(S) > 90) { A.advance(S, 1 / 60, 1000, (q) => fly(q)); fly(S); } else { fly(S); (S.fly || A.step)(S); } } return { c, S, l: A.look(S) }; };
 const showMe = (id) => (S) => (L.demo[id] || A.pilot)(S);
 test('"Show me" finishes every exercise, and the card has a title and a whole text', () => {
   L.G.R = P.build(P.OURS);

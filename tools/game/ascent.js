@@ -128,7 +128,7 @@ const ASCENT = ((PHYS) => {
     S.x = x; S.y = y; S.vx = vx; S.vy = vy; return true;
   }
   // may time jump along the exact orbit? Only without thrust, and only if it stays above the air
-  const coasting = (S) => S.phase === 'push' && !S.on && look(S).peri > 140000;
+  const coasting = (S) => (S.far ? S.far(S) : S.phase === 'push' && !S.on && look(S).peri > 140000);
   function leap(S, dt) { const u = Math.atan2(S.x, S.y), tilt = S.ang - u; kepler(S, dt); S.t += dt; S.drops.length = 0; S.ang = Math.atan2(S.x, S.y) + tilt; S.turn = 0; S.up0 = Math.atan2(S.x, S.y); }
 
   // Time in: dt real seconds at speed w. The steps are always DT long, so the flight is the same on every screen; left over is how far
@@ -136,7 +136,7 @@ const ASCENT = ((PHYS) => {
   function advance(S, dt, w, pilot) {
     if (w > 10 && coasting(S)) { leap(S, dt * w); S.acc0 = 0; S.old = null; return 0; }
     S.acc0 = (S.acc0 || 0) + dt * Math.min(w, 10);
-    while (S.acc0 >= DT - 1e-9) { S.acc0 -= DT; S.old = { x: S.x, y: S.y, ang: S.ang, d: S.drops.map((d) => [d, d.x, d.y, d.ang]) }; if (pilot) pilot(S); step(S); }
+    while (S.acc0 >= DT - 1e-9) { S.acc0 -= DT; S.old = { x: S.x, y: S.y, ang: S.ang, d: S.drops.map((d) => [d, d.x, d.y, d.ang]) }; if (pilot) pilot(S); (S.fly || step)(S); }
     return clamp(S.acc0 / DT, 0, 1);
   }
   // "Show me": flies with the same buttons and the same steering as a person

@@ -1,7 +1,7 @@
 // The Rocket builder's answers and the simulated flights. node --test tools/tests/*.mjs
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; 
 const read = (f) => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
-const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
+const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
 const play = (id, fly, max = 9000) => { const E = L.EX[id], S = E.begin(); S.help = true; let c = '', n = 0; while (!(c = E.check(S, A.look(S))) && S.t < max && n++ < 6e5) { if (id === 'higher' && !S.on && A.toTop(S) > 90) { A.advance(S, 1 / 60, 1000, (q) => fly(q)); fly(S); } else { fly(S); A.step(S); } } return { c, S, l: A.look(S) }; };
 const showMe = (id) => (S) => (L.demo[id] || A.pilot)(S);
 // The Rocket builder and the launch must agree, for one, two and three stages.

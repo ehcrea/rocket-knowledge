@@ -76,7 +76,7 @@ add('nozzle lab', K.NOZ_GOALS.map((x) => x[0]), 'Nozzle lab');
 add('front page', K.PATH.map((x) => x.slice(1)), K.LABS.map((x) => x.slice(1)));
 add('orbit lab', K.ORB_GOALS.map((x) => x[0]), 'Orbit lab', ['Newton’s cannon', 'Forwards and backwards', 'Two pushes forwards: {x} and {y} m/s.', 'Two pushes backwards: {x} and {y} m/s.']);
 add('builder', Object.values(K.PICKS).map((p) => [p[0], p[1].map((x) => x[1])]), K.SLIDES.map((x) => x[1]), K.GOALS.map((x) => x[0]), 'Rocket builder', ['The only stage: {v} km/s', 'First stage: {v} km/s', 'Second stage: {v} km/s', 'Third stage: {v} km/s']);
-add('ui', K.VIEWS.map((x) => x[1]), K.PEEL, K.ASK, K.TABS.map((x) => x.slice(1)), K.EXERCISES.map((x) => x.slice(1, 3)));
+add('ui', K.VIEWS.map((x) => x[1]), K.PEEL, K.ASK, ['Taken apart', 'Whole spacecraft', 'Whole rocket', 'Whole engine', 'Fly it home'], K.TABS.map((x) => x.slice(1)), K.EXERCISES.map((x) => x.slice(1, 3)));
 for (const R of K.ROCKETS) { add('rocket ' + R.id, R.label, R.title, R.kicker, R.intro, R.facts); R.list.forEach((n, i) => add('rocket ' + R.id, n, R.text[i])); }
 for (const L of K.LESSONS) { add('lesson ' + L.id, L.group, L.title, L.lead, L.steps, L.alt, L.storyTitle, L.story, L.questions.map((q) => [q.q, q.a, q.why]), L.eqs.map((e) => e[1]), L.syms.map((e) => e[1])); add('lesson ' + L.id, K.DEEP[L.id].calc.map((c) => c[1])); }
 add('history', K.ERAS.map((x) => x[1]), K.SCALE, 'History', 'Which of these came first?'); for (const h of K.HISTORY) add('history', /[a-z]/.test(h[2]) ? h[2] : '', h[4], h[5], h[6]);

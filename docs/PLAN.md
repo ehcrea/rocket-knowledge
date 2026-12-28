@@ -158,8 +158,8 @@ the wind limits how far the nose can turn, but the rocket never breaks. The map 
 | 4 | Reach orbit, then stop the engine: why don't you fall? | Falling around the Earth | First release |
 | 5 | Climb from 200 to 400 km (two burns, about 116 m/s together) | Changing orbit | First release |
 | 6 | Fly the rocket you built | The rocket equation | First release |
-| 7 | Come home through the air | Coming home | Later |
-| 8 | Land the booster | Landing a booster | Later |
+| 7 | Come home through the air | Coming home | Built in session 8 |
+| 8 | Land the first stage | Landing a booster | Built in session 8 |
 | 9 | Dock with a station | Meeting and docking | Later |
 | 10 | Land on the Moon | To the Moon and Mars | Later |
 
@@ -189,7 +189,8 @@ Each one ends with something you can look at, and stops for your "Ship it".
 | 5 | Lessons: three on orbit, and the first eight minutes. Orbit lab | Medium |
 | 6 | **Let's go to space!** exercises 1 to 6, instruments, touch, "Show me" | Large |
 | 7 | Lessons: fuels, light and strong, heat. The engine page, nozzle lab, front page, quiz, glossary. Review, then **public** | Large |
-| 8+ | Later rockets, lessons and exercises 7 to 10, chosen after seeing what visitors like | |
+| 8 | **Coming back:** exercises 7 and 8, the lessons "Coming home" and "Landing a booster", Falcon 9 and a crew capsule | Large |
+| 9+ | Meeting in orbit (exercise 9), the Moon (exercise 10), more rockets, chosen after seeing what visitors like | |
 
 **Session 1 was built on 27 December 2026** (first visit 105 kB of the 350 kB limit). New in the method: every lesson picture is drawn twice, wide and upright for phones; the 3D view names its parts at the sides.
 
@@ -264,6 +265,15 @@ becomes a side view with the same physics, and the rest of the plan stays as it 
 | Shuttle | The new tank of 1998 was 7,500 lb (3.4 t) lighter; the tiles were 94% air: NASA |
 | Tank wall, 2.2 mm | Our own calculation: 3 bar, 300 MPa, 4.4 m wide |
 
+**Checked on 28 December 2026 for session 8:**
+
+| Subject | What was found |
+|---|---|
+| Soyuz TMA-11 | Came back steeply on 19 April 2008: [IEEE Spectrum](https://spectrum.ieee.org/internal-nasa-documents-give-clues-to-scary-soyuz-return-flight), [Wikipedia](https://en.wikipedia.org/wiki/Soyuz_TMA-11) |
+| Coming home | [ESA](https://www.esa.int/articles/the-return-home), [Wikipedia](https://en.wikipedia.org/wiki/Atmospheric_entry) |
+| Falcon 9 | [SpaceX](https://www.spacex.com/vehicles/falcon-9/), [landing tests](https://en.wikipedia.org/wiki/Falcon_9_first-stage_landing_tests), [April 2015](https://www.planetary.org/articles/20150414-dragon-crs-6-first-stage) |
+| Not confirmed by machine | The pages of AIAA, Make and UPI refuse automatic checks (403) |
+
 **Still to check before building:** sizes and weights of later rockets, typical losses during
 a launch, and Turkish space terms (find an official word list, as DHMİ's was for aircraft).
 
@@ -288,3 +298,15 @@ a launch, and Turkish space terms (find an official word list, as DHMİ's was fo
 - **Checked in a browser on this Mac:** exercises 2, 4 and 5 flown by a script with keys, 3 and 4 with touch; phone size upright and sideways, reduced motion, offline, full screen.
 - **Not checked:** a person flying it, a real phone, a real game controller, how the sound sounds, native speakers.
 - **Marks for finished exercises** last until the page is reloaded: nothing is stored on the visitor's device.
+
+## Session 8: result (28 December 2026)
+
+"Coming back" was chosen as the first part of the later work; there was no visitor feedback to choose by.
+
+- **Physics (`tools/game/back.js`):** a capsule coming home from 400 km, and our first stage landing on a ship 582 km away, with drag, lift, shield heat and engine that throttles itself. Every number in the two lessons comes from these flights (`tools/tests/back.test.mjs`).
+- **Exercises 7 and 8** (`#space/home`, `#space/land`) use the same page, controls and "Show me" as the others.
+- **Pages:** Falcon 9 (17 parts) and a crew capsule of our own design (16 parts), in 2D and 3D.
+- **Mended on the way:** a wrong Turkish form ("kademimiz") and the 3D buttons "Whole rocket" and "Whole engine", which stayed English in the other languages.
+- **Not checked:** a person flying it, a real phone, a real game controller, how the sound sounds, native speakers.
+- **Checked in a browser on this Mac:** both exercises flown to a good landing by a script with key events; four languages, wide and phone size; reduced motion; offline. Drawing takes as long as in the published version (compared side by side on a busy Mac).
+- **Left for later:** exercises 9 (dock) and 10 (Moon), and the other later pages and lessons.

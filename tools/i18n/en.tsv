@@ -30,7 +30,6 @@ icvydn	Peel away
 1t5jxvs	Previous
 1padbm0	Next
 1prywzy	All parts
-8wg7a2	Nozzle lab
 1sluo5h	Its place in history
 195ydw1	Sources
 8qex5z	Drawn by us from published sizes, and simplified inside.
@@ -76,6 +75,7 @@ huagef	The paths follow the same laws as real orbits, with only the Earth pullin
 eqzas6	Falling around the Earth
 1d3ga0i	Which orbit for what?
 119tjq2	Changing orbit
+8wg7a2	Nozzle lab
 nzp4vn	Make the nozzle wider or narrower, take the engine up through the air, and watch how the flame and the thrust change.
 7puwki	Height
 8hy5u7	Size of the nozzle’s end
@@ -94,7 +94,7 @@ oj38q	Words
 18njoeb	Our rocket is our own design. Its numbers are worked out from the values shown on its page.
 sh2icp	All lessons
 n2y3bk	Let's go to space!
-1dl1cdl	Six exercises, from the first metres to a higher orbit. You fly with two arrows and one button. If you get stuck, “Show me” flies it for you.
+1bbjjj4	Eight exercises, from the first metres to orbit and back again. You fly with two arrows and one button. If you get stuck, “Show me” flies it for you.
 1vibaxc	Done!
 1nau15f	The flight follows the same physics as the lessons: thrust, weight, air and gravity are worked out 60 times in every second. The land and the clouds are only roughly right.
 114csen	All exercises
@@ -183,6 +183,21 @@ q6x8ng	That is as if {t} t stood on every square metre
 vwrl5p	The air presses with {t} t on every square metre.
 13ub0ek	That is more than most rockets are made for.
 1oto8hj	The air here is {p}% as dense as at the ground.
+14zogjz	Worked example: the landing engine
+150ainn	The stage weighs {m} t with the rest of its fuel, and falls at {v} m/s
+ikg8vz	One engine at 70%: {F} kN ÷ {m} t − 9.81 = {a} m/s every second
+1ry8fpy	{v} ÷ {a} = {t} seconds to stop
+55jz1h	On that way it falls {h} m. So the engine must start about that high above the ship; the air helps a little
+7abglu	With this thrust it never stops: the engine does not push harder than the weight.
+1jhkudl	The engine must start {h} m above the deck.
+ptvj56	It then runs for {t} seconds. One second late, and the stage hits the deck at {k} km/h.
+zxr91i	Worked example: from 400 km down into the air
+1pjev0t	In orbit it does {v} m/s
+1gz7xm3	The other side should reach down to 50 km: {r} km from the middle of the Earth
+16q5u3y	The formula gives {d} m/s to take away, {p}% of its speed
+n6oxg2	Half a turn later, after {t} minutes, it is there
+zs9h92	It must brake by {d} m/s.
+13aosc1	Half a turn takes {t} minutes.
 17bxq6u	Worked example: the wall of our tanks
 mmjoho	The gas in the tank presses with {p} bar, which is {q} Pa
 fpy0xh	Times the width of {d} m, divided by 2 × {s} Pa: {t} mm
@@ -311,10 +326,11 @@ hmwy3m	Ten questions about the parts of the rockets, the lessons and the history
 yjb5g9	Question {n} of {all}
 1prc8k6	It is: {x}.
 21udr4	Rocket Knowledge — how rockets work, drawn part by part
-1vlky3s	An interactive guide to rockets: take four rockets apart in drawings and in 3D, learn step by step how they reach space, and read their history. Free, in four languages.
+1goqod4	An interactive guide to rockets: take five rockets apart in drawings and in 3D, learn step by step how they reach space, and read their history. Free, in four languages.
 cegybp	Parts
 clteou	The drawings, lessons and 3D model need JavaScript. The texts are below.
 # game
+ccmhen	Ship
 fan1az	Orbit: {a} to {b} km
 1unnotg	Leaving the Earth
 es0rgf	Space begins, about 100 km
@@ -330,6 +346,10 @@ dc7mcn	A higher orbit
 9kukra	The satellite now flies between {a} and {b} km up. Both pushes were forwards, and {f} kg of fuel was enough. And yet it is slower than before: {v} km/s in place of 7.8. The higher the orbit, the slower.
 1529veg	Your rocket is in orbit!
 l9zyyp	It carries {p} t and flies between {a} and {b} km up. {f}% of the fuel in its last stage is left.
+1er76ka	Home again
+1q4isys	The capsule comes down under its parachutes at {v} km/h. The engine took away only {a} m/s of its speed. The air did all the rest: at its hardest it pushed with {g} times the weight, and the shield became about {c} °C hot.
+1k7424r	The first stage is back
+9mdx3p	It touched down at {v} km/h, {m} m from the middle of the ship, with {f} t of fuel and oxygen left. Now it can fly again.
 124s2br	It came back down
 1egpksn	The rocket tipped over too far and fell back to the ground. Fly straight up at first, then tip over only a little.
 1ccw1s9	It fell back into the air
@@ -350,7 +370,49 @@ thg4hw	Too flat
 1ln1tn8	For 40 seconds the rocket has carried {a} t of empty tanks, without any engine running. Gravity has slowed it down all that time. Drop the stage as soon as it is empty.
 2vehny	Its orbit dips into the air
 io25yq	You pushed backwards, or up and down. That lowers the other side of the orbit. Point the nose the way you fly, on the green mark, and push again.
+1kxgn2x	It stays in orbit
+ta6g97	The fuel is gone, and the orbit does not reach down into the air. Turn the engine against the way you fly, on the green mark, before you start it.
+luhie4	The shield was still covered
+1uttxla	The heat shield sits under the service module. Drop the module before the air gets thick, or the heat reaches the capsule from the wrong side.
+cijtbk	The parachutes tore
+1ltyh1k	The capsule was still too fast. Wait until it falls slower than 1,000 km/h. The air does that by itself.
+1m0j2fd	Without parachutes
+1rw4iyj	The capsule hit the sea at {v} km/h. The air alone cannot make it slower than that. Open the parachutes below 10 km.
+tf7o5m	Too hot
+aioq2z	It fell into the thick air too fast, and the heat was too much for the stage. Start the three engines about 65 km up, and stop them at about 1,000 m/s.
+7zj8ct	Too fast
+1o3u0z9	The fuel ran out before it was down. Stop the three engines sooner, and start the landing engine later.
+nn3m9f	It hit the ship at {v} km/h. The landing engine was started too late to stop the fall.
+1d7lpce	It came down at {v} km/h. Without the landing engine the air alone cannot stop it.
+1dfmquw	Next to the ship
+181cpzh	A soft landing, but {m} m from the middle of the ship: in the sea. {x}
+nrygsr	It flew too far. Brake a little earlier or longer with the three engines.
+1mdtplu	It came down short. Brake a little later or shorter with the three engines.
+87xlav	It goes up again
+irll4s	The landing engine was started too early. Even at its lowest it pushes harder than the empty stage weighs, so the stage cannot hover. It must stop falling exactly at the deck.
 1sylom7	The satellite cannot change its orbit any more. Two short pushes are enough: one now, and one half a turn later.
+xkqkvn	This makes you faster. Stop, and turn around first.
+l5ftim	The engine brakes. On the other side of the Earth your orbit sinks. Stop when it reaches down to 50 km.
+17qreju	Low enough: stop the engine.
+hluzpl	Drop the service module. The heat shield is under it.
+qnquno	Turn around first: the engine must push against the way you fly.
+cthcw9	Now start the engine. It takes away a little of your speed.
+3b1ual	Small parachutes first. They make the capsule slow enough for the large ones.
+16e9jcu	Three large parachutes. Each is wider than a tennis court is long.
+bu6ybi	Now you fall towards the air. Let time run faster.
+pkyh7r	Here the air is still so thin that it hardly brakes.
+1wos6r7	The shield glows. The capsule leans a little and glides, and so it brakes gently.
+7p45ib	Still too fast for parachutes. Wait.
+1awycs5	Slow enough. Open the parachutes below 10 km.
+1o6eln4	Open the parachutes.
+hv9qab	Three engines brake, so that the air does not get too hot. Stop at 1,000 m/s.
+1qrol06	Slow enough: stop the engines, and save the rest for the landing.
+wshqur	Only the air brakes now. The fins steer towards the ship.
+1osw7eu	The empty stage falls, engines first, faster and faster. Get ready.
+qkx9cp	Start the three engines: thick air is coming.
+vk1npu	The engine sets its thrust by itself, so that the fall ends at the deck. Leave it on.
+5he5tq	Now! Start the landing engine.
+yvxfc5	Wait. Started too early, the engine would lift the stage up again.
 eggax7	Every second adds 1 m/s, and the other side of the orbit rises.
 1hrqkjr	That is higher than 400 km. Stop the engine.
 1fd46ns	Now the low side rises. Stop at 400 km.
@@ -391,9 +453,18 @@ s1f26f	Keep the nose on the green mark. Now it is speed you need.
 1l3cnst	Fuel, stage {n}
 ck2fkk	{x} × weight
 1bicsne	off
+nb3zzf	Braking
+xq0xcg	Shield
+1ps22b8	about {c} °C
+17ovdtu	Sideways
 fhbsli	Launch
+m8i9we	Open the parachutes
+lnjw38	Drop the service module
 13jk1f7	Drop the second stage
 3dybn3	Drop the first stage
+1qlzg5p	Stop the engines
+15b8d04	Start three engines
+1cpqd7f	Start the landing engine
 12c5830	Stop the engine
 16ri9pi	Start the engine
 15r9tz	Time ×{n}
@@ -411,7 +482,6 @@ jddjg7	Look around
 3lorq6	Fly again
 6we7k6	The rocket, the Earth and the sky. Turn the view with a finger or the mouse.
 i3zeah	Instruments
-17ovdtu	Sideways
 42v1eh	Map of the flight
 fy80v3	Tilt left
 1ck6btj	Direction of the nose
@@ -419,6 +489,7 @@ fy80v3	Tilt left
 1lg92qt	No 3D here
 cq45zp	This browser cannot draw in 3D, and the launch needs that.
 d45qj0	Restart
+1tweuky	With help on, the fins steer by themselves. You only start and stop the engines.
 162axyh	Tilt with the two round buttons. The orange button does the rest.
 h8tqft	Tilt with the arrow keys ← and →. The space bar presses the orange button.
 14qwhew	The nose already points the right way. You only start and stop the engine, and choose how fast time runs.
@@ -479,7 +550,12 @@ dvi7s5	Closed
 jcn4kh	Without the skin
 g93c70	Without fuel and oxygen
 fl4l6g	Which part is this?
-1pqltuf	Four rockets and an engine, inside and out, with every part explained.
+1vpz2dy	Taken apart
+j73m8c	Whole spacecraft
+1me42xw	Whole rocket
+12o2e2e	Whole engine
+1yncpjm	Fly it home
+1o8jt9n	Five rockets, a capsule and an engine, inside and out, with every part explained.
 6656rv	Lessons with moving pictures, questions and sources.
 1ngmbqj	From fire arrows to today, with rockets drawn to one scale.
 1wndr63	Launch our rocket and fly it to orbit yourself, in six exercises.
@@ -497,6 +573,10 @@ mamg8p	Fly from the launch pad to orbit, and stop the engine. Why don’t you fa
 1hgokhx	Bring a satellite from 200 km up to 400 km, with two short pushes.
 7ueffz	Fly your own rocket
 dhouur	Launch the rocket that you made in the Rocket builder. Does it reach orbit?
+qpv3vk	Come home
+y64y3r	An empty capsule flies 400 km up. Turn it around, brake with the engine, drop the service module, and let the air do the rest. Then open the parachutes.
+sylfb3	Land the first stage
+xou4fx	The first stage of our rocket falls back from space, with a little fuel left. Brake with three engines, then with one, and set it down on a ship at sea.
 # rocket reusable
 11tzz4s	Reusable rocket
 zfkin9	Our own design
@@ -696,6 +776,91 @@ daxmuz	Booster oxygen tank
 1s95dln	A small fin on each booster that helps with steering while there is air.
 1a2667r	Upper joint
 1hfnuje	The point of each booster rests in a socket on the core and pushes the rocket up from there. When the booster stops pushing, it slips out.
+# rocket falcon
+1vajs0j	Falcon 9
+ug0bx5	United States, since 2010. Flying today
+hf1lol	The first rocket whose first stage came back from a flight to orbit and landed, in December 2015. Since then landing has become normal, and the same stages fly again and again.
+1gdu5pd	70 m
+1ikhyhs	3.7 m, fairing 5.2 m
+or0zmz	549 t
+14n7kd3	up to 22.8 t; less if the first stage lands
+jhzqxo	2, the first one lands and flies again
+lmhqiw	4 June 2010
+1fa5dq	Most flights of one first stage
+17kx6cr	37 (August 2026)
+ajyz2o	The nose cone, 5.2 m wide. It protects the payload from the air on the way up, then opens in two halves. The halves glide down on parachutes, are fished out of the sea and used again.
+11tv85m	What the rocket is for. Often it is a whole stack of flat satellites. On other flights a capsule with cargo or people stands here instead, without the fairing.
+ciaf63	The ring between the rocket and its payload. In orbit it lets the payload go.
+1rn1ovb	Upper oxygen tank
+134l27v	Liquid oxygen for the second stage, cooled far below its boiling point. So more of it fits into the same tank.
+o7578x	Upper kerosene tank
+1w1boxz	Kerosene for the second stage. The two tanks share one wall between them, which saves weight.
+1ub9vug	A single engine of the same family as the nine below, but with a much larger nozzle for empty space. It can start again in orbit. This stage is used only once.
+14ols8v	Ring between the stages
+g3yd9s	Covers the upper engine and holds the stages together. Pushers inside it move them apart, without any explosives. It stays on the first stage and comes back with it.
+ritjaf	Four fins like metal waffles. They lie flat on the way up, and fold out for the way down to steer the falling stage.
+ydq1yw	Small jets of cold gas. They turn the stage around above the air, where fins do nothing.
+tmeb47	Oxygen tank
+1u2bnay	Liquid oxygen for the first stage. Oxygen is the larger and heavier part of what the rocket carries.
+zuzbtd	Kerosene tank
+1yd3lfa	Kerosene for the first stage. Like the oxygen, it is cooled before the launch, so that more of it fits in.
+hp2xwx	Runs from the oxygen tank straight through the kerosene to the engines.
+i6qiyf	Hold helium under very high pressure. It fills the space in the tanks as they empty. In June 2015 a strut that held such a bottle in the second stage broke, and the rocket was lost.
+10sbqh2	Nine engines
+bmmo0l	Eight in a circle and one in the middle. With nine, the rocket can lose one and carry on: in October 2012 it reached orbit with only eight.
+1jqeq22	Middle engine
+136en1i	The engine that lands the stage. Even at its lowest it pushes harder than the empty stage weighs, so the stage cannot hover.
+y4y8jp	Four legs of carbon fibre and aluminium. They lie against the stage and fold out just before the landing.
+1whl8tu	Engine frame
+46dr6i	Holds the nine engines and passes their push on to the tanks. Walls between the engines protect them from each other, and from the heat on the way back.
+# rocket capsule
+g5ysqf	Crew capsule
+54z8th	A small spacecraft for four people. It carries them to orbit and brings them home through the hot air. This is the capsule you fly in the exercise “Come home”. Its shape and size are typical of capsules that fly today.
+1niktqb	3.8 m
+1bj3hc3	Height of the capsule
+16wcxwm	3.3 m
+1so2jxq	Weight of the capsule
+1d0gu4o	5.6 t
+1crpvqo	Service module with fuel
+8jmw8b	2.4 t
+634tco	Crew
+n93bn6	4 people
+1iorxhc	Fastest way through the air
+17wccdz	7.5 km/s
+mw25zc	Hardest braking on the way home
+1b36eac	2.6 times the weight
+tyqarg	Landing
+i51jd7	in the sea, at 29 km/h
+1p3pkh4	Docking ring
+1hzbx2j	Here the capsule can join a space station. In its middle is a hatch, through which the crew floats across.
+uan8gt	Parachutes
+d1q3df	Packed tightly around the tunnel at the top. Small ones open 8 km up, three large ones at 3 km. With them the capsule meets the sea at 29 km/h.
+h2l2cy	Cabin
+1etkqiw	An airtight room with air at the same pressure as on the ground. The outer shell around it takes the heat, so that the cabin does not have to.
+13srswx	Seats
+1qtdp2u	Four seats. The crew lies on its back, because people stand strong braking best when it pushes them into the seat from chest to back.
+fl59vn	Screens and controls
+fcwg94	The capsule flies by itself. The crew watches on the screens and can take over.
+1qfh56	Windows
+yjelu9	Several thick panes, one behind the other. The outer one takes the heat, the inner ones hold the air.
+hoq88	Side hatch
+som5ns	The door for climbing in on the launch pad, and for climbing out after the landing.
+1sysasm	Small thrusters
+1fivb51	Turn the capsule in space. In the air they roll it to one side or the other, and so steer where it glides.
+14fml95	Side protection
+2tfg3l	The sides stay in the shadow of the hot air, but they still need a layer that keeps the heat out.
+1xkjxhs	The blunt base meets the air first. In our flight it reaches about 1,250 °C. Its outer layer slowly chars away and carries heat with it.
+16mje27	Carries what the crew needs in space but not on the way home. It is dropped before the capsule meets the air, and burns up.
+y0e5co	Fuel tanks
+19lzsfq	Hold 800 kg of fuel for the engine. The braking burn for the way home uses about a third of it.
+bkms0r	Oxygen and water
+6ag7t7	Tanks with oxygen for breathing and with drinking water. For the last hour the capsule has a small supply of its own.
+1u89a89	Solar panels
+c71vkw	Turn sunlight into electricity. They are folded for the launch and open in orbit. On the way home batteries take over.
+1f2oy0q	Main engine
+1loouwf	Small, only 8 kN, but in space that is enough. To come home it burns for 101 seconds against the way the capsule flies.
+koqbz4	Holding bolts
+y2ld5f	Hold the capsule and the service module together until it is time to part. In 2008 one of them failed on a Soyuz, and the crew had a rough ride home.
 # rocket motor
 11pbzpt	Rocket engine
 1xsvuao	One of the seven engines of our first stage. It is not much taller than a person, and yet it could lift 110 tonnes: almost three full trucks. Follow the fuel from the pipe to the flame.
@@ -1066,6 +1231,55 @@ xxyd92	An orbit needs speed along the Earth. Height alone would not keep the sat
 g21tza	pressure of the wind, in pascal; 10,000 Pa is like 1 t on each square metre
 142bdyo	density of the air, in kg/m³: 1.2 at the ground, less higher up
 170mx00	speed through the air, in m/s
+# lesson land
+crbhpf	Landing a booster
+14aystr	The first stage is the largest and dearest part of a rocket. So why throw it away?
+mrfuvl	Save a little for the way back
+140j46u	Our first stage holds 400 tonnes of fuel and oxygen. To come back it keeps 32 tonnes of them, only 8%. That makes the rocket a little weaker, and it can carry less. In return its most expensive part flies again and again.
+17i4289	Up and over
+130k3wv	The stages part 59 km up, at 2.2 km/s. The first one flies on without its engines, over a top of 114 km, and falls. Meanwhile small gas thrusters turn it around, so that its engines point forwards. Our ship waits at sea, 582 km from the launch pad. Flying all the way back to the pad would take much more fuel.
+1dy8hs0	Brake before the air gets thick
+1nfs7my	Coming down, it would hit the thick air at more than 2 km/s, and that is too hot for a bare stage. So 65 km up three of the seven engines light and halve the speed. At half the speed, the same air heats the stage only an eighth as much.
+4uaec3	The air does the work
+91eud4	Now the engines stay off, and the air brakes the stage from about 1,000 to 250 m/s. At the top four grid fins fold out. They look like waffles of metal. Air flows through them, and when they turn a little, they steer the falling stage towards the ship.
+2anlgf	One engine, one moment
+mpge8s	The last part belongs to a single engine. Even at its lowest it pushes harder than the almost empty stage weighs. So the stage cannot hover and wait. The engine must start at just the right moment, so that the speed reaches zero exactly at the deck.
+fgmabr	On its own legs
+43bxlm	In the last seconds four legs fold out, 21 m from foot to foot. The stage touches down at about walking to running speed, 10 km/h. Then it is checked, filled again and launched again. In August 2026 one Falcon 9 booster flew for the 37th time.
+xoynq4	A year of near misses
+1i0kvwk	In January 2015 a Falcon 9 booster found its ship in the Atlantic, but came down too hard and broke apart on the deck. In April the next one touched down, tipped over and exploded. Then, on 21 December 2015, a booster landed upright on the coast of Florida. On 8 April 2016 one stood on a ship at sea for the first time. Every failure had been filmed and measured, and each had shown what to change.
+1poho36	Why does the stage brake with three engines before it reaches thick air?
+cbunbr	So that the air heats it much less
+13ezmdf	So that it can see the ship
+1qrlofi	To use up its fuel
+1weep1u	Heat grows very fast with speed. At half the speed the same air heats it only an eighth as much.
+tfdqph	What takes most of the speed away between 40 km and 2 km?
+a1tldl	The legs
+1tyr2o0	The air
+pjujzn	The landing engine
+1w12s3n	The air is free: no fuel has to be carried for it.
+1m6vmz5	Why can’t our stage hover above the ship?
+iwyjrv	Its engine is too weak
+193915p	Its legs are too heavy
+14wubxo	Even at its lowest, one engine lifts more than the stage weighs
+1fy02ig	With the engine on, it would soon rise again. So the fall has to end exactly at the deck.
+1hwxjar	What is the price of coming back?
+1i60lj2	The rocket can carry less
+1kkhaf2	The rocket flies slower for ever
+hrwls2	The second stage has to land too
+1d9f9t	The fuel for the way back, the legs and the fins have weight. That weight is missing for the payload.
+s5h6fh	How fast the engine takes speed away while the stage falls: its push for every kilogram, minus gravity.
+gn6dp0	How high above the deck the engine must start. Twice as fast means four times as high.
+tvmi4m	How strongly the air heats the stage. Twice as fast means eight times the heat.
+rnispk	speed taken away every second, in m/s²
+1fpulih	thrust, in newtons (N)
+g9cksq	mass of the stage, in kg
+h53r2x	height above the deck, in m
+rjtsry	speed, in m/s
+1uagu6x	heat for every m² and second
+15vv1e7	density of the air, in kg/m³
+a0zanv	Thrust of the engine
+d0pzs7	Weight of the stage
 # lesson light
 1mrm2yx	Materials
 idpuq5	Light and strong
@@ -1147,7 +1361,6 @@ xbzqd9	It is made of steel
 1vk62oy	The energy in every kilogram that moves. Three times as fast means nine times the energy.
 hve4pw	The heat that glowing metal gives away. Twice as hot means 16 times as much.
 1qoutep	energy for every kilogram, in joules (J)
-rjtsry	speed, in m/s
 1rfl9dv	heat given away by every m², in watts (W)
 1xczz8p	a constant of nature, 5.67 × 10⁻⁸ W/(m²·K⁴)
 1cohgjw	how well the surface gives off heat, between 0 and 1
@@ -1266,7 +1479,6 @@ yjlh0b	Which change costs the most fuel?
 5cgbno	Tilting the orbit by 60°
 sryw1t	Tilting by 60° costs 7.7 km/s. The other two cost 0.2 km/s or less.
 x6jz0x	What stops a spacecraft on its way home?
-1tyr2o0	The air
 1gzbghm	Its engine alone
 go77i7	The pull of the Earth
 p3quzj	A small push is enough to dip into the air. The air takes away almost all of the speed.
@@ -1276,6 +1488,53 @@ p3quzj	A small push is enough to dip into the air. The air takes away almost all
 omzv5o	half the length of the orbit, from the lowest to the highest point
 6s9hn9	From
 iaukp0	To
+# lesson home
+dzrryx	Coming home
+w1os09	It takes a huge rocket to reach orbit. To come back, a tiny push is enough.
+cy2jnt	A small push is enough
+1sijb6h	A capsule 400 km up does 7.7 km/s. To come home it turns around, so that its engine pushes against the way it flies. Our capsule brakes for 101 seconds and loses only 103 m/s. That is little more than 1% of its speed.
+1h97qgv	Down the other side
+1xkyfoc	The push does not drop it straight down. It lowers the orbit on the other side of the Earth, so far that it dips into the air. After 31 minutes, more than a third of the way around, the capsule meets the first air. Before that it drops the service module with the engine, which then burns up.
+j3zth9	Not too steep, not too flat
+1ldt2vh	The way into the air must have the right angle. Too steep, and the air brakes too hard and gets too hot. Too flat, and the capsule can leave the air again and come down far away. On their way back from the Moon, the Apollo crews had to meet an angle within about two degrees.
+rn5kw7	A cushion of glowing air
+w8q7pi	The capsule falls with its blunt side forward and pushes the air together in front of it. This air gets so hot that it glows. The heat shield of a Soyuz reaches up to 1,600 °C. For some minutes the glowing air can even block the radio.
+1yaday9	Leaning to glide
+bia893	The capsule does not fall quite straight: it leans a little. So the air pushes it not only back, but also up. It stays high for longer, where the air is thin, and brakes more gently. In our flight it feels at most 2.6 times its weight. Without leaning it would be 7.7 times.
+1qykfy8	Parachutes for the last bit
+a4bfu	The air alone brakes it to about 435 km/h. 8 km up small parachutes open, and 3 km up three large ones. It meets the sea at 29 km/h. A Soyuz lands on firm ground, so it fires small rockets just before it touches down.
+zj8v0g	A rough ride home
+1o9qxn1	On 19 April 2008 a Soyuz brought Peggy Whitson, Yuri Malenchenko and Yi So-yeon back from the space station. Its service module did not come off properly, and the capsule met the air the wrong way round. When the module finally broke away, the capsule turned its shield forward by itself, thanks to its shape. But it could no longer glide and fell steeply. The crew felt more than eight times their weight, and landed over 400 km from the planned place. All three survived.
+1sp4kdz	How does a capsule start its way home?
+180sz0g	It points its nose at the ground and pushes
+56r04t	It pushes against the way it flies
+m5lrqo	It waits until gravity is stronger
+1uwpeae	Losing a little speed lowers the orbit on the other side of the Earth, down into the air.
+oubg6c	What takes away most of the speed?
+162994u	The engine
+v7j69w	The parachutes
+1b5ik2l	The engine takes about 0.1 km/s and the parachutes even less. The air takes more than 7 km/s.
+69bwiw	Why does the capsule lean a little on its way through the air?
+1q2269y	So that it glides and brakes more gently
+xwvikx	So that the crew can see the sea
+kv85nv	So that the parachutes open
+uf1idt	Leaning makes the air lift it too. It stays longer in thin air.
+a9h9id	Why does it not open its parachutes 50 km up?
+2cznuv	Parachutes need rain clouds
+19xl0kr	It is still far too fast, and they would tear
+1pca91j	The crew is not awake yet
+d5xvxa	There it still does about 4 km/s. First the air has to slow it down.
+vej2pk	The push that lowers the other side of a round orbit from r down to p.
+f5sn8l	How hard the air brakes, counted in times the weight.
+9yh6qv	change of speed, in m/s
+1mdreb9	pull of the Earth, 3.986 × 10¹⁴ m³/s²
+3c80pi	distance of the orbit from the middle of the Earth, in m
+1pskykf	the new lowest distance from the middle of the Earth, in m
+hpjhmv	braking, in times the weight (g)
+1f953lf	push of the air, in newtons (N)
+1gkvroh	mass of the capsule, in kg
+1dud42s	Height of the orbit
+1x3drqn	The other side reaches down to
 # history
 5d8o4x	Gunpowder and ideas
 1ipyo3f	Liquid fuel
@@ -1336,7 +1595,7 @@ qar4jn	On 1 February 2003 the shuttle Columbia broke up on its way home, and sev
 195nfis	China sends a person to space
 rwzmhp	On 15 October 2003 Yang Liwei flew around the Earth 14 times with Shenzhou 5. China was the third country to send people to space by itself.
 ug78dw	A first stage comes back
-rbikle	On 21 December 2015 the first stage of a Falcon 9 landed upright on the ground, after it had helped to bring satellites into orbit. Before that, almost every first stage was used only once. The rocket on this site comes back in the same way.
+1do4ju3	On 21 December 2015 the first stage of a Falcon 9 landed upright on the ground, after it had helped to bring satellites into orbit. Before that, almost every first stage was used only once. Our own rocket on this site comes back in the same way.
 gm3dn7	India lands near the south pole of the Moon
 90pivs	On 23 August 2023 Chandrayaan-3 landed on the Moon, nearer to its south pole than any lander before it. India was the fourth country to land there softly.
 i95yru	The first astronaut of Türkiye
@@ -1424,8 +1683,23 @@ nzacjc	Alloy
 1xftc6	A metal mixed with a little of other metals to make it better, for example aluminium with lithium.
 1kbcdg6	Thin threads of carbon held together by hard glue. For its weight it is very strong.
 1pkmcbt	The layer that protects a spacecraft from the heat when it comes back through the air.
+9y4dws	Capsule
+nzc8rz	A small spacecraft for people or cargo that comes back to Earth with a blunt side forward and lands with parachutes.
+189niid	The part behind a capsule with its engine, fuel and solar panels. It is dropped before the way home and burns up.
+1qpxati	g
+1gotiv6	How hard something is braked or pushed, compared with its weight. At 3 g you feel three times as heavy as normal.
+uovznv	Fins like a grid of metal. Air flows through them, and they steer a stage or a spacecraft that falls.
+k6uws	Entry burn
+17rq02g	A short run of the engines that brakes a returning stage before it meets the thick air.
+kraf69	Landing burn
+119s4ak	The last run of an engine, which stops the fall just above the ground.
 i44zmq	Megajoule (MJ)
 185js26	A million joules, a unit of energy. It takes about 2.6 of them to warm a litre of water and boil it away.
+# drawing capsule
+1nd5qdt	Oxygen
+1nfo14g	Water
+1yr61s9	Service module: burns up
+f01w3a	Capsule: comes home
 # drawing change
 17alrv5	Push here
 1u9gg1k	400 km → 760 km
@@ -1540,6 +1814,14 @@ jfgfkz	Second stage
 147fooj	What is carried furthest costs most
 yomt0f	Twice as heavy when full:
 14z1762	always the same extra speed
+# drawing falcon
+148g15o	Second stage and payload
+18mr7jb	Helium
+v70eaj	Which engines burn?
+qwrk39	Launch: all nine
+xv2to6	Slowing down: three
+17wekym	Landing: one
+cn1rki	First stage: flies back and lands
 # drawing fall
 11xyumf	5 m
 1icoggh	5 m/s
@@ -1557,7 +1839,6 @@ hqf38x	In the station
 t0o0ih	and back again
 1256jl4	From 11 km/s: gone for good
 1ewhanw	7.8 km/s: round
-h2l2cy	Cabin
 1i84mn4	Person
 1emm44f	Apple
 1vndd3k	All fall equally fast
@@ -1569,7 +1850,6 @@ aeoega	11 km/s: gone for good
 # drawing fuels
 dph37h	A fire on the ground
 1gppl6e	Takes its oxygen from the air
-1nd5qdt	Oxygen
 lbw08c	A rocket
 1cfp22m	brings its own
 vysrye	3.4 km/s
@@ -1639,6 +1919,84 @@ ra68v1	Sputnik, 1957
 192teli	Tower of Pisa
 151wng0	Artemis II, 2026
 19eclud	Δv = u · ln (m₀ / m₁)
+# drawing home
+1mmvc52	It flies this way: 7.7 km/s
+1ipaqsf	The engine takes away 103 m/s
+14fnx8u	Brake here
+gilnh1	for 101 seconds
+7snlpl	Down here
+19g882v	it meets the air
+xvoycj	too hard, too hot
+ewlg43	long and gentle
+110wlwj	out of the air again
+786jfv	A cushion of hot air
+3kz2zf	It glows, and stays in front
+1bcoodi	on Soyuz up to 1,600 °C
+1qpkc9n	on ours about 1,250 °C
+1yr668o	It leans, and glides
+1f8xo9o	It just falls
+a39dgi	At its hardest the air pushes
+pj55l8	as many times the weight as shown
+1sn8drs	2.6 g
+wc27n4	7.7 g
+q78ab	leaning
+tl4zfs	falling
+1e03yei	8 km up
+4o2pdg	435 km/h: small ones
+1gi2mf	3 km up
+5tafl9	three large ones
+1bpk8c0	29 km/h at the sea
+1il9288	The engine takes away
+1k0shxk	103 m/s
+# drawing land
+cgwt44	368 t for the way up
+1xdo0l6	32 t for the way back
+14ci3fj	only 8% of it all
+5dpxt	Stages part,
+14fd0tq	59 km up
+ub4g2v	114 km
+o7cb93	It flies on without its engines
+afx2tj	Three engines brake
+l7xy73	Ship, 582 km from the launch pad
+1byjecb	65 km up: 2.2 km/s
+1ejq2x0	Three engines, 29 seconds
+1q8xl7i	43 km up: 1.0 km/s
+ka46y6	Half the speed means
+761z7b	only an eighth of the heat
+kixg	in air of the same thickness
+1wltr6s	Grid fin
+6mk8ei	Air flows through it.
+46e1hl	Turned a little, it steers.
+3q01pk	The air does most of the braking:
+1qbrbea	from 1,050 to 254 m/s
+5bschy	without a drop of fuel
+1vaqtqi	Too early
+1hxy8o6	it rises again
+3osu3a	it stops at the deck
+1klmrdr	Too late
+1f2cvp9	it hits the ship
+dnvwhs	One engine at its lowest pushes with 434 kN
+1s0xxvt	The empty stage weighs only 303 kN: it cannot hover
+1nrcjle	It touches down at
+uyd4h3	10 km/h
+17uqyvx	9 t of fuel and oxygen are left
+3l71i3	Legs out: 21 m from foot to foot
+9vu1m8	368 t
+1m473st	for the way up
+114nyjw	32 t
+7mefwr	for the way back
+1py2vwe	It flies on without
+pfh7uq	its engines
+psznu2	Ship, 582 km away
+1l81o9c	Turned a little,
+p0yzw6	it steers
+1iwhgkr	it stops there
+dst5co	One engine at its lowest
+evv4ml	pushes with 434 kN
+1ybhx4y	The empty stage weighs only
+swwb0c	303 kN: it cannot hover
+1lgmhq7	9 t of fuel
+dyz9wl	and oxygen are left
 # drawing light
 12fgokt	A drinks can
 1rsphzq	wall 0.1 mm
@@ -1756,13 +2114,7 @@ wawitx	7.6 MN
 210uce	146 t
 uk6hm	5.7 × weight
 # drawing reusable
-148g15o	Second stage and payload
-18mr7jb	Helium
-v70eaj	Which engines burn?
 1rcu2e6	Launch: all seven
-xv2to6	Slowing down: three
-17wekym	Landing: one
-cn1rki	First stage: flies back and lands
 # drawing saturn
 11jifb	Third stage and spacecraft
 apc95i	First and second stage
