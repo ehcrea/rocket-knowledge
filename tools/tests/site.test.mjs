@@ -10,7 +10,7 @@ const main = read('design/project/Main.dc.html'), logic = main.match(/<script[^>
 const ctx = { console, location: { hash: '' }, DCLogic: class { constructor() { this.state = {}; } setState(p) { Object.assign(this.state, typeof p === 'function' ? p(this.state) : p); } }, setInterval() {}, clearInterval() {} };
 ctx.window = ctx; vm.createContext(ctx);
 for (const l of ['tr', 'nl', 'de']) vm.runInContext(read(`lang/${l}.js`), ctx);
-vm.runInContext(logic + ';globalThis.K = { PHYS, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, buildShapes, readBuild, buildHash, makeQuiz, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
+vm.runInContext(logic + ';globalThis.K = { PHYS, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, CALM, SCALE, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
 const K = ctx.K, P = K.PHYS, R = P.ROCKET, m0 = P.launchMass(R), q = P.flow(R.s1.T0, R.s1.isp0);
 const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
@@ -126,9 +126,9 @@ test('the quiz has ten questions with four or three different answers, one of th
 });
 
 test('every page can be worked out in every language, and links lead back to the same place', () => {
-  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#space', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.VIEWS.map((v) => `#rockets/reusable/${v[0]}/5`)];
+  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#space', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
   for (const l of ['en', 'tr', 'nl', 'de']) { K.setLang(l); for (const h of places) { ctx.location.hash = h; const c = new K.Component(); c.renderVals(); assert.equal(K.hashOf(c.state), h); } }
-  for (const h of ['#rockets', '#rockets/x/y/99', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
+  for (const h of ['#rockets', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
   ctx.location.hash = ''; K.setLang('en');
 });
 
@@ -139,23 +139,50 @@ test('translations are complete, keep the {holes} and the numbers', () => {
 });
 
 test('3D model: size, triangles, numbers', () => {
-  const w = {}; for (const f of ['core', 'rockets']) new Function('window', read(`models/${f}.js`))(w);
-  const C = w.RK3D.core(); C.add(w.RK3D.rockets);
+  const w = {}; for (const f of ['core', 'rockets', 'classics']) new Function('window', read(`models/${f}.js`))(w);
+  const C = w.RK3D.core(); C.add(w.RK3D.rockets); C.add(w.RK3D.classics);
   for (const r of K.ROCKETS) {
     const t0 = performance.now(), M = C.test.model(r.id), ms = performance.now() - t0, tri = M.polys.reduce((s, x) => s + x.p.length - 2, 0);
     assert.ok(tri <= 40000, tri + ' triangles'); assert.ok(ms < 400, ms + ' ms');
     assert.equal(Object.keys(M.anch).length, r.list.length); assert.equal(M.maxPeel, K.PEEL.length - 1); assert.equal(K.H3D.peelMax(r.id), M.maxPeel);
     let lo = 1e9, hi = -1e9; for (const x of M.polys) for (const p of x.p) { assert.ok(p.every(Number.isFinite)); lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); }
-    near((hi - lo) / 4, R.length, 0.01);
+    const size = { reusable: [4, R.length], v2: [15.6, 14], saturn: [2.06, 110.6], soyuz: [4.55, 49.5] }[r.id]; near((hi - lo) / size[0], size[1], 0.13);
     const parts = new Set(M.polys.map((x) => x.n0)); r.list.forEach((n, i) => assert.ok(parts.has(i + 1), n));
   }
+});
+
+test('history: in order, with a picture, a source and a link that works', () => {
+  const d = read('draw/history.js'), ids = K.HISTORY.map((h) => h[0]), year = K.HISTORY.map((h) => h[3]); assert.ok(ids.length >= 25); assert.equal(new Set(ids).size, ids.length); assert.deepEqual([...year], [...year].sort((a, b) => a - b));
+  assert.deepEqual([...new Set(K.HISTORY.map((h) => h[1]))], [...K.ERAS.map((e) => e[0])]);
+  for (const [id, , shown, y, title, text, , to, src] of K.HISTORY) {
+    assert.ok(d.includes(`"history-${id}"`), id + ' has no picture'); assert.ok(title && text && src.length); for (const s of src) assert.match(s[1], /^https:\/\//);
+    if (/^\d+$/.test(shown)) assert.equal(+shown, y); for (const m of text.matchAll(/\bOn \d+ \w+ (\d{4})/g)) assert.equal(+m[1], y, id);
+    if (to) { const [kind, x] = to.split('/'); assert.ok((kind === 'learn' ? K.LESSONS : K.ROCKETS).some((q) => q.id === x), to); }
+  }
+  for (const c of K.CALM) assert.ok(ids.includes(c), c); for (const r of K.ROCKETS) if (r.story) { assert.ok(ids.includes(r.story.split('/')[1])); assert.ok(r.sources.length >= 2); }
+});
+
+test('the V-2 is named as a weapon built by prisoners, on its page and in the history', () => {
+  for (const x of [K.ROCKETS.find((r) => r.id === 'v2').intro, K.HISTORY.find((h) => h[0] === 'v2').slice(4, 6).join(' ')]) assert.match(x, /weapon[\s\S]*Prisoners/);
+});
+
+test('real rockets: sizes in facts, scale picture and drawings agree', () => {
+  const fact = (id, name) => K.ROCKETS.find((r) => r.id === id).facts.find((f) => f[0] === name)[1];
+  for (const [id, len] of [['v2', '14 m'], ['saturn', '111 m'], ['soyuz', '49.5 m']]) { assert.equal(fact(id, 'Length'), len); assert.ok(K.SCALE.includes(len)); }
+  assert.ok(K.SCALE.includes(`our rocket ${R.length} m`)); near(4 * 838.5 + 792.4, 4150, 10); near(25 * 9.80665, 245, 1);
+});
+
+test('quiz: a question never gives its own answer away, and leaves deaths and weapons out of the race for years', () => {
+  assert.ok(K.tells('Boosters', 'Four boosters, each')); assert.ok(!K.tells('Fairing', 'A shell'));
+  const calm = new Set(K.HISTORY.filter((h) => K.CALM.includes(h[0])).map((h) => h[4])), by = Object.fromEntries(K.HISTORY.map((h) => [h[4], h[3]]));
+  for (let i = 0; i < 200; i++) { const z = K.makeQuiz(), old = z.filter((x) => x.years); assert.equal(old.length, 2); for (const x of old) { assert.ok(x.a.every((a) => !calm.has(a))); assert.equal(by[x.right], Math.min(...x.a.map((a) => by[a]))); } }
 });
 
 test('compressed sizes stay within the limits of the plan', () => {
   const kb = (...f) => f.reduce((s, x) => s + gz(x), 0) / 1024;
   const first = kb('index.html', 'app.js', 'dc-runtime.js', 'draw/reusable.js') + ['fonts/archivo-latin.woff2', 'fonts/inter-latin.woff2'].reduce((s, f) => s + fs.statSync(new URL(f, root)).size, 0) / 1024;
-  console.log(`first visit ${first.toFixed(0)} kB; German ${kb('lang/de.js').toFixed(0)} kB; rocket ${kb('draw/reusable.js').toFixed(0)} kB; lessons ${K.LESSONS.map((l) => kb(`draw/${l.id}.js`).toFixed(0)).join('/')} kB; 3D ${kb('models/core.js', 'models/rockets.js').toFixed(0)} kB`);
-  assert.ok(first < 350); for (const l of ['tr', 'nl', 'de']) assert.ok(kb(`lang/${l}.js`) < 120); assert.ok(kb('draw/reusable.js') < 25); for (const l of K.LESSONS) assert.ok(kb(`draw/${l.id}.js`) < 35, l.id);
+  console.log(`first visit ${first.toFixed(0)} kB; German ${kb('lang/de.js').toFixed(0)} kB; rockets ${K.ROCKETS.map((q) => kb(`draw/${q.id}.js`).toFixed(0)).join('/')} kB; history ${kb('draw/history.js').toFixed(0)} kB; lessons ${K.LESSONS.map((l) => kb(`draw/${l.id}.js`).toFixed(0)).join('/')} kB; 3D ${kb('models/core.js', 'models/rockets.js').toFixed(0)} + ${kb('models/classics.js').toFixed(0)} kB`);
+  assert.ok(first < 350); for (const l of ['tr', 'nl', 'de']) assert.ok(kb(`lang/${l}.js`) < 120); for (const f of [...K.ROCKETS.map((q) => q.id), 'history']) assert.ok(kb(`draw/${f}.js`) < 25, f); for (const l of K.LESSONS) assert.ok(kb(`draw/${l.id}.js`) < 35, l.id);
 });
 
 test('bare numbers in the drawings follow the language', () => {

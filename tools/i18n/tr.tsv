@@ -70,11 +70,9 @@ shl6nd	Sayıları göster
 1pob5wr	Yeniden oyna
 30xvgf	Başla
 128cw1p	{all} sorudan {n} doğru.
-1msx0re	Roketin parçaları ve dersler hakkında on soru.
 yjb5g9	Soru {n} / {all}
 1prc8k6	Doğrusu: {x}.
 21udr4	Rocket Knowledge — roketler nasıl çalışır, parça parça çizimlerle
-1vvujl4	Roketler için etkileşimli bir rehber: bir roketi çizimlerde ve 3B olarak parça parça keşfet, neden yükseldiğini adım adım öğren. Ücretsiz ve dört dilde.
 cegybp	Parçalar
 clteou	Çizimler, dersler ve 3B model için JavaScript gerekir. Metinler aşağıdadır.
 17587z8	Dıştan
@@ -87,15 +85,12 @@ dvi7s5	Kapalı
 jcn4kh	Dış kabuk olmadan
 g93c70	Yakıt ve oksijen olmadan
 c653le	Roketler
-1901nrj	İçi ve dışıyla bir roket: beş görünüm, açıklamalı 23 parça.
 6656rv	Hareketli resimler, sorular ve kaynaklarla dersler.
 yugfpb	Tarih
 1ngmbqj	Ateş oklarından bugüne, aynı ölçekte çizilmiş roketlerle.
 n2y3bk	Haydi uzaya!
 1iauin	Roketimizi fırlat ve yörüngeye kendin uçur.
 ih7jga	Roket terimleri, sade bir dille.
-1afik20	Parçalar ve dersler hakkında on soru.
-vy4b1e	Bu bölüm hazırlanıyor. Ateş oklarından bugüne roketlerin öyküsünü, iyisiyle kötüsüyle ve aynı ölçekte çizilmiş roketlerle anlatacak.
 gucwyh	Bu bölüm hazırlanıyor. Bu sitenin roketini fırlatacak, ilk kademeyi bırakacak ve yörüngeye kendin uçacaksın.
 11tzz4s	Yeniden kullanılabilir roket
 zfkin9	Kendi tasarımımız
@@ -695,3 +690,236 @@ xuvdh7	112 t
 enwr3r	422 t
 deegio	+3,9 km/s
 amoasz	12,5 km/s
+1sluo5h	Tarihteki yeri
+8qex5z	Yayımlanmış ölçülere göre bizim çizimimiz; içi sadeleştirildi.
+1l354tc	Ateş oklarından Ay’ın çevresindeki uçuşlara: insanlar roket yapmayı nasıl öğrendi, roketleri ne için kullandı ve neler ters gitti.
+19pexuf	Hepsi aynı ölçekte
+5ym48l	Dönemler
+bxc6wh	Kaynaklar:
+xw5yf2	İçine bak: {x}
+e3alj	Ders: {x}
+hmwy3m	Roketlerin parçaları, dersler ve tarih hakkında on soru.
+1vlky3s	Roketler için etkileşimli bir rehber: dört roketi çizimlerde ve 3B olarak parçalarına ayır, uzaya nasıl ulaştıklarını adım adım öğren ve tarihlerini oku. Ücretsiz, dört dilde.
+1z0pyxx	Dışıyla ve içiyle dört roket; her parçası açıklanıyor.
+1edltuw	Parçalar, dersler ve tarih hakkında on soru.
+1eapml6	V-2
+13gi1s8	Almanya, 1944
+ksuf23	Sıvı yakıtlı ilk büyük roket ve Haziran 1944’teki bir denemede uzaya ulaşan ilk insan yapımı nesne. Aynı zamanda Nazi Almanyası’nın bir silahıydı. Bir toplama kampının tutsakları onu yapmaya zorlandı; yapımında ölenler, onunla öldürülenlerden daha çoktu.
+bcqv74	1,65 m, kanatçıklarla 3,6 m
+fobulo	12,5 ile 13 t arası
+xs0ge8	Alkol ve sıvı oksijen
+1oidjzc	En yüksek hız
+1ybc5u1	İlk başarılı uçuş
+1pt7zfq	3 Ekim 1942
+ok5grn	Savaş başlığı
+1kvuuzv	Neredeyse bir ton patlayıcı. Roket bunun için yapıldı: şehirlere atılan bir silahtı.
+1q7jcpq	Kontrol bölmesi
+109ntl0	İçinde dönen jiroskoplar vardı; bunlar hep aynı yönü gösterir. Roket yana yatmaya başlayınca bunu fark ederlerdi ve yönü düzeltilirdi. O günden beri her büyük roketin buna benzer bir şeye ihtiyacı var.
+keh2ob	Alkol tankı
+1dl7fil	Yakıt, suyla karıştırılmış alkoldü. Su, ateşi biraz serinletiyordu; motor böylece dayanabiliyordu.
+1gqd6nt	Sıvı oksijen tankı
+11zfbsa	Yaklaşık −183 °C’de sıvı tutulan oksijen. Roket kendi oksijenini taşıdığı için motor havanın bittiği yerde de çalışır.
+1admhrh	Dış kaplama
+6npwa8	Bir iskeletin üstünde ince çelikten bir kabuk. Tanklar bunun içinde asılıydı. Sonraki roketler, tank duvarını doğrudan dış yüzey yaparak çok ağırlık kazandı.
+1gpgd4r	Yakıt borusu
+1aahc3k	Alkolü üst tanktan alır, oksijen tankının içinden dümdüz geçirip pompaya indirirdi.
+uthphp	Tek bir buhar türbininin döndürdüğü iki pompa. Yaklaşık bir dakikada neredeyse 9 ton alkol ve oksijen taşırlardı. Böyle bir pompa bugün de çoğu büyük roket motorunun kalbidir.
+14c671w	Alkol ve oksijen burada 2.500 °C’nin üstünde yanardı. 25 tonluk itkisiyle dünyanın ilk büyük sıvı yakıtlı roket motoruydu.
+1nrkuqb	Soğutulan duvar
+11go4cd	Motorun duvarı çift katlıydı. Alkol önce aradaki boşluktan akıp ısıyı alır, ancak ondan sonra yakılırdı. Motorlar bugün de bu fikri kullanıyor.
+1phr918	Sıcak gazı hızlı bir jete çevirirdi. Yaklaşık bir dakika sonra motor durur, roket fırlatılmış bir taş gibi yoluna devam ederdi.
+o33gdr	Kuyruk kanatçıkları
+9w4z04	Dört kanatçık, bir okun tüyleri gibi, burnu havada hep ileriye dönük tutardı. Hava yoksa hiçbir işe yaramazlar.
+bh2j58	Kanatçıklardaki dümenler
+7dgaq2	Kanatçıkların ucundaki küçük kapaklar. Ancak hava yeterince hızlı akarsa işe yararlar.
+10r8j51	Jet kanatçıkları
+xi6gkv	Tam sıcak jetin içinde duran, grafitten dört küçük kanatçık. Jeti biraz saptırırlar ve roket kuyruk kanatçıkları için henüz çok yavaşken onu böyle yönlendirirlerdi. Bugün bunun yerine genellikle bütün motor döndürülür.
+osqukc	Saturn V
+gpaf4e	Amerika Birleşik Devletleri, 1967-1973
+160tbkl	İnsanları Ay’a götüren roket. 13 kez uçtu. Bu uçuşların dokuzu astronotları Ay’a taşıdı ve hepsi evine döndü.
+pv5qur	yaklaşık 2.900 t
+1828ag6	Ay’a faydalı yük
+1qft4ft	yaklaşık 45 t
+1rbwaiv	Gazyağı, üst kademelerde hidrojen; hepsi sıvı oksijenle
+1pxd9wp	İlk uçuş
+11deztv	9 Kasım 1967
+1rkra2v	Kaçış kulesi
+u8zb2z	Kendi başına küçük bir roket. Acil bir durumda mürettebatın kabinini büyük roketten çekip uzaklaştıracaktı. Hiç gerekmedi ve ikinci kademe çalıştıktan kısa süre sonra atılırdı.
+1x064ua	Komuta modülü
+1pno9np	Üç astronotun kabini ve koca roketten Dünya’ya geri dönen tek parça.
+12yxzwk	Servis modülü
+yb89s6	Ay’a gidiş ve dönüş için hava, su, elektrik ve bir motor taşırdı.
+15lymuu	Ay aracı
+wvo6so	Adaptörün panellerinin arkasında katlanmış dururdu. Üç astronotun ikisi bununla Ay’a indi. Hiç havada uçmadığı için pürüzsüz bir biçime ihtiyacı yoktu.
+7h27g4	Adaptör
+war0dz	Geniş roketi daha dar uzay aracına bağlayan ve Ay aracını koruyan bir koni. Ay yolunda dört paneli atılırdı.
+1h93lsu	Kumanda halkası
+yydnhp	1 m’den alçak bir halka; bütün roketi yönlendiren bilgisayar ve jiroskoplar bunun içindeydi.
+t8soyl	Üçüncü kademe hidrojen tankı
+1oq0b2m	Yaklaşık −253 °C’de sıvı hidrojen. En hızlı gazı verir, ama o kadar hafiftir ki büyük bir tank ister.
+hojuq5	Üçüncü kademe oksijen tankı
+1xdysqb	Üstündeki hidrojen tankıyla yalıtımlı tek bir duvarı paylaşır. Oksijen hidrojenden yaklaşık 70 derece daha sıcaktır; yine de −183 °C’dir.
+1rzjfst	Üçüncü kademe motoru
+1timbjm	İki kez çalışan tek motor: önce Dünya’nın çevresinde yörüngeye ulaşmak, birkaç saat sonra da Ay’a doğru yola çıkmak için.
+1goliep	Üst ara bölme
+138747n	İkinci kademeyi daha dar olan üçüncüye bağlar ve onun motorunu örter.
+896wfe	İkinci kademe hidrojen tankı
+hw5yqe	Bin metreküp sıvı hidrojen alır; küçük bir yüzme havuzunu üç kez doldurmaya yeter.
+1p59bah	Hidrojenin altında yassı, geniş bir tank; aralarında yine tek bir ortak duvar var. Bu, birkaç ton kazandırdı ve roketi kısalttı.
+2gvnnd	İkinci kademe motorları
+1qsac8b	Beş hidrojen motoru, birlikte yaklaşık 4.400 kN. Altı dakika kadar yanarlardı.
+158k59e	Alt ara bölme
+r9o7g0	Birinci ve ikinci kademe arasında bir halka. Motorlara çarpmasın diye birinci kademeden biraz sonra, tek başına düşerdi.
+19j8ucg	Yaklaşık 1.200 metreküp sıvı oksijenle roketin en büyük tankı. İki buçuk dakikada boşalırdı.
+lr7nd7	Tanklar arası duvar
+1xhip43	İki ayrı tank arasında, nervürlü metalden bir halka. Nervürler, ince duvarın üstteki ağırlık altında bükülmesini önler.
+lv4ge	Yaklaşık 800 metreküp gazyağı. Gazyağı az yer kaplar; bu da ilk ve en ağır kademeye uyar.
+18yv8us	Oksijen boruları
+1woykyg	Her motora bir tane olmak üzere, yakıt tankının içinden dümdüz geçen beş boru.
+1j8zm7w	Duvarın iç tarafında, sıvıyı sakinleştiren halkalar; sıvı böylece bir yandan öbür yana sallanmaz.
+1hi4ps9	Boş kademenin en ağır parçası. Beş motorun itişini tankın duvarına yayardı.
+gm8mv9	Beş F-1 motoru, birlikte yaklaşık 34.000 kN. Ortadaki sabitti; dıştaki dördü roketi yönlendirmek için dönebilirdi.
+bennfv	Kanatçıklar
+avm07m	Roketin havada düz gitmesine yardım eden dört küçük kanatçık. Motorlar dursaydı, mürettebata kaçmak için biraz daha zaman kazandıracaklardı.
+1e98nkt	Motor kaplamaları
+1vfy59q	Havayı dıştaki motorların çevresinden geçiren pürüzsüz koniler.
+1h3x08l	Soyuz
+xllldu	Sovyetler Birliği ve Rusya, 1966’dan beri
+8aqwtp	Hiçbir roket ailesi bu kadar çok uçmadı. Soyuz, 1957’de Sputnik’i fırlatan roketten doğdu ve bugün hâlâ uzay istasyonuna insan taşıyor. Çizim onu mürettebatla uçtuğu haliyle gösteriyor.
+m8jw8x	yan roketlerle 10,3 m
+1qbkydv	yaklaşık 7 t
+8jtg3s	3; ilki dört yan roket
+k9b2kr	Bir şey ters giderse kabini çekip uzaklaştıran, tepedeki küçük roket. 1983’teki mürettebat hayatını ona borçlu.
+1d973f8	Uzay aracını rüzgârdan koruyan bir kabuk. Hava yeterince seyrelince ikiye ayrılıp düşer.
+gd7iv6	Yörünge modülü
+hs1932	Mürettebat için yörüngede fazladan bir oda. İnişten önce bırakılır ve havada yanıp yok olur.
+2hhbdn	İniş modülü
+1sshoy7	Kalkışta ve inişte üç kişi burada sıkışık oturur. Yere geri dönen tek parça budur.
+1ldoqf7	Uzay aracının motorunu, yakıtını ve güneş panellerini taşır. Paneller fırlatma sırasında katlı kalır.
+kl4ax5	Katlı ızgara kanatçıklar
+1vdu9al	Yassı katlanmış dört kafes kanatçık. Yalnızca acil durumda açılır ve çekilen kabini dengede tutarlar.
+1npnutz	Üçüncü kademe gazyağı tankı
+eszuke	Burada gazyağı oksijenin üstünde durur; alttaki kademelerde ise tam tersi.
+geo37r	Yörüngeye uçuşun son dört dakikası için sıvı oksijen.
+12f8sy7	Dört odalı tek motor. Kalkıştan neredeyse dokuz dakika sonra uzay aracını yörünge hızına ulaştırır.
+ll14cr	Açık kafes
+1a4k06t	Üçüncü kademe, motorunu daha bağlıyken çalıştırır. Sıcak gaz bu kafesin aralıklarından kaçar.
+cod8ma	Merkez oksijen tankı
+19ipq81	Merkez kademenin en geniş yeri. Dört yan roketin üst uçları, bunun altındaki daha dar bölüme yaslanır.
+p6jau4	Merkez gazyağı tankı
+wl6n3o	Merkez kademenin alttaki dar bölümü; dört yan roket bunun çevresindedir.
+1qtkco0	Merkez motoru
+13gj2gx	Yerde yan roketlerle birlikte çalışmaya başlar, ama onlardan iki kattan uzun yanar: neredeyse beş dakika.
+borqfs	Yan roketler
+1fawoeh	Her biri 19,6 m uzunluğunda dört yan roket. Yaklaşık iki dakika yanarlar. Birlikte ayrılırken gökyüzüne bir haç çizerler.
+daxmuz	Yan roketin oksijen tankı
+1k5lpfx	Yan roketin dar, sivri ucunu doldurur.
+1cs5ezx	Yan roketin gazyağı tankı
+1mzgv9z	Yan roketin geniş alt bölümünü doldurur.
+3hodnj	Yan roketin motoru
+2i62fu	Tek pompa dört odayı besler. 1950’lerde çok büyük tek bir oda fazla düzensiz yanıyordu; çözüm dört küçük oda oldu.
+52xgdd	Yönlendirme odaları
+1ld3y7g	Dönebilen on iki küçük yanma odası. Yirmi büyük oda sabit dururken roketi bunlar yönlendirir.
+1cgr0af	Yan roket kanatçıkları
+1s95dln	Her yan rokette, hava varken yönlendirmeye yardım eden küçük bir kanatçık.
+1a2667r	Üst bağlantı
+1hfnuje	Her yan roketin ucu merkezdeki bir yuvaya oturur ve roketi oradan yukarı iter. Yan roket itmeyi bırakınca yuvadan kayıp çıkar.
+5d8o4x	Barut ve fikirler
+1ipyo3f	Sıvı yakıt
+dz8o0k	Uzay yarışı
+6znzog	Daha çok ülke ve uzayda bir ev
+xmh7p1	2000’den beri
+t88a0x	Goddard’ın roketi 3 m, V-2 14 m, Sputnik’in roketi 30 m, Soyuz 49,5 m, bizim roketimiz 57 m, Pisa Kulesi 56 m, Uzay Mekiği 56 m, Artemis II 98 m, Saturn V 111 m. İnsanın boyu 1,75 m.
+181c9xh	Bunlardan hangisi en önce oldu?
+f4xaex	Ateş okları
+pdqynn	Çinli askerler bir Moğol ordusuna, üzerine barut dolu bir tüp bağlanmış oklar attı. Bildiğimiz ilk roketlerden bazıları bunlar. Gaz arkadan hızla çıkıp oku ileri itiyordu; o günden beri her rokette olduğu gibi.
+eevmcm	16. yüzyıl
+7zjoef	Kâğıt üzerinde kademeli roketler
+k2iqqo	Conrad Haas, bugünkü Romanya’da bulunan Transilvanya’da bir ordunun silahlarından sorumluydu. Art arda dizilmiş birkaç kademeli roketler çizip anlattı. Kitabı ancak 1961’de yeniden bulundu.
+4yuxs5	Lagâri Hasan’ın uçuşu
+x82i2l	Gezgin Evliya Çelebi, Lagâri Hasan Çelebi’nin İstanbul’da barutlu bir roketle Boğaz’ın üzerinde yükseldiğini ve sağ salim denize indiğini yazar.
+jeailt	Bir efsane: bunu yalnızca bu yazar anlatır ve kimse kanıt bulamadı.
+1xevw52	1780’ler
+nu0c7n	Mysore’un demir roketleri
+1e2l8uw	Hindistan’ın güneyindeki Mysore’un ordusu, gövdesi kâğıt yerine demirden olan roketler yaptı. Demir daha yüksek basınca dayanır; bu yüzden daha uzağa uçtular. İngilizler bazılarını ülkelerine götürdü ve William Congreve bunlardan kendi roketlerini geliştirdi.
+vxlrsi	Bir öğretmen uzaya nasıl çıkılacağını hesaplıyor
+hxjyje	Rusya’da bir öğretmen olan Konstantin Tsiolkovski, bir roketin ne kadar hızlanabileceğini bir formülle gösterdi. Sıvı yakıtların roketi baruttan daha uzağa götüreceğini de gördü. Roket mühendisleri formülünü bugün de her gün kullanıyor.
+1mqj6li	Sıvı yakıtlı ilk roket
+azwyd8	Robert Goddard 16 Mart 1926’da Amerika Birleşik Devletleri’ndeki Auburn’de, bir çiftlikte küçük bir roket fırlattı. Benzini sıvı oksijenle yakan roket iki buçuk saniye uçtu ve 56 m uzağa düştü. Motor en üstteydi; Goddard bunun roketi dengede tutacağını umuyordu.
+1p6kb15	V-2: uzaya ulaşan bir silah
+a0gcqy	Haziran 1944’te bir V-2, bir denemede yaklaşık 175 km’ye yükseldi; insan yapımı hiçbir şey daha önce bu kadar yükselmemişti. Nazi Almanyası Eylül’den itibaren onu Londra’ya, Anvers’e ve başka şehirlere attı; binlerce insan öldü. Mittelbau-Dora toplama kampının tutsakları onu tünellerde yapmak zorunda bırakıldı. O kampta yaklaşık 20.000 insan öldü.
+ajauah	Sputnik, ilk uydu
+bacuw2	Sovyetler Birliği 4 Ekim 1957’de 58 cm çapında ve 84 kg ağırlığında bir küreyi yörüngeye yerleştirdi. Dünyanın her yerindeki amatör radyocular sinyalini duyabildi. Bugünkü Soyuz, onu taşıyan rokete hâlâ çok benziyor.
+18m3hxd	Layka
+13ds7th	Sputnik’ten bir ay sonra Layka adlı bir köpek, yörüngeye çıkan ilk hayvan oldu. Onu geri getirmenin bir yolu yoktu ve uzayda öldü. Uçuşu, bir canlının kalkışa ve ağırlıksızlığa dayanabileceğini gösterdi.
+1g9xzmg	Uzaydaki ilk insan
+1ourq3s	Yuri Gagarin 12 Nisan 1961’de iki saatten kısa sürede Dünya’nın çevresini bir kez dolandı. İniş için 7 km yükseklikte kapsülünden ayrıldı ve kendi paraşütüyle yere indi.
+5q0fhx	Uzaydaki ilk kadın
+e2uyrx	Valentina Tereşkova Haziran 1963’te, neredeyse üç günde, tek başına Dünya’nın çevresini 48 kez dolandı. İkinci bir kadının uzaya gitmesi için 19 yıl geçti.
+1ooeikp	İlk uzay yürüyüşü
+4cqrx6	Aleksey Leonov 18 Mart 1965’te uzay aracının dışında yaklaşık 12 dakika süzüldü. Boşlukta giysisi şişti; içeri girebilmek için içindeki havanın bir kısmını boşaltması gerekti.
+1oh6w52	Fransa kendi uydusunu fırlatıyor
+1l35rjz	Diamant roketi 26 Kasım 1965’te Astérix uydusunu Cezayir’deki bir çölden yörüngeye taşıdı. Fransa, Sovyetler Birliği ve Amerika Birleşik Devletleri’nden sonra bunu tek başına yapabilen üçüncü ülke oldu.
+11onlfi	Zor bir yıl
+17z5vs9	Ocak ayında, yerdeki bir deneme sırasında Apollo 1’in kabininde çıkan yangında üç astronot öldü. Nisan ayında Soyuz 1’in paraşütü düzgün açılmayınca Vladimir Komarov öldü. Yangından sonra Apollo’ya çabuk açılan bir kapak takıldı ve yanabilecek malzemeler çok azaltıldı.
+jntneh	Ay’da insanlar
+1532mxl	20 Temmuz 1969’da Neil Armstrong ve Buzz Aldrin Ay’a indi; Michael Collins ise üstlerinde dolanıyordu. Onları oraya bir Saturn V götürmüştü. 1972’nin sonuna kadar 12 insan Ay’da yürüdü.
+ii54yg	Japonya ve Çin’in ilk uyduları
+1bwkbe5	Japonya, başarısız dört denemeden sonra 11 Şubat 1970’te Ohsumi uydusunu yörüngeye yerleştirdi. Çin 24 Nisan’da Dong Fang Hong 1 ile onu izledi. Artık beş ülke kendi başına uydu fırlatabiliyordu.
+10u5sp0	İlk uzay istasyonu
+1wtx9xh	Sovyetler Birliği 19 Nisan 1971’de Salyut 1 uzay istasyonunu fırlattı. Üç kozmonot orada üç hafta yaşadı. Dönüş yolunda bir vana fazla erken açıldı, kabinin havası kaçtı ve üçü de öldü. O günden beri mürettebatlar kalkışta ve inişte basınçlı giysi giyiyor.
+ki6iku	Avrupa’nın kendi roketi
+7chbi2	İlk Ariane 24 Aralık 1979’da Fransız Guyanası’ndaki Kourou’dan uçtu. Burası ekvatora yakındır. Dönen Dünya bir rokete en çok bedava hızı orada verir.
+1ec3qlb	Hindistan yörüngeye ulaşıyor
+moggn1	SLV-3, ilk uçuşunun başarısızlığından bir yıl sonra, 18 Temmuz 1980’de bir Hint uydusunu yörüngeye taşıdı. 22 m yüksekliğinde, 17 t ağırlığında, katı yakıtlı dört kademesi olan küçük bir roketti.
+j0tdt7	Uçak gibi inen bir uzay gemisi
+t09vv7	Uzay Mekiği ilk kez 12 Nisan 1981’de uçtu. Roket gibi kalkar, bir piste inerdi; yan roketleri denizden çıkarılıp yeniden kullanılırdı. 135 kez uçtu.
+18zls5g	Challenger
+116ve8n	28 Ocak 1986’da Challenger mekiği kalkıştan 73 saniye sonra parçalandı ve yedi kişi öldü. Yan roketteki kauçuk bir conta soğukta sertleşmiş, sıcak gazı kaçırmıştı. Mühendisler bir önceki akşam uyarmıştı. Bağlantı yeniden tasarlandı; bir kalkışı kimin durdurabileceğine dair kurallar da değişti.
+95rwag	Uzayda bir ev
+glr08b	Bir Rus roketi 20 Kasım 1998’de Uluslararası Uzay İstasyonu’nun ilk parçasını fırlattı. Onu birçok ülke parça parça birlikte kurdu. Kasım 2000’den beri içinde hep insan var.
+ac4v7x	Columbia
+qar4jn	1 Şubat 2003’te Columbia mekiği dönüş yolunda parçalandı ve yedi kişi öldü. Kalkışta bir köpük parçası kanada çarpmış ve ısı kalkanına zarar vermişti. Sonraki uçuşlarda ısı kalkanı yörüngede denetlendi.
+195nfis	Çin uzaya insan gönderiyor
+rwzmhp	Yang Liwei 15 Ekim 2003’te Shenzhou 5 ile Dünya’nın çevresini 14 kez dolandı. Çin, insanları kendi başına uzaya gönderen üçüncü ülke oldu.
+ug78dw	Bir ilk kademe geri dönüyor
+rbikle	21 Aralık 2015’te bir Falcon 9’un ilk kademesi, uyduların yörüngeye taşınmasına yardım ettikten sonra yere dik olarak indi. O güne kadar neredeyse her ilk kademe yalnızca bir kez kullanılıyordu. Bu sitedeki roket de aynı şekilde geri döner.
+gm3dn7	Hindistan Ay’ın güney kutbu yakınına iniyor
+90pivs	Chandrayaan-3 23 Ağustos 2023’te Ay’a indi; daha önce hiçbir araç Ay’ın güney kutbuna bu kadar yakın inmemişti. Hindistan orada yumuşak iniş yapan dördüncü ülke oldu.
+i95yru	Türkiye’nin ilk astronotu
+xdvubh	Alper Gezeravcı Ocak 2024’te, Türkiye’den uzaya çıkan ilk insan olarak Uluslararası Uzay İstasyonu’na uçtu. Mürettebat 9 Şubat’ta Dünya’ya döndü.
+95d870	Yeniden Ay’ın çevresinde
+abzmni	Nisan 2026’da dört kişi Artemis II ile Ay’ın çevresinden dolaştı. 1972’den beri kimse bu kadar uzağa gitmemişti. Ay’a inmediler; uzay aracını sonraki uçuşlar için denediler ve 10 Nisan’da döndüler.
+r5c4iy	Aralık 2026’da yazıldı.
+1i84mn4	İnsan
+6fxt8a	Goddard, 1926
+ra68v1	Sputnik, 1957
+1564ijn	Bizim roketimiz
+192teli	Pisa Kulesi
+1gr4j7c	Uzay Mekiği
+151wng0	Artemis II, 2026
+19eclud	Δv = u · ln (m₀ / m₁)
+11jifb	Üçüncü kademe ve uzay aracı
+apc95i	Birinci ve ikinci kademe
+16vgigv	Sıvı hidrojen
+1ianmov	Bir motor 3,7 m geniş
+dl0das	Üçüncü kademe
+cns3vl	Uzay aracı
+pyd126	Merkez
+um30m7	Alkol ve su
+14uhv5r	14 m
+dg8uy3	245 kN
+efwnq4	1
+ln8cvq	1,6 km/s
+1vapa69	111 m
+1e0t2bi	10,1 m
+gq8yrb	34.000 kN
+ezvv42	3
+58ew40	49,5 m
+uxrmzz	310 t
+molp6y	4.150 kN
+awitnr	1966
+njdkpj	25 m
+q48d1z	50 m
+wrmm9u	75 m
+h8d5nf	100 m

@@ -77,7 +77,7 @@ def plain(lang, d):
          + '</nav></header>',
          '<main><h1>' + e(s["title"].split(" — ")[0]) + '</h1><p class="rk-s-lead">' + e(s["desc"]) + '</p>',
          '<div class="rk-s-more"><p>' + e(s["lead"]) + '</p><noscript><p><strong>' + e(s["noJs"]) + '</strong></p></noscript>',
-         '<nav class="rk-s-toc"><a href="#rk-rockets">' + e(h["rockets"]) + '</a> · <a href="#rk-learn">' + e(h["learn"]) + '</a> · <a href="#rk-gloss">'
+         '<nav class="rk-s-toc"><a href="#rk-rockets">' + e(h["rockets"]) + '</a> · <a href="#rk-learn">' + e(h["learn"]) + '</a> · <a href="#rk-history">' + e(h["history"]) + '</a> · <a href="#rk-gloss">'
          + e(h["gloss"]) + '</a></nav>',
          '<section id="rk-rockets"><h2>' + e(h["rockets"]) + '</h2>']
     for sh in d["rockets"]:
@@ -87,6 +87,9 @@ def plain(lang, d):
     for les in d["lessons"]:
         o.append(f'<article><h3><a href="#learn/{e(les["id"])}">{e(les["title"])}</a></h3><ol>'
                  + "".join(f'<li><strong>{e(a)}.</strong> {e(b)}</li>' for a, b in les["steps"]) + '</ol></article>')
+    o.append('</section><section id="rk-history"><h2>' + e(h["history"]) + '</h2>')
+    for m in d["history"]:
+        o.append(f'<article><h3><a href="#history/{e(m["id"])}">{e(m["year"])}: {e(m["title"])}</a></h3><p>{e(m["text"])}</p></article>')
     o.append('</section><section id="rk-gloss"><h2>' + e(h["gloss"]) + '</h2><dl>')
     for g in d["gloss"]:
         o.append(f'<dt><a href="#glossary/{e(g["id"])}">{e(g["term"])}</a></dt><dd>{e(g["def"])}</dd>')

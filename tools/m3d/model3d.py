@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'drawings'))
 from kit import ROOT, install  # noqa: E402
 
-FAMILIES = ['rockets']
+FAMILIES = ['rockets', 'classics']
 OUT = os.path.join(ROOT, 'models')
 os.makedirs(OUT, exist_ok=True)
 files = {}

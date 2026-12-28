@@ -202,6 +202,13 @@ Each one ends with something you can look at, and stops for your "Ship it".
 - **Estimates of ours:** tank weights follow the volume; steel tanks 1.4 times and carbon fibre 0.7 times as heavy as aluminium; engines lift 150 times their weight; the fuel is shared between stages in a fixed way. The page says that these are estimates.
 - **For session 6 ("Fly it"):** the best tip-over depends on the design: about 4° at 1.3 times the weight, 7° at 1.45, 14° at 1.6, 23° at 1.8. The green mark is fixed at 7°, so it must adapt. The launch knows only two stages; one and three must be added.
 
+**Session 4 was built on 28 December 2026:** the History page (28 moments, and ten objects to one scale), V-2, Saturn V and Soyuz in 2D and 3D, and a rocket chooser. First visit 138 kB; each rocket 6 to 9 kB, the history pictures 12 kB, the three 3D models together 6 kB (9,200 to 22,600 triangles).
+- **Quiz:** each round now has four questions on parts, four on lessons and two "Which of these came first?". Deaths and weapons are left out of that game.
+- **V-2:** its page and the history both say that it was a weapon built by prisoners; a test guards this. It has no "Stages apart", because it has one stage.
+- **Simplified:** the insides are drawn from published sizes, not from plans, and the page says so. Tank ends, pipes and engine details are roughly right.
+- **Text to renew:** the last moment (Artemis II) carries "Written in December 2026".
+- **For session 5:** the orbit lessons can link to Sputnik, Gagarin and the space station in the history.
+
 Session 1 decides the look and the method; session 2 decides whether the game is possible as described. If session 2 disappoints, the game
 becomes a side view with the same physics, and the rest of the plan stays as it is.
 
@@ -217,7 +224,16 @@ becomes a side view with the same physics, and the rest of the plan stays as it 
 | Launches in 2026 | About 303 to 307 attempts so far: [Orbit Codex](https://orbitcodex.com/tracker/launches), [Flight Atlas](https://www.flightatlas.org/history/2026/statistics) |
 | Orbit figures in this plan | Worked out in `ascent.mjs`: 7.79 km/s and 88 min at 200 km; 7.67 km/s and 92 min at 400 km |
 
-**Still to check before building:** every size and weight of a real rocket, all history dates, fuel and material values, typical losses during
+**Checked on 27 and 28 December 2026 for session 4:**
+
+| Subject | What was found |
+|---|---|
+| Saturn V | 111 m, 13 flights, 2,822 to 2,965 t at launch: [NASA table](https://www.nasa.gov/wp-content/uploads/static/history/SP-4012/vol3/table1.24.htm) |
+| Soyuz | 49.5 m, 10.3 m wide, 310 t: [ESA](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/PromISSe/Facts_about_the_Soyuz) |
+| V-2 | 14 m, 12.5 to 13 t: [designation-systems.net](https://www.designation-systems.net/dusrm/app4/v-2.html). More people died making it than by its use: [Smithsonian](https://airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor), [USHMM](https://encyclopedia.ushmm.org/content/en/article/dora-mittelbau-overview) |
+| History dates | Each moment on the page names its own source. Dates of landings and launches are local where sources give two (Falcon 9: 21 December 2015, in UTC the 22nd) |
+
+**Still to check before building:** sizes and weights of later rockets, fuel and material values, typical losses during
 a launch, and Turkish space terms (find an official word list, as DHMİ's was for aircraft).
 
 ## 10. Checks

@@ -10,6 +10,7 @@ ec049h	Explore the rocket
 o3cv2k	Start with the first lesson
 rccxzi	Build your own rocket
 ibtt44	Loading the drawing…
+c653le	Rockets
 wiwy1x	Drawing
 17718	Swipe the drawing sideways to see all of it.
 yun67s	3D model of the rocket. Drag to turn it.
@@ -25,6 +26,14 @@ icvydn	Peel away
 1t5jxvs	Previous
 1padbm0	Next
 1prywzy	All parts
+1sluo5h	Its place in history
+195ydw1	Sources
+8qex5z	Drawn by us from published sizes, and simplified inside.
+yugfpb	History
+1l354tc	From fire arrows to flights around the Moon: how people learned to build rockets, what they used them for, and what went wrong.
+19pexuf	All to one scale
+5ym48l	Periods
+bxc6wh	Sources:
 1lrzbkg	How it works
 54d9i6	Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.
 1kfsuk6	Rocket builder
@@ -40,7 +49,6 @@ r6dpky	It uses the same formulas as the lessons and our own rocket. All engines 
 uam7z6	The rocket equation
 odh7wd	Why rockets have stages
 17deoam	Why the nozzle has that shape
-195ydw1	Sources
 1udyd6x	National Space Society: Liquid fuels compared
 21iemf	NASA: Tests of a tank of carbon fibre
 cocq5o	Check yourself
@@ -108,6 +116,8 @@ c5evdd	First stage: from {a} t to {b} t gives {v} km/s
 1iuct1j	The drawing could not be loaded. Check your connection and reload the page.
 1dtx3x9	Being made
 n6hn1l	Open
+xw5yf2	Look inside: {x}
+e3alj	Lesson: {x}
 1ss9mdg	Not visible in this drawing. See: {views}.
 dikzww	Put together
 14mysx4	Spread apart
@@ -146,11 +156,11 @@ ub9ypb	Most payload to low orbit
 1pob5wr	Play again
 30xvgf	Start
 128cw1p	{n} of {all} right.
-1msx0re	Ten questions about the parts of the rocket and the lessons.
+hmwy3m	Ten questions about the parts of the rockets, the lessons and the history.
 yjb5g9	Question {n} of {all}
 1prc8k6	It is: {x}.
 21udr4	Rocket Knowledge — how rockets work, drawn part by part
-1vvujl4	An interactive guide to rockets: explore a rocket part by part in drawings and in 3D, and learn step by step why it goes up. Free, in four languages.
+1vlky3s	An interactive guide to rockets: take four rockets apart in drawings and in 3D, learn step by step how they reach space, and read their history. Free, in four languages.
 cegybp	Parts
 clteou	The drawings, lessons and 3D model need JavaScript. The texts are below.
 # builder
@@ -188,16 +198,13 @@ dvi7s5	Closed
 jcn4kh	Without the skin
 g93c70	Without fuel and oxygen
 fl4l6g	Which part is this?
-c653le	Rockets
-1901nrj	One rocket, inside and out: five views with 23 parts explained.
+1z0pyxx	Four rockets, inside and out, with every part explained.
 6656rv	Lessons with moving pictures, questions and sources.
-yugfpb	History
 1ngmbqj	From fire arrows to today, with rockets drawn to one scale.
 n2y3bk	Let's go to space!
 1iauin	Launch our rocket and fly it to orbit yourself.
 ih7jga	The words of rockets in plain language.
-1afik20	Ten questions about parts and lessons.
-vy4b1e	This part is being made. It will tell the story of rockets from fire arrows to today, with the good and the bad, and with rockets drawn to one scale.
+1edltuw	Ten questions about parts, lessons and history.
 gucwyh	This part is being made. You will launch the rocket of this site, drop the first stage and fly to orbit yourself.
 # rocket reusable
 11tzz4s	Reusable rocket
@@ -260,6 +267,145 @@ gpskjm	Cable duct
 1ht7f34	A cover along the outside for cables and thin pipes. There is no room for them inside, because the tanks fill the whole width.
 bp77gv	Slosh rings
 yf08e6	Rings on the inside of the tank wall that calm the liquid. Without them it could swing from side to side and push the rocket off course.
+# rocket v2
+1eapml6	V-2
+13gi1s8	Germany, 1944
+ksuf23	The first large rocket with liquid fuel, and the first object made by people to reach space, in a test in June 1944. It was also a weapon of Nazi Germany. Prisoners of a concentration camp were forced to build it, and more people died making it than were killed by it.
+14uhv5r	14 m
+bcqv74	1.65 m, 3.6 m with fins
+fobulo	12.5 to 13 t
+dg8uy3	245 kN
+efwnq4	1
+xs0ge8	Alcohol and liquid oxygen
+1oidjzc	Highest speed
+ln8cvq	1.6 km/s
+1ybc5u1	First successful flight
+1pt7zfq	3 October 1942
+ok5grn	Warhead
+1kvuuzv	Almost a tonne of explosives. This is what the rocket was built for: it was a weapon, fired at cities.
+1q7jcpq	Control compartment
+109ntl0	Held spinning gyroscopes, which keep pointing the same way. They noticed when the rocket began to lean, and steering corrected it. Every large rocket since then has needed something like this.
+keh2ob	Alcohol tank
+1dl7fil	The fuel was alcohol mixed with water. The water made the fire less hot, so that the engine could survive it.
+1gqd6nt	Liquid oxygen tank
+11zfbsa	Oxygen, kept liquid at about −183 °C. Because the rocket carries its own oxygen, the engine also works above the air.
+1admhrh	Outer skin
+6npwa8	A shell of thin steel over a frame. The tanks hung inside it. Later rockets saved much weight by letting the tank wall itself be the outside.
+1gpgd4r	Fuel pipe
+1aahc3k	Brought the alcohol from the upper tank, straight through the oxygen tank, down to the pump.
+lvejsp	Turbopump
+uthphp	Two pumps turned by one steam turbine. In about a minute they moved almost 9 tonnes of alcohol and oxygen. A pump like this is still the heart of most large rocket engines.
+ozcb88	Combustion chamber
+14c671w	Here alcohol and oxygen burned at more than 2,500 °C. It was the first large liquid-fuel rocket engine in the world, with a thrust of 25 tonnes.
+1nrkuqb	Cooled wall
+11go4cd	The engine had a double wall. The alcohol flowed through the gap first and carried heat away, and only then was it burned. Engines still use this idea.
+1phr918	Turned the hot gas into a fast jet. After about a minute the engine stopped, and the rocket flew on like a thrown stone.
+o33gdr	Tail fins
+9w4z04	Four fins kept the nose pointing forwards in the air, like the feathers of an arrow. Without air they do nothing.
+bh2j58	Rudders on the fins
+7dgaq2	Small flaps at the tips of the fins. They only help when air flows past fast enough.
+10r8j51	Jet vanes
+xi6gkv	Four small vanes of graphite, right in the hot jet. They turned the jet a little, and so steered the rocket when it was still too slow for its fins. Today the whole engine is usually turned instead.
+# rocket saturn
+osqukc	Saturn V
+gpaf4e	United States, 1967 to 1973
+160tbkl	The rocket that took people to the Moon. It flew 13 times. Nine of those flights carried astronauts to the Moon, and all of them came home.
+1vapa69	111 m
+1e0t2bi	10.1 m
+pv5qur	about 2,900 t
+gq8yrb	34,000 kN
+1828ag6	Payload to the Moon
+1qft4ft	about 45 t
+ezvv42	3
+1rbwaiv	Kerosene, higher up hydrogen, with liquid oxygen
+1pxd9wp	First flight
+11deztv	9 November 1967
+1rkra2v	Escape tower
+u8zb2z	A small rocket of its own. In an emergency it would have pulled the cabin with the crew away from the big one. It was never needed, and was dropped soon after the second stage had started.
+1x064ua	Command module
+1pno9np	The cabin for three astronauts, and the only part of the whole rocket that came back to Earth.
+12yxzwk	Service module
+yb89s6	Carried air, water, electricity and an engine for the flight to the Moon and back.
+15lymuu	Moon lander
+wvo6so	Folded away behind the panels of the adapter. Two of the three astronauts landed with it. It never flew in air, so it did not need a smooth shape.
+7h27g4	Adapter
+war0dz	A cone that joined the wide rocket to the narrower spacecraft and protected the Moon lander. On the way to the Moon its four panels were thrown off.
+1h93lsu	Instrument unit
+yydnhp	A ring less than 1 m high with the computer and the gyroscopes that steered the whole rocket.
+t8soyl	Third-stage hydrogen tank
+1oq0b2m	Liquid hydrogen at about −253 °C. It gives the fastest gas, but it is so light that it needs a large tank.
+hojuq5	Third-stage oxygen tank
+1xdysqb	It shares one insulated wall with the hydrogen tank above it. Oxygen is about 70 degrees warmer than hydrogen, and yet it is −183 °C.
+1rzjfst	Third-stage engine
+1timbjm	One engine that ran twice: first to reach an orbit around the Earth, and then, some hours later, to leave for the Moon.
+1goliep	Upper interstage
+138747n	Joins the second stage to the narrower third one and covers its engine.
+896wfe	Second-stage hydrogen tank
+hw5yqe	Holds a thousand cubic metres of liquid hydrogen, enough to fill a small swimming pool three times over.
+1p59bah	A flat, wide tank under the hydrogen, again with one shared wall between them. That saved several tonnes and made the rocket shorter.
+2gvnnd	Second-stage engines
+1qsac8b	Five hydrogen engines, together about 4,400 kN. They burned for about six minutes.
+158k59e	Lower interstage
+r9o7g0	A ring between the first and the second stage. It dropped away by itself, a little later than the first stage, so that it could not hit the engines.
+19j8ucg	The largest tank of the rocket, with about 1,200 cubic metres of liquid oxygen. It was emptied in two and a half minutes.
+lr7nd7	Wall between the tanks
+1xhip43	A ring of ribbed metal between two separate tanks. The ribs keep the thin wall from buckling under the weight above.
+lv4ge	About 800 cubic metres of kerosene. Kerosene takes little room, which suits the first and heaviest stage.
+18yv8us	Oxygen pipes
+1woykyg	Five pipes, one for each engine, straight through the fuel tank.
+1j8zm7w	Rings on the inside of the wall that calm the liquid, so that it does not swing from side to side.
+1hi4ps9	The heaviest part of the empty stage. It spread the push of five engines over the wall of the tank.
+gm8mv9	Five F-1 engines, together about 34,000 kN. The middle one stood still, and the four outer ones could turn to steer the rocket.
+bennfv	Fins
+avm07m	Four small fins that helped to keep the rocket straight in the air. If the engines had failed, they would have given the crew a little more time to escape.
+1e98nkt	Engine covers
+1vfy59q	Smooth cones that led the air around the outer engines.
+# rocket soyuz
+1h3x08l	Soyuz
+xllldu	Soviet Union and Russia, since 1966
+8aqwtp	No other family of rockets has flown so often. Soyuz grew out of the rocket that launched Sputnik in 1957, and it still carries people to the space station. The drawing shows it as it flies with a crew.
+58ew40	49.5 m
+m8jw8x	10.3 m with boosters
+uxrmzz	310 t
+molp6y	4,150 kN
+1qbkydv	about 7 t
+8jtg3s	3, the first is four boosters
+awitnr	1966
+k9b2kr	A small rocket on top that pulls the cabin away when something goes wrong. The crew of 1983 owed their lives to it.
+1d973f8	A shell around the spacecraft that keeps the wind off. Once the air is thin enough, it splits in two and falls away.
+gd7iv6	Orbital module
+hs1932	An extra room for the crew in orbit. It is thrown away before landing and burns up in the air.
+2hhbdn	Descent module
+1sshoy7	Three people sit here, close together, during launch and landing. It is the only part that comes back to the ground.
+1ldoqf7	Carries the engine, the fuel and the solar panels of the spacecraft. The panels stay folded during launch.
+kl4ax5	Folded grid fins
+1vdu9al	Four lattice fins, folded flat. They open only in an emergency, to keep the cabin steady while it is pulled away.
+1npnutz	Third-stage kerosene tank
+eszuke	The kerosene sits above the oxygen here, the other way round from the stages below.
+geo37r	Liquid oxygen for the last four minutes of the flight to orbit.
+12f8sy7	One engine with four chambers. It brings the spacecraft to orbit speed, almost nine minutes after launch.
+ll14cr	Open lattice
+1a4k06t	The third stage starts its engine while it is still attached. The hot gas escapes through the gaps in this lattice.
+cod8ma	Core oxygen tank
+19ipq81	The widest part of the core. The upper ends of the four boosters lean against the narrower part below it.
+p6jau4	Core kerosene tank
+wl6n3o	The lower, narrow part of the core, with the four boosters around it.
+1qtkco0	Core engine
+13gj2gx	Starts on the ground together with the boosters, but burns more than twice as long: almost five minutes.
+borqfs	Boosters
+1fawoeh	Four boosters, each 19.6 m long. They burn for about two minutes. As they fall away together they draw a cross in the sky.
+daxmuz	Booster oxygen tank
+1k5lpfx	Fills the narrow, pointed end of the booster.
+1cs5ezx	Booster kerosene tank
+1mzgv9z	Fills the wide, lower part of the booster.
+3hodnj	Booster engine
+2i62fu	One pump feeds four chambers. In the 1950s, one very large chamber burned too unevenly, and four smaller ones were the answer.
+52xgdd	Steering chambers
+1ld3y7g	Twelve small chambers that can swivel. They steer the rocket, while the twenty large ones stand still.
+1cgr0af	Booster fins
+1s95dln	A small fin on each booster that helps with steering while there is air.
+1a2667r	Upper joint
+1hfnuje	The point of each booster rests in a socket on the core and pushes the rocket up from there. When the booster stops pushing, it slips out.
 # lesson push
 68cifn	Thrust
 2u540l	Why a rocket goes up
@@ -499,6 +645,74 @@ d4vses	whole rocket when the first stage is empty
 xmj3ie	what is left after the first stage and the nose have dropped away
 8bw5ty	the same when the second stage is empty
 117ot9i	Share of the fuel in the first stage
+# history
+5d8o4x	Gunpowder and ideas
+1ipyo3f	Liquid fuel
+dz8o0k	The race to space
+6znzog	More countries, and a home in space
+xmh7p1	Since 2000
+t88a0x	Goddard’s rocket 3 m, V-2 14 m, the rocket of Sputnik 30 m, Soyuz 49.5 m, our rocket 57 m, the Tower of Pisa 56 m, Space Shuttle 56 m, Artemis II 98 m, Saturn V 111 m. The person is 1.75 m tall.
+181c9xh	Which of these came first?
+f4xaex	Fire arrows
+pdqynn	Chinese soldiers fired arrows with a tube of gunpowder tied to them at a Mongol army. They are among the first rockets we know of. The gas rushed out at the back and pushed the arrow forward, just as in every rocket since.
+eevmcm	16th century
+7zjoef	Rockets in stages, on paper
+k2iqqo	Conrad Haas looked after the weapons of an army in Transylvania, in today’s Romania. He drew and described rockets with several stages, one behind the other. His book was only found again in 1961.
+4yuxs5	The flight of Lagâri Hasan
+x82i2l	The traveller Evliya Çelebi writes that Lagâri Hasan Çelebi rose above the Bosphorus in Istanbul on a rocket of gunpowder, and came down safely in the sea.
+jeailt	A legend: only this one writer tells it, and nobody has found proof.
+1xevw52	1780s
+nu0c7n	Iron rockets from Mysore
+1e2l8uw	The army of Mysore, in the south of India, built rockets with a case of iron instead of paper. Iron holds a higher pressure, so they flew farther. The British took some of them home, and William Congreve developed his own rockets from them.
+vxlrsi	A teacher works out how to reach space
+hxjyje	Konstantin Tsiolkovsky, a teacher in Russia, showed with a formula how fast a rocket can become. He also saw that liquid fuels would take it farther than gunpowder. Rocket engineers still use his formula every day.
+1mqj6li	The first rocket with liquid fuel
+azwyd8	On 16 March 1926 Robert Goddard launched a small rocket on a farm in Auburn, in the United States. It burned petrol with liquid oxygen, flew for two and a half seconds and landed 56 m away. The engine sat at the top, because Goddard hoped that this would keep the rocket steady.
+1p6kb15	The V-2: into space, and a weapon
+a0gcqy	In June 1944 a V-2 rose to about 175 km in a test, higher than anything people had made before. From September, Nazi Germany fired it at London, Antwerp and other cities, and thousands of people were killed. Prisoners of the concentration camp Mittelbau-Dora had to build it in tunnels. About 20,000 people died in that camp.
+ajauah	Sputnik, the first satellite
+bacuw2	On 4 October 1957 the Soviet Union brought a ball of 58 cm and 84 kg into orbit. Radio amateurs all over the world could hear its signal. Today’s Soyuz still looks much like the rocket that carried it.
+18m3hxd	Laika
+13ds7th	A month after Sputnik, a dog named Laika became the first animal in orbit. There was no way to bring her back, and she died in space. Her flight showed that a living being can survive a launch and weightlessness.
+1g9xzmg	The first person in space
+1ourq3s	On 12 April 1961 Yuri Gagarin flew once around the Earth, in less than two hours. For the landing he left his capsule at a height of 7 km and came down under his own parachute.
+5q0fhx	The first woman in space
+e2uyrx	In June 1963 Valentina Tereshkova flew alone around the Earth 48 times, in almost three days. It took 19 years before a second woman went to space.
+1ooeikp	The first spacewalk
+4cqrx6	On 18 March 1965 Alexei Leonov floated outside the spacecraft for about 12 minutes. In the vacuum his suit swelled up, and he had to let some air out of it to get back in.
+1oh6w52	France launches its own satellite
+1l35rjz	On 26 November 1965 the rocket Diamant brought the satellite Astérix into orbit, from a desert in Algeria. France was the third country that could do this by itself, after the Soviet Union and the United States.
+11onlfi	A hard year
+17z5vs9	In January three astronauts died in a fire in the cabin of Apollo 1, during a test on the ground. In April Vladimir Komarov died when the parachute of Soyuz 1 did not open properly. After the fire, Apollo got a hatch that opens quickly, and far less material that can burn.
+jntneh	People on the Moon
+1532mxl	On 20 July 1969 Neil Armstrong and Buzz Aldrin landed on the Moon, while Michael Collins circled above them. A Saturn V had taken them there. By the end of 1972, 12 people had walked on the Moon.
+ii54yg	First satellites of Japan and China
+1bwkbe5	On 11 February 1970 Japan brought its satellite Ohsumi into orbit, after four attempts that had failed. China followed on 24 April with Dong Fang Hong 1. Now five countries could launch satellites by themselves.
+10u5sp0	The first space station
+1wtx9xh	The Soviet Union launched the space station Salyut 1 on 19 April 1971. Three cosmonauts lived in it for three weeks. On the way home a valve opened too early, the air escaped from their cabin, and all three died. Since then crews wear pressure suits during launch and landing.
+ki6iku	Europe gets its own rocket
+7chbi2	On 24 December 1979 the first Ariane flew from Kourou, in French Guiana. The place lies close to the equator. There the turning Earth gives a rocket the most speed for free.
+1ec3qlb	India reaches orbit
+moggn1	On 18 July 1980 the SLV-3 brought an Indian satellite into orbit, a year after its first flight had failed. It was a small rocket, 22 m high and 17 t in weight, with four stages of solid fuel.
+j0tdt7	A spaceship that lands like a plane
+t09vv7	The Space Shuttle first flew on 12 April 1981. It took off like a rocket and landed on a runway, and its boosters were fished out of the sea and used again. It flew 135 times.
+18zls5g	Challenger
+116ve8n	On 28 January 1986 the shuttle Challenger broke apart 73 seconds after launch, and seven people died. A rubber seal in a booster had become stiff in the cold and let hot gas through. Engineers had warned of this the evening before. The joint was made anew, and so were the rules about who may stop a launch.
+95rwag	A home in space
+glr08b	On 20 November 1998 a Russian rocket launched the first part of the International Space Station. Many countries built it together, piece by piece. Since November 2000 there have always been people on board.
+ac4v7x	Columbia
+qar4jn	On 1 February 2003 the shuttle Columbia broke up on its way home, and seven people died. During launch a piece of foam had hit the wing and damaged its heat shield. On later flights the heat shield was checked in orbit.
+195nfis	China sends a person to space
+rwzmhp	On 15 October 2003 Yang Liwei flew around the Earth 14 times with Shenzhou 5. China was the third country to send people to space by itself.
+ug78dw	A first stage comes back
+rbikle	On 21 December 2015 the first stage of a Falcon 9 landed upright on the ground, after it had helped to bring satellites into orbit. Before that, almost every first stage was used only once. The rocket on this site comes back in the same way.
+gm3dn7	India lands near the south pole of the Moon
+90pivs	On 23 August 2023 Chandrayaan-3 landed on the Moon, nearer to its south pole than any lander before it. India was the fourth country to land there softly.
+i95yru	The first astronaut of Türkiye
+xdvubh	In January 2024 Alper Gezeravcı flew to the International Space Station, as the first person from Türkiye in space. On 9 February the crew came back to Earth.
+95d870	Around the Moon again
+abzmni	In April 2026 four people flew around the Moon with Artemis II. Nobody had travelled so far since 1972. They did not land, but tested the spacecraft for later flights, and came back on 10 April.
+r5c4iy	Written in December 2026.
 # glossary
 e7bk5a	The push of an engine. It is measured in newtons.
 16i5exl	Weight
@@ -508,7 +722,6 @@ bw3y51	The unit of force. The weight of a small apple is about 1 N. A kilonewton
 12wpcay	The bell at the end of an engine. In it, hot gas spreads out and gains speed.
 t05ppz	Throat
 1kt9jxn	The narrowest place between the combustion chamber and the bell of the nozzle.
-ozcb88	Combustion chamber
 144m5ks	The part of the engine where fuel and oxygen burn.
 3lc9i8	Propellant
 3ixkqy	Everything a rocket burns and throws out: the fuel and the oxygen together.
@@ -534,7 +747,6 @@ o2gse1	What the rocket carries to space, such as a satellite.
 dyalcz	The place a rocket takes off from.
 i2gam0	Tonne (t)
 1huz707	1,000 kilograms.
-lvejsp	Turbopump
 ckftnr	The pumps of an engine together with the turbine that drives them.
 115tv5g	Turbine
 wrmox	A wheel with blades that is spun by a stream of gas.
@@ -617,6 +829,19 @@ jfgfkz	Second stage
 147fooj	What is carried furthest costs most
 yomt0f	Twice as heavy when full:
 14z1762	always the same extra speed
+# drawing history
+njdkpj	25 m
+q48d1z	50 m
+wrmm9u	75 m
+h8d5nf	100 m
+1i84mn4	Person
+6fxt8a	Goddard, 1926
+ra68v1	Sputnik, 1957
+1564ijn	Our rocket
+192teli	Tower of Pisa
+1gr4j7c	Space Shuttle
+151wng0	Artemis II, 2026
+19eclud	Δv = u · ln (m₀ / m₁)
 # drawing nozzle
 1tufrdt	Closed: it presses on all sides
 is9kc2	and goes nowhere
@@ -686,6 +911,15 @@ v70eaj	Which engines burn?
 xv2to6	Slowing down: three
 17wekym	Landing: one
 cn1rki	First stage: flies back and lands
+# drawing saturn
+11jifb	Third stage and spacecraft
+apc95i	First and second stage
+16vgigv	Liquid hydrogen
+1ianmov	One engine is 3.7 m wide
+dl0das	Third stage
+cns3vl	Spacecraft
+# drawing soyuz
+pyd126	Core
 # drawing stages
 21wyjp	Empty tanks and engines
 u05odt	22 t
@@ -711,3 +945,5 @@ lqjwsm	Beside each other
 vmkb9k	all burn from the start
 10v0t9e	The first flies back
 buix2j	and is used again
+# drawing v2
+um30m7	Alcohol and water

@@ -29,6 +29,7 @@ Do not edit the files on the right. Needs Python 3 and Node, no packages.
 - **A lesson** has steps, questions, a story, formulas, a calculator, words and sources, and each picture twice: wide (1000 × 440) and upright for phones (500 × 560).
 - **An animation** ends in the resting position, so that with reduced motion each step shows its end.
 - **A rocket** is drawn lying down, in metres above the nozzle ends, the same metres as its 3D model.
+- **A moment in the history** is one line in `HISTORY` (id, period, year shown, year for sorting, title, text, note, link, sources) and one picture in `tools/drawings/history.py`.
 - **Limits:** principles and history only. No recipes, mixing ratios or building instructions.
 
 ## Licence
