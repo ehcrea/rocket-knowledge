@@ -103,7 +103,7 @@ def plain(lang, d):
 
 PRELOAD = "\n".join(f'<link rel="preload" href="{{up}}fonts/{f}-latin.woff2" as="font" type="font/woff2" crossorigin>' for f in ("archivo", "inter"))
 # The page's scripts, in order. A weak connection may lose one: RK_GET tries again after a moment, up to four times.
-CORE = """<script>window.RK_GET=function(f){{return new Promise(function(ok,no){{var n=0;(function go(){{var s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=function(){{s.remove();if(++n<4)setTimeout(go,[400,1200,3000][n-1]);else no(new Error(f));}};document.head.appendChild(s);}})();}});}};'{files}'.split(' ').forEach(function(f){{var l=document.createElement('link');l.rel='preload';l.as='script';l.href=f;document.head.appendChild(l);}});</script>"""
+CORE = """<script>addEventListener('error', (e) => {{ const i = e.target; if (i && i.tagName === 'IMG' && !i.again) {{ i.again = 1; setTimeout(() => {{ i.src = i.src.split('?')[0] + '?again'; }}, 900); }} }}, true); window.RK_GET=function(f){{return new Promise(function(ok,no){{var n=0;(function go(){{var s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=function(){{s.remove();if(++n<4)setTimeout(go,[400,1200,3000][n-1]);else no(new Error(f));}};document.head.appendChild(s);}})();}});}};'{files}'.split(' ').forEach(function(f){{var l=document.createElement('link');l.rel='preload';l.as='script';l.href=f;document.head.appendChild(l);}});</script>"""
 START = "%s.reduce(function(p,f){return p.then(function(){return RK_GET(f);}).catch(function(e){if(!/lang\\//.test(f))throw e;});},Promise.resolve());"
 
 

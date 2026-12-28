@@ -194,9 +194,10 @@ def apart():
     S.svg(v, 340, b)
 
 
-for draw in (outside, cut, base, apart):
-    draw()
-S.publish(T, group='real', label='Falcon 9', title='Falcon 9', kicker='United States, since 2010. Flying today',
-          intro='The first rocket whose first stage came back from a flight to orbit and landed, in December 2015. Since then landing has become normal, and the same stages fly again and again.',
-          facts=[('Length', '70 m'), ('Width', '3.7 m, fairing 5.2 m'), ('Weight at launch', '549 t'), ('Thrust at launch', '7,600 kN'), ('Payload to low orbit', 'up to 22.8 t; less if the first stage lands'), ('Stages', '2, the first one lands and flies again'), ('Fuel', 'Kerosene and liquid oxygen'), ('First flight', '4 June 2010'), ('Most flights of one first stage', '37 (August 2026)')],
-          story='history/landing', sources=[['SpaceX: Falcon 9', 'https://www.spacex.com/vehicles/falcon-9/'], ['AIAA: How Falcon 9 is built', 'https://aiaa.org/vehicle-guide/vehicles/falcon/vehicle-design'], ['Wikipedia: Falcon 9', 'https://en.wikipedia.org/wiki/Falcon_9'], ['UPI: The 37th flight of one booster', 'https://www.upi.com/Top_News/US/2026/08/25/Falcon-9-booster-sets-reuse-record/7011787681645/']])
+if __name__ == '__main__':
+    for draw in (outside, cut, base, apart):
+        draw()
+    S.publish(T, group='real', label='Falcon 9', title='Falcon 9', kicker='United States, since 2010. Flying today',
+              intro='The first rocket whose first stage came back from a flight to orbit and landed, in December 2015. Since then landing has become normal, and the same stages fly again and again.',
+              facts=[('Length', '70 m'), ('Width', '3.7 m, fairing 5.2 m'), ('Weight at launch', '549 t'), ('Thrust at launch', '7,600 kN'), ('Payload to low orbit', 'up to 22.8 t; less if the first stage lands'), ('Stages', '2, the first one lands and flies again'), ('Fuel', 'Kerosene and liquid oxygen'), ('First flight', '4 June 2010'), ('Most flights of one first stage', '37 (August 2026)')],
+              story='history/landing', sources=[['SpaceX: Falcon 9', 'https://www.spacex.com/vehicles/falcon-9/'], ['AIAA: How Falcon 9 is built', 'https://aiaa.org/vehicle-guide/vehicles/falcon/vehicle-design'], ['Wikipedia: Falcon 9', 'https://en.wikipedia.org/wiki/Falcon_9'], ['UPI: The 37th flight of one booster', 'https://www.upi.com/Top_News/US/2026/08/25/Falcon-9-booster-sets-reuse-record/7011787681645/']])

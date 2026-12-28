@@ -1,4 +1,4 @@
-// The real rockets in 3D: V-2, Saturn V, Soyuz and Falcon 9, and our own crew capsule. In metres: z up from the end of the nozzles, x and y across. The same metres and part numbers as tools/drawings/*.py.
+// The real rockets in 3D: V-2, Saturn V, Soyuz, Falcon 9, Falcon Heavy and Starship, and our own crew capsule. In metres: z up from the end of the nozzles, x and y across. The same metres and part numbers as tools/drawings/*.py.
 (window.RK3D = window.RK3D || {}).classics = (K) => {
   const { yard, METAL, MATTE, steps } = K, TAU = 2 * Math.PI, EYE = 0.72, O = [0, 0, 0];
   const WHITE = '#F1EFE8', BLACK = '#2A3640', STEEL = '#A9B4BA', BRONZE = '#A98262', LOX = '#A9D3E6', FUEL = '#E3A95B', HYD = '#C9A8E8', GOLD = '#D9B25A', INK = '#16242F', ORANGE = '#E07B2A', DOME = '#C3CCD0', PANEL = '#2F5F8F';
@@ -19,8 +19,8 @@
         A(q.map(m), Object.assign({ ci: '#C9CFCF', nl: true, sm: 's' + o.n + '_' + (o.sm || pts[0][0]), cut: true, skin: true, ref: m([0, 0, (z0 + z1) / 2]), tag: facing((a + b) / 2 + turn) ? 1 : 2 }, o));
       }
     };
-    const tank = (z0, z1, r, n, co, o) => { // liquid with round ends, inside the skin
-      const h = r * 0.28; skin([[z0, 0], [z0 + h * 0.3, r * 0.7], [z0 + h, r], [z1 - h, r], [z1 - h * 0.3, r * 0.7], [z1, 0]], Object.assign({ n, co, ci: co, tag: 3, cut: false, skin: false, ref: [0, 0, (z0 + z1) / 2] }, o), null, 32); // seen from its middle, the flat ends face outward
+    const tank = (z0, z1, r, n, co, o, map) => { // liquid with round ends, inside the skin
+      const h = r * 0.28; skin([[z0, 0], [z0 + h * 0.3, r * 0.7], [z0 + h, r], [z1 - h, r], [z1 - h * 0.3, r * 0.7], [z1, 0]], Object.assign({ n, co, ci: co, tag: 3, cut: false, skin: false, ref: (map || ((p) => p))([0, 0, (z0 + z1) / 2]) }, o), map || null, 32); // seen from its middle, the flat ends face outward
     };
     const bell = (x, y, z, L, r, n, co, o) => {
       const p = (u, v) => [z + u * L, v * r];
@@ -176,6 +176,60 @@
     M.anch[1][1] = move(-Math.cos(SEAM) * 5, -Math.sin(SEAM) * 5, 25); Object.assign(M.tag, { 1: 2, 4: 3, 5: 3, 7: 2, 10: 3, 11: 3 }); return M;
   }
 
+  // Three first stages of the Falcon 9 side by side. The outer ones move aside when it is spread apart.
+  function heavy() {
+    const k = 3.25, S = shop(k, { 4: 14, 3: 16, 2: 26, 1: 28 }), { A, turned, rod, rbox, skin, tank, bell, move } = S, R = 1.83, DK = '#33424E', PA = EYE + TAU / 4, GAP = 3.92;
+    const stage = (s) => {
+      const X = Math.cos(PA) * GAP * s, Y = Math.sin(PA) * GAP * s, ex = s ? move(Math.cos(PA) * 9 * s, Math.sin(PA) * 9 * s, 0) : [0, 0, 0], here = ([x, y, z]) => [x + X, y + Y, z], q = (o) => Object.assign({ ex }, o), body = s ? 6 : 5, turn = (a) => (p) => here(spin(a)(p));
+      for (let i = 0; i < 9; i++) { const a = i / 8 * TAU, r = i < 8 ? 1.35 : 0; bell(X + r * Math.cos(a), Y + r * Math.sin(a), 0, 2.6, 0.46, 12, STEEL, { ex }); }
+      skin([[2, R], [4.1, R]], q({ n: body, co: BLACK, sm: 'a' + s }), here, 28); turned([X, Y, 0], 2, [[2.05, 0], [2.05, R - 0.04]], q({ n: body, co: '#59646B', mt: MATTE }), 28);
+      skin([[4.1, R], [41, R]], q({ n: body, co: WHITE, sm: 'b' + s }), here, 32); skin([[41, R], [47.7, R]], q({ n: body, co: DK, sm: 'c' + s }), here, 32);
+      tank(4.6, 18.4, 1.68, 11, FUEL, { ex }, here); tank(18.7, 40.5, 1.68, 10, LOX, { ex }, here);
+      if (s) skin([[47.7, R], [49, 1.72], [50.4, 1.35], [51.6, 0.8], [52.3, 0.3], [52.5, 0]], q({ n: 7, co: WHITE, sm: 'd' + s }), here, 32);
+      for (let i = 0; i < 4; i++) {
+        const P = turn(PA + (i + 0.5) / 4 * TAU), Q = turn(PA + (i + 0.5) / 4 * TAU), rows = [[1.75, 0.75, 0.5], [4, 0.66, 0.42], [11.2, 0.16, 0.12]].map(([z, w, d]) => [[R * 0.93, -w - 0.1], [R + d, 0], [R * 0.93, w + 0.1]].map(([r, t]) => P([r, t, z])));
+        for (let m = 1; m < 3; m++) for (let j = 1; j < 3; j++) A([rows[m - 1][j - 1], rows[m - 1][j], rows[m][j], rows[m][j - 1]], q({ n: 13, co: '#46525C', nl: true, ref: P([R - 1, 0, 6]) }));
+        A(rows[0], q({ n: 13, co: BLACK, ref: P([R, 0, 5]) }));
+        for (const u of steps(-0.75, 0.75, 4)) rbox([R + 0.03, u - 0.03, 44], [R + 0.26, u + 0.03, 46], 0.02, q({ n: 9, co: '#8E9CA5', mt: METAL }), '', 1, Q); for (const u of steps(44, 46, 4)) rbox([R + 0.03, -0.78, u - 0.03], [R + 0.26, 0.78, u + 0.03], 0.02, q({ n: 9, co: '#8E9CA5', mt: METAL }), '', 1, Q);
+      }
+    };
+    for (const s of [-1, 0, 1]) stage(s);
+    for (const s of [-1, 1]) for (const z of [3, 46.9]) for (const t of [-0.7, 0.7]) rbox([R - 0.1, t - 0.12, z - 0.15], [GAP - R + 0.1, t + 0.12, z + 0.15], 0.03, { n: 8, co: ORANGE, ex: move(Math.cos(PA) * 4 * s, Math.sin(PA) * 4 * s, 0) }, '', 1, spin(s > 0 ? PA : PA + Math.PI));
+    turned(O, 2, [[46.4, 0.24], [45.6, 0.6], [44.6, 1.08], [43.4, 1.4], [43.4, 1.45], [44.6, 1.14], [45.6, 0.66], [46.4, 0.3]], { n: 4, co: STEEL, mt: METAL }, 32); rod(O, 2, 46.3, 47.5, 0.42, { n: 4, co: '#8E9CA5', mt: METAL }, 18);
+    skin([[47.7, R], [56.9, R]], { n: 3, co: WHITE, sm: 'h2' }); tank(47.9, 51.4, 1.68, 3, FUEL); tank(51.7, 56.5, 1.68, 3, LOX); turned(O, 2, [[56.9, 1.4], [58.1, 0.9], [58.15, 0]], { n: 3, co: STEEL, mt: METAL }, 28);
+    for (let i = 0; i < 16; i++) { const z = 58.3 + i * 0.42; rbox([-1.6, -1.4, z], [1.6, 1.4, z + 0.28], 0.04, { n: 2, co: i % 2 ? GOLD : '#C7CFD3' }); }
+    skin([[56.9, R], [58.1, 2.6], [64, 2.6], [66, 2.5], [67.6, 2.1], [69, 1.3], [69.7, 0.6], [70, 0]], { n: 1, co: WHITE, ci: '#BFC6C8', sm: 'fair' }, null, 36);
+    const on = (s, r, z, d) => { const p = e(r, z, d); return [p[0] + Math.cos(PA) * GAP * s, p[1] + Math.sin(PA) * GAP * s, z]; };
+    return S.done({ 1: e(2.6, 65.4), 2: e(1.7, 61.5), 3: e(R, 53), 4: e(1, 44.9, 0.5), 5: e(R, 30), 6: on(1, R, 30), 7: on(1, 1.4, 50.2), 8: on(0.5, 0.4, 46.9), 9: on(1, R + 0.2, 45), 10: on(-1, R, 26), 11: on(-1, R, 12), 12: on(1, 1.5, 0.6), 13: on(-1, R + 0.4, 5) }, VIEW(k, 70, { inner: { 2: 1, 4: 1 }, loose: [2, 4], up: [0, 13 * k, 0] }));
+  }
+
+  // The lower part with its ring, and the ship. One side of the ship is covered with tiles.
+  function starship() {
+    const k = 1.835, Z = 72, up = { 11: 7 }; for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) up[n] = 17;
+    const S = shop(k, up), { A, turned, rod, rbox, skin, tank, bell } = S, R = 4.5, DK = '#33424E', METH = '#C9A7E8', BELLY = EYE + 1.15, HULL = '#BCC5CA';
+    const prism = (F, w, P, o) => { const c = P([F.reduce((a, p) => a + p[0], 0) / F.length, 0, F.reduce((a, p) => a + p[1], 0) / F.length]); for (const s of [1, -1]) A(F.map(([r, z]) => P([r, s * w, z])), Object.assign({ ref: c }, o)); F.forEach((a, i) => { const b = F[(i + 1) % F.length]; A([P([a[0], w, a[1]]), P([a[0], -w, a[1]]), P([b[0], -w, b[1]]), P([b[0], w, b[1]])], Object.assign({ ref: c }, o)); }); };
+    for (let i = 0; i < 20; i++) { const a = i / 20 * TAU; bell(3.62 * Math.cos(a), 3.62 * Math.sin(a), 0, 3, 0.55, 17, STEEL); }
+    for (let i = 0; i < 10; i++) { const a = (i + 0.5) / 10 * TAU; bell(2.3 * Math.cos(a), 2.3 * Math.sin(a), 0, 3, 0.55, 18, STEEL); } for (let i = 0; i < 3; i++) { const a = i / 3 * TAU; bell(0.8 * Math.cos(a), 0.8 * Math.sin(a), 0, 3, 0.55, 18, STEEL); }
+    skin([[1.2, R], [4, R]], { n: 16, co: '#7F8C94', sm: 'sk' }, null, 48); turned(O, 2, [[3, 0], [3, R - 0.1]], { n: 16, co: '#59646B', mt: MATTE }, 40);
+    skin([[4, R], [41, R]], { n: 16, co: HULL, sm: 'hull' }, null, 48); skin([[41, R], [66, R]], { n: 14, co: HULL, sm: 'hull' }, null, 48); for (let z = 8.5; z < 65; z += 4.5) S.seam(z, R, '#8E9CA5');
+    tank(5, 40.8, 4.2, 16, LOX); tank(41.3, 65.4, 4.2, 14, METH); rod(O, 2, 3.6, 42, 0.55, { n: 15, co: '#D9C2F0', mt: METAL }, 18);
+    for (let i = 0; i < 16; i++) for (const s of [-1, 1]) { const a = i / 16 * TAU, b = a + s * TAU / 32, p = at(R - 0.12, a, 66.2), q = at(R - 0.12, b, 71.7); S.pipe([p, q], 0.14, { n: 11, co: STEEL, mt: METAL }, 0.02, 8, true); }
+    for (const [z0, z1] of [[66, 66.5], [71.4, 72]]) turned(O, 2, [[z0, R - 0.3], [z0, R], [z1, R], [z1, R - 0.3]], { n: 11, co: DK, mt: METAL }, 48); turned(O, 2, [[66, 0], [66.05, R - 0.3]], { n: 11, co: '#59666F', mt: METAL }, 40);
+    for (let i = 0; i < 3; i++) { const P = spin(EYE + 0.5 + i / 3 * TAU), o = { n: 12, co: '#59666F', mt: METAL }; for (const u of steps(-2, 2, 7)) rbox([R, u - 0.05, 61.4], [R + 3, u + 0.05, 62.7], 0.02, o, '', 1, P); for (const u of steps(R + 0.1, R + 3, 5)) rbox([u - 0.05, -2, 61.4], [u + 0.05, 2, 62.7], 0.02, o, '', 1, P); }
+    for (const a of [EYE + 1.55, EYE + 1.55 + Math.PI]) rbox([R - 0.1, -0.45, 58.7], [R + 0.7, 0.45, 59.7], 0.05, { n: 13, co: ORANGE }, '', 1, spin(a));
+    // the ship
+    for (let i = 0; i < 3; i++) { const a = (i + 0.5) / 3 * TAU, b = i / 3 * TAU; bell(2.75 * Math.cos(a), 2.75 * Math.sin(a), Z + 0.1, 3.6, 1.15, 10, STEEL); bell(0.95 * Math.cos(b), 0.95 * Math.sin(b), Z + 0.3, 3, 0.6, 10, STEEL); }
+    const line = [[0, R], [5, R], [20, R], [32, R], [35, R], [40, 4.2], [44.5, 3.35], [48.3, 2.15], [51, 0.95], [52, 0]], zone = [7, 7, 6, 3, 3, 3, 1, 1, 1];
+    for (let i = 1; i < line.length; i++) for (let j = 0; j < 48; j++) { const a = j / 48 * TAU, b = (j + 1) / 48 * TAU, m = (a + b) / 2, [z0, r0] = line[i - 1], [z1, r1] = line[i], tile = Math.cos(m - BELLY) > 0.02, q = [at(r0, a, Z + z0), at(r0, b, Z + z0), at(r1, b, Z + z1)]; if (r1) q.push(at(r1, a, Z + z1)); A(q, { n: tile ? 9 : zone[i - 1], co: tile ? '#2A343C' : HULL, ci: '#C9CFCF', nl: true, sm: tile ? 'tile' : 'ship', cut: true, skin: true, ref: [0, 0, Z + z0 - 0.5], tag: facing(m) ? 1 : 2 }); }
+    turned(O, 2, [[Z + 4.2, 0], [Z + 4.25, R - 0.1]], { n: 7, co: '#59646B', mt: MATTE }, 40); tank(Z + 5.2, Z + 19.8, 4.2, 7, LOX); tank(Z + 20.2, Z + 31.4, 4.2, 6, METH);
+    for (let i = 0; i < 9; i++) rbox([-2.6, -2.6, Z + 33.2 + i * 0.8], [2.6, 2.6, Z + 33.7 + i * 0.8], 0.05, { n: 3, co: i % 2 ? GOLD : '#C7CFD3' });
+    turned(O, 2, steps(-1, 1, 12).map((u) => [Z + 46.6 + u * 1.6, 1.4 * Math.sqrt(1 - u * u)]), { n: 5, co: LOX }, 24);
+    { const P = spin(BELLY + Math.PI - 0.35); rbox([R - 0.05, -2.8, Z + 32.6], [R + 0.05, 2.8, Z + 33.7], 0.03, { n: 4, co: '#59666F' }, '', 1, P); }
+    for (const s of [-1, 1]) { const P = spin(BELLY + s * 1.5), o = { n: 8, co: '#38434C' }; prism([[R - 0.2, 1], [R + 3, 1.6], [R + 3, 8], [R - 0.2, 14]], 0.25, (p) => { const q = P(p); return [q[0], q[1], q[2] + Z]; }, o); prism([[3.9, 37.5], [6.2, 38.5], [5.6, 42.5], [3.2, 44.6]], 0.2, (p) => { const q = P(p); return [q[0], q[1], q[2] + Z]; }, Object.assign({}, o, { n: 2 })); }
+    const T = (r, a, z) => at(r, a, z);
+    return S.done({ 1: T(1.9, EYE - 0.3, Z + 48.6), 2: T(5.4, BELLY - 1.5, Z + 41), 3: T(4.4, EYE - 0.5, Z + 37), 4: T(R + 0.1, BELLY + Math.PI - 0.35, Z + 33.2), 5: T(1.4, EYE, Z + 46.6), 6: T(R, EYE - 0.6, Z + 27), 7: T(R, EYE - 0.6, Z + 16), 8: T(R + 2, BELLY - 1.5, Z + 6), 9: T(R, BELLY - 0.5, Z + 22), 10: T(3.2, EYE, Z + 0.6), 11: T(R, EYE, 69), 12: T(R + 2, EYE + 0.5, 62.7), 13: T(R + 0.6, EYE + 1.55, 59.2), 14: T(R, EYE, 52), 15: T(0.55, EYE, 24), 16: T(R, EYE, 20), 17: T(4, EYE, 0.6), 18: T(1, EYE, 0.1) }, VIEW(k, 124, { inner: { 5: 1, 15: 3 }, loose: [5], up: [0, 14 * k, 0] }));
+  }
+
   // Our own capsule with its service module: the outline of the exercise "Come home". Its solar panels are open.
   function capsule() {
     const k = 13, up = { 10: 1.6, 16: 0.5 }; for (const n of [3, 4, 5, 6, 7, 8, 9, 2, 1]) up[n] = 3; up[2] = 4.6; up[1] = 5.4;
@@ -209,5 +263,5 @@
       VIEW(k, 8.4, { maxPeel: 2, inner: { 2: 1, 3: 1, 4: 1, 5: 1, 12: 1, 13: 1 }, loose: [], fw: 190, fh: 150, up: [0, 2.2 * k, 0], sp: 0.55, home: { yaw: -0.8, pitch: 0.16 }, narrow: { yaw: -0.8, pitch: 0.16, fw: 180, fh: 150 } }));
     Object.assign(M.tag, { 3: 2, 6: 2, 7: 1, 9: 2, 11: 2 }); return M;
   }
-  return { v2, saturn, soyuz, falcon, capsule };
+  return { v2, saturn, soyuz, falcon, heavy, starship, capsule };
 };

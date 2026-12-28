@@ -11,11 +11,22 @@ ec049h	Explore the rocket
 o3cv2k	Start with the first lesson
 ibtt44	Loading the drawing…
 1ycaqf9	New here? Take these three steps
+jddjg7	Look around
 9tpfwc	Try it yourself
 usaf7m	Everything on this site
 1juer2o	Free, without advertising or tracking. Every lesson names its sources.
 popbel	About this site
 c653le	Rockets
+1v4n4r4	Rockets of the world
+hywkbb	More than fifty rockets, all to one scale, from Goddard’s first hop to Starship. Tap two of them to compare them.
+1p3c7qf	In order of
+bi2jq4	Show
+6s9hn9	From
+1i84mn4	Person
+110wpq2	Zoom out
+19blqjd	Zoom in
+1ofcj1i	Source:
+m6eckv	Sizes and payloads are published figures for one version of each rocket, as of December 2026. Low orbit means a few hundred kilometres up; sources differ by a few per cent. The drawings are our own, simplified, and without the makers’ emblems.
 wiwy1x	Drawing
 17718	Swipe the drawing sideways to see all of it.
 yun67s	3D model of the rocket. Drag to turn it.
@@ -25,8 +36,6 @@ yun67s	3D model of the rocket. Drag to turn it.
 icvydn	Peel away
 1nfy1mx	Numbers
 198yjp	Zoom to the part
-110wpq2	Zoom out
-19blqjd	Zoom in
 1t5jxvs	Previous
 1padbm0	Next
 1prywzy	All parts
@@ -35,9 +44,11 @@ icvydn	Peel away
 8qex5z	Drawn by us from published sizes, and simplified inside.
 yugfpb	History
 1l354tc	From fire arrows to flights around the Moon: how people learned to build rockets, what they used them for, and what went wrong.
-19pexuf	All to one scale
+1hzmxtu	Back
+1xae7y5	Moment
 5ym48l	Periods
 bxc6wh	Sources:
+168t9td	All moments
 1lrzbkg	How it works
 54d9i6	Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.
 1kfsuk6	Rocket builder
@@ -240,11 +251,27 @@ v082s3	Exercise {n} of {m}
 1iuct1j	The drawing could not be loaded. Check your connection and reload the page.
 e3alj	Lesson: {x}
 b05a98	Next: {x}
+19pexuf	All to one scale
+2zqpvt	never
+1q0619a	no orbit
+1qbmhtn	Flying today
 xw5yf2	Look inside: {x}
+w66dhe	{n} of {m} rockets
+1wvzhfc	No rocket fits. Choose something else.
+1q1brxe	{a} and {b} are about equally tall.
+1w0ipfa	{a} is {k} times as tall as {b}.
+1jm2my4	Payload to low orbit
+1rlq6rj	Widest point
+1pxd9wp	First flight
+1gks1b5	Last flight
+1diicx	Country
+1v8tqe2	The field is still empty: no rocket could reach space yet.
+7eyd9q	On the field: rockets in use in {y}, to one scale. New this year: {list}.
+162v29f	On the field: rockets in use in {y}, to one scale. Tap one to compare it.
+bk85tv	Play
 1ss9mdg	Not visible in this drawing. See: {views}.
 dikzww	Put together
 14mysx4	Spread apart
-bk85tv	Play
 34do8b	Step {n}
 1psklkh	Right.
 v0dd22	Not quite.
@@ -306,7 +333,6 @@ h00qeh	The air will stop it there. If you want to stay up, push forwards before 
 rtug94	Push forwards, and the other side rises. Push backwards, and it sinks.
 z3kgy0	A long orbit.
 2a7655	To make it round, skip to the highest point and push forwards there, or to the lowest and push backwards.
-2zqpvt	never
 8091b1	no limit
 13zk294	The Earth with a cannon at the top, 200 km up, and the path of the ball.
 1dtst6u	The Earth and the path of the satellite. The numbers are below.
@@ -498,7 +524,6 @@ zmnv1z	Sound: on
 1j3s0cb	Sound: off
 mjgdzs	Small again
 9ggkv	That is how it goes
-jddjg7	Look around
 1p7lcgc	Now you
 3lorq6	Fly again
 6we7k6	The rocket, the Earth and the sky. Turn the view with a finger or the mouse.
@@ -580,9 +605,9 @@ j73m8c	Whole spacecraft
 1me42xw	Whole rocket
 12o2e2e	Whole engine
 1yncpjm	Fly it home
-1o8jt9n	Five rockets, a capsule and an engine, inside and out, with every part explained.
+imiqru	More than fifty rockets to one scale. Seven of them you can open, with every part explained.
 6656rv	Lessons with moving pictures, questions and sources.
-1ngmbqj	From fire arrows to today, with rockets drawn to one scale.
+1wmjxkg	A timeline to drag through, from fire arrows to today, with the rockets of every year.
 ey43ad	Launch our rocket, fly it to orbit and bring it home, in eight exercises.
 ih7jga	The words of rockets in plain language.
 1edltuw	Ten questions about parts, lessons and history.
@@ -610,7 +635,6 @@ gfxz9b	Width
 1aajp1e	4.4 m
 17t9bok	544 t
 11avrs5	508 t, 93% of the weight
-1jm2my4	Payload to low orbit
 1x7v4ar	8 t
 wnz1et	7,600 kN
 y2rnvc	2, the first one lands again
@@ -711,7 +735,6 @@ gq8yrb	34,000 kN
 1qft4ft	about 45 t
 ezvv42	3
 1rbwaiv	Kerosene, higher up hydrogen, with liquid oxygen
-1pxd9wp	First flight
 11deztv	9 November 1967
 1rkra2v	Escape tower
 u8zb2z	A small rocket of its own. In an emergency it would have pulled the cabin with the crew away from the big one. It was never needed, and was dropped soon after the second stage had started.
@@ -836,6 +859,83 @@ bmmo0l	Eight in a circle and one in the middle. With nine, the rocket can lose o
 y4y8jp	Four legs of carbon fibre and aluminium. They lie against the stage and fold out just before the landing.
 1whl8tu	Engine frame
 46dr6i	Holds the nine engines and passes their push on to the tanks. Walls between the engines protect them from each other, and from the heat on the way back.
+# rocket heavy
+118288n	Falcon Heavy
+c7uewx	United States, since 2018. Flying today
+15moxop	Three first stages of the Falcon 9 side by side, and one second stage on top. It lifts almost three times as much as a Falcon 9, and the outer stages can fly home and land together.
+1i1x40p	12.2 m
+irm5vu	1,420 t
+1uiyjk2	22,800 kN
+1djmfvm	up to 63.8 t, if no stage comes back
+16rk9xa	2, the first one made of three parts
+1cc0kbk	6 February 2018
+13vdc8t	The same nose cone as on a Falcon 9. Because the rocket can lift so much, a load often fills the space before it reaches the weight.
+1qdd65l	Heavy satellites that must go very high, or probes on their way to other planets. In October 2024 it was Europa Clipper, on its way to a moon of Jupiter.
+jfgfkz	Second stage
+11y5qoj	The same stage as on a Falcon 9, with one engine. It can start several times, hours apart. It is not used again.
+axb1so	One engine with a very large nozzle, made for empty space.
+dei39y	Middle stage
+zbkjki	It looks like the first stage of a Falcon 9, but it is much stronger, because the two outer stages push on it. It is the hardest one to bring back, as it flies the farthest and fastest.
+7izssl	Side stages
+1k9itje	Two first stages, one on each side. They let go after about two and a half minutes. If enough fuel is left they fly back and land next to each other.
+8duj5h	Cones on the side stages
+rjl3w5	They lead the air around the tops of the side stages, where a Falcon 9 carries its second stage.
+1oj0i3q	Struts
+bqnw9t	They hold the three stages together, at the bottom and at the top. After the work is done they let go, and pushers move the side stages away.
+1sz24q6	Four on each stage that comes back, twelve in all. They steer it as it falls through the air.
+1ih7z30	Oxygen tanks
+em3pfz	Liquid oxygen, one large tank in each of the three stages.
+o7z0ee	Kerosene tanks
+k5tp4p	Kerosene, one tank in each of the three stages, just above the engines.
+3h07fl	27 engines
+1ik2zqw	Nine under each stage. All of them must start together and push evenly. Together they push with about 22,800 kN, as hard as 2,300 tonnes weigh.
+1uftqef	Four on each stage that lands. They stay folded on the way up.
+# rocket starship
+1b1v3sb	Starship
+xqzlrt	United States, since 2023. Flying today, and still being developed
+19dsdvr	The largest and strongest rocket that has flown. Both parts are meant to come back and fly again. On 21 and 22 December 2026 the arms of the launch tower caught first the lower part and then the ship.
+4dh08p	124 m
+197lhkz	9 m
+d5vtlh	about 5,000 t
+5d4cdu	80,800 kN
+wg09it	more than 100 t, if both parts come back (the maker’s figure)
+1vglwm1	2, both are meant to fly again
+1lhnkw2	Methane and liquid oxygen
+1ul76ro	20 April 2023
+1x86j99	First time in orbit
+1t7u22a	28 September 2026
+5lsv3e	Nose
+6obzje	The tip of the ship. On the way back the air presses hard on it, so a part of it is covered with heat shield tiles.
+1xyizzs	Front flaps
+6dkjas	Two flaps near the nose. On the way back the ship falls flat on its belly, and these flaps move to keep it level, like the arms of a skydiver.
+pv3uhd	Payload bay
+1xvmobj	The space for the load. In 2026 it carried its first real satellites. One day people are to live here, on the way to the Moon or to Mars.
+1veov13	Payload door
+1tzssjx	A slot in the side. The flat satellites slide out through it one by one.
+jimn4l	Landing tanks
+1bg206b	Small tanks that keep the last fuel and oxygen for the landing. What is left in the large tanks sloshes about, and the engines would swallow gas.
+17by11d	Methane tank of the ship
+wxqc1u	Liquid methane, the fuel. It burns with very little soot, so an engine can be used again soon.
+2r8yrn	Oxygen tank of the ship
+52hcrm	Liquid oxygen for the six engines of the ship.
+14zwf1v	Rear flaps
+1ljtjkb	Two larger flaps at the back. Together with the front ones they steer the fall. Just before the landing the ship swings upright.
+17i6c93	Thousands of black tiles cover the side that meets the air first. The other side is bare steel.
+1e9r9pc	Engines of the ship
+5duzgj	Three with a small nozzle that can swivel, for the landing. Three with a large nozzle, for empty space.
+15cgmgl	Open at the sides. The ship starts its engines while it still stands on the lower part, and the flames escape through the gaps.
+1m4vjph	Three large fins of steel, like shelves full of holes. The air rushes through them, and by turning they steer the lower part as it falls back to the launch tower.
+xtuodn	Catch points
+w9qtab	Strong pins under the fins. The two arms of the launch tower close below them, and the whole stage hangs on them. So it needs no legs.
+133c72x	Methane tank
+1g6io0u	Liquid methane for the 33 engines. It stands above the oxygen.
+186ljc9	Methane pipe
+8x6myc	Leads the methane straight through the oxygen tank down to the engines. It is as wide as a small rocket.
+1u2tj3	The largest tank of all. Oxygen makes up most of the weight of the rocket at launch.
+kn6yvz	Outer engines
+1r1uhlm	Twenty engines in a ring. They cannot swivel, they only push.
+c9vqns	Inner engines
+127mclu	Thirteen engines that can swivel and so steer the rocket. A few of them brake the stage at the end, until the arms catch it.
 # rocket capsule
 g5ysqf	Crew capsule
 54z8th	A small spacecraft for four people. It carries them to orbit and brings them home through the hot air. This is the capsule you fly in the exercise “Come home”. Its shape and size are typical of capsules that fly today.
@@ -1508,7 +1608,6 @@ p3quzj	A small push is enough to dip into the air. The air takes away almost all
 1bszsg4	speed at this place
 122pw30	distance from the middle of the Earth at this place
 omzv5o	half the length of the orbit, from the lowest to the highest point
-6s9hn9	From
 iaukp0	To
 # lesson home
 dzrryx	Coming home
@@ -1563,7 +1662,6 @@ hpjhmv	braking, in times the weight (g)
 dz8o0k	The race to space
 6znzog	More countries, and a home in space
 xmh7p1	Since 2000
-t88a0x	Goddard’s rocket 3 m, V-2 14 m, the rocket of Sputnik 30 m, Soyuz 49.5 m, our rocket 57 m, the Tower of Pisa 56 m, Space Shuttle 56 m, Artemis II 98 m, Saturn V 111 m. The person is 1.75 m tall.
 181c9xh	Which of these came first?
 f4xaex	Fire arrows
 pdqynn	Chinese soldiers fired arrows with a tube of gunpowder tied to them at a Mongol army. They are among the first rockets we know of. The gas rushed out at the back and pushed the arrow forward, just as in every rocket since.
@@ -1616,8 +1714,14 @@ ac4v7x	Columbia
 qar4jn	On 1 February 2003 the shuttle Columbia broke up on its way home, and seven people died. During launch a piece of foam had hit the wing and damaged its heat shield. On later flights the heat shield was checked in orbit.
 195nfis	China sends a person to space
 rwzmhp	On 15 October 2003 Yang Liwei flew around the Earth 14 times with Shenzhou 5. China was the third country to send people to space by itself.
+1edmnav	A private company reaches orbit
+4w7jpt	On 28 September 2008 a Falcon 1 of the company SpaceX reached orbit. It was the first rocket with liquid fuel that did this without having been developed by a state. Three launches before it had failed, and the money was almost gone.
 ug78dw	A first stage comes back
 1do4ju3	On 21 December 2015 the first stage of a Falcon 9 landed upright on the ground, after it had helped to bring satellites into orbit. Before that, almost every first stage was used only once. Our own rocket on this site comes back in the same way.
+g3rug6	Two boosters land side by side
+17uy0sj	On 6 February 2018 the Falcon Heavy flew for the first time. Eight minutes after launch two of its three first stages landed next to each other, almost at the same moment. The third one missed its ship and fell into the sea. As a test load it sent an electric car out into space, on a path around the Sun.
+ahsfr8	Astronauts fly with a company
+1eqha7f	On 30 May 2020 two NASA astronauts flew to the International Space Station in a Crew Dragon, on a Falcon 9. It was the first time that a spacecraft of a private company brought people into orbit.
 gm3dn7	India lands near the south pole of the Moon
 90pivs	On 23 August 2023 Chandrayaan-3 landed on the Moon, nearer to its south pole than any lander before it. India was the fourth country to land there softly.
 i95yru	The first astronaut of Türkiye
@@ -1625,6 +1729,142 @@ xdvubh	In January 2024 Alper Gezeravcı flew to the International Space Station,
 95d870	Around the Moon again
 abzmni	In April 2026 four people flew around the Moon with Artemis II. Nobody had travelled so far since 1972. They did not land, but tested the spacecraft for later flights, and came back on 10 April.
 r5c4iy	Written in December 2026.
+j8ymmj	The whole rocket comes back
+8tw4et	On 21 December 2026 a Starship took off in Texas. Its lower part came back after about seven minutes, and the arms of the launch tower caught it. A day later the tower also caught the upper part, after 14 times around the Earth. Never before had a whole rocket come back from orbit in this way.
+lkwvt9	Written in December 2026, a few days after the flight.
+# world
+1aar036	All to one scale: sort them, filter them, and put any two side by side.
+w3478x	Travel through time
+17z8jmp	Drag through the years and see which rockets were flying, and what happened.
+wnjk2s	All
+4xw4bs	Carried people
+14xbrvg	Used again
+10v2p53	SpaceX
+e07k33	Everywhere
+7tkm24	United States
+rki04y	Soviet Union and Russia
+1pa4s13	Europe
+1w8dezy	Asia and the Pacific
+151d2ew	Goddard’s rocket
+zkno2o	The first rocket with liquid fuel. It flew for two and a half seconds.
+alybni	Germany
+xd65x1	A weapon, built by prisoners in terrible conditions. It was also the first thing people made that reached space.
+vtczat	Sputnik rocket
+1jjpogc	Soviet Union
+gm0sdc	It carried the first satellite, and later the dog Laika.
+n3yjcb	Vanguard
+z99few	Only 3 of its 11 launches worked, but its first satellite still circles the Earth.
+zyosj8	Juno I
+1uyr1cl	It brought the first satellite of the United States into orbit, four months after Sputnik.
+wtt2iw	Mercury-Atlas
+iwaxga	It carried John Glenn, the first American in orbit. The tanks were so thin that only the pressure inside kept them in shape.
+16xg3r1	Mercury-Redstone
+1kdllin	In 1961 it carried Alan Shepard, the first American in space. The hop lasted 15 minutes and did not reach orbit.
+fyg03z	Vostok
+gey718	The rocket of Yuri Gagarin, the first person in space, and of Valentina Tereshkova.
+1serr0t	Titan II (Gemini)
+1nl15p7	Ten crews of two flew on it, to practise for the Moon: working outside, meeting and docking.
+1levxnd	Diamant
+y6f35m	France
+1jjietd	With this rocket France became the third country to launch a satellite by itself.
+10r38t	Proton
+ivv0b0	Russia
+ztz3ok	It launched the first parts of the space stations Salyut, Mir and ISS.
+1ojhh2h	Saturn IB
+17js0tw	It took the first Apollo crew into orbit in 1968, and later three crews to the space station Skylab.
+da326q	No other family of rockets has flown so often: more than 1,900 times.
+k0ggb0	Kosmos-3M
+9uf4tg	It launched small satellites for more than 40 years, 444 times in all.
+1ft4cxx	It took people to the Moon, and never lost a crew. For more than 50 years nothing taller flew.
+z7cgrx	Black Arrow
+vcugn7	United Kingdom
+1lvifap	It launched one satellite for the United Kingdom, in 1971. By then the programme had already been cancelled.
+10lj7vk	N1
+9k10v0	It was to take Soviet cosmonauts to the Moon, with 30 engines in its first stage. All four launches failed.
+jwplp3	Long March 1
+15auucw	China
+1rg8m3r	It brought China’s first satellite into orbit. The satellite played a song on the radio.
+151qf0q	Ariane 1
+1xavm3	Europe’s first own rocket for large satellites.
+6ezjy0	SLV-3
+17rlrn0	India
+bjbp9s	India’s first rocket that reached orbit, and one of the smallest anywhere.
+1gr4j7c	Space Shuttle
+nk6364	A spaceship with wings. It flew 135 times, and two crews of seven people died.
+1nre6gc	Zenit-2
+1sdukza	Ukraine
+1hpi1pl	Built in Ukraine. A later version took off from a floating platform in the Pacific.
+auowz0	Energia
+r0k2u0	It flew only twice. The second time it launched Buran, a space shuttle that landed by itself, with nobody on board.
+147rlxt	Ariane 4
+nwurw6	It launched about half of the world’s commercial satellites in its time.
+amrzic	Shavit
+zz5fut	Israel
+8l4o2y	It flies to the west, over the sea and against the turning of the Earth. That costs it much of its payload.
+mfvzd1	Delta II
+1j8bqga	It sent several robots to Mars, among them Spirit and Opportunity.
+hcl7b4	Titan IV
+aw66cm	In 1997 it sent the probe Cassini on its way to Saturn.
+rv6ipr	Pegasus
+1ocdb0s	An aircraft carried it up and let it go. It fell for five seconds, and then its engine started.
+7snwl6	PSLV
+1g214vk	It launched India’s first probes to the Moon and to Mars.
+qg6ryc	H-II
+193rgu3	Japan
+1k9ha9x	The first large rocket designed completely in Japan.
+13xs08u	Ariane 5
+4lul55	At Christmas 2021 it launched the James Webb telescope, so precisely that the telescope saved fuel for years.
+16h87vx	Long March 3B
+17brnah	It brought the lander Chang’e 4 to the Moon, the first to land on the far side.
+vxk610	Long March 2F
+1r1gh4n	All of China’s astronauts so far have flown on it, today to the space station Tiangong.
+b0jv6l	GSLV
+8g8b6k	Its boosters burn liquid fuel and its core burns solid fuel. Most rockets do it the other way round.
+nq78nz	H-IIA
+10x6tcs	It launched Hayabusa2, a probe that brought back pieces of an asteroid.
+1ogqhh2	Atlas V
+o25vx6	It sent the rovers Curiosity and Perseverance to Mars. Its successor Vulcan is taking over.
+2kmph3	Delta IV Heavy
+1frvoiv	Three large stages side by side. In 2018 it launched the Parker probe, which flies very close to the Sun.
+1xiglkb	Falcon 1
+1russa2	The first rocket of SpaceX. Three launches failed before the fourth reached orbit, in 2008.
+bj1trl	Its first stage lands and flies again. In 2025 it took off more often than any rocket before in one year.
+zuiao8	Vega
+t7enf4	A small rocket for satellites that watch the Earth. Its first three stages burn solid fuel.
+j97yw9	Antares
+16n40wz	It carried supplies to the International Space Station.
+yhg8uj	Angara A5
+1bp56jt	Built from five modules of the same kind. It is meant to replace Proton.
+sq16uv	LVM3
+h9it3e	It launched Chandrayaan-3, which landed near the south pole of the Moon in 2023.
+isr6x7	Long March 5
+1xsvxm5	It launched the parts of the space station Tiangong, and two probes that brought back rocks from the Moon.
+jcqeb5	Long March 7
+1fxplre	It brings the supplies to the space station Tiangong.
+106symr	Electron
+9y7am8	New Zealand
+ahjq20	A small rocket of carbon fibre. Its engines are printed in 3D, and electric motors drive the pumps.
+qxoxzz	Three first stages side by side, with 27 engines. The two outer ones fly back and land next to each other.
+6smfs9	Nuri
+2scw6g	South Korea
+1xkclzw	With this rocket South Korea brought its own satellites into orbit in 2022.
+1ceqn5	Space Launch System
+17hc6x0	In April 2026 it sent four people around the Moon, on the flight Artemis II.
+l6zvmp	Vega C
+zqjc28	The larger follower of Vega. Its first stage is also a booster of Ariane 6.
+1oua6ck	Zhuque-2
+o82af4	In July 2023 it was the first rocket with methane as its fuel to reach orbit.
+13dljt8	H3
+wyr9gm	Japan’s new large rocket. The first flight failed, the second one in 2024 reached orbit.
+1ck97tn	The largest rocket so far. In December 2026 the launch tower caught both of its parts, for the first time.
+13nsejv	Ariane 6
+m1ucy7	Europe’s large rocket today. It flies with two or four boosters, depending on the load.
+1w4f7tm	Vulcan
+yqaifk	The follower of Atlas V and Delta IV. Its first stage burns methane.
+1sy414n	New Glenn
+ywfaha	In November 2025 its first stage landed on a ship at sea, on only its second flight.
+1564ijn	Our rocket
+35tryu	Our own design, invented for this site. You can take it apart, and fly it.
 # glossary
 e7bk5a	The push of an engine. It is measured in newtons.
 em39dm	The pull of gravity on something. In daily life we give it in kilograms or tonnes; to compare it with thrust we use newtons.
@@ -1832,7 +2072,6 @@ ggru77	97 m³
 8ivt0e	1 kg
 16ksstg	lighter
 1txgg8e	more payload
-jfgfkz	Second stage
 147fooj	What is carried furthest costs most
 yomt0f	Twice as heavy when full:
 14z1762	always the same extra speed
@@ -1861,7 +2100,6 @@ hqf38x	In the station
 t0o0ih	and back again
 1256jl4	From 11 km/s: gone for good
 1ewhanw	7.8 km/s: round
-1i84mn4	Person
 1emm44f	Apple
 1vndd3k	All fall equally fast
 y3c0mm	4 m/s
@@ -1914,7 +2152,6 @@ l0rp1e	keeps its distance
 1l2cxes	Burns away, and takes the heat along
 1g7vaxd	Apollo, Soyuz, Orion
 flhz42	Tiles: 94% air, they keep the heat out
-1gr4j7c	Space Shuttle
 1kx0xfg	Heat for every kilogram that comes back
 1t7tn2t	30 MJ
 260so1	From orbit
@@ -1930,16 +2167,10 @@ k52bjs	the heat away
 73jmli	Blunt:
 1cg206r	Heat for every kilogram
 1b9clyg	that comes back
+# drawing heavy
+12zezs5	Side stage: 9
+1pkmr4f	Middle stage: 9
 # drawing history
-njdkpj	25 m
-q48d1z	50 m
-wrmm9u	75 m
-h8d5nf	100 m
-6fxt8a	Goddard, 1926
-ra68v1	Sputnik, 1957
-1564ijn	Our rocket
-192teli	Tower of Pisa
-151wng0	Artemis II, 2026
 19eclud	Δv = u · ln (m₀ / m₁)
 # drawing home
 1mmvc52	It flies this way: 7.7 km/s
@@ -2171,5 +2402,13 @@ lqjwsm	Beside each other
 vmkb9k	all burn from the start
 10v0t9e	The first flies back
 buix2j	and is used again
+# drawing starship
+14zfmbi	The ship
+z10rym	The lower part
+lp2j09	Liquid methane
+eobqo5	The lower part: 33 engines
+6nmiwh	The ship: 6 engines
+wnub0p	The lower part flies back to the tower
+1vpaahi	The ship goes on to orbit
 # drawing v2
 um30m7	Alcohol and water

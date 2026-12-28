@@ -10,7 +10,7 @@ const main = read('design/project/Main.dc.html'), logic = main.match(/<script[^>
 const ctx = { console, location: { hash: '' }, DCLogic: class { constructor() { this.state = {}; } setState(p) { Object.assign(this.state, typeof p === 'function' ? p(this.state) : p); } }, setInterval() {}, clearInterval() {} };
 ctx.window = ctx; vm.createContext(ctx);
 for (const l of ['tr', 'nl', 'de']) vm.runInContext(read(`lang/${l}.js`), ctx);
-vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, CALM, SCALE, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
+vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, CALM, WORLD, WALL, WSORT, WSHOW, WLAND, SEE, inYear, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
 const K = ctx.K, P = K.PHYS, A = K.ASCENT, R = P.ROCKET, m0 = P.launchMass(R), q = P.flow(R.s1.T0, R.s1.isp0);
 const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
@@ -175,9 +175,9 @@ test('the quiz has ten questions with four or three different answers, one of th
 });
 
 test('every page can be worked out in every language, and links lead back to the same place', () => {
-  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#learn/fuels/4', '#learn/light/2', '#learn/heat/6', '#nozzle', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#space', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
+  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#learn/fuels/4', '#learn/light/2', '#learn/heat/6', '#nozzle', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#rockets/world/falconh/starship', '#space', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
   for (const l of ['en', 'tr', 'nl', 'de']) { K.setLang(l); for (const h of places) { ctx.location.hash = h; const c = new K.Component(); c.renderVals(); assert.equal(K.hashOf(c.state), h); } }
-  for (const h of ['#rockets', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#space/nothing', '#space/own/a-b', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
+  for (const h of ['#rockets', '#rockets/world', '#rockets/world/x/y', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#space/nothing', '#space/own/a-b', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
   ctx.location.hash = ''; K.setLang('en');
 });
 
@@ -196,7 +196,7 @@ test('3D model: size, triangles, numbers', () => {
     assert.ok(tri <= 40000, tri + ' triangles'); assert.ok(ms < 400, ms + ' ms');
     assert.equal(Object.keys(M.anch).length, r.list.length); assert.equal(M.maxPeel, { motor: 1, capsule: 2 }[r.id] || K.PEEL.length - 1); assert.equal(K.H3D.peelMax(r.id), M.maxPeel);
     let lo = 1e9, hi = -1e9; for (const x of M.polys) for (const p of x.p) { assert.ok(p.every(Number.isFinite)); lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); }
-    if (r.id !== 'motor') { const size = { reusable: [4, R.length], v2: [15.6, 14], saturn: [2.06, 110.6], soyuz: [4.55, 49.5], falcon: [3.25, 70], capsule: [13, 8.42] }[r.id]; near((hi - lo) / size[0], size[1], 0.13); }
+    if (r.id !== 'motor') { const size = { reusable: [4, R.length], v2: [15.6, 14], saturn: [2.06, 110.6], soyuz: [4.55, 49.5], falcon: [3.25, 70], heavy: [3.25, 70], starship: [1.835, 124], capsule: [13, 8.42] }[r.id]; near((hi - lo) / size[0], size[1], 0.13); }
     const parts = new Set(M.polys.map((x) => x.n0)); r.list.forEach((n, i) => assert.ok(parts.has(i + 1), n));
   }
 });
@@ -218,8 +218,8 @@ test('the V-2 is named as a weapon built by prisoners, on its page and in the hi
 
 test('real rockets: sizes in facts, scale picture and drawings agree', () => {
   const fact = (id, name) => K.ROCKETS.find((r) => r.id === id).facts.find((f) => f[0] === name)[1];
-  for (const [id, len] of [['v2', '14 m'], ['saturn', '111 m'], ['soyuz', '49.5 m']]) { assert.equal(fact(id, 'Length'), len); assert.ok(K.SCALE.includes(len)); }
-  assert.equal(fact('falcon', 'Length'), '70 m'); assert.ok(K.SCALE.includes(`our rocket ${R.length} m`)); near(4 * 838.5 + 792.4, 4150, 10); near(25 * 9.80665, 245, 1);
+  for (const [id, len] of [['v2', '14 m'], ['saturn', '111 m'], ['soyuz', '49.5 m']]) { assert.equal(fact(id, 'Length'), len); near(K.WORLD.find((w) => w[0] === id)[4], parseFloat(len), 0.5); }
+  assert.equal(fact('falcon', 'Length'), '70 m'); assert.equal(K.WORLD.find((w) => w[0] === 'reusable')[4], R.length); assert.equal(fact('heavy', 'Length'), '70 m'); assert.equal(fact('starship', 'Length'), '124 m'); near(27 * 845, 22800, 100); near(22800 / 9.80665, 2300, 40); near(8240 * 9.80665, 80800, 100); near(3650 + 1600 + 100, 5000, 400); near(4 * 838.5 + 792.4, 4150, 10); near(25 * 9.80665, 245, 1);
 });
 
 test('quiz: a question never gives its own answer away, and leaves deaths and weapons out of the race for years', () => {
@@ -233,7 +233,7 @@ test('compressed sizes stay within the limits of the plan', () => {
   const first = kb('index.html', 'app.js', 'dc-runtime.js', 'draw/reusable.js') + ['fonts/archivo-latin.woff2', 'fonts/inter-latin.woff2', 'pics/hero.webp'].reduce((s, f) => s + fs.statSync(new URL(f, root)).size, 0) / 1024;
   console.log(`first visit ${first.toFixed(0)} kB; German ${kb('lang/de.js').toFixed(0)} kB; rockets ${K.ROCKETS.map((q) => kb(`draw/${q.id}.js`).toFixed(0)).join('/')} kB; history ${kb('draw/history.js').toFixed(0)} kB; lessons ${K.LESSONS.map((l) => kb(`draw/${l.id}.js`).toFixed(0)).join('/')} kB; 3D ${kb('models/core.js', 'models/rockets.js').toFixed(0)} + ${kb('models/classics.js').toFixed(0)} kB`);
   const small = (n) => fs.statSync(new URL(`pics/${n}.webp`, root)).size / 1024, cards = [...K.LESSONS.map((l) => 'lesson-' + l.id), ...K.EXERCISES.map((x) => 'fly-' + x[0]), 'page-build', 'page-nozzle', 'page-orbit', 'page-rockets']; let all = 0; for (const n of cards) { const z = small(n); all += z; assert.ok(z < 20, `${n} ${z}`); } assert.ok(all < 250, `all pictures ${all}`); // every card has its picture
-  assert.ok(first < 350); for (const l of ['tr', 'nl', 'de']) assert.ok(kb(`lang/${l}.js`) < 120); for (const f of [...K.ROCKETS.map((q) => q.id), 'history']) assert.ok(kb(`draw/${f}.js`) < 25, f); for (const l of K.LESSONS) assert.ok(kb(`draw/${l.id}.js`) < 35, l.id);
+  assert.ok(first < 350); for (const l of ['tr', 'nl', 'de']) assert.ok(kb(`lang/${l}.js`) < 120); for (const f of [...K.ROCKETS.map((q) => q.id), 'history', 'world']) assert.ok(kb(`draw/${f}.js`) < 25, f); for (const l of K.LESSONS) assert.ok(kb(`draw/${l.id}.js`) < 35, l.id);
 });
 
 test('bare numbers in the drawings follow the language', () => {
@@ -244,4 +244,23 @@ test('bare numbers in the drawings follow the language', () => {
 test('the exercises: a lesson behind each, and the game stays small', () => {
   assert.equal(K.EXERCISES.length, 8); for (const x of K.EXERCISES) assert.ok(K.LESSONS.some((l) => l.id === x[3]), x[0]);
   const file = main.match(/GAME_FILE = '(game\/launch\.js)\?v=\w+'/)[1]; assert.ok(gz(file) + gz('models/core.js') + gz('models/rockets.js') < 120e3);
+});
+
+test('rockets of the world: complete, sourced, drawn, and linked to pages that exist', () => {
+  const d = read('draw/world.js'), W = K.WORLD, ids = W.map((w) => w[0]); assert.ok(W.length > 50); assert.equal(new Set(ids).size, ids.length);
+  for (const [id, name, land, region, h, w, kg, y0, y1, marks, page, text, src] of W) {
+    assert.ok(d.includes(`"world-${id}"`), id + ' has no drawing'); assert.ok(name && text && (land || id === 'reusable'), id); assert.ok(['us', 'su', 'eu', 'as', ''].includes(region), id); assert.ok(h > 0 && w > 0 && kg >= 0, id); assert.ok(!y1 || (y1 >= y0 && y1 <= 2026), id); assert.match(marks, /^[pxr]*$/);
+    if (id === 'reusable') assert.ok(!src); else { assert.ok(y0 >= 1926 && y0 <= 2026, id); assert.match(src[1], /^https:\/\//); }
+    if (page) { const [a, b] = page.split('/'); assert.ok(a === 'history' ? K.HISTORY.some((q) => q[0] === b) : K.ROCKETS.some((q) => q.id === b), page); }
+  }
+  assert.deepEqual([...W.filter((w) => w[9].includes('x')).map((w) => w[1])].sort(), ['Falcon 1', 'Falcon 9', 'Falcon Heavy', 'Starship']);
+});
+
+test('rockets of the world: every order and every filter gives a page', () => {
+  for (let i = 0; i < K.WSORT.length; i++) for (let j = 0; j < K.WSHOW.length; j++) for (let k = 0; k < K.WLAND.length; k++) { ctx.location.hash = '#rockets/world'; const c = new K.Component(); Object.assign(c.state, { view: 'world', wsort: K.WSORT[i][0], wshow: K.WSHOW[j][0], wland: K.WLAND[k][0] }); const v = c.renderVals(); assert.ok(v.W && !JSON.stringify(v.W).includes('undefined')); }
+});
+
+test('timeline: the field shows the rockets of that year, and only those', () => {
+  const at = (y) => K.inYear(y).map((w) => w.id);
+  assert.equal(at(1232).length, 0); assert.ok(at(1969).includes('saturn') && !at(1969).includes('falcon9')); assert.ok(!at(1981).includes('saturn')); assert.ok(at(2026).includes('starship') && !at(2026).includes('shuttle') && !at(2026).includes('reusable'));
 });

@@ -323,4 +323,14 @@ A review of the interface, asked for by the owner, who saw many glitches in "Let
 - **Tests:** `play.test.mjs` runs "Show me" of seven exercises on the page's own clock: success, no step back, under 170 s, no more than 25 s without anything new.
 - **Checked in a browser on this Mac:** four languages, wide, upright and sideways phone size; overlaps and cut-off text; reduced motion; offline; every third script request cut off. Drawing takes as long as in the published version.
 - **Not checked:** a person flying it, a real phone, a real game controller, how the sound sounds, native speakers.
-- **Still long:** the history page.
+- **Still long:** the history page (solved in session 10).
+
+## Session 10: result (28 December 2026)
+
+Asked for: the SpaceX rockets, many more rockets of the world, and an interactive timeline.
+
+- **Rockets of the world** (`#rockets/world`): 57 rockets to one scale, sorted, filtered and compared two by two. One table and one drawing each in `tools/drawings/world.py`; the size of every drawing is checked against the table when it is built.
+- **Falcon Heavy** (13 parts) and **Starship** (18 parts), in 2D and 3D. The outer sizes and engines are published figures; the tanks inside Starship are worked out and simplified.
+- **History** is a timeline to drag, play or step through. The field shows the rockets in use in that year. Four new moments: Falcon 1, Falcon Heavy, Crew Dragon, and the first whole Starship that came back.
+- **Goes out of date first:** Starship, "Flying today" and last-flight years. All are written as of December 2026.
+- **Left out:** Voskhod, because no reliable height was found. Shavit's payload differs a lot between sources (160 to 800 kg); about 300 kg is used.

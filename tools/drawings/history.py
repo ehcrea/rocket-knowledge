@@ -1,12 +1,13 @@
-"""The drawings of the History page: rockets to one scale, and a small picture for each moment. -> draw/history.js
+"""The drawings of the History page: a small picture for each moment. -> draw/history.js
 
     python3 tools/drawings/history.py
 """
 from rocketkit import *
+import world
 
 GREY = '#C9CDC9'
 
-# ---------------------------------------------------------------- rockets to one scale, standing up
+# ---------------------------------------------------------------- rockets standing up
 K, GROUND = 3.75, 452
 
 
@@ -30,31 +31,9 @@ class Up:
         return self.poly([(x + r, z) for z, r in pts] + [(x - r, z) for z, r in reversed(pts)], fill, stroke, w)
 
 
-def goddard(u):
-    return u.poly([(-.35, 0), (0, 3), (.35, 0), (.2, 0), (0, 2.2), (-.2, 0)], '#D5D8D4', None) + u.turned([(.4, .12), (1.1, .12)], '#E3A95B', w=.5) + u.turned([(2.3, .14), (3.1, .1)], '#D5D8D4', w=.5)
-
-
 def v2(u):
     o = u.poly([(0, 4.1), (1.05, 3), (1.78, 1.1), (1.78, 0), (.6, .3), (-.6, .3), (-1.78, 0), (-1.78, 1.1), (-1.05, 3)], '#7F8B73')
     return o + u.turned(curve([(.35, .62), (3.2, .755), (6, .825), (9.8, .74), (12.5, .36), (14, 0)], 4), 'url(#hsgr)')
-
-
-def r7(u, soyuz):
-    o = u.turned([(0, .9), (1.6, 1.03), (13, 1.03), (18.4, 1.47), (20.4, 1.47), (26.6, 1.33)], 'url(#hsgg)')
-    if soyuz:
-        o += u.turned([(26.6, 1.2), (27.9, 1.2)], '#22384A') + u.turned([(27.9, 1.33), (34.4, 1.33)], 'url(#hsgg)') + u.turned([(34.4, 1.33), (35.4, 1.5), (40.2, 1.5), (42, 1.18), (43.4, .5), (44.6, .24), (49.5, .1)], 'url(#hswh)')
-    else:
-        o += u.turned([(26.6, 1.33), (27.6, 1.05), (28.4, .7), (29.2, .3), (30, 0)], 'url(#hswh)')
-    for s in (1, -1):
-        o += u.poly([(s * 3.3, 0), (s * 5.1, 0), (s * 5.1, 1), (s * 3.6, 3)], '#7E9088', w=.7) + u.poly([(s * 1.28, 0), (s * 3.96, 0), (s * 3.9, 1.5), (s * 3.45, 8.3), (s * 2.6, 15), (s * 1.75, 19.6), (s * 1.45, 19.6), (s * 1.3, 15), (s * 1.12, 8)], 'url(#hsgg)')
-    return o + u.turned([(0, 1.1), (1.5, 1.3), (8.3, 1.2), (15, .72), (19.4, .15)], 'url(#hsgg)')
-
-
-def ours(u):
-    o = u.turned([(0, 1.9), (1.5, 2), (1.5, 2.2), (4, 2.2)], '#2B4356') + u.turned([(4, 2.2), (31.6, 2.2)], 'url(#hswh)') + u.turned([(29.3, 2.2), (30.3, 2.2)], '#E07B2A', w=.5) + u.turned([(31.6, 2.2), (37, 2.2)], '#2B4356') + u.turned([(37, 2.2), (46.2, 2.2), (47.2, 2.55), (52, 2.55), (54.6, 2.14), (56.4, 1), (57, 0)], 'url(#hswh)')
-    for s in (1, -1):
-        o += u.poly([(s * 2.1, 1.6), (s * 2.8, 1.8), (s * 2.6, 8), (s * 2.1, 10.8)], '#2B4356', w=.7)
-    return o
 
 
 def shuttle(u):
@@ -66,49 +45,6 @@ def shuttle(u):
     for s in (1, -1):
         o += u.turned([(2, 1.1), (4.6, .5)], '#59666F', s * 1.5, w=.7)
     return o
-
-
-def sls(u):
-    o = u.turned([(3, 4.2), (62, 4.2), (68, 2.55), (80, 2.55), (84, 2.6), (87, 1.7), (90, .6), (98, .3)], 'url(#hsor)')
-    o += u.turned([(62, 4.2), (68, 2.55), (80, 2.55), (84, 2.6), (87, 1.7), (90, .6), (98, .3)], 'url(#hswh)')
-    for s in (1, -1):
-        o += u.turned([(0, 2.2), (2.5, 1.85), (50, 1.85), (54, 0)], 'url(#hswh)', s * 6.2)
-    return o
-
-
-def saturn(u):
-    o = ''
-    for s in (1, -1):
-        o += u.poly([(s * 5, 3), (s * 8.8, 3), (s * 8.4, 5), (s * 5, 9)], GREY, w=.8)
-        o += u.poly([(s * 5.05, 9.6), (s * 5.7, 1.6), (s * 3.2, 1.6)], '#DDDDD6', w=.8) + u.turned([(0, 1.8), (3.4, .8)], '#8D6D52', s * 3.3, w=.8)
-    o += u.turned([(0, 1.8), (3.4, .8)], '#8D6D52', w=.8) + u.turned([(3.4, 5.05), (67, 5.05), (72.7, 3.3), (84.9, 3.3), (94.3, 1.95), (98.7, 1.95), (101.3, .55), (101.5, .4), (104.6, .4), (105, .33), (109.6, .33), (110.6, 0)], 'url(#hswh)')
-    for a, b, r, q in ((18.6, 22.6, 5.05, 5.05), (42.1, 47.7, 5.05, 5.05), (67, 72.7, 5.05, 3.3), (84.9, 85.8, 3.3, 3.2)):
-        o += u.turned([(a, r), (b, q)], '#22303B', w=.6)
-    return o + u.poly([(-5.05, 9.6), (0, 9.6), (0, 18.6), (-5.05, 18.6)], '#22303B', None)
-
-
-def pisa(u):
-    b = ''
-    for i in range(8):
-        z, h, r = (0, 11, 7.7) if i == 0 else (11 + (i - 1) * 6, 6, 7.3) if i < 7 else (47, 8.5, 5)
-        b += u.turned([(z, r), (z + h, r)], '#D8D0BD', stroke='#6C6555', w=.8) + ''.join(u.poly([(x - .55, z + .8), (x - .55, z + h - 2), (x, z + h - 1.2), (x + .55, z + h - 2), (x + .55, z + .8)], '#7C745F', None) for x in [(-r + 1.6) + j * (2 * r - 3.2) / 5 for j in range(6)])
-    return f'<g transform="rotate(4 {f(u.cx)} {u.g})">{b}</g>'
-
-
-def sizes():
-    b = '<defs>' + shade('hssk', [(0, '#0B1730'), (.75, '#1C3558'), (1, '#31537C')])
-    b += tone('wh', [(0, '#A9AFB0'), (.3, '#FFFFFF'), (1, '#8E9696')]) + tone('gg', [(0, '#6F7F77'), (.3, '#D3DAD3'), (1, '#4F5C56')]) + tone('gr', [(0, '#5A6450'), (.3, '#A9B49C'), (1, '#3C4537')]) + tone('or', [(0, '#A55425'), (.3, '#F2A468'), (1, '#8C4419')]) + '</defs>'
-    b += rect(0, 0, 1000, 520, 'url(#hssk)', None) + stars(60, 1000, 260, 5) + rect(0, GROUND, 1000, 68, '#1B2B22', None) + path(f'M0 {GROUND} H1000', stroke='#4E6A56', w=1.5)
-    for m in (25, 50, 75, 100):
-        y = GROUND - m * K
-        b += path(f'M58 {f(y)} H990', stroke='#FFFFFF', w=.8, extra='opacity=".16" stroke-dasharray="3 7"') + text(10, y + 5, f'{m} m', 14, '#B4C0CF')
-    row = [(80, None, 'Person', '1.75 m'), (141, goddard, 'Goddard, 1926', '3 m'), (212, v2, 'V-2', '14 m'), (292, lambda u: r7(u, False), 'Sputnik, 1957', '30 m'), (382, lambda u: r7(u, True), 'Soyuz', '49.5 m'),
-           (466, ours, 'Our rocket', '57 m'), (556, pisa, 'Tower of Pisa', '56 m'), (668, shuttle, 'Space Shuttle', '56 m'), (794, sls, 'Artemis II, 2026', '98 m'), (916, saturn, 'Saturn V', '111 m')]
-    for i, (x, draw, name, h) in enumerate(row):
-        b += person(x, GROUND, 1.75 * K) if draw is None else draw(Up(x))
-        y = GROUND + 22 + (i % 2) * 20
-        b += text(x, y, name, 13.5, PAPER, 'middle')
-    return f'<svg class="rk-dr" viewBox="0 0 1000 520" aria-hidden="true">{b}</svg>'
 
 
 # ---------------------------------------------------------------- a small picture for each moment, 240 x 150
@@ -177,7 +113,8 @@ def pictures():
     P['mysore'] = sky('dusk') + ground(120, '#4B4530') + tilt(-32, 118, 78, path('M-70 0 H44', stroke='#B98B55', w=4) + rect(10, -9, 46, 18, '#7F8C94', sw=1.6, rx=3) + path('M56 -9 L70 0 L56 9 Z', '#59666F') + path('M20 -9 V9 M44 -9 V9', stroke=INK, w=1.6) + f'<g transform="translate(10 0) rotate(90)">{flame(0, 0, 1)}</g>') + path('M164 120 q8 -34 16 -34 q8 0 16 34 Z M190 120 q6 -24 12 -24 q6 0 12 24 Z', '#6B4A3A')
     P['tsiolkovsky'] = sky('paper') + path('M28 92 Q28 66 70 66 H140 Q186 66 212 92 Q186 118 140 118 H70 Q28 118 28 92 Z', '#F5EDD8', '#5C4A2E', 2) + path('M70 66 V118 M112 66 V118 M150 67 V117', stroke='#5C4A2E', w=1.4) + path('M28 92 L10 80 V104 Z', '#C99A5B', '#5C4A2E', 1.4) + rect(74, 70, 34, 44, '#A9D3E6', None) + rect(116, 70, 31, 44, '#E8C99A', None) + circ(170, 92, 9, '#C9DCE4', '#5C4A2E', 1.4) + text(120, 42, 'Δv = u · ln (m₀ / m₁)', 19, '#5C4A2E', 'middle')
     P['goddard'] = sky('day') + ground(118, '#E9EDE8') + path('M84 118 L120 26 L156 118 M96 88 H144', stroke='#6B4A3A', w=3) + path('M112 40 V96 M128 40 V96', stroke='#8E9CA5', w=2) + rect(114, 28, 12, 16, '#D5D8D4', sw=1.3, rx=2) + path('M114 28 L120 16 L126 28 Z', '#D5D8D4') + rect(110, 84, 20, 18, '#E3A95B', sw=1.3, rx=2) + flame(120, 46, .7) + person(48, 126, 44, '#4A4038') + path('M42 88 h12', stroke='#2A2420', w=4)
-    P['v2'] = sky('dusk') + ground(132, '#2C2F2B') + standing(v2, 74, 7.4) + path('M118 132 V70 Q170 34 222 70 V132 Z', '#1C1E22', '#59606C', 3) + path('M136 132 V96 M150 132 V92 M164 132 V96 M178 132 V92 M192 132 V96 M206 132 V98', stroke='#6D7480', w=5, extra='stroke-linecap="round"') + ''.join(circ(x, y, 4.4, '#8A919D', None) for x, y in ((136, 88), (150, 84), (164, 88), (178, 84), (192, 88), (206, 90)))
+    old = '<defs>' + tone('wh', [(0, '#A9AFB0'), (.3, '#FFFFFF'), (1, '#8E9696')]) + tone('gr', [(0, '#5A6450'), (.3, '#A9B49C'), (1, '#3C4537')]) + tone('or', [(0, '#A55425'), (.3, '#F2A468'), (1, '#8C4419')]) + '</defs>'
+    P['v2'] = old + sky('dusk') + ground(132, '#2C2F2B') + standing(v2, 74, 7.4) + path('M118 132 V70 Q170 34 222 70 V132 Z', '#1C1E22', '#59606C', 3) + path('M136 132 V96 M150 132 V92 M164 132 V96 M178 132 V92 M192 132 V96 M206 132 V98', stroke='#6D7480', w=5, extra='stroke-linecap="round"') + ''.join(circ(x, y, 4.4, '#8A919D', None) for x, y in ((136, 88), (150, 84), (164, 88), (178, 84), (192, 88), (206, 90)))
     P['sputnik'] = sky() + earth() + path('M112 62 L34 100 M116 66 L52 122 M112 54 L30 62 M116 52 L46 20', stroke='#C9D3DA', w=2.2) + circ(130, 60, 25, '#C9D3DA', sw=1.6) + path('M118 44 Q126 38 136 40', stroke='#FFFFFF', w=4, extra='stroke-linecap="round"') + path('M130 35 V85', stroke='#7F8C94', w=1.4) + ''.join(path(f'M{164 + i * 13} {46 - i * 6} q{8 + i * 3} 14 0 {28 + i * 12}', stroke='#F5B04A', w=2) for i in range(3))
     P['laika'] = sky() + earth(126) + circ(120, 72, 46, '#8E9CA5', sw=2) + circ(120, 72, 36, '#16304F', sw=2) + path('M98 98 Q98 74 108 66 L104 44 L116 56 H126 L138 44 L134 66 Q144 76 142 98 Z', '#F3F0E8') + path('M104 44 L116 56 L108 66 Z M138 44 L126 56 L134 66 Z', '#8A5A3A') + circ(114, 68, 2.4, INK, None) + circ(128, 68, 2.4, INK, None) + path('M117 76 h8 l-4 5 Z', INK, None)
     P['gagarin'] = sky() + earth() + circ(96, 58, 26, '#B9A58A', sw=1.6) + circ(90, 54, 9, '#16304F', '#F3F0E8', 2) + path('M118 44 L142 50 V68 L118 72 Z', '#8E9CA5') + path('M142 52 L166 42 V76 L142 66 Z', '#59666F') + ''.join(circ(x, y, 5, '#D5D8D4', sw=1) for x, y in ((128, 42), (138, 45), (128, 76), (138, 73))) + path('M20 104 Q110 6 226 88', stroke='#F5B04A', w=2, extra='stroke-dasharray="5 6"')
@@ -190,12 +127,19 @@ def pictures():
     P['salyut'] = sky() + earth() + rect(56, 48, 40, 28, '#C9CDC9', rx=4) + rect(96, 40, 72, 44, '#D5D8D4', rx=4) + rect(168, 52, 18, 20, '#8E9CA5', rx=3) + path('M66 48 V22 M66 76 V102 M150 40 V16 M150 84 V108', stroke='#8E9CA5', w=2) + ''.join(rect(x, y, 34, 14, '#2F5F8F', '#A9D3E6', 1) for x, y in ((49, 14), (49, 96), (133, 10), (133, 102))) + ''.join(circ(x, 62, 5, '#F5D58A', sw=1.2) for x in (112, 130, 148)) + candle(214, 126, .7)
     P['ariane'] = sky('dusk') + ground(126, '#2F4A36') + path('M0 126 q10 -22 20 0 q12 -30 24 0 q10 -20 18 0 Z M176 126 q12 -28 24 0 q10 -20 20 0 q8 -14 20 0 Z', '#24402E', None) + rect(110, 34, 18, 70, '#F3F0E8') + path('M108 34 Q108 14 119 8 Q130 14 130 34 Z', '#F3F0E8') + path('M110 58 h18 M110 76 h18', stroke='#2B5C8F', w=3) + path('M110 92 L98 108 H110 Z M128 92 L140 108 H128 Z', '#C9CDC9') + flame(119, 105, .9) + smoke([(94, 128, 11), (112, 132, 14), (132, 131, 13), (148, 128, 9)]) + path('M158 126 V46 M170 126 V46 M158 60 L170 78 M170 60 L158 78 M158 90 L170 108', stroke='#8E9CA5', w=2)
     P['slv'] = sky('day') + ground(124, '#7FA56B') + path('M0 124 H240 V130 H0 Z', '#5E8FBE', None) + rect(112, 46, 14, 56, '#F3F0E8') + rect(113, 26, 12, 20, '#E3A95B', sw=1.2) + path('M113 26 L119 10 L125 26 Z', '#F3F0E8') + path('M112 86 L100 104 H112 Z M126 86 L138 104 H126 Z', '#B5503C') + flame(119, 103, .8) + smoke([(98, 128, 9), (114, 131, 12), (132, 129, 10)]) + path('M46 124 V96 M46 100 Q34 92 28 98 M46 98 Q58 88 66 96 M46 97 Q44 84 36 82 M46 97 Q52 82 60 84', stroke='#3F6B45', w=3)
-    P['shuttle'] = sky('day') + ground(130, '#5C7F8C') + standing(shuttle, 120, 1.75, 110) + flame(108.8, 110, .8) + flame(131.2, 110, .8) + smoke([(82, 142, 16), (106, 146, 18), (134, 146, 18), (160, 142, 16)])
+    P['shuttle'] = old + sky('day') + ground(130, '#5C7F8C') + standing(shuttle, 120, 1.75, 110) + flame(108.8, 110, .8) + flame(131.2, 110, .8) + smoke([(82, 142, 16), (106, 146, 18), (134, 146, 18), (160, 142, 16)])
     P['challenger'] = sky() + ground(118, '#22303B') + ''.join(candle(36 + i * 28, 118, .8) for i in range(7))
     P['iss'] = sky() + earth(124) + rect(30, 55, 180, 6, '#8E9CA5', sw=1) + ''.join(rect(x, y, 14, 38, '#C98A3C', '#F2C98A', .8) for x in (30, 48, 178, 196) for y in (14, 64)) + rect(84, 48, 74, 20, '#D5D8D4', rx=5) + rect(110, 30, 20, 66, '#C9CDC9', rx=5) + path('M96 48 V68 M144 48 V68 M110 44 H130 M110 82 H130', w=1.2) + path('M70 62 l12 16 v-16 Z M170 62 l-12 16 v-16 Z', '#F3F0E8', INK, 1)
     P['columbia'] = sky('dusk') + ground(118, '#22303B') + ''.join(candle(36 + i * 28, 118, .8) for i in range(7))
     P['shenzhou'] = sky() + earth() + path('M86 44 L108 38 V82 L86 76 Z', '#D5D8D4') + rect(108, 40, 40, 40, '#F3F0E8', rx=2) + rect(148, 46, 14, 28, '#8E9CA5') + rect(62, 46, 24, 28, '#C9CDC9', rx=5) + ''.join(rect(x, y, 14, 30, '#2F5F8F', '#A9D3E6', 1) for x, y in ((121, 6), (121, 84), (67, 12), (67, 78))) + circ(97, 60, 6, '#F5D58A', sw=1.2)
     P['landing'] = sky() + ground(124, '#33415A') + f'<ellipse cx="120" cy="134" rx="70" ry="9" fill="#59667C" stroke="#D5DEE8" stroke-width="1.600"/>' + rect(110, 14, 20, 84, '#F3F0E8') + rect(110, 14, 20, 13, '#2B4356') + path('M102 22 h8 M130 22 h8', stroke='#A9B4BA', w=4) + path('M110 92 L90 112 M130 92 L150 112', stroke='#2B4356', w=5) + rect(110, 90, 20, 8, '#2B4356') + flame(120, 98, .95) + smoke([(84, 134, 8), (156, 134, 8)], o=.4)
+    def big(body, x, k, g):  # a rocket of the line-up, k units a metre, its feet at g
+        return f'<g transform="translate({x} {g}) scale({k / 10:g})" stroke="{INK}">{body}</g>'
+    tones = f'<defs>{world.TONES}</defs>'
+    P['falcon1'] = tones + sky('dusk') + rect(0, 122, 240, 28, '#2F6F8F', None) + path('M58 128 Q120 112 186 128 Z', '#5E7F55', None) + path('M78 122 V96 M78 98 q-12 -8 -18 -2 M78 97 q12 -9 18 -1 M78 96 q-3 -12 -11 -13', stroke='#24402E', w=3) + big(world.R_BY['falcon1'](), 120, 4, 98) + flame(120, 97, .85) + smoke([(102, 122, 9), (120, 126, 12), (138, 122, 9)])
+    P['heavy'] = tones + sky('day') + ground(116, '#6E7F63') + ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r * .16:.1f}" fill="#59667C" stroke="#D5DEE8" stroke-width="1.6"/>' for x, y, r in ((74, 124, 42), (174, 132, 48))) + ''.join(big(world.falcon9(0, False), x, 1.7, y) + path(f'M{x - 4} {y - 12} L{x - 15} {y + 3} M{x + 4} {y - 12} L{x + 15} {y + 3}', stroke='#22303B', w=2.6) + flame(x, y, .55) for x, y in ((74, 104), (174, 111)))
+    P['crew'] = sky() + earth(126) + rect(150, 40, 14, 50, '#C9CDC9', rx=3) + rect(164, 56, 76, 18, '#D5D8D4', rx=3) + rect(196, 20, 14, 36, '#C98A3C', '#F2C98A', .8) + rect(196, 74, 14, 36, '#C98A3C', '#F2C98A', .8) + path('M134 48 L140 56 V74 L134 82 L104 88 V42 Z', '#F3F0E8') + rect(76, 42, 28, 46, '#33424E', rx=2) + path('M112 54 h10 v7 h-10 Z M112 69 h10 v7 h-10 Z', '#22303B', None) + path('M76 42 L66 34 V46 M76 88 L66 96 V84', '#59666F') + path('M18 104 Q44 78 70 68', stroke='#F5B04A', w=2, extra='stroke-dasharray="5 6"')
+    P['starship'] = tones + sky('dusk') + ground(128, '#33415A') + rect(150, 6, 20, 122, '#59667C') + path('M150 6 L170 26 L150 46 L170 66 L150 86 L170 106 L150 126', stroke='#A9B4BA', w=1.6) + big(world.shipalone(), 92, 1.75, 112) + path('M150 56 H70 M150 64 H70', stroke='#22303B', w=6) + path('M150 60 H70', stroke='#8E9CA5', w=2) + flame(92, 111, .7) + smoke([(70, 132, 8), (92, 135, 10), (114, 132, 8)], o=.45)
     P['chandrayaan'] = sky() + path('M0 104 Q70 90 140 104 Q190 94 240 104 V150 H0 Z', '#9AA1A3', '#D5D8D4', 1.4) + rect(76, 64, 50, 26, '#D9B25A', sw=1.4) + rect(82, 48, 38, 16, '#2F5F8F', '#A9D3E6', 1) + path('M80 90 L64 110 M122 90 L138 110 M101 90 V108 M58 111 h12 M132 111 h12', stroke='#C9CDC9', w=3) + rect(172, 100, 28, 12, '#D5D8D4', sw=1.2) + rect(178, 84, 4, 18, '#2F5F8F', sw=1) + ''.join(circ(x, 114, 4.4, '#59666F', sw=1) for x in (174, 186, 198)) + path('M128 122 L170 118', stroke='#6D7476', w=2, extra='stroke-dasharray="4 3"')
     P['gezeravci'] = sky() + earth(126) + rect(20, 28, 200, 84, '#33445E', '#8E9CA5', 2, 12) + circ(66, 66, 26, '#2E6DA4', '#D5D8D4', 4) + path('M46 78 Q66 62 88 78 Q80 90 66 91 Q52 90 46 78 Z', '#6FA66B', None) + astronaut(142, 62, .85, -12) + rect(182, 46, 26, 40, '#22303B', '#8E9CA5', 1.4, 3) + path('M188 56 h14 M188 64 h10 M188 72 h14', stroke='#7BD88F', w=2)
     P['now'] = sky() + circ(176, 58, 38, '#B9BFC0', None) + ''.join(circ(x, y, r, '#989FA1', None) for x, y, r in ((162, 44, 8), (190, 68, 10), (178, 36, 4), (160, 72, 5))) + circ(30, 122, 12, '#3F86BC', '#BFE6FA', 1.2) + path('M42 114 Q150 118 222 72 Q236 40 206 14 Q150 -6 118 44 Q90 96 42 126', stroke='#F5B04A', w=2, extra='stroke-dasharray="5 6"') + tilt(-52, 118, 44, path('M-12 0 L-6 -13 Q0 -17 6 -13 L12 0 Z', '#D5D8D4') + rect(-9, 0, 18, 15, '#F3F0E8', sw=1.2) + ''.join(path(f'M{s * 9} 8 L{s * 34} {4} v8 Z', '#2F5F8F', '#A9D3E6', 1) for s in (1, -1)))
@@ -204,5 +148,5 @@ def pictures():
 
 if __name__ == '__main__':
     P = pictures()
-    size = publish('history', {'history-sizes': sizes(), **{'history-' + k: f'<svg class="rk-dr" viewBox="0 0 240 150" aria-hidden="true">{v}</svg>' for k, v in P.items()}})
-    print(f'history: {len(P)} small pictures and the scale picture, {size:,} bytes')
+    size = publish('history', {'history-' + k: f'<svg class="rk-dr" viewBox="0 0 240 150" aria-hidden="true">{v}</svg>' for k, v in P.items()})
+    print(f'history: {len(P)} small pictures, {size:,} bytes')
