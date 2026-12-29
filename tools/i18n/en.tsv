@@ -119,7 +119,7 @@ sh2icp	All lessons
 qc2m1g	The launch could not be loaded. Are you online?
 129xfku	Change the rocket
 qf8mgo	Exercises
-wuspxs	From the first metres to orbit and back again. During the flight “Why?” shows the lesson behind what you see, and the flight waits for you. If you get stuck, “Show me” flies it for you.
+hw7lus	From the first metres to orbit, to a space station and back again. During the flight “Why?” shows the lesson behind what you see, and the flight waits for you. If you get stuck, “Show me” flies it for you.
 1vibaxc	Done!
 fh0g2u	All controls
 1qy8eue	Tilt
@@ -221,6 +221,21 @@ ikg8vz	One engine at 70%: {F} kN ÷ {m} t − 9.81 = {a} m/s every second
 7abglu	With this thrust it never stops: the engine does not push harder than the weight.
 1jhkudl	The engine must start {h} m above the deck.
 ptvj56	It then runs for {t} seconds. One second late, and the stage hits the deck at {k} km/h.
+1p4205e	Worked example: from 380 km to the station
+15ea9yc	Two pushes forwards: {x} and {y} m/s.
+tw5s7i	The way up takes {t} minutes. In that time the station covers {a}°
+1tojz1j	You cover 180°, so it must be {a}° ahead, which is {k} km
+12d2lz6	Down here you gain {g} m every second, or {k} km in one turn
+nmj74s	Push when it is {k} km ahead.
+1rxofo0	It is closer than that already: too late for this turn.
+p8wab8	You reach that point after {t}.
+n47vnj	Worked example: night on the space station
+w4syvw	Once around takes {t} minutes, so there are {n} sunrises in 24 hours
+8zse9i	arcsin({a} / {b}) = {c}°
+nwp5b0	{t} minutes × {c}° / 180° = {n} minutes in the shadow
+1vmk1to	Gravity there: {g} m/s², or {p}% of that on the ground
+dp38j0	The longest night lasts {t} minutes.
+1irh8p8	Gravity there is {p}% as strong as on the ground.
 zxr91i	Worked example: from 400 km down into the air
 1pjev0t	In orbit it does {v} m/s
 1gz7xm3	The other side should reach down to 50 km: {r} km from the middle of the Earth
@@ -383,6 +398,9 @@ cegybp	Parts
 clteou	The drawings, lessons and 3D model need JavaScript. The texts are below.
 # game
 ccmhen	Ship
+1ud1sf1	Space station
+ogc8d8	Dotted: your way up
+187y64h	Dotted: if you push now
 fan1az	Orbit: {a} to {b} km
 1unnotg	Leaving the Earth
 es0rgf	Space begins, about 100 km
@@ -402,6 +420,8 @@ l9zyyp	It carries {p} t and flies between {a} and {b} km up. {f}% of the fuel in
 1q4isys	The capsule comes down under its parachutes at {v} km/h. The engine took away only {a} m/s of its speed. The air did all the rest: at its hardest it pushed with {g} times the weight, and the shield became about {c} °C hot.
 1k7424r	The first stage is back
 9mdx3p	It touched down at {v} km/h, {m} m from the middle of the ship, with {f} t of fuel and oxygen left. Now it can fly again.
+b1r3ku	Docked!
+z69e7g	You touched the station at {v} centimetres per second, {m} cm from the middle of the port. Hooks now pull both together, and after a check for leaks the hatch can open. All your pushes together used {f} kg of fuel.
 124s2br	It came back down
 1egpksn	The rocket tipped over too far and fell back to the ground. Fly straight up at first, then tip over only a little.
 1ccw1s9	It fell back into the air
@@ -442,7 +462,44 @@ nrygsr	It flew too far. Brake a little earlier or longer with the three engines.
 1mdtplu	It came down short. Brake a little later or shorter with the three engines.
 87xlav	It goes up again
 irll4s	The landing engine was started too early. Even at its lowest it pushes harder than the empty stage weighs, so the stage cannot hover. It must stop falling exactly at the deck.
+jxjg6j	The station is still ahead
+qn7ivm	You pushed too early. The higher you are, the slower you fly, so you cannot catch up any more. Wait below until the dotted line on the map ends at the station.
+1rmb04f	You are ahead of the station
+1hy8q5g	You pushed too late, or too long. Push when the dotted line on the map ends at the station, and stop when your orbit reaches 400 km.
+qzcosj	You passed each other
+157eb2w	You were close, but not equally fast. At the top you are still too slow to stay there. Push a second time until you fly as fast as the station.
+14d98cj	Too late for the first push
+1amaj1o	Down here you are faster than the station. If you rise now, you come out in front of it. Start the first push when it is about 47 km ahead.
+5xfnxs	That was too much. Two short pushes forwards are enough.
+oditpi	Too hard
+1e2ubtu	You hit the port at {v} m/s. A real station weighs 420 t and is thin-walled: more than about 0.3 m/s can break something. Brake earlier.
+uku8ln	Beside the port
+xcv545	You were {m} m too {x}. The rings must meet within half a metre. Get onto the green line first, and only then come closer.
+h5yol9	high
+m0aa9t	low
+1ix1ho0	You drifted away
+sqzm27	Without help the orbit moves you too: push forwards and you rise, push up and you fall behind. Correct early, with small pushes.
+1f3dcd0	Short pushes are enough. Without help, stop the engine yourself when your orbit reaches 400 km.
 1sylom7	The satellite cannot change its orbit any more. Two short pushes are enough: one now, and one half a turn later.
+18zrn18	Your orbit rises on the other side of the Earth. At 400 km the engine stops by itself.
+m6mwis	Your orbit rises on the other side of the Earth. Stop at 400 km.
+1hlk03g	Now you become as fast as the station.
+1nbceua	You fly lower than the station, and so you are faster. You gain 34 m every second.
+17atvr8	Get ready for the first push.
+v5doyx	Now! Start the engine.
+d46s53	You are late. Start the engine now.
+1fxg393	As high and as fast as the station.
+p1zi0	As high as the station, but still too slow to stay here. Push once more.
+171d9ev	Now you rise for half a turn, and you become slower on the way.
+gq3bk	Too fast. Brake.
+7hg1xr	Good. Stop on the green line.
+4ix5aw	You are below the green line. Push up.
+2ez3vz	You are above the green line. Push down.
+xfaptm	Push forwards, gently.
+ayi839	The closer you come, the slower you must be.
+pugigx	In line. Touch it at less than 0.3 m/s.
+1j9zymi	Almost there. Keep still.
+hoy5u1	A gentle touch, and the latches catch.
 xkqkvn	This makes you faster. Stop, and turn around first.
 l5ftim	The engine brakes. On the other side of the Earth your orbit sinks. Stop when it reaches down to 50 km.
 17qreju	Low enough: stop the engine.
@@ -509,6 +566,8 @@ fhbsli	Launch
 1dkji4n	First push
 lr1l1m	Half a turn
 13lrnjn	Second push
+86gbd5	Catch up
+1ak19dm	Dock
 5dm79f	Turn around
 tgexn4	Brake
 khaqj1	Drop the module
@@ -518,6 +577,7 @@ uan8gt	Parachutes
 1u26zek	Land
 37unls	Reach orbit
 12c5830	Stop the engine
+1fcu8ge	Some small pushes later: 150 m behind the station
 1olgrcj	Lift-off!
 1u11f78	Faster than sound
 si8gf5	100 km up: you are in space
@@ -528,10 +588,13 @@ bbmgv2	The fairing falls away
 1mmulw8	The shield glows at 1,000 °C
 180m9ys	Parachutes!
 3zagpo	The legs fold out
+1ms3o1u	Distance
 17ovdtu	Sideways
+1tvf74p	Approach
 ck2fkk	{x} × weight
 nb3zzf	Braking
 1bicsne	off
+1if49dz	At most
 xq0xcg	Shield
 112axt9	Fuel
 m8i9we	Open the parachutes
@@ -543,6 +606,9 @@ lnjw38	Drop the service module
 1cpqd7f	Start the landing engine
 16ri9pi	Start the engine
 15r9tz	Time ×{n}
+fy80v3	Tilt left
+np2t7v	Forwards
+144ndlc	Tilt right
 68aeum	Flying by itself, time ×{n}
 1wqz5gu	Flying by itself
 16h1g4p	Help: on
@@ -555,11 +621,11 @@ mjgdzs	Small again
 3lorq6	Fly again
 6we7k6	The rocket, the Earth and the sky. Turn the view with a finger or the mouse.
 42v1eh	Map of the flight
-fy80v3	Tilt left
 i3zeah	Instruments
 1q4eyv8	Time
+ikr0w0	Up
+19o4rhx	Down
 h68n7x	Let me fly
-144ndlc	Tilt right
 1engc7w	Go on
 3ywr4q	Show me
 1gdsyl2	With help on, the green gate shows where the nose should point.
@@ -570,6 +636,8 @@ zgf6ox	The whole lesson
 1lg92qt	No 3D here
 cq45zp	This browser cannot draw in 3D, and the launch needs that.
 30xvgf	Start
+agx00l	First the orange button, twice. Then the arrows: forwards, brake, up and down.
+1ptohos	First the space bar, twice. Then the arrow keys: → forwards, ← brake, ↑ up, ↓ down.
 1tweuky	With help on, the fins steer by themselves. You only start and stop the engines.
 dybyww	Tilt with the two arrows. The orange button does the rest.
 h8tqft	Tilt with the arrow keys ← and →. The space bar presses the orange button.
@@ -594,7 +662,6 @@ e46a59	Reach the stationary orbit: round, about 35,800 km up.
 didm4q	Come home with pushes of at most 150 m/s together.
 e9e11f	Newton’s cannon
 1mrath4	Forwards and backwards
-15ea9yc	Two pushes forwards: {x} and {y} m/s.
 lo1scq	Two pushes backwards: {x} and {y} m/s.
 # builder
 kq7h22	Stages
@@ -636,11 +703,11 @@ j73m8c	Whole spacecraft
 1me42xw	Whole rocket
 12o2e2e	Whole engine
 1yncpjm	Fly it home
-imiqru	More than fifty rockets to one scale. Seven of them you can open, with every part explained.
+axgkbd	More than fifty rockets to one scale. Seven of them you can open, and a capsule and a space station too, with every part explained.
 6656rv	Lessons with moving pictures, questions and sources.
 1wmjxkg	A timeline to drag through, from fire arrows to today, with the rockets of every year.
 n2y3bk	Let's go to space!
-ey43ad	Launch our rocket, fly it to orbit and bring it home, in eight exercises.
+ex2gxs	Launch our rocket, fly it to orbit, bring it home and dock with a space station, in nine exercises.
 ih7jga	The words of rockets in plain language.
 1edltuw	Ten questions about parts, lessons and history.
 fyq0hq	Launch our rocket and let it climb to 10 km. One button is enough.
@@ -656,6 +723,8 @@ qpv3vk	Come home
 y64y3r	An empty capsule flies 400 km up. Turn it around, brake with the engine, drop the service module, and let the air do the rest. Then open the parachutes.
 sylfb3	Land the first stage
 xou4fx	The first stage of our rocket falls back from space, with a little fuel left. Brake with three engines, then with one, and set it down on a ship at sea.
+15xthnh	Dock with the station
+od4sy5	A space station flies 125 km ahead of you. Catch up on a lower orbit, rise to it with two pushes, and then touch its port very gently.
 # rocket reusable
 11tzz4s	Reusable rocket
 zfkin9	Our own design
@@ -1014,6 +1083,59 @@ c71vkw	Turn sunlight into electricity. They are folded for the launch and open i
 1loouwf	Small, only 8 kN, but in space that is enough. To come home it burns for 101 seconds against the way the capsule flies.
 koqbz4	Holding bolts
 y2ld5f	Hold the capsule and the service module together until it is time to part. In 2008 one of them failed on a Soyuz, and the crew had a rough ride home.
+# rocket station
+e8cvcx	International Space Station
+sz94f1	Fifteen countries, since 1998. Flying today
+m2g8o5	The largest thing ever put together in space, as large as a football field. It was built from parts over many years, and people have lived on it without a break since November 2000. In the exercise “Dock with the station” you fly to it.
+1mf4zsa	Length of the truss
+1v7gwyg	109 m
+ywkyg0	Length of the solar wings
+1l3bk0n	73 m from tip to tip
+16i5exl	Weight
+5chzn1	420 t
+o0zpgj	Room to live and work
+1vrmuw6	388 m³
+1jamndy	Power
+nu8dmb	75 to 90 kW
+l28wd2	about 400 km
+l0rsix	7.7 km/s, once around in about 92 minutes
+1k7ioxu	usually 7 people
+vv1x90	First part launched
+mn5fgu	20 November 1998
+m023eb	Main truss
+1bloqz3	The backbone, 109 m long. It carries the solar wings, the radiators, pumps and cables. The modules with air in them hang below its middle.
+oavxce	Solar wings
+1212m7e	Four pairs, each wing 34 m long and 12 m wide. Together they give 75 to 90 kW. The station is in the Earth’s shadow for up to 36 minutes of every orbit. Then batteries take over.
+1c1mys8	Radiators
+t2cq6e	White panels that get rid of heat. There is no air to carry it away, so liquid ammonia brings the heat here, and the panels radiate it into space.
+1inxb0p	Zvezda
+19nh1uw	The first living quarters, launched in July 2000. It has two small cabins, a table and a toilet. Its engines can lift the whole station when it has sunk a little.
+17cyeju	Rear port
+znqh7e	Here cargo ships dock from behind. In the exercise “Dock with the station” you fly to this port.
+1rkab0g	Zarya
+jn4mvg	The first part of the station, launched in November 1998. Today it is mostly a storeroom, with fuel tanks on the outside.
+xix9tm	Unity
+1uqaifl	A crossroads with six doors. Here the Russian part and the other parts meet. The crew often eats here together.
+grc21h	Destiny
+1j8rl5r	The American laboratory. It also holds many of the computers that run the station.
+vx531d	Harmony
+420yj3	Joins the three laboratories. Four crew members have their cabins here, each about as large as a telephone box. At the front, capsules with new crews dock.
+1xqvv9f	Columbus
+6o31w7	The European laboratory, in orbit since February 2008.
+bdgdqi	Kibo
+n7usiy	The Japanese laboratory, the largest room of the station. It has an outdoor platform for experiments and a small arm of its own.
+4i356p	Tranquility
+3o01gc	Holds machines that clean the air and turn used water into drinking water, and also a toilet and training machines.
+26o5rz	Cupola
+knfx67	A small dome with seven windows that looks down at the Earth. From here the crew takes photographs and guides the robot arm.
+ge14al	Robot arm
+1uc3ukv	Built in Canada, 17 m long. It moves loads, catches some of the cargo ships and carries people on spacewalks.
+1cphyal	Quest
+8dcz29	The airlock. Two people in suits wait here until the air is let out. Then they open the outer hatch and float outside.
+p97rqf	Nauka
+4celbe	A Russian laboratory, docked in July 2021. Soon after, its engines fired by mistake and turned the whole station.
+14kdj52	Swivel joints
+1ttdlch	They turn the outer truss with its solar wings once in every orbit, so that the wings keep facing the Sun.
 # rocket motor
 11pbzpt	Rocket engine
 1xsvuao	One of the seven engines of our first stage. It is not much taller than a person, and yet it could lift 110 tonnes: almost three full trucks. Follow the fuel from the pipe to the flame.
@@ -1518,7 +1640,6 @@ hve4pw	The heat that glowing metal gives away. Twice as hot means 16 times as mu
 1xczz8p	a constant of nature, 5.67 × 10⁻⁸ W/(m²·K⁴)
 1cohgjw	how well the surface gives off heat, between 0 and 1
 mvtuzu	temperature of the surface, in kelvin (K)
-16i5exl	Weight
 # lesson fall
 1481zan	Orbit
 we98lx	Satellites do not hang in space, and gravity has not let go of them. They fall all the time, and keep missing the Earth.
@@ -1640,6 +1761,93 @@ p3quzj	A small push is enough to dip into the air. The air takes away almost all
 122pw30	distance from the middle of the Earth at this place
 omzv5o	half the length of the orbit, from the lowest to the highest point
 iaukp0	To
+# lesson dock
+1hszl12	Meeting and docking
+pkpt5e	Two spacecraft, each eight times as fast as a rifle bullet, must touch as softly as a hand. How?
+10ebz64	Straight at it does not work
+1bm9jfx	You float 1 km behind a space station and push towards it, by 1 m/s. That makes your orbit higher, and higher means slower. You come 400 m closer, then you rise and fall back. One turn later the station is almost 18 km ahead of you.
+14tv1bf	Lower is faster
+czwutk	So spacecraft catch up from below. At 380 km you fly a little faster than the station at 400 km, and your way round is a little shorter. In the exercise you gain 34 m every second, without using any fuel. Now you only have to wait.
+oiy46u	The first push
+wk8u3c	A short push forwards, less than 6 m/s, raises the other side of your orbit to 400 km. Getting there takes half a turn, or 46 minutes. The station moves on in that time, so you aim at the place where it will be. You must push when it is 47 km ahead.
+ak58pw	The second push
+n35iaj	At the top you are as high as the station, but a little too slow. Without another push you would sink again. A second push, as small as the first, makes you equally fast. For each other you now almost stand still, although both of you do 7.7 km every second.
+1ovnxs4	The last metres
+1ltth7y	From here only small thrusters are used. The closer, the slower: 2 m/s at first, and at the end only 0.2 m/s, slower than you walk through a dark room. Computers usually steer, with radar, cameras or lasers. A person watches and can take over.
+w3fq2r	Contact
+1lbq6ki	Two rings touch, and small latches catch. Then strong hooks pull both sides together against a rubber seal. The crew waits and checks that no air leaks out. Only then do they open the hatches and float across.
+16k9qf6	The dead station
+1uitnad	In February 1985 the Soviet station Salyut 7 stopped answering. It drifted without power, and no computer could help a ship to dock with it. In June Vladimir Dzhanibekov and Viktor Savinykh flew there. They measured the distance through a window with a hand-held laser, steered by hand, and docked. Inside it was dark, with frost on the walls, and they worked in winter coats and fur hats. Within days they had connected the solar panels to the batteries again, and slowly the station thawed.
+1bnvdh0	You are behind the station, on the same orbit. What does a push towards it do?
+j5fsw9	It takes you straight there
+11cjmah	It lifts you higher, and so you fall behind
+1r7w8wo	Nothing at all
+joi31t	More speed means a higher orbit, and there the way round takes longer.
+1g8ae5v	How do you catch up with a station without using fuel?
+w8ziq4	Fly a little lower and wait
+15hy6y8	Fly a little higher and wait
+opwgpl	Turn the nose towards it
+f00os8	Lower orbits are faster and shorter.
+1k00fx3	Why is a second push needed at the top?
+1apot33	To brake
+mq9s21	To turn the spacecraft around
+k8ql59	Because you arrive there too slowly to stay
+1xq1x68	You lose speed on the way up. The second push makes you as fast as the station.
+1lmd85d	About how fast do both touch in our exercise?
+7xi0en	20 centimetres per second
+1s7scza	20 metres per second
+ya5p33	7.7 kilometres per second
+qpaxec	Both fly at 7.7 km/s, but in the same direction. Only the difference counts.
+1atnu52	Speed on a round orbit. The smaller the circle, the faster.
+eljg6k	How far ahead the station must be when you push: half a turn, minus the part it covers while you rise.
+za3a39	strength of the Earth’s gravity, 398,600 km³/s²
+jo3l86	the station’s lead, as an angle
+125tt88	how fast the station turns around the Earth
+1mvxfqe	time for half a turn on your way up
+164gvbf	So much lower than the station
+llwyd2	The station is ahead by
+# lesson living
+h89kh1	Living in space
+14xdf6n	Since November 2000 there have always been people on the International Space Station. What is a day up there like?
+1jfc1fd	Falling all day
+1hf5b0i	Gravity up there is still 89% as strong as on the ground. But the station keeps falling around the Earth, and everything in it falls along: people, apples, water. Nothing presses on a floor, and so everything floats.
+ygpiqg	Sixteen mornings
+o0qix4	The station goes around the Earth in about 92 minutes. So the Sun rises and sets about 16 times in 24 hours, and each night lasts at most 36 minutes. The crew lives by the clock, not by the Sun.
+2t529x	Yesterday’s coffee
+1qen1la	Every litre of water has to be brought up by rocket. So the station collects sweat, the moisture of the breath and even urine, and cleans them. 98% of the water can be used again. Other machines make oxygen from water and take used air away.
+9fx2em	Muscles need work
+vkjeza	Without weight, muscles shrink, and bones lose 1 to 1.5% of their minerals every month. So the crew trains about two hours a day. On the treadmill straps pull the runners down, or their first step would send them to the ceiling.
+2558ou	Work and sleep
+g7vgk0	The crew does experiments, repairs things and has even grown salad. At night they sleep in small cabins, in sleeping bags tied to the wall. A fan has to move the air, because warm breath does not rise here. It would stay around the face.
+xaqsz0	Heavy again
+w2ush1	Back on Earth everything is heavy: the arms, the head, even a cup. The sense of balance must learn again what up and down are. That is why helpers often lift the crew out of the capsule and into chairs. Bones need many months to recover.
+1xq7c1k	437 days
+fnqu5n	Valeri Polyakov was a doctor, and wanted to know if people could stand the long way to Mars. In January 1994 he flew to the space station Mir, and stayed. While he trained, worked and measured his own body, the crews around him came and went. He landed in March 1995, after 437 days, the longest single stay in space until now. The helpers wanted to carry him, but he got up and walked the few steps to his chair by himself.
+1helqci	Why do things float in the space station?
+1q5i0w7	There is no gravity up there
+1afz4ko	Everything in it falls together
+pl7wth	The air holds them up
+b8qcpm	Gravity is still 89% as strong. But when everything falls equally fast, nothing presses on anything.
+okc2kv	How often does the Sun rise there in 24 hours?
+4wvbok	Once
+1jotegc	About 4 times
+sakclj	About 16 times
+1vk57sw	The station goes around the Earth in about 92 minutes, and each turn has one sunrise.
+4kayu1	What happens to the water in sweat and urine?
+58kfxa	It is cleaned and used again
+nj8nzw	It is taken back to the Earth
+157xaos	It is thrown away
+1hy9air	Water is heavy to bring up. 98% of it can be used again.
+1cooeq2	Why does the crew train about two hours a day?
+1rm8ymi	To keep warm
+ad48g7	Because muscles and bones become weaker without weight
+1onflwj	To make electricity
+1a0q3lw	On Earth, standing and walking are already training. In space that is missing.
+qyvp0l	How strong gravity still is at a height.
+5tty37	How long the station is in the Earth’s shadow in every turn, at most.
+8rodhn	gravity, in m/s²
+5hqwzu	radius of the Earth, 6,371 km
+m72ivg	time in the shadow
 # lesson home
 dzrryx	Coming home
 w1os09	It takes a huge rocket to reach orbit. To come back, a tiny push is enough.
@@ -1993,7 +2201,6 @@ txho58	Mangalyaan
 1eb3jqx	In July 1975, in the middle of the Cold War, an Apollo and a Soyuz met in orbit. Three Americans and two Soviet cosmonauts shook hands and worked together.
 1jq2gux	Interkosmos
 emll1o	The Soviet Union took guests along. Vladimír Remek from Czechoslovakia was the first, in 1978. Others followed, from Cuba, Mongolia, Vietnam, India, Syria and Afghanistan for example. The flights were also meant to show friendship with the Soviet Union.
-e8cvcx	International Space Station
 1yh44x4	Five agencies built it together and still run it. People have lived on board without a break since November 2000. Together with Tiangong it is one of the two stations in use today.
 1s076dz	Türkiye
 4farqb	Its first astronaut, Alper Gezeravcı, flew to the International Space Station in January 2024.
@@ -2064,6 +2271,17 @@ ath759	Lowest point (perigee)
 vah1nm	The place of an orbit that is nearest to the Earth. Here a satellite is fastest.
 1nx53uv	Highest point (apogee)
 1t9jve3	The place of an orbit that is farthest from the Earth. Here a satellite is slowest.
+12zpcr6	Rendezvous
+yeh8j8	Two spacecraft meet on the same orbit, equally fast and close together.
+1gtw93a	Docking
+1cvbqhk	Two spacecraft touch gently and are joined so tightly that the crew can move from one to the other.
+refyl9	Docking port
+1e0yz48	A ring with latches, hooks and a hatch, where a spacecraft can be joined to a station.
+12y18i5	A spacecraft that stays in orbit for years, where people live and work.
+1db1fsw	Airlock
+16qj0m5	A small room with two hatches. Its air is let out before someone goes outside, so that the station keeps its own.
+1af3seh	Solar wing
+17wfc98	A large panel that makes electricity from sunlight.
 5xzs5z	Weightlessness
 3rafr2	Feeling no weight, because you and everything around you fall together.
 ingq91	Escape speed
@@ -2163,6 +2381,32 @@ neezye	7.8 km/s
 tbkoku	Engine off. Everything floats.
 4ma7jo	200 km up
 n7jux5	1,550 km sideways
+# drawing dock
+5qzs2o	1 km
+li82ur	It pushes towards the station
+vuq2yh	and flies up and away
+q5o84q	Both fly this way
+1jj5odl	High: 7,673 m/s
+8zslyh	and the longer way round
+1saq2nr	Low: 7,684 m/s
+mbjckj	and the shorter way round
+13t3rcp	It gains 34 m every second
+xg5hpo	when the station is 47 km ahead
+1l8ro9s	Meeting point
+16yrq39	half a turn later, after 46 minutes
+6b3b37	Just as high
+120jp66	but 5.7 m/s too slow to stay
+1pot5ef	now both are equally fast
+1ao7vr3	100 m away
+1u2e6vc	2 m/s
+1e3ru7r	10 m away
+14xahn	0.5 m/s
+1wj0tdm	At the port
+1vo84wu	0.2 m/s
+cns3vl	Spacecraft
+1q0ji5v	Station
+j9ywl7	Hooks
+1clqxa4	Rubber seal
 # drawing engine
 pkoww4	393 kg
 18yjicf	every second, in one engine:
@@ -2426,6 +2670,27 @@ hilvfu	Under pressure:
 5goxtb	it stands firm
 zns91p	Most of the metal is cut away.
 1hd678e	The ribs keep it stiff
+# drawing living
+1qjxxlc	Everything falls together
+1qb55en	In the Earth’s shadow
+ytqwgo	36 minutes of night
+140q1s3	92 minutes
+oivb5q	about 16 times a day
+bp6y7	Sweat, breath and urine
+168jz7c	Drinking water
+wdco2p	comes back
+1v89a2g	Strong bone
+1vmtanw	Bone without work
+1cq8959	1 to 1.5% lost a month
+1ysyoji	Two hours of training a day
+upwkeo	Straps pull the runner down
+13hdvk4	Sleeping bag on the wall
+13a6ggo	Salad from space
+dxciab	Experiments
+11y8ojl	Weight again
+i6r7rp	after months without it
+vsx93c	92 minutes, about 16 times a day
+vq5lly	Sleeping bag
 # drawing motor
 gquxqz	1 m
 j3k1yh	Hot gas
@@ -2519,7 +2784,6 @@ apc95i	First and second stage
 16vgigv	Liquid hydrogen
 1ianmov	One engine is 3.7 m wide
 dl0das	Third stage
-cns3vl	Spacecraft
 # drawing soyuz
 pyd126	Core
 # drawing stages
@@ -2555,5 +2819,8 @@ eobqo5	The lower part: 33 engines
 6nmiwh	The ship: 6 engines
 wnub0p	The lower part flies back to the tower
 1vpaahi	The ship goes on to orbit
+# drawing station
+eqdaz0	It flies this way
+1bx2cx9	The Earth is below
 # drawing v2
 um30m7	Alcohol and water

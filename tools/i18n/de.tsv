@@ -2519,3 +2519,267 @@ avc1yw	Lieber zuhören? Drücke bei einem Moment auf „Lies mir vor“. Drücke
 1ynk2yd	Vorlesen stoppen
 ll5sk4	Lies mir vor
 1if5a3y	Diese Stimme hat ein Computer gemacht.
+hw7lus	Von den ersten Metern bis in die Umlaufbahn, zu einer Raumstation und wieder zurück. Während des Flugs zeigt „Warum?“ die Lektion hinter dem, was du siehst, und der Flug wartet auf dich. Kommst du nicht weiter, fliegt „Zeig es mir“ für dich.
+1p4205e	Beispiel: von 380 km zur Station
+tw5s7i	Der Weg nach oben dauert {t} Minuten. In dieser Zeit legt die Station {a}° zurück
+1tojz1j	Du legst 180° zurück, also muss sie {a}° voraus sein, das sind {k} km
+12d2lz6	Hier unten holst du jede Sekunde {g} m auf, oder {k} km pro Runde
+nmj74s	Gib Schub, wenn sie {k} km voraus ist.
+1rxofo0	Sie ist schon näher: für diese Runde zu spät.
+p8wab8	Diesen Punkt erreichst du nach {t}.
+n47vnj	Beispiel: Nacht auf der Raumstation
+w4syvw	Eine Runde dauert {t} Minuten, also gibt es {n} Sonnenaufgänge in 24 Stunden
+8zse9i	arcsin({a} / {b}) = {c}°
+nwp5b0	{t} Minuten × {c}° / 180° = {n} Minuten im Schatten
+1vmk1to	Schwerkraft dort: {g} m/s², also {p} % von der am Boden
+dp38j0	Die längste Nacht dauert {t} Minuten.
+1irh8p8	Die Schwerkraft ist dort {p} % so stark wie am Boden.
+1ud1sf1	Raumstation
+ogc8d8	Gepunktet: dein Weg nach oben
+187y64h	Gepunktet: wenn du jetzt schiebst
+b1r3ku	Angedockt!
+z69e7g	Du hast die Station mit {v} Zentimetern pro Sekunde berührt, {m} cm neben der Mitte des Anschlusses. Haken ziehen jetzt beide zusammen, und nach einer Dichtheitsprüfung kann die Luke aufgehen. Alle deine Schübe zusammen haben {f} kg Treibstoff verbraucht.
+jxjg6j	Die Station ist noch vor dir
+qn7ivm	Du hast zu früh geschoben. Je höher du bist, desto langsamer fliegst du, also holst du sie nicht mehr ein. Warte unten, bis die gepunktete Linie auf der Karte an der Station endet.
+1rmb04f	Du bist vor der Station
+1hy8q5g	Du hast zu spät oder zu lange geschoben. Schieb, wenn die gepunktete Linie auf der Karte an der Station endet, und hör auf, wenn deine Bahn 400 km erreicht.
+qzcosj	Ihr seid aneinander vorbeigeflogen
+157eb2w	Du warst nah dran, aber nicht gleich schnell. Oben bist du noch zu langsam, um dort zu bleiben. Schieb ein zweites Mal, bis du so schnell fliegst wie die Station.
+14d98cj	Zu spät für den ersten Schub
+1amaj1o	Hier unten bist du schneller als die Station. Steigst du jetzt, kommst du vor ihr heraus. Beginne den ersten Schub, wenn sie etwa 47 km voraus ist.
+5xfnxs	Das war zu viel. Zwei kurze Schübe nach vorn reichen.
+oditpi	Zu hart
+1e2ubtu	Du bist mit {v} m/s auf den Anschluss geprallt. Eine echte Station wiegt 420 t und hat dünne Wände: mehr als etwa 0,3 m/s kann etwas beschädigen. Brems früher.
+uku8ln	Neben dem Anschluss
+xcv545	Du warst {m} m zu {x}. Die Ringe müssen sich auf einen halben Meter genau treffen. Geh zuerst auf die grüne Linie und komm erst dann näher.
+h5yol9	hoch
+m0aa9t	tief
+1ix1ho0	Du bist abgetrieben
+sqzm27	Ohne Hilfe bewegt dich auch die Umlaufbahn: Schiebst du nach vorn, steigst du; schiebst du nach oben, fällst du zurück. Korrigiere früh, mit kleinen Schüben.
+1f3dcd0	Kurze Schübe reichen. Ohne Hilfe schaltest du das Triebwerk selbst ab, wenn deine Bahn 400 km erreicht.
+18zrn18	Deine Bahn steigt auf der anderen Seite der Erde. Bei 400 km geht das Triebwerk von allein aus.
+m6mwis	Deine Bahn steigt auf der anderen Seite der Erde. Stopp bei 400 km.
+1hlk03g	Jetzt wirst du so schnell wie die Station.
+1nbceua	Du fliegst tiefer als die Station und bist deshalb schneller. Jede Sekunde holst du 34 m auf.
+17atvr8	Mach dich bereit für den ersten Schub.
+v5doyx	Jetzt! Starte das Triebwerk.
+d46s53	Du bist spät dran. Starte jetzt das Triebwerk.
+1fxg393	So hoch und so schnell wie die Station.
+p1zi0	So hoch wie die Station, aber noch zu langsam, um hier zu bleiben. Schieb noch einmal.
+171d9ev	Jetzt steigst du eine halbe Runde lang und wirst dabei langsamer.
+gq3bk	Zu schnell. Brems.
+7hg1xr	Gut. Halte auf der grünen Linie an.
+4ix5aw	Du bist unter der grünen Linie. Schieb nach oben.
+2ez3vz	Du bist über der grünen Linie. Schieb nach unten.
+xfaptm	Schieb sanft nach vorn.
+ayi839	Je näher du kommst, desto langsamer musst du sein.
+pugigx	Genau richtig. Berühre sie mit weniger als 0,3 m/s.
+1j9zymi	Fast da. Stillhalten.
+hoy5u1	Eine sanfte Berührung, und die Riegel fassen.
+86gbd5	Aufholen
+1ak19dm	Andocken
+1fcu8ge	Ein paar kleine Schübe später: 150 m hinter der Station
+1ms3o1u	Abstand
+1tvf74p	Tempo
+1if49dz	Höchstens
+np2t7v	Vorwärts
+ikr0w0	Hoch
+19o4rhx	Runter
+agx00l	Zuerst der orange Knopf, zweimal. Dann die Pfeile: vorwärts, bremsen, hoch und runter.
+1ptohos	Zuerst die Leertaste, zweimal. Dann die Pfeiltasten: → vorwärts, ← bremsen, ↑ hoch, ↓ runter.
+axgkbd	Mehr als fünfzig Raketen in einem Maßstab. Sieben davon kannst du öffnen, dazu eine Kapsel und eine Raumstation, und jedes Teil wird erklärt.
+ex2gxs	Starte unsere Rakete, flieg sie in die Umlaufbahn, bring sie nach Hause und dock an einer Raumstation an, in neun Übungen.
+15xthnh	Dock an der Station an
+od4sy5	Eine Raumstation fliegt 125 km vor dir. Hol sie auf einer tieferen Bahn ein, steig mit zwei Schüben zu ihr auf und berühre dann ganz sanft ihren Anschluss.
+sz94f1	Fünfzehn Länder, seit 1998. Fliegt noch heute
+m2g8o5	Das Größte, was je im All zusammengebaut wurde, so groß wie ein Fußballfeld. Sie entstand über viele Jahre Teil für Teil, und seit November 2000 leben dort ohne Unterbrechung Menschen. In der Übung „Dock an der Station an“ fliegst du zu ihr.
+1mf4zsa	Länge des Gitterträgers
+1v7gwyg	109 m
+ywkyg0	Länge der Solarflügel
+1l3bk0n	73 m von Spitze zu Spitze
+5chzn1	420 t
+o0zpgj	Platz zum Leben und Arbeiten
+1vrmuw6	388 m³
+1jamndy	Leistung
+nu8dmb	75 bis 90 kW
+l28wd2	etwa 400 km
+l0rsix	7,7 km/s, eine Runde in etwa 92 Minuten
+1k7ioxu	meist 7 Menschen
+vv1x90	Erstes Teil gestartet
+mn5fgu	20. November 1998
+m023eb	Hauptträger
+1bloqz3	Das Rückgrat, 109 m lang. Er trägt die Solarflügel, die Radiatoren, Pumpen und Kabel. Die Module mit Luft darin hängen unter seiner Mitte.
+oavxce	Solarflügel
+1212m7e	Vier Paare, jeder Flügel 34 m lang und 12 m breit. Zusammen liefern sie 75 bis 90 kW. Die Station ist in jeder Runde bis zu 36 Minuten im Erdschatten. Dann übernehmen Batterien.
+1c1mys8	Radiatoren
+t2cq6e	Weiße Flächen, die Wärme loswerden. Es gibt keine Luft, die sie wegträgt. Deshalb bringt flüssiges Ammoniak die Wärme hierher, und die Flächen strahlen sie ins All ab.
+1inxb0p	Swesda
+19nh1uw	Der erste Wohnraum, gestartet im Juli 2000. Er hat zwei kleine Kabinen, einen Tisch und eine Toilette. Seine Triebwerke können die ganze Station anheben, wenn sie etwas gesunken ist.
+17cyeju	Hinterer Anschluss
+znqh7e	Hier docken Frachter von hinten an. In der Übung „Dock an der Station an“ fliegst du zu diesem Anschluss.
+1rkab0g	Sarja
+jn4mvg	Das erste Teil der Station, gestartet im November 1998. Heute ist es vor allem ein Lagerraum, mit Treibstofftanks an der Außenseite.
+xix9tm	Unity
+1uqaifl	Eine Kreuzung mit sechs Türen. Hier treffen sich der russische Teil und die anderen Teile. Die Besatzung isst hier oft gemeinsam.
+grc21h	Destiny
+1j8rl5r	Das amerikanische Labor. Hier stehen auch viele der Computer, die die Station steuern.
+vx531d	Harmony
+420yj3	Verbindet die drei Labore. Vier Besatzungsmitglieder haben hier ihre Kabine, jede etwa so groß wie eine Telefonzelle. Vorn docken Kapseln mit neuer Besatzung an.
+1xqvv9f	Columbus
+6o31w7	Das europäische Labor, seit Februar 2008 in der Umlaufbahn.
+bdgdqi	Kibo
+n7usiy	Das japanische Labor, der größte Raum der Station. Es hat eine Plattform im Freien für Experimente und einen eigenen kleinen Arm.
+4i356p	Tranquility
+3o01gc	Hier stehen Maschinen, die die Luft reinigen und aus gebrauchtem Wasser Trinkwasser machen, dazu eine Toilette und Trainingsgeräte.
+26o5rz	Cupola
+knfx67	Eine kleine Kuppel mit sieben Fenstern und Blick auf die Erde. Von hier macht die Besatzung Fotos und lenkt den Roboterarm.
+ge14al	Roboterarm
+1uc3ukv	Gebaut in Kanada, 17 m lang. Er bewegt Lasten, fängt manche Frachter ein und trägt Menschen bei Außeneinsätzen.
+1cphyal	Quest
+8dcz29	Die Luftschleuse. Zwei Menschen in Raumanzügen warten hier, bis die Luft abgelassen ist. Dann öffnen sie die Außenluke und schweben hinaus.
+p97rqf	Nauka
+4celbe	Ein russisches Labor, angedockt im Juli 2021. Kurz danach zündeten seine Triebwerke versehentlich und drehten die ganze Station.
+14kdj52	Drehgelenke
+1ttdlch	Sie drehen den äußeren Träger mit den Solarflügeln einmal pro Runde, damit die Flügel immer zur Sonne zeigen.
+1hszl12	Treffen und Andocken
+pkpt5e	Zwei Raumschiffe, jedes achtmal so schnell wie eine Gewehrkugel, müssen sich so sanft berühren wie eine Hand. Wie geht das?
+10ebz64	Geradewegs darauf zu geht nicht
+1bm9jfx	Du schwebst 1 km hinter einer Raumstation und schiebst dich mit 1 m/s auf sie zu. Das macht deine Bahn höher, und höher heißt langsamer. Du kommst 400 m näher, dann steigst du und fällst zurück. Eine Runde später ist die Station fast 18 km vor dir.
+14tv1bf	Tiefer ist schneller
+czwutk	Deshalb holen Raumschiffe von unten auf. In 380 km Höhe fliegst du etwas schneller als die Station in 400 km, und deine Runde ist etwas kürzer. In der Übung gewinnst du jede Sekunde 34 m, ganz ohne Treibstoff. Jetzt musst du nur noch warten.
+oiy46u	Der erste Schub
+wk8u3c	Ein kurzer Schub nach vorn, weniger als 6 m/s, hebt die andere Seite deiner Bahn auf 400 km. Der Weg dorthin dauert eine halbe Runde, also 46 Minuten. Die Station fliegt in dieser Zeit weiter, deshalb zielst du auf die Stelle, an der sie dann sein wird. Du musst schieben, wenn sie 47 km voraus ist.
+ak58pw	Der zweite Schub
+n35iaj	Oben bist du so hoch wie die Station, aber etwas zu langsam. Ohne einen weiteren Schub würdest du wieder sinken. Ein zweiter Schub, so klein wie der erste, macht euch gleich schnell. Füreinander steht ihr jetzt fast still, obwohl ihr beide jede Sekunde 7,7 km zurücklegt.
+1ovnxs4	Die letzten Meter
+1ltth7y	Ab hier werden nur noch kleine Steuerdüsen benutzt. Je näher, desto langsamer: zuerst 2 m/s und am Ende nur 0,2 m/s, langsamer, als du durch ein dunkles Zimmer gehst. Meist steuern Computer, mit Radar, Kameras oder Lasern. Ein Mensch schaut zu und kann übernehmen.
+w3fq2r	Kontakt
+1lbq6ki	Zwei Ringe berühren sich, und kleine Riegel fassen. Dann ziehen starke Haken beide Seiten gegen eine Gummidichtung. Die Besatzung wartet und prüft, dass keine Luft entweicht. Erst dann öffnet sie die Luken und schwebt hinüber.
+16k9qf6	Die tote Station
+1uitnad	Im Februar 1985 antwortete die sowjetische Station Saljut 7 nicht mehr. Sie trieb ohne Strom dahin, und kein Computer konnte einem Schiff beim Andocken helfen. Im Juni flogen Wladimir Dschanibekow und Wiktor Sawinych dorthin. Sie maßen den Abstand durch ein Fenster mit einem Laser in der Hand, steuerten von Hand und dockten an. Drinnen war es dunkel, mit Reif an den Wänden, und sie arbeiteten in Wintermänteln und Pelzmützen. Nach wenigen Tagen hatten sie die Solarflügel wieder mit den Batterien verbunden, und langsam taute die Station auf.
+1bnvdh0	Du bist hinter der Station, auf derselben Bahn. Was bewirkt ein Schub auf sie zu?
+j5fsw9	Er bringt dich direkt hin
+11cjmah	Er hebt dich höher, und so fällst du zurück
+1r7w8wo	Gar nichts
+joi31t	Mehr Tempo bedeutet eine höhere Bahn, und dort dauert eine Runde länger.
+1g8ae5v	Wie holst du eine Station ein, ohne Treibstoff zu verbrauchen?
+w8ziq4	Etwas tiefer fliegen und warten
+15hy6y8	Etwas höher fliegen und warten
+opwgpl	Die Nase zu ihr drehen
+f00os8	Tiefere Bahnen sind schneller und kürzer.
+1k00fx3	Warum braucht es oben einen zweiten Schub?
+1apot33	Zum Bremsen
+mq9s21	Um das Raumschiff umzudrehen
+k8ql59	Weil du dort zu langsam ankommst, um zu bleiben
+1xq1x68	Auf dem Weg nach oben verlierst du Tempo. Der zweite Schub macht dich so schnell wie die Station.
+1lmd85d	Wie schnell berühren sich beide ungefähr in unserer Übung?
+7xi0en	20 Zentimeter pro Sekunde
+1s7scza	20 Meter pro Sekunde
+ya5p33	7,7 Kilometer pro Sekunde
+qpaxec	Beide fliegen mit 7,7 km/s, aber in dieselbe Richtung. Nur der Unterschied zählt.
+1atnu52	Tempo auf einer runden Bahn. Je kleiner der Kreis, desto schneller.
+eljg6k	Wie weit die Station voraus sein muss, wenn du schiebst: eine halbe Runde, minus das Stück, das sie zurücklegt, während du steigst.
+za3a39	Stärke der Erdanziehung, 398.600 km³/s²
+jo3l86	der Vorsprung der Station, als Winkel
+125tt88	wie schnell die Station um die Erde kreist
+1mvxfqe	Zeit für eine halbe Runde auf dem Weg nach oben
+164gvbf	So viel tiefer als die Station
+llwyd2	Die Station ist voraus um
+h89kh1	Leben im All
+14xdf6n	Seit November 2000 sind immer Menschen auf der Internationalen Raumstation. Wie sieht ein Tag dort oben aus?
+1jfc1fd	Den ganzen Tag fallen
+1hf5b0i	Die Schwerkraft ist dort oben noch 89 % so stark wie am Boden. Aber die Station fällt ständig um die Erde herum, und alles in ihr fällt mit: Menschen, Äpfel, Wasser. Nichts drückt auf einen Boden, und deshalb schwebt alles.
+ygpiqg	Sechzehn Morgen
+o0qix4	Die Station umrundet die Erde in etwa 92 Minuten. So geht die Sonne in 24 Stunden etwa 16-mal auf und unter, und jede Nacht dauert höchstens 36 Minuten. Die Besatzung lebt nach der Uhr, nicht nach der Sonne.
+2t529x	Der Kaffee von gestern
+1qen1la	Jeder Liter Wasser muss mit einer Rakete hinaufgebracht werden. Deshalb sammelt die Station Schweiß, die Feuchtigkeit aus dem Atem und sogar Urin und reinigt sie. 98 % des Wassers können wieder benutzt werden. Andere Maschinen machen aus Wasser Sauerstoff und entfernen verbrauchte Luft.
+9fx2em	Muskeln brauchen Arbeit
+vkjeza	Ohne Gewicht schrumpfen Muskeln, und Knochen verlieren jeden Monat 1 bis 1,5 % ihrer Mineralien. Deshalb trainiert die Besatzung etwa zwei Stunden am Tag. Auf dem Laufband ziehen Gurte die Läufer nach unten, sonst würden sie beim ersten Schritt an die Decke fliegen.
+2558ou	Arbeit und Schlaf
+g7vgk0	Die Besatzung macht Experimente, repariert Dinge und hat sogar schon Salat angebaut. Nachts schläft sie in kleinen Kabinen, in Schlafsäcken, die an der Wand befestigt sind. Ein Ventilator muss die Luft bewegen, denn warmer Atem steigt hier nicht auf. Er würde um das Gesicht herum stehen bleiben.
+xaqsz0	Wieder schwer
+w2ush1	Zurück auf der Erde ist alles schwer: die Arme, der Kopf, sogar eine Tasse. Der Gleichgewichtssinn muss neu lernen, was oben und unten ist. Deshalb heben Helfer die Besatzung oft aus der Kapsel und in Sessel. Knochen brauchen viele Monate, um sich zu erholen.
+1xq7c1k	437 Tage
+fnqu5n	Waleri Poljakow war Arzt und wollte wissen, ob Menschen den langen Weg zum Mars aushalten. Im Januar 1994 flog er zur Raumstation Mir und blieb. Während er trainierte, arbeitete und seinen eigenen Körper vermaß, kamen und gingen die Besatzungen um ihn herum. Er landete im März 1995, nach 437 Tagen, dem bis heute längsten Aufenthalt im All am Stück. Die Helfer wollten ihn tragen, aber er stand auf und ging die paar Schritte zu seinem Sessel selbst.
+1helqci	Warum schweben Dinge in der Raumstation?
+1q5i0w7	Dort oben gibt es keine Schwerkraft
+1afz4ko	Alles darin fällt gemeinsam
+pl7wth	Die Luft hält sie oben
+b8qcpm	Die Schwerkraft ist noch 89 % so stark. Aber wenn alles gleich schnell fällt, drückt nichts auf etwas anderes.
+okc2kv	Wie oft geht dort in 24 Stunden die Sonne auf?
+4wvbok	Einmal
+1jotegc	Etwa 4-mal
+sakclj	Etwa 16-mal
+1vk57sw	Die Station umrundet die Erde in etwa 92 Minuten, und jede Runde hat einen Sonnenaufgang.
+4kayu1	Was passiert mit dem Wasser in Schweiß und Urin?
+58kfxa	Es wird gereinigt und wieder benutzt
+nj8nzw	Es wird zur Erde zurückgebracht
+157xaos	Es wird weggeworfen
+1hy9air	Wasser ist schwer hinaufzubringen. 98 % davon können wieder benutzt werden.
+1cooeq2	Warum trainiert die Besatzung etwa zwei Stunden am Tag?
+1rm8ymi	Um warm zu bleiben
+ad48g7	Weil Muskeln und Knochen ohne Gewicht schwächer werden
+1onflwj	Um Strom zu erzeugen
+1a0q3lw	Auf der Erde sind Stehen und Gehen schon Training. Im All fehlt das.
+qyvp0l	Wie stark die Schwerkraft in einer Höhe noch ist.
+5tty37	Wie lange die Station in jeder Runde höchstens im Erdschatten ist.
+8rodhn	Schwerkraft, in m/s²
+5hqwzu	Radius der Erde, 6.371 km
+m72ivg	Zeit im Schatten
+12zpcr6	Rendezvous
+yeh8j8	Zwei Raumschiffe treffen sich auf derselben Bahn, gleich schnell und nah beieinander.
+1gtw93a	Andocken
+1cvbqhk	Zwei Raumschiffe berühren sich sanft und werden so fest verbunden, dass die Besatzung vom einen ins andere kann.
+refyl9	Kopplungsanschluss
+1e0yz48	Ein Ring mit Riegeln, Haken und einer Luke, an dem ein Raumschiff mit einer Station verbunden werden kann.
+12y18i5	Ein Raumschiff, das jahrelang in der Umlaufbahn bleibt und in dem Menschen leben und arbeiten.
+1db1fsw	Luftschleuse
+16qj0m5	Ein kleiner Raum mit zwei Luken. Seine Luft wird abgelassen, bevor jemand hinausgeht, damit die Station ihre eigene behält.
+1af3seh	Solarflügel
+17wfc98	Eine große Fläche, die aus Sonnenlicht Strom macht.
+5qzs2o	1 km
+li82ur	Sie schiebt sich zur Station
+vuq2yh	und fliegt nach oben davon
+q5o84q	Beide fliegen dorthin
+1jj5odl	Hoch: 7.673 m/s
+8zslyh	und der längere Weg herum
+1saq2nr	Tief: 7.684 m/s
+mbjckj	und der kürzere Weg herum
+13t3rcp	Sie gewinnt jede Sekunde 34 m
+xg5hpo	wenn die Station 47 km voraus ist
+1l8ro9s	Treffpunkt
+16yrq39	eine halbe Runde später, nach 46 Minuten
+6b3b37	Genauso hoch
+120jp66	aber 5,7 m/s zu langsam, um zu bleiben
+1pot5ef	jetzt sind beide gleich schnell
+1ao7vr3	100 m entfernt
+1u2e6vc	2 m/s
+1e3ru7r	10 m entfernt
+14xahn	0,5 m/s
+1wj0tdm	Am Anschluss
+1vo84wu	0,2 m/s
+1q0ji5v	Station
+j9ywl7	Haken
+1clqxa4	Gummidichtung
+1qjxxlc	Alles fällt gemeinsam
+1qb55en	Im Erdschatten
+ytqwgo	36 Minuten Nacht
+140q1s3	92 Minuten
+oivb5q	etwa 16-mal am Tag
+bp6y7	Schweiß, Atem und Urin
+168jz7c	Trinkwasser
+wdco2p	kommt zurück
+1v89a2g	Starker Knochen
+1vmtanw	Knochen ohne Arbeit
+1cq8959	1 bis 1,5 % Verlust im Monat
+1ysyoji	Zwei Stunden Training am Tag
+upwkeo	Gurte ziehen den Läufer nach unten
+13hdvk4	Schlafsack an der Wand
+13a6ggo	Salat aus dem All
+dxciab	Experimente
+11y8ojl	Wieder Gewicht
+i6r7rp	nach Monaten ohne
+vsx93c	92 Minuten, etwa 16-mal am Tag
+vq5lly	Schlafsack
+eqdaz0	Sie fliegt in diese Richtung
+1bx2cx9	Die Erde ist unten

@@ -188,15 +188,15 @@ test('translations are complete, keep the {holes} and the numbers', () => {
 });
 
 test('3D model: size, triangles, numbers', () => {
-  const w = {}; for (const f of ['core', 'rockets', 'classics', 'motor']) new Function('window', read(`models/${f}.js`))(w);
-  const C = w.RK3D.core(); C.add(w.RK3D.rockets); C.add(w.RK3D.classics); C.add(w.RK3D.motor);
+  const w = {}; for (const f of ['core', 'rockets', 'classics', 'motor', 'station']) new Function('window', read(`models/${f}.js`))(w);
+  const C = w.RK3D.core(); C.add(w.RK3D.rockets); C.add(w.RK3D.classics); C.add(w.RK3D.motor); C.add(w.RK3D.station);
   for (const r of K.ROCKETS) {
     let M, ms = 1e9; for (let i = 0; i < 3 && ms >= 400; i++) { const t0 = performance.now(); M = C.test.model(r.id); ms = Math.min(ms, performance.now() - t0); } // best of three: other programs may be busy
     const tri = M.polys.reduce((s, x) => s + x.p.length - 2, 0);
     assert.ok(tri <= 40000, tri + ' triangles'); assert.ok(ms < 400, ms + ' ms');
-    assert.equal(Object.keys(M.anch).length, r.list.length); assert.equal(M.maxPeel, { motor: 1, capsule: 2 }[r.id] || K.PEEL.length - 1); assert.equal(K.H3D.peelMax(r.id), M.maxPeel);
+    assert.equal(Object.keys(M.anch).length, r.list.length); assert.equal(M.maxPeel, { motor: 1, capsule: 2, station: 1 }[r.id] || K.PEEL.length - 1); assert.equal(K.H3D.peelMax(r.id), M.maxPeel);
     let lo = 1e9, hi = -1e9; for (const x of M.polys) for (const p of x.p) { assert.ok(p.every(Number.isFinite)); lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); }
-    if (r.id !== 'motor') { const size = { reusable: [4, R.length], v2: [15.6, 14], saturn: [2.06, 110.6], soyuz: [4.55, 49.5], falcon: [3.25, 70], heavy: [3.25, 70], starship: [1.835, 124], capsule: [13, 8.42] }[r.id]; near((hi - lo) / size[0], size[1], 0.13); }
+    if (r.id !== 'motor' && r.id !== 'station') { const size = { reusable: [4, R.length], v2: [15.6, 14], saturn: [2.06, 110.6], soyuz: [4.55, 49.5], falcon: [3.25, 70], heavy: [3.25, 70], starship: [1.835, 124], capsule: [13, 8.42] }[r.id]; near((hi - lo) / size[0], size[1], 0.13); }
     const parts = new Set(M.polys.map((x) => x.n0)); r.list.forEach((n, i) => assert.ok(parts.has(i + 1), n));
   }
 });
@@ -284,7 +284,7 @@ test('bare numbers in the drawings follow the language', () => {
 });
 
 test('the exercises: a lesson behind each, and the game stays small', () => {
-  assert.equal(K.EXERCISES.length, 8); for (const x of K.EXERCISES) assert.ok(K.LESSONS.some((l) => l.id === x[3]), x[0]);
+  assert.equal(K.EXERCISES.length, 9); for (const x of K.EXERCISES) assert.ok(K.LESSONS.some((l) => l.id === x[3]), x[0]);
   const file = main.match(/GAME_FILE = '(game\/launch\.js)\?v=\w+'/)[1]; assert.ok(gz(file) + gz('models/core.js') + gz('models/rockets.js') < 120e3);
 });
 

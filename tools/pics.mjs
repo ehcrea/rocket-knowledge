@@ -6,8 +6,8 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..'), URL0 = 'http://localhost:8767/', want = process.argv.slice(2);
-const LESSON = { push: [1, .5], engine: [6, .5], nozzle: [3, .5], fuels: [1, .5], equation: [2, .5], stages: [3, .5], climb: [4, .5], land: [6, .5], light: [2, .5], heat: [3, .3], fall: [3, .1], orbits: [1, .5], change: [2, .1], home: [4, .5] };
-const GAME = { lift: [3.4, [0.42, 0.02, 125]], tip: [24, [0.3, 0.1, 105]], stage: [22, [0.2, 0.2, 95]], orbit: [420, [0.5, 0.3, 48]], higher: [30, [0.5, 0.45, 38]], own: [70, [-0.5, 0.2, 110]], home: [2560, [0.5, 0.35, 150]], land: [129.5, [0.6, 0.24, 120]], hero: [5, [0.5, 0.05, 205]] };
+const LESSON = { push: [1, .5], engine: [6, .5], nozzle: [3, .5], fuels: [1, .5], equation: [2, .5], stages: [3, .5], climb: [4, .5], land: [6, .5], light: [2, .5], heat: [3, .3], fall: [3, .1], orbits: [1, .5], change: [2, .1], home: [4, .5], dock: [5, .5], living: [1, .5] };
+const GAME = { lift: [3.4, [0.42, 0.02, 125]], tip: [24, [0.3, 0.1, 105]], stage: [22, [0.2, 0.2, 95]], orbit: [420, [0.5, 0.3, 48]], higher: [30, [0.5, 0.45, 38]], own: [70, [-0.5, 0.2, 110]], home: [2560, [0.5, 0.35, 150]], land: [129.5, [0.6, 0.24, 120]], dock: [7345, [-0.72, 0.3, 120]], hero: [5, [0.5, 0.05, 205]] };
 const PAGE = { build: ['#build', '.rb svg'], nozzle: ['#nozzle', '.orb svg'], orbit: ['#orbit/push', '.orb svg'], rockets: ['#rockets/reusable/cut', '.pic svg'], history: ['#history/apollo11', '.shot svg'], world: ['#rockets/world', '.yard'], agencies: ['#agencies/tiangong', '.film .shot svg'] };
 const jobs = [...Object.entries(LESSON).map(([k, v]) => ['lesson-' + k, `#learn/${k}/${v[0]}`, '.lsn svg', v[1]]), ...Object.entries(PAGE).map(([k, v]) => ['page-' + k, v[0], v[1], .5]), ...Object.entries(GAME).map(([k, v]) => [k === 'hero' ? k : 'fly-' + k, '#space/' + (k === 'hero' ? 'lift' : k), null, v])].filter((j) => !want.length || want.includes(j[0]));
 async function worker(n, list) {

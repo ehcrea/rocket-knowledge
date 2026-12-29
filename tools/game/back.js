@@ -1,4 +1,4 @@
-// The way back: a capsule from orbit (home) and the first stage landing on a ship (land). Physics and pilots, nothing that draws.
+// The way back: a capsule from orbit (home) and the first stage landing on a ship (land); and the way to a space station (dock). Physics and pilots, nothing that draws.
 // Same state, axes and units as ascent.js; both fall with their base first, so the nose points against the way they fly.
 const BACK = ((PHYS, A) => {
   const { G0, MU, RE, P0 } = PHYS, { clamp, wrap, look, OMP } = A, RAD = Math.PI / 180, POLE = 1.74e-4;
@@ -69,17 +69,63 @@ const BACK = ((PHYS, A) => {
   // If the landing engine ran from now on at this part of its thrust: the height where the fall ends, or minus the speed left at the deck.
   function stops(S, th) { let L = look(S), h = L.h, v = -L.vr, m = ST.dry + S.prop[0], p = S.prop[0]; for (let i = 0; i < 900; i++) { if (v <= 0) return h; if (h <= 0) return -v; const a = A.air(h), l = { h, V: v, air: a }, T = p > 0 ? full(S, l) * th : 0; v += (G0 - T / m - 0.5 * a.rho * v * v * LAND.cd * drag(l) * A1 * 0.4 / m) * 0.1; h -= v * 0.1; const f = p > 0 ? ONE.flow * th * 0.1 : 0; p -= f; m -= f; } return h; }
 
-  const step = (S, DT = A.DT) => { if (S.phase !== 'end') (S.kind === 'home' ? homeStep : landStep)(S, look(S), DT); };
+  // ---------------- dock: the same capsule flies to a space station. The station goes round in an exact circle, so its place follows from the time alone.
+  // First 'meet': catch up on a lower orbit and rise with two pushes. Then 'near', the last 150 m: the motion as seen from the station,
+  // x along its way and y up, in metres from the port (Clohessy and Wiltshire). Who pushes forwards also rises, who climbs also falls back.
+  const DOCK = { h: 400000, low: 380000, lead: 125000, from: -150, below: -7, push: 0.15, side: 0.08, soft: 0.3, wide: 0.5, reach: 6000, face: 1.7, cone: 0.12, site: 110 * RAD };
+  const TR = RE + DOCK.h, TN = Math.sqrt(MU / TR ** 3), HALF = Math.PI * Math.sqrt(((TR + RE + DOCK.low) / 2) ** 3 / MU), LEAD = (Math.PI - TN * HALF) * TR; // LEAD: so far ahead must the station be when the first push begins
+  const berth = (S, t) => S.at0 + TN * ((t === undefined ? S.t : t) - S.t0);                    // the station's angle round the Earth
+  const gap = (S, L) => wrap(berth(S) - (L ? L.up : Math.atan2(S.x, S.y))) * TR;                // how far ahead the station is, m
+  const pace = (d) => clamp(d / 20, 0.2, 2);                                                   // how fast to come closer at this distance, m/s
+  function dock(a = 5.9, t = 30000) { const r = RE + DOCK.low, v = Math.sqrt(MU / r); return base(HOME, { kind: 'dock', part: 'meet', m0: 8000, t, t0: t, at0: a + DOCK.lead / TR, x: r * Math.sin(a), y: r * Math.cos(a), vx: v * Math.cos(a), vy: -v * Math.sin(a), ang: a + Math.PI / 2, hold: Math.PI / 2, seen: 1e-9, pushes: 0, far: (S) => S.part === 'meet' && !S.on }); }
+  // the last 150 m; the computer has brought the capsule there with small pushes, which takes most of another orbit's half
+  function close(S) { let j = wrap(S.a0 + DOCK.site - berth(S)); while (j < 0.4) j += 2 * Math.PI; S.took = S.t - S.t0; S.t += j / TN; S.part = 'near'; S.on = false; S.thr = 0; S.rel = { x: DOCK.from, y: DOCK.below, vx: 0, vy: 0 }; S.near0 = S.t; S.drops = []; S.old = null; S.turn = 0; S.jump = true; ride(S); }
+  function ride(S) { const b = berth(S), q = S.rel, r = TR + q.y, a = b + q.x / TR, v = Math.sqrt(MU / TR); S.x = r * Math.sin(a); S.y = r * Math.cos(a); S.vx = (v + q.vx) * Math.cos(a) + q.vy * Math.sin(a); S.vy = -(v + q.vx) * Math.sin(a) + q.vy * Math.cos(a); S.ang = b + Math.PI / 2; S.hold = Math.PI / 2; }
+  // where the capsule would drift from here without thrusters, for the map: exact, s seconds on
+  function drift(q, s) { const n = TN, c = Math.cos(n * s), i = Math.sin(n * s); return { x: q.x + (4 * i / n - 3 * s) * q.vx + 6 * (i - n * s) * q.y - 2 / n * (1 - c) * q.vy, y: (4 - 3 * c) * q.y + i / n * q.vy + 2 / n * (1 - c) * q.vx }; }
+  function nearStep(S, DT) {
+    const q = S.rel, c = S.cmd, f = clamp(c.turn, -1, 1), l = clamp(c.lift || 0, -1, 1), fuel = S.prop[0] > 0 ? 1 : 0; let ax = f * DOCK.push * fuel, ay = l * DOCK.side * fuel;
+    const ox = -2 * TN * q.vy, oy = 3 * TN * TN * q.y + 2 * TN * q.vx; // what the orbit does by itself
+    if (S.help && fuel) { ay = -oy + (l ? (Math.abs(q.vy) < 0.6 || q.vy * l < 0 ? l * DOCK.side : 0) : clamp(-q.vy / 0.8, -DOCK.side, DOCK.side)); if (!f) ax = -ox; } // with help the computer holds the line, and stops the drift up or down
+    q.vx += (ax + ox) * DT; q.vy += (ay + oy) * DT; q.x += q.vx * DT; q.y += q.vy * DT; S.t += DT; S.fire = [f * fuel, l * fuel]; S.thr = 0; S.acc = Math.hypot(ax, ay);
+    S.prop[0] = Math.max(0, S.prop[0] - 8000 * (Math.abs(f) * DOCK.push + Math.abs(l) * DOCK.side) / (290 * G0) * DT); ride(S);
+    if (q.x >= 0) { S.hit = q.vx; S.miss = q.y; S.slip = q.vy; end(S, look(S), Math.abs(q.y) > DOCK.wide ? 'off' : q.vx > DOCK.soft || Math.abs(q.vy) > 0.2 ? 'hard' : 'docked'); } else if (Math.hypot(q.x, q.y) > 400) end(S, look(S), 'away');
+  }
+  function dockStep(S, L, DT) {
+    if (S.a0 === undefined) S.a0 = S.at0; if (S.part === 'near') return nearStep(S, DT);
+    const on = S.on && S.prop[0] > 0, m = CAP.m + 1600 + S.prop[0], T = on ? 8000 : 0, was = S.on; S.hold = Math.PI / 2; S.turn = 0; S.ang = L.up + S.hold; // the computer keeps the nose the way it flies
+    if (on) { go(S, L, T, m, 0, 0, DT); S.prop[0] = Math.max(0, S.prop[0] - 8000 / (310 * G0) * DT); } else { A.kepler(S, DT); S.t += DT; }
+    S.thr = on ? 1 : 0; S.acc = T / m; const Z = look(S); if (!S.prop[0]) S.on = false;
+    if (S.on && (S.help || S.auto) && (S.pushes < 2 ? Z.apo >= DOCK.h : Z.vh >= Z.vc)) S.on = false; // with help the computer stops the engine at the right moment
+    if (was && !S.on) S.cut = S.t; const g = gap(S, Z), v = Math.hypot(Z.vh - Math.sqrt(MU / TR), Z.vr); S.g = g;
+    if (S.pushes && !S.on && S.t - S.cut > 1.5 && Math.abs(g) < DOCK.reach && Math.abs(Z.h - DOCK.h) < 3000 && v < 4) close(S);
+    else if (Z.peri < 100000) end(S, Z, 'low'); else if (!S.on && S.pushes && S.t - S.cut > HALF * (S.pushes > 1 ? 0.06 : 1.03)) end(S, Z, Math.abs(g) > DOCK.reach ? 'wide' : 'past'); else if (!S.pushes && wait(S, Z) < -60) end(S, Z, 'under'); // a push up to a minute late still works
+  }
+  // seconds until the first push should begin, and until the capsule is at the station's height
+  const wait = (S, L) => (gap(S, L) - LEAD) / ((Math.sqrt(MU / L.r ** 3) - TN) * TR);
+  // is this the moment to press the button?
+  const due = (S, L) => (S.on ? (S.pushes < 2 ? L.apo >= DOCK.h - 300 : L.vh >= L.vc) : S.pushes ? S.pushes < 2 && L.vr < 0.6 && L.h > DOCK.h - 3000 : wait(S, L) < 6);
+  // for the map: where the capsule would come out if it pushed now, or where it is rising to; [km from the station, km high]
+  function guess(S) {
+    const q = { x: S.x, y: S.y, vx: S.vx, vy: S.vy }, out = []; let T = HALF; if (!S.pushes) { const v = Math.hypot(q.vx, q.vy), k = 1 + 5.68 / v; q.vx *= k; q.vy *= k; } else { const L = look(S); if (S.pushes > 1 || L.vr < 0.5) return out; T = A.toTop(S); }
+    for (let i = 0; i <= 40; i++) { if (i) A.kepler(q, T / 40); out.push([wrap(Math.atan2(q.x, q.y) - berth(S, S.t + T * i / 40)) * TR / 1000, (Math.hypot(q.x, q.y) - RE) / 1000]); } return out;
+  }
+  function dockPilot(S) {
+    const L = look(S); S.auto = true; if (S.part === 'meet') { S.cmd.turn = 0; if (!S.on && (S.pushes ? due(S, L) : wait(S, L) < 3)) act.engine(S); return; }
+    const q = S.rel, v = q.x > -12 && Math.abs(q.y) > 0.3 ? 0 : pace(-q.x) * 0.94, e = v - q.vx, u = clamp(-q.y / 7, -0.5, 0.5) - q.vy; S.cmd.turn = Math.abs(e) < 0.02 ? 0 : clamp(e / 0.08, -1, 1); S.cmd.lift = Math.abs(q.y) < 0.12 && Math.abs(q.vy) < 0.05 ? 0 : clamp(u / 0.05, -1, 1);
+  }
+
+  const step = (S, DT = A.DT) => { if (S.phase !== 'end') (S.kind === 'home' ? homeStep : S.kind === 'dock' ? dockStep : landStep)(S, look(S), DT); };
   // the buttons
-  const next = (S) => { if (S.phase === 'end') return ''; const L = look(S); if (S.kind === 'land') return S.prop[0] > 0 && L.h < 72000 ? 'engine' : ''; if (S.k) return !S.open && L.h < 20000 ? 'chute' : ''; return !S.on && L.peri < 90000 ? 'drop' : S.prop[0] > 0 ? 'engine' : 'drop'; };
-  const act = { engine(S) { if (S.prop[S.k] > 0) S.on = !S.on; }, drop(S) { S.drops.push({ kind: 'booster', k: 0, x: S.x, y: S.y, vx: S.vx - Math.sin(S.ang) * 1.5, vy: S.vy - Math.cos(S.ang) * 1.5, ang: S.ang, spin: 0.05, t: 0, side: 0 }); S.k = 1; S.on = false; S.sepT = S.t; }, chute(S) { if (look(S).V > 300) S.torn = true; else S.open = S.t; } };
-  const mark = (S, L) => { L = L || look(S); return S.kind === 'home' ? back(L) : S.phase === 'end' ? 0 : wrap(wish(S, L) + (S.on && !high(L) ? 0 : back(L))); };
+  const next = (S) => { if (S.phase === 'end') return ''; const L = look(S); if (S.kind === 'dock') return S.part === 'meet' && S.prop[0] > 0 ? 'engine' : ''; if (S.kind === 'land') return S.prop[0] > 0 && L.h < 72000 ? 'engine' : ''; if (S.k) return !S.open && L.h < 20000 ? 'chute' : ''; return !S.on && L.peri < 90000 ? 'drop' : S.prop[0] > 0 ? 'engine' : 'drop'; };
+  const act = { engine(S) { if (S.prop[S.k] <= 0) return; S.on = !S.on; if (S.kind === 'dock') { if (S.on) S.pushes++; else S.cut = S.t; } }, drop(S) { S.drops.push({ kind: 'booster', k: 0, x: S.x, y: S.y, vx: S.vx - Math.sin(S.ang) * 1.5, vy: S.vy - Math.cos(S.ang) * 1.5, ang: S.ang, spin: 0.05, t: 0, side: 0 }); S.k = 1; S.on = false; S.sepT = S.t; }, chute(S) { if (look(S).V > 300) S.torn = true; else S.open = S.t; } };
+  const mark = (S, L) => { L = L || look(S); return S.kind === 'dock' ? L.path : S.kind === 'home' ? back(L) : S.phase === 'end' ? 0 : wrap(wish(S, L) + (S.on && !high(L) ? 0 : back(L))); };
   const DIP = 50000; // braking from 400 km: aim for a lowest point 50 km up
   function pilot(S) {
-    const L = look(S), n = next(S);
+    if (S.kind === 'dock') return dockPilot(S); const L = look(S), n = next(S);
     if (S.kind === 'home') { const e = wrap(back(L) - S.hold); S.cmd.turn = Math.abs(e) < 0.004 ? 0 : clamp(e / 0.05, -1, 1); if (!S.k) { if (n === 'engine' && S.on !== (L.peri > DIP && Math.abs(e) < 0.05)) act.engine(S); if (n === 'drop' && !S.on && (S.rest = (S.rest || 0) + A.DT) > 4) act.drop(S); } else if (n === 'chute' && L.h < 8000 && L.V < 250) act.chute(S); return; }
     S.cmd.turn = 0; const want = high(L) ? L.h < 65000 && !S.did : S.on || (L.h < 6000 && stops(S, 0.7) < 20); if (high(L) && S.on && L.V < SLOW) S.did = true; if (n && S.on !== !!(want && !(high(L) && S.did))) act.engine(S);
   }
   const SLOW = 1050;
-  return { home, land, step, next, act, mark, pilot, ahead, place, stops, wish, early, heat, back, CAP, LAND, KEEP, DIP, high, HOT, temp };
+  return { dock, DOCK, TR, TN, HALF, LEAD, berth, gap, pace, drift, wait, due, guess, close, home, land, step, next, act, mark, pilot, ahead, place, stops, wish, early, heat, back, CAP, LAND, KEEP, DIP, high, HOT, temp };
 })(PHYS, ASCENT);

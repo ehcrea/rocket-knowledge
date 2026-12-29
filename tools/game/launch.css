@@ -41,3 +41,7 @@
 @media (max-width:760px){.rkg .why{position:absolute;right:0;left:auto;max-width:170px;font-size:13px;padding:6px 11px}.rkg .tl{position:static}.rkg .up{position:absolute;left:0;top:0;max-width:calc(100% - 206px)}.rkg .up>span>span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rkg .shot svg{max-height:38dvh}.rkg .list li a{min-height:42px;font-size:15px}.rkg .list ol{gap:5px;margin-bottom:10px}}
 @media (max-height:500px) and (min-width:600px){.rkg .note,.rkg .list{width:min(720px,100%)}.rkg .list ol{grid-template-columns:1fr 1fr}.rkg .shot svg{max-height:40dvh}.rkg .why{max-width:190px;font-size:13px;padding:5px 11px}}
 @media (prefers-reduced-motion:reduce){.rkg .why.in{animation:none}}
+
+/* a cut in the flight to the station: the picture comes up from black */
+.rkg .cut{animation:rkg-cut 1.2s ease both}@keyframes rkg-cut{0%,25%{opacity:0}100%{opacity:1}}
+@media (max-width:760px){.rkg .toast.low{top:calc(100% + 112px);font-size:20px}}

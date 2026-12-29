@@ -68,7 +68,7 @@ A rocket is long and thin, and looks nearly the same from the side and from abov
 | Release | Pages |
 |---|---|
 | **First** | Reusable two-stage rocket (our own, the one you fly) · V-2 · Saturn V · Soyuz · a liquid-fuel engine, cut open |
-| **Later** | Space Shuttle · Ariane 5 · Falcon 9 · Starship · SLS · a small launcher · a solid booster · a crew capsule · the Moon lander · a space station · a satellite · a tank wall · an ion engine |
+| **Later** | Space Shuttle · Ariane 5 · SLS · a small launcher · a solid booster · the Moon lander · a satellite · a tank wall · an ion engine |
 
 ### How it works
 
@@ -80,7 +80,7 @@ A rocket is long and thin, and looks nearly the same from the side and from abov
 | **Fuels** | **Choosing a fuel** (kerosene, methane, hydrogen, storable, solid) · Solid rockets · Keeping it cold · Electric and nuclear engines |
 | **Design** | **The rocket equation** · **Why rockets have stages** · **The first eight minutes** (weight, air pressure, the turn) · Landing a booster |
 | **Materials** | **Light and strong** (aluminium-lithium, steel, carbon fibre) · **Surviving the heat** (nozzles, heat shields) |
-| **Orbit** | **Falling around the Earth** · **Which orbit for what?** · **Changing orbit** · Meeting and docking · To the Moon and Mars · Coming home · Space junk · Living in space · When things go wrong |
+| **Orbit** | **Falling around the Earth** · **Which orbit for what?** · **Changing orbit** · **Coming home** · **Meeting and docking** · **Living in space** · To the Moon and Mars · Space junk · When things go wrong |
 
 ### Three labs
 
@@ -160,7 +160,7 @@ the wind limits how far the nose can turn, but the rocket never breaks. The map 
 | 6 | Fly the rocket you built | The rocket equation | First release |
 | 7 | Come home through the air | Coming home | Built in session 8 |
 | 8 | Land the first stage | Landing a booster | Built in session 8 |
-| 9 | Dock with a station | Meeting and docking | Later |
+| 9 | Dock with a station | Meeting and docking | Done, session 15 |
 | 10 | Land on the Moon | To the Moon and Mars | Later |
 
 ### Hard parts, tried first (session 2)
@@ -190,7 +190,7 @@ Each one ends with something you can look at, and stops for your "Ship it".
 | 6 | **Let's go to space!** exercises 1 to 6, instruments, touch, "Show me" | Large |
 | 7 | Lessons: fuels, light and strong, heat. The engine page, nozzle lab, front page, quiz, glossary. Review, then **public** | Large |
 | 8 | **Coming back:** exercises 7 and 8, the lessons "Coming home" and "Landing a booster", Falcon 9 and a crew capsule | Large |
-| 9+ | Meeting in orbit (exercise 9), the Moon (exercise 10), more rockets, chosen after seeing what visitors like | |
+| 9+ | Meeting in orbit (exercise 9, done in session 15), the Moon (exercise 10), more rockets, chosen after seeing what visitors like | |
 
 **Session 1 was built on 27 December 2026** (first visit 105 kB of the 350 kB limit). New in the method: every lesson picture is drawn twice, wide and upright for phones; the 3D view names its parts at the sides.
 
@@ -374,3 +374,15 @@ Asked for by Eren, like on the aircraft site, with the same four voices (`tools/
 - **Recordings** are made beforehand and live in `voice/`; the site never contacts the voice service. If a recording can't be loaded, a voice that lives on the visitor's device takes over; a remote voice is never used. The page says that a computer made the voice.
 - **One take per moment and language**, cut at the long pauses by `tools/voice.mjs`. A changed text has a new key, so the test fails until that moment is recorded again.
 - **Not checked by ear.** Eren listens; names and dates are the likeliest mistakes.
+
+## Session 15: docking (29 December 2026)
+
+Chosen by Eren: exercise 9, its two lessons and a space station page.
+
+- **Exercise 9, "Dock with the station".** The station is 125 km ahead at 400 km, the capsule at 380 km. First push after 38 minutes, when the station is 47 km ahead; half a turn (46 minutes); second push. Then the flight jumps to 150 m behind the port, and the last metres are flown with four small pushes: forwards, brake, up, down. "Show me" takes about two minutes.
+- **Physics** in `tools/game/back.js`: the real two-body orbits for the way there, and the Clohessy-Wiltshire equations beside the station. Without help, a push forwards also makes you rise. The small pushes between the second push and the last 150 m are left out, and the page says so.
+- **Limits:** contact below 0.3 m/s, within half a metre. Real dockings are gentler (0.03 to 0.06 m/s). A first push may be a minute late; after that the flight ends and says why.
+- **Lessons:** "Meeting and docking" (story: Soyuz T-13 and the dead Salyut 7) and "Living in space" (story: Valeri Polyakov). The numbers of the first are tested against the flight.
+- **Page `#rockets/station`:** the International Space Station in 2D and 3D, 17 parts. Simplified: some modules and the visiting ships are left out.
+- **Goes out of date first:** the crew of 7, the power, "Flying today" and the longest stay.
+- **Not checked:** a real phone, and the new Turkish, Dutch and German texts by a native speaker.

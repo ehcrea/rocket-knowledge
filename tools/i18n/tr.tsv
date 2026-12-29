@@ -2519,3 +2519,267 @@ avc1yw	Dinlemek mi istersin? İstediğin olayda “Bana oku” düğmesine bas. 
 1ynk2yd	Okumayı durdur
 ll5sk4	Bana oku
 1if5a3y	Bu sesi bir bilgisayar oluşturdu.
+hw7lus	İlk metrelerden yörüngeye, oradan bir uzay istasyonuna ve geri. Uçuş sırasında “Neden?” gördüğünün ardındaki dersi gösterir ve uçuş seni bekler. Takılırsan “Bana göster” senin yerine uçar.
+1p4205e	Örnek hesap: 380 km’den istasyona
+tw5s7i	Yükselmek {t} dakika sürer. Bu sürede istasyon {a}° yol alır
+1tojz1j	Sen 180° gidersin; demek ki istasyon {a}° önde olmalı, yani {k} km
+12d2lz6	Aşağıda her saniye {g} m, bir turda {k} km kazanırsın
+nmj74s	İstasyon {k} km öndeyken it.
+1rxofo0	Şimdiden daha yakın: bu tur için artık geç.
+p8wab8	O noktaya {t} sonra ulaşırsın.
+n47vnj	Örnek hesap: uzay istasyonunda gece
+w4syvw	Bir tur {t} dakika sürer; yani 24 saatte {n} gün doğumu olur
+8zse9i	arcsin({a} / {b}) = {c}°
+nwp5b0	{t} dakika × {c}° / 180° = gölgede {n} dakika
+1vmk1to	Oradaki yerçekimi: {g} m/s², yani yerdekinin %{p} kadarı
+dp38j0	En uzun gece {t} dakika sürer.
+1irh8p8	Oradaki yerçekimi yerdekinin %{p} kadarıdır.
+1ud1sf1	Uzay istasyonu
+ogc8d8	Noktalı: yükselme yolun
+187y64h	Noktalı: şimdi itersen
+b1r3ku	Kenetlendin!
+z69e7g	İstasyona saniyede {v} santimetre hızla, kapının ortasından {m} cm uzakta dokundun. Şimdi kancalar ikisini birbirine çekiyor; sızıntı kontrolünden sonra kapak açılabilir. Bütün itişlerin toplam {f} kg yakıt harcadı.
+jxjg6j	İstasyon hâlâ önünde
+qn7ivm	Çok erken ittin. Ne kadar yüksekteysen o kadar yavaş uçarsın, bu yüzden artık yetişemezsin. Haritadaki noktalı çizgi istasyonda bitene kadar aşağıda bekle.
+1rmb04f	İstasyonun önündesin
+1hy8q5g	Çok geç ya da çok uzun ittin. Haritadaki noktalı çizgi istasyonda bittiğinde it ve yörüngen 400 km’ye ulaşınca dur.
+qzcosj	Birbirinizi geçtiniz
+157eb2w	Yakındın, ama hızlarınız eşit değildi. Tepede, orada kalmak için hâlâ çok yavaşsın. İstasyon kadar hızlı uçana dek ikinci kez it.
+14d98cj	İlk itiş için çok geç
+1amaj1o	Aşağıda istasyondan daha hızlısın. Şimdi yükselirsen onun önüne çıkarsın. İlk itişi, istasyon yaklaşık 47 km öndeyken başlat.
+5xfnxs	Bu çok fazlaydı. İleri doğru iki kısa itiş yeter.
+oditpi	Çok sert
+1e2ubtu	Kapıya {v} m/s hızla çarptın. Gerçek bir istasyon 420 t ağırlığında ve ince duvarlıdır: yaklaşık 0,3 m/s’den fazlası bir şeyi kırabilir. Daha erken frenle.
+uku8ln	Kapının yanına
+xcv545	{m} m fazla {x}. Halkalar en çok yarım metre farkla buluşmalı. Önce yeşil çizgiye gir, ancak ondan sonra yaklaş.
+h5yol9	yukarıdaydın
+m0aa9t	aşağıdaydın
+1ix1ho0	Uzaklaştın
+sqzm27	Yardım olmadan yörünge de seni oynatır: ileri itince yükselirsin, yukarı itince geride kalırsın. Erken ve küçük itişlerle düzelt.
+1f3dcd0	Kısa itişler yeter. Yardım kapalıyken, yörüngen 400 km’ye ulaşınca motoru kendin durdur.
+18zrn18	Yörüngen Dünya’nın öbür tarafında yükseliyor. Motor 400 km’de kendiliğinden durur.
+m6mwis	Yörüngen Dünya’nın öbür tarafında yükseliyor. 400 km’de durdur.
+1hlk03g	Şimdi istasyon kadar hızlanıyorsun.
+1nbceua	İstasyondan alçakta uçuyorsun, bu yüzden daha hızlısın. Her saniye 34 m yaklaşıyorsun.
+17atvr8	İlk itişe hazırlan.
+v5doyx	Şimdi! Motoru çalıştır.
+d46s53	Geç kaldın. Motoru hemen çalıştır.
+1fxg393	İstasyon kadar yüksek ve onun kadar hızlısın.
+p1zi0	İstasyon kadar yüksektesin, ama burada kalmak için hâlâ çok yavaşsın. Bir kez daha it.
+171d9ev	Şimdi yarım tur boyunca yükseliyor ve yolda yavaşlıyorsun.
+gq3bk	Çok hızlı. Frenle.
+7hg1xr	Güzel. Yeşil çizgide dur.
+4ix5aw	Yeşil çizginin altındasın. Yukarı it.
+2ez3vz	Yeşil çizginin üstündesin. Aşağı it.
+xfaptm	Yavaşça ileri it.
+ayi839	Yaklaştıkça yavaşlamalısın.
+pugigx	Hizadasın. 0,3 m/s’den yavaş dokun.
+1j9zymi	Neredeyse oldu. Hiçbir şeye dokunma.
+hoy5u1	Yumuşak bir dokunuş, ve mandallar tutuyor.
+86gbd5	Yetiş
+1ak19dm	Kenetlen
+1fcu8ge	Birkaç küçük itiş sonra: istasyonun 150 m arkası
+1ms3o1u	Uzaklık
+1tvf74p	Yaklaşma
+1if49dz	En çok
+np2t7v	İleri
+ikr0w0	Yukarı
+19o4rhx	Aşağı
+agx00l	Önce turuncu düğme, iki kez. Sonra oklar: ileri, fren, yukarı ve aşağı.
+1ptohos	Önce boşluk tuşu, iki kez. Sonra ok tuşları: → ileri, ← fren, ↑ yukarı, ↓ aşağı.
+axgkbd	Tek ölçekte elliden fazla roket. Yedisini, ayrıca bir kapsülü ve bir uzay istasyonunu açabilirsin; her parça açıklanır.
+ex2gxs	Dokuz alıştırmada roketimizi fırlat, yörüngeye uçur, eve getir ve bir uzay istasyonuna kenetlen.
+15xthnh	İstasyona kenetlen
+od4sy5	Bir uzay istasyonu 125 km önünde uçuyor. Daha alçak bir yörüngede ona yetiş, iki itişle yanına yüksel ve sonra kapısına çok yavaşça dokun.
+sz94f1	On beş ülke, 1998’den beri. Bugün de uçuyor
+m2g8o5	Uzayda bir araya getirilmiş en büyük şey; bir futbol sahası kadar büyük. Yıllar içinde parça parça kuruldu ve Kasım 2000’den beri içinde aralıksız insanlar yaşıyor. “İstasyona kenetlen” alıştırmasında ona uçarsın.
+1mf4zsa	Kafes kirişin uzunluğu
+1v7gwyg	109 m
+ywkyg0	Güneş kanatlarının uzunluğu
+1l3bk0n	Uçtan uca 73 m
+5chzn1	420 t
+o0zpgj	Yaşama ve çalışma alanı
+1vrmuw6	388 m³
+1jamndy	Güç
+nu8dmb	75 ile 90 kW arası
+l28wd2	yaklaşık 400 km
+l0rsix	7,7 km/s; bir tur yaklaşık 92 dakika
+1k7ioxu	genellikle 7 kişi
+vv1x90	İlk parçanın fırlatılışı
+mn5fgu	20 Kasım 1998
+m023eb	Ana kafes kiriş
+1bloqz3	109 m uzunluğundaki omurga. Güneş kanatlarını, radyatörleri, pompaları ve kabloları taşır. İçinde hava olan modüller ortasının altında asılıdır.
+oavxce	Güneş kanatları
+1212m7e	Dört çift; her kanat 34 m uzunluğunda ve 12 m genişliğinde. Birlikte 75 ile 90 kW arası güç verirler. İstasyon her turun 36 dakikaya varan bölümünde Dünya’nın gölgesindedir. O zaman piller devreye girer.
+1c1mys8	Radyatörler
+t2cq6e	Isıyı atan beyaz paneller. Isıyı alıp götürecek hava yoktur; bu yüzden sıvı amonyak ısıyı buraya getirir, paneller de onu uzaya yayar.
+1inxb0p	Zvezda
+19nh1uw	İlk yaşam alanı, Temmuz 2000’de fırlatıldı. İki küçük kabini, bir masası ve bir tuvaleti var. Motorları, biraz alçaldığında bütün istasyonu yükseltebilir.
+17cyeju	Arka kapı
+znqh7e	Kargo gemileri buraya arkadan kenetlenir. “İstasyona kenetlen” alıştırmasında bu kapıya uçarsın.
+1rkab0g	Zarya
+jn4mvg	İstasyonun ilk parçası, Kasım 1998’de fırlatıldı. Bugün daha çok bir depo; dışında yakıt tankları var.
+xix9tm	Unity
+1uqaifl	Altı kapılı bir kavşak. Rus bölümü ile diğer bölümler burada buluşur. Mürettebat yemeğini sık sık burada birlikte yer.
+grc21h	Destiny
+1j8rl5r	Amerikan laboratuvarı. İstasyonu yöneten bilgisayarların çoğu da buradadır.
+vx531d	Harmony
+420yj3	Üç laboratuvarı birleştirir. Dört mürettebat üyesinin kabini buradadır; her biri bir telefon kulübesi kadar. Yeni mürettebat getiren kapsüller ön tarafa kenetlenir.
+1xqvv9f	Columbus
+6o31w7	Avrupa laboratuvarı, Şubat 2008’den beri yörüngede.
+bdgdqi	Kibo
+n7usiy	Japon laboratuvarı, istasyonun en büyük odası. Deneyler için bir dış platformu ve kendi küçük kolu var.
+4i356p	Tranquility
+3o01gc	Havayı temizleyen ve kullanılmış suyu içme suyuna çeviren makineler, ayrıca bir tuvalet ve spor aletleri burada.
+26o5rz	Cupola
+knfx67	Dünya’ya bakan yedi pencereli küçük bir kubbe. Mürettebat buradan fotoğraf çeker ve robot kolu yönetir.
+ge14al	Robot kol
+1uc3ukv	Kanada’da yapıldı, 17 m uzunluğunda. Yükleri taşır, bazı kargo gemilerini yakalar ve uzay yürüyüşlerinde insanları taşır.
+1cphyal	Quest
+8dcz29	Hava kilidi. Uzay giysili iki kişi, hava boşaltılana kadar burada bekler. Sonra dış kapağı açıp dışarı süzülürler.
+p97rqf	Nauka
+4celbe	Temmuz 2021’de kenetlenen bir Rus laboratuvarı. Kısa süre sonra motorları yanlışlıkla çalıştı ve bütün istasyonu döndürdü.
+14kdj52	Döner eklemler
+1ttdlch	Dış kirişleri güneş kanatlarıyla birlikte her yörüngede bir kez döndürürler; böylece kanatlar hep Güneş’e bakar.
+1hszl12	Buluşma ve kenetlenme
+pkpt5e	Her biri bir tüfek mermisinden sekiz kat hızlı iki uzay aracı, birbirine bir el kadar yumuşak dokunmalı. Nasıl?
+10ebz64	Dosdoğru üstüne gitmek işe yaramaz
+1bm9jfx	Bir uzay istasyonunun 1 km arkasında süzülüyorsun ve ona doğru 1 m/s hızla itiyorsun. Bu, yörüngeni yükseltir; daha yüksek ise daha yavaş demektir. 400 m yaklaşırsın, sonra yükselir ve geride kalırsın. Bir tur sonra istasyon neredeyse 18 km önündedir.
+14tv1bf	Alçak olan daha hızlıdır
+czwutk	Bu yüzden uzay araçları aşağıdan yetişir. 380 km’de, 400 km’deki istasyondan biraz daha hızlı uçarsın ve turun biraz daha kısadır. Alıştırmada hiç yakıt harcamadan her saniye 34 m kazanırsın. Artık tek yapman gereken beklemek.
+oiy46u	İlk itiş
+wk8u3c	İleri doğru kısa bir itiş, 6 m/s’den az, yörüngenin öbür tarafını 400 km’ye yükseltir. Oraya varmak yarım tur, yani 46 dakika sürer. İstasyon bu sürede ilerler; bu yüzden onun olacağı yere nişan alırsın. İstasyon 47 km öndeyken itmelisin.
+ak58pw	İkinci itiş
+n35iaj	Tepede istasyon kadar yüksektesin, ama biraz yavaşsın. Bir itiş daha olmazsa yeniden alçalırsın. İlki kadar küçük ikinci bir itiş sizi eşit hıza getirir. İkiniz de saniyede 7,7 km yol aldığınız hâlde, birbirinize göre artık neredeyse duruyorsunuz.
+1ovnxs4	Son metreler
+1ltth7y	Buradan sonra yalnızca küçük iticiler kullanılır. Ne kadar yakınsan o kadar yavaş: başta 2 m/s, sonunda yalnızca 0,2 m/s; karanlık bir odada yürüdüğünden daha yavaş. Genellikle radar, kamera ya da lazer yardımıyla bilgisayarlar yönetir. Bir insan izler ve yönetimi devralabilir.
+w3fq2r	Temas
+1lbq6ki	İki halka birbirine dokunur ve küçük mandallar tutar. Sonra güçlü kancalar iki tarafı lastik bir contaya doğru çeker. Mürettebat bekler ve hava kaçmadığını denetler. Ancak ondan sonra kapakları açıp karşıya süzülürler.
+16k9qf6	Ölü istasyon
+1uitnad	Şubat 1985’te Sovyet istasyonu Salyut 7 yanıt vermez oldu. Elektriksiz sürükleniyordu ve hiçbir bilgisayar bir geminin ona kenetlenmesine yardım edemezdi. Haziranda Vladimir Canibekov ve Viktor Savinih oraya uçtu. Uzaklığı pencereden, elde tutulan bir lazerle ölçtüler, gemiyi elle yönettiler ve kenetlendiler. İçerisi karanlıktı, duvarlar kırağı kaplıydı; kışlık paltolar ve kürk şapkalarla çalıştılar. Birkaç gün içinde güneş panellerini yeniden pillere bağladılar ve istasyon yavaş yavaş çözüldü.
+1bnvdh0	İstasyonun arkasında, aynı yörüngedesin. Ona doğru itmek ne yapar?
+j5fsw9	Seni doğruca oraya götürür
+11cjmah	Seni yükseltir, bu yüzden geride kalırsın
+1r7w8wo	Hiçbir şey
+joi31t	Daha çok hız daha yüksek bir yörünge demektir; orada bir tur daha uzun sürer.
+1g8ae5v	Yakıt harcamadan bir istasyona nasıl yetişirsin?
+w8ziq4	Biraz daha alçaktan uçup beklersin
+15hy6y8	Biraz daha yüksekten uçup beklersin
+opwgpl	Burnunu ona çevirirsin
+f00os8	Alçak yörüngeler daha hızlı ve daha kısadır.
+1k00fx3	Tepede neden ikinci bir itiş gerekir?
+1apot33	Frenlemek için
+mq9s21	Uzay aracını döndürmek için
+k8ql59	Çünkü oraya, kalamayacak kadar yavaş varırsın
+1xq1x68	Yükselirken hız kaybedersin. İkinci itiş seni istasyon kadar hızlandırır.
+1lmd85d	Alıştırmamızda ikisi yaklaşık hangi hızla dokunur?
+7xi0en	Saniyede 20 santimetre
+1s7scza	Saniyede 20 metre
+ya5p33	Saniyede 7,7 kilometre
+qpaxec	İkisi de 7,7 km/s ile uçar, ama aynı yönde. Yalnızca aradaki fark önemlidir.
+1atnu52	Yuvarlak bir yörüngedeki hız. Çember ne kadar küçükse, o kadar hızlı.
+eljg6k	İttiğin anda istasyonun ne kadar önde olması gerektiği: yarım tur, eksi sen yükselirken onun aldığı yol.
+za3a39	Dünya’nın yerçekiminin gücü, 398.600 km³/s²
+jo3l86	istasyonun önde olduğu açı
+125tt88	istasyonun Dünya çevresinde dönme hızı
+1mvxfqe	yükselirken yarım tur için geçen süre
+164gvbf	İstasyondan ne kadar alçakta
+llwyd2	İstasyon ne kadar önde
+h89kh1	Uzayda yaşam
+14xdf6n	Kasım 2000’den beri Uluslararası Uzay İstasyonu’nda her zaman insanlar var. Orada bir gün nasıl geçer?
+1jfc1fd	Bütün gün düşmek
+1hf5b0i	Yukarıda yerçekimi hâlâ yerdekinin %89’u kadar güçlü. Ama istasyon Dünya’nın çevresinde sürekli düşer ve içindeki her şey onunla birlikte düşer: insanlar, elmalar, su. Hiçbir şey zemine bastırmaz, bu yüzden her şey süzülür.
+ygpiqg	On altı sabah
+o0qix4	İstasyon Dünya’nın çevresini yaklaşık 92 dakikada dolanır. Bu yüzden Güneş 24 saatte yaklaşık 16 kez doğar ve batar; her gece en çok 36 dakika sürer. Mürettebat Güneş’e göre değil, saate göre yaşar.
+2t529x	Dünkü kahve
+1qen1la	Her litre suyun roketle yukarı taşınması gerekir. Bu yüzden istasyon teri, nefesteki nemi ve hatta idrarı toplar ve temizler. Suyun %98’i yeniden kullanılabilir. Başka makineler sudan oksijen üretir ve kullanılmış havayı temizler.
+9fx2em	Kaslara iş gerek
+vkjeza	Ağırlık olmayınca kaslar küçülür, kemikler de her ay minerallerinin %1 ile 1,5’ini yitirir. Bu yüzden mürettebat günde yaklaşık iki saat spor yapar. Koşu bandında kayışlar koşanları aşağı çeker; yoksa ilk adımda tavana giderlerdi.
+2558ou	İş ve uyku
+g7vgk0	Mürettebat deneyler yapar, onarım yapar, marul bile yetiştirmiştir. Geceleri küçük kabinlerde, duvara bağlı uyku tulumlarında uyurlar. Bir vantilatör havayı hareket ettirmelidir, çünkü burada sıcak nefes yükselmez. Yüzün çevresinde kalırdı.
+xaqsz0	Yeniden ağır
+w2ush1	Dünya’ya dönünce her şey ağırdır: kollar, baş, hatta bir fincan. Denge duyusu, yukarı ile aşağının ne olduğunu yeniden öğrenmelidir. Bu yüzden yardımcılar mürettebatı çoğu zaman kapsülden kaldırıp koltuklara oturtur. Kemiklerin toparlanması aylar sürer.
+1xq7c1k	437 gün
+fnqu5n	Valeri Polyakov bir doktordu ve insanların Mars’a giden uzun yola dayanıp dayanamayacağını bilmek istiyordu. Ocak 1994’te Mir uzay istasyonuna uçtu ve kaldı. O spor yapar, çalışır ve kendi bedenini ölçerken çevresindeki mürettebatlar gelip gitti. 437 gün sonra, Mart 1995’te indi; bu, bugüne kadar uzayda tek seferde en uzun kalış. Yardımcılar onu taşımak istedi, ama o kalktı ve koltuğuna giden birkaç adımı kendisi yürüdü.
+1helqci	Uzay istasyonunda nesneler neden süzülür?
+1q5i0w7	Yukarıda yerçekimi yoktur
+1afz4ko	İçindeki her şey birlikte düşer
+pl7wth	Hava onları yukarıda tutar
+b8qcpm	Yerçekimi hâlâ %89 kadar güçlüdür. Ama her şey aynı hızla düşünce hiçbir şey başka bir şeye bastırmaz.
+okc2kv	Orada Güneş 24 saatte kaç kez doğar?
+4wvbok	Bir kez
+1jotegc	Yaklaşık 4 kez
+sakclj	Yaklaşık 16 kez
+1vk57sw	İstasyon Dünya’nın çevresini yaklaşık 92 dakikada dolanır ve her turda bir gün doğumu vardır.
+4kayu1	Ter ve idrardaki suya ne olur?
+58kfxa	Temizlenir ve yeniden kullanılır
+nj8nzw	Dünya’ya geri götürülür
+157xaos	Atılır
+1hy9air	Suyu yukarı taşımak ağır iştir. %98’i yeniden kullanılabilir.
+1cooeq2	Mürettebat neden günde yaklaşık iki saat spor yapar?
+1rm8ymi	Isınmak için
+ad48g7	Çünkü ağırlık olmayınca kaslar ve kemikler zayıflar
+1onflwj	Elektrik üretmek için
+1a0q3lw	Dünya’da ayakta durmak ve yürümek zaten spordur. Uzayda bu eksiktir.
+qyvp0l	Belli bir yükseklikte yerçekiminin hâlâ ne kadar güçlü olduğu.
+5tty37	İstasyonun her turda en çok ne kadar süre Dünya’nın gölgesinde kaldığı.
+8rodhn	yerçekimi, m/s² olarak
+5hqwzu	Dünya’nın yarıçapı, 6.371 km
+m72ivg	gölgede geçen süre
+12zpcr6	Uzayda buluşma
+yeh8j8	İki uzay aracı aynı yörüngede, eşit hızla ve birbirine yakın olarak buluşur.
+1gtw93a	Kenetlenme
+1cvbqhk	İki uzay aracı yumuşakça dokunur ve öyle sıkı birleşir ki mürettebat birinden diğerine geçebilir.
+refyl9	Kenetlenme kapısı
+1e0yz48	Mandalları, kancaları ve kapağı olan bir halka; bir uzay aracı istasyona burada bağlanabilir.
+12y18i5	Yıllarca yörüngede kalan, içinde insanların yaşayıp çalıştığı bir uzay aracı.
+1db1fsw	Hava kilidi
+16qj0m5	İki kapaklı küçük bir oda. Biri dışarı çıkmadan önce havası boşaltılır; böylece istasyon kendi havasını korur.
+1af3seh	Güneş kanadı
+17wfc98	Güneş ışığından elektrik üreten büyük bir panel.
+5qzs2o	1 km
+li82ur	İstasyona doğru itiyor
+vuq2yh	ama yükselip uzaklaşıyor
+q5o84q	İkisi de bu yöne uçuyor
+1jj5odl	Yüksek: 7.673 m/s
+8zslyh	ve yolu daha uzun
+1saq2nr	Alçak: 7.684 m/s
+mbjckj	ve yolu daha kısa
+13t3rcp	Her saniye 34 m kazanıyor
+xg5hpo	istasyon 47 km öndeyken
+1l8ro9s	Buluşma noktası
+16yrq39	yarım tur sonra, 46 dakikada
+6b3b37	Aynı yükseklikte
+120jp66	ama kalmak için 5,7 m/s yavaş
+1pot5ef	artık ikisi de eşit hızda
+1ao7vr3	100 m uzakta
+1u2e6vc	2 m/s
+1e3ru7r	10 m uzakta
+14xahn	0,5 m/s
+1wj0tdm	Kapıda
+1vo84wu	0,2 m/s
+1q0ji5v	İstasyon
+j9ywl7	Kancalar
+1clqxa4	Lastik conta
+1qjxxlc	Her şey birlikte düşüyor
+1qb55en	Dünya’nın gölgesinde
+ytqwgo	36 dakika gece
+140q1s3	92 dakika
+oivb5q	günde yaklaşık 16 kez
+bp6y7	Ter, nefes ve idrar
+168jz7c	İçme suyu
+wdco2p	geri kazanılır
+1v89a2g	Güçlü kemik
+1vmtanw	Çalışmayan kemik
+1cq8959	ayda %1 ile 1,5 kayıp
+1ysyoji	Günde iki saat spor
+upwkeo	Kayışlar koşanı aşağı çeker
+13hdvk4	Duvarda uyku tulumu
+13a6ggo	Uzaydan salata
+dxciab	Deneyler
+11y8ojl	Yeniden ağırlık
+i6r7rp	aylarca onsuz kaldıktan sonra
+vsx93c	92 dakika, günde yaklaşık 16 kez
+vq5lly	Uyku tulumu
+eqdaz0	Bu yöne uçuyor
+1bx2cx9	Dünya aşağıda

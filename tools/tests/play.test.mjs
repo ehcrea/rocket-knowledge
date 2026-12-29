@@ -2,7 +2,7 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
 const read = (f) => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 const [A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/launch.js') + ';return [ASCENT, LAUNCH]')();
-const G = L.G, ROCKET = { r: 2.2, len: 57, aim: [28, 47], key: 'ours' }, SHIP = { higher: () => L.alone(), home: () => L.capsule() }; // our rocket's own model needs a browser
+const G = L.G, ROCKET = { r: 2.2, len: 57, aim: [28, 47], key: 'ours' }, SHIP = { higher: () => L.alone(), home: () => L.capsule(), dock: () => L.capsule() }; // our rocket's own model needs a browser
 const start = (ex) => { G.ex = ex; G.ship = SHIP[ex] ? SHIP[ex]() : ROCKET; G.R = null; L.el.toast = null; L.reset(true); G.still = false; L.el.toast = { classList: { remove() {}, add() {} } }; };
 const watch = (ex, each) => { start(ex); G.auto = G.shown = true; let sec = 0; while (!G.wait && sec < 400) { const S = G.S, l = A.look(S); each(S, l, sec); L.move(1 / 30); sec += 1 / 30; } return sec; };
 
@@ -21,6 +21,20 @@ test('skipping ahead stops by itself before the next decision, and the flight st
   while (!G.wait && sec < 300) { const S = G.S, l = A.look(S), n = A.next(S); if (n === 'drop') { assert.ok(G.speed < 4, 'still fast when the stage is empty'); A.act.drop(S); } if (S.phase === 'push' && S.on && l.peri > A.SAFE) A.act.engine(S);
     if (!G.ff && L.ahead(S, l) && L.ahead(S, l)[1] > 4) G.ff = true; if (!G.ff) { const o = tilt(S, l); G.keys = { right: o > 0.03, left: o < -0.03 }; } else G.keys = {}; L.move(1 / 60); sec += 1 / 60; if (G.speed > 2) fast += 1 / 60; }
   assert.equal(G.res && G.res[0], 'ok', String(G.res)); assert.ok(sec < 120, sec); assert.ok(fast > 20);
+});
+test('docking: whoever skips ahead and never pushes, or pushes only once, still gets an answer', () => {
+  for (const [pushes, want] of [[0, 'under'], [1, 'past']]) { start('dock'); let sec = 0; while (!G.wait && sec < 300) { const S = G.S, l = A.look(S), a = L.ahead(S, l); if (!G.ff && a && a[1] > 4) G.ff = true; if (S.pushes < pushes || S.on) L.back.pilot(S, l); L.move(1 / 60); sec += 1 / 60; }
+    assert.equal(G.res && G.res[0], want, `${pushes} pushes: ${G.res} after ${sec} s, ${G.S.part} ${G.S.t - G.S.t0}`); }
+});
+test('near the port nobody is told to keep still while they are too fast to dock', () => {
+  start('dock'); G.auto = G.shown = true; let sec = 0; while (G.S.part !== 'near' && sec < 200) { L.move(1 / 30); sec += 1 / 30; } const S = G.S; G.auto = false; S.rel.y = 0; S.rel.vy = 0;
+  for (const d of [1, 2, 3, 4, 5]) for (const v of [0.31, 0.36, 0.5]) { S.rel.x = -d; S.rel.vx = v; assert.equal(L.coach(A.look(S)), 'Too fast. Brake.', `${d} m, ${v} m/s`); }
+  S.rel.x = -4; S.rel.vx = 0.22; assert.equal(L.coach(A.look(S)), 'Almost there. Keep still.');
+});
+test('beside the station nothing jumps, however unevenly the pictures come', () => {
+  start('dock'); G.auto = G.shown = true; let sec = 0; while (G.S.part !== 'near' && sec < 200) { L.move(1 / 30); sec += 1 / 30; } let q = 7, a = null, worst = 0, n = 0;
+  while (!G.wait && n < 9000) { q = q * 16807 % 2147483647; const dt = 1 / 60 * (0.6 + 0.8 * q / 2147483647); L.move(dt); const C = L.scene(2), B = L.back, r = Math.hypot(...C.at), b = B.berth(G.S, C.t), d = [Math.sin(b) * B.TR - C.at[0] / r * (C.h + 6371e3), Math.cos(b) * B.TR - C.at[1] / r * (C.h + 6371e3)]; if (a && G.speed < 1.05) { worst = Math.max(worst, Math.hypot(d[0] - a[0], d[1] - a[1])); n++; } a = d; }
+  assert.ok(n > 1000, n + ' pictures'); assert.ok(worst < 0.12, `the station jumps by ${worst} m`);
 });
 test('the camera can move the craft out from behind the instruments', () => {
   start('home'); assert.ok(L.scene(1.6).at.every(Number.isFinite)); G.shift = 0.2; const C = L.scene(1.6), m = L.matrix(C, 1, 1000); G.shift = 0; const D = L.scene(1.6), k = L.matrix(D, 1, 1000);
