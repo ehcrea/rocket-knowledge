@@ -70,7 +70,7 @@ def texts(code):
 TABLES = r"""
 const fs = require('fs'), vm = require('vm'), logic = fs.readFileSync(0, 'utf8'), out = [];
 const ctx = { console, location: { hash: '' }, DCLogic: class {} }; ctx.window = ctx; vm.createContext(ctx);
-vm.runInContext(logic + ';globalThis.K = { ROCKETS, LESSONS, GLOSS, TABS, EXERCISES, VIEWS, PEEL, DEEP, ASK, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, ERAS, HISTORY, WORLD, WSORT, WSHOW, WLAND, SEE };', ctx);
+vm.runInContext(logic + ';globalThis.K = { ROCKETS, LESSONS, GLOSS, TABS, EXERCISES, VIEWS, PEEL, DEEP, ASK, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, ERAS, HISTORY, WORLD, WSORT, WSHOW, WLAND, SEE, AGENCIES, PROGS, MORE };', ctx);
 const K = ctx.K, add = (sec, ...x) => x.flat(9).forEach((s) => { if (s) out.push([sec, s]); });
 add('nozzle lab', K.NOZ_GOALS.map((x) => x[0]), 'Nozzle lab');
 add('front page', K.PATH.map((x) => x.slice(1)), K.LABS.map((x) => x.slice(1)));
@@ -81,6 +81,7 @@ for (const R of K.ROCKETS) { add('rocket ' + R.id, R.label, R.title, R.kicker, R
 for (const L of K.LESSONS) { add('lesson ' + L.id, L.group, L.title, L.lead, L.steps, L.alt, L.storyTitle, L.story, L.questions.map((q) => [q.q, q.a, q.why]), L.eqs.map((e) => e[1]), L.syms.map((e) => e[1])); add('lesson ' + L.id, K.DEEP[L.id].calc.map((c) => c[1])); }
 add('history', K.ERAS.map((x) => x[1]), 'History', 'Which of these came first?'); for (const h of K.HISTORY) add('history', /[a-z]/.test(h[2]) ? h[2] : '', h[4], h[5], h[6]);
 add('world', 'Rockets of the world', K.SEE.map((x) => x.slice(2)), K.WSORT.map((x) => x[1]), K.WSHOW.map((x) => x[1]), K.WLAND.map((x) => x[1])); for (const w of K.WORLD) add('world', w[1], w[2].split(', '), w[11]);
+add('agencies', 'Who flies to space?', K.AGENCIES.map((a) => [a[1], a[2], a[4], a[5]]), K.PROGS.map((p) => [p[2], p[7]]), K.MORE.map((m) => [m[0], m[3]]));
 for (const g of K.GLOSS) add('glossary', g[1], g[2]);
 process.stdout.write(JSON.stringify(out));
 """

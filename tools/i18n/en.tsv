@@ -45,8 +45,21 @@ icvydn	Peel away
 yugfpb	History
 1l354tc	From fire arrows to flights around the Moon: how people learned to build rockets, what they used them for, and what went wrong.
 2m8osf	Scroll through the story, or pick a date on the timeline below. The taller a bar, the more kinds of rockets were in use that year.
+1i92gmc	Who flies to space? The agencies and their programmes
 5ym48l	Periods
 bxc6wh	Sources:
+3qg34i	Who flies to space?
+1w1osbi	Six large space agencies, their programmes, and what they did together. Pick a bar or an agency.
+px983k	With people
+1kms4bb	Machines only
+lvfk3m	A bar with an open end is still running.
+wxjgic	Programmes by year
+g5ahk2	Already running when it began:
+rn7wfn	The agencies
+13geymd	In the history
+1drpv8f	More agencies
+1s79j06	Many more countries take part. Here are ten of them, in alphabetical order.
+4zzhk5	As of December 2026. The agencies are in the order in which they first reached orbit with a rocket of their own. The bars run from the first to the last flight, for spacecraft for people from the first flight with people on board, and for space stations from the launch of the first part. Our drawings leave out flags and emblems.
 1lrzbkg	How it works
 54d9i6	Short lessons with moving pictures. Each one ends with questions, and goes deeper for those who like numbers.
 1kfsuk6	Rocket builder
@@ -271,6 +284,10 @@ w66dhe	{n} of {m} rockets
 1pxd9wp	First flight
 1gks1b5	Last flight
 1diicx	Country
+6ukg0g	{y} to today
+bir467	See the rocket: {x}
+i6wzy6	since {y}
+az9o4e	Rockets of these flights, to one scale: {list}
 1v8tqe2	The field is still empty: no rocket could reach space yet.
 1xtp0s2	Rockets in use in {y}, to one scale. New this year: {list}.
 1d7qo9d	Rockets in use in {y}, to one scale.
@@ -1746,6 +1763,7 @@ lkwvt9	Written in December 2026, a few days after the flight.
 1aar036	All to one scale: sort them, filter them, and put any two side by side.
 w3478x	Travel through time
 opp0ac	Scroll through the story, or jump to any date on the timeline.
+1vngtv7	The space agencies and their programmes on one timeline, from Vostok to Artemis.
 wnjk2s	All
 4xw4bs	Carried people
 14xbrvg	Used again
@@ -1875,6 +1893,117 @@ yqaifk	The follower of Atlas V and Delta IV. Its first stage burns methane.
 ywfaha	In November 2025 its first stage landed on a ship at sea, on only its second flight.
 1564ijn	Our rocket
 35tryu	Our own design, invented for this site. You can take it apart, and fly it.
+# agencies
+9vnmyx	The Soviet programme and Roscosmos
+1mm8b0d	The Soviet Union never had one space agency. Several design offices built rockets and spacecraft, and often competed with each other. After the end of the Soviet Union, Russia founded an agency in 1992. Today it is called Roscosmos.
+1mcv4nm	The first satellite, the first person in space and the first space station came from here.
+hjx37e	From 2011 to 2020 only its Soyuz took people to the International Space Station.
+pv1f2c	Its rocket for flights to the Moon, the N1, failed four times. No cosmonaut has walked on the Moon.
+1u390yc	Four cosmonauts died in flight: one with Soyuz 1 and three with Soyuz 11.
+xze0nc	NASA
+1befhro	NASA began its work on 1 October 1958, a year after Sputnik. It is a civil agency: the armed forces have space programmes of their own. Many of its rockets and spacecraft are built by companies, and today it also buys whole flights from them.
+lloqzk	Twelve of its astronauts walked on the Moon. Nobody else has done that so far.
+1qvmw91	Its Voyager 1 is farther from the Earth than anything else that people have made.
+1gqyghz	With the Space Shuttle it flew the first spacecraft for people that could be used again.
+aqinae	Seventeen astronauts died with Apollo 1, Challenger and Columbia.
+1tulphb	JAXA
+1h5200m	Japan has launched its own satellites since 1970. In 2003 three organisations became one agency, JAXA. It works on spaceflight and also on aircraft.
+ddfnl5	In 2010 it was the first to bring back material from an asteroid.
+th2b39	Its laboratory Kibō is the largest single part of the International Space Station in which people work.
+llic6t	In 2024 Japan became the fifth country to land softly on the Moon.
+zcb0va	In October 2026 it launched a spacecraft to Phobos, a moon of Mars. Samples are to arrive in 2031.
+pqwwaj	CNSA and CMSA
+1i97tkz	Two agencies share the work. CNSA, founded in 1993, sends machines to the Moon and to Mars. CMSA is responsible for the flights with people.
+ew3voq	It made the first landing on the far side of the Moon, in 2019, and brought the first samples from there, in 2024.
+z5aqak	It has a space station of its own, with a crew on board all the time since 2022.
+c6zdtr	In 2021 it landed a rover on Mars.
+bo9sgc	Since 2011 a law has kept NASA from working directly with China, except with special permission.
+1sgj6ig	ESA
+2xx9m	In ESA 23 countries work together, because together they can do more than each one alone. It is not a part of the European Union. Its technical centre is in Noordwijk in the Netherlands, and its control centre in Darmstadt in Germany.
+qqrv2k	In 2014 its lander Philae was the first to land on a comet.
+5lyk1d	It has had a rocket of its own since 1979: Ariane.
+1t13iqr	The part of NASA’s spacecraft Orion that holds the engine, water and air comes from Europe.
+z8zkjb	It has no spacecraft of its own for people. In December 2026 its members decided to develop one by 2036.
+158ymda	ISRO
+2e68wb	India founded ISRO in 1969. It builds rockets, spacecraft and satellites, for example for pictures of the Earth, for communication and for finding the way.
+17gymn4	In 2014 it reached an orbit around Mars at the first attempt.
+130632m	In 2017 it launched 104 satellites on one rocket, a record at the time.
+zbf564	In 2019 its first lander crashed on the Moon. In 2023 the second one landed.
+d9hwko	It is developing Gaganyaan, a spacecraft for people. The first crew is to fly in 2027 at the earliest.
+15fwn7u	Working together
+8e5q6i	Several agencies
+1ukqa2	Spaceflight was a race, but never only that. Even in the Cold War crews from both sides met in orbit. Today five agencies run the International Space Station: NASA, Roscosmos, ESA, JAXA and the Canadian CSA.
+vlkzwj	On board the station Russians and Americans still work side by side.
+1v5v8jp	It does not always last: in 2022 ESA ended its work with Roscosmos on a Mars rover, after Russia had invaded Ukraine.
+1bee2qt	By December 2026, 79 countries had signed the Artemis Accords, a set of principles for the Moon and beyond.
+433069	Six flights, each with one person. Yuri Gagarin was the first, Valentina Tereshkova the last.
+1vhg23f	Voskhod
+1hibawq	In 1964 three people squeezed into a cabin that had no room for space suits. It was a risk, taken to be first. The second and last flight, in 1965, brought the first spacewalk.
+17xit48	Soyuz was planned for flights to the Moon. The first flight, in 1967, ended with the death of Vladimir Komarov. The spacecraft was improved again and again, and still takes people to orbit today.
+10ycrs7	Luna
+1k7ym10	These machines were the first to hit the Moon, to photograph its far side and to land on it softly. In 1970 Luna 16 brought soil from the Moon to the Earth, without any people on board.
+1u83q2b	Salyut
+1ljlpri	The first space stations. The first crew to live in one died on the way home. Later crews stayed for months. Two of the stations were secretly military ones.
+e1808z	Mir
+m42mhy	The first space station that was put together in orbit, part by part. Valeri Polyakov stayed on board for 437 days, still the longest flight of all. In its last years American shuttles docked here too.
+11zgbam	Mercury
+cmv8qa	Six flights, each with one person. Alan Shepard was the first American in space, and John Glenn the first in orbit.
+1obw2pa	Gemini
+rkqmtc	Ten crews of two practised what a flight to the Moon needs: staying up for almost two weeks, working outside, and meeting another spacecraft.
+1doya4q	Apollo
+ee7k8	Eleven crews flew, and nine of them went to the Moon. Twelve people walked on it. Before the first flight, three astronauts had died in a fire during a test.
+f1vyz1	Skylab
+bf2l1m	The first space station of the United States was made from a stage of a Saturn V. Three crews lived in it. One of its large solar panels was torn off during launch, so it is missing in our picture.
+1num2iu	Voyager
+92posq	Two spacecraft flew past Jupiter and Saturn, and one of them also past Uranus and Neptune. Both still send data. The signals of Voyager 1 take about 24 hours to reach us.
+cmjyup	The shuttles flew 135 times and carried people from 16 countries. They brought many parts of the International Space Station into orbit. Two of them were lost, and 14 people died.
+h2t94s	Commercial Crew
+czyyjj	NASA pays companies to take its astronauts to the space station. SpaceX has done that since 2020. The Starliner of Boeing is not ready for regular flights yet.
+2x8bo8	Artemis
+tozpvh	People are to return to the Moon, with partners from other countries. A first flight without people went well in 2022, and in April 2026 four people flew around the Moon. A landing is planned for 2028.
+w2nbdp	Hayabusa
+sc4v48	The spacecraft landed on the small asteroid Itokawa. In 2010 it brought back tiny grains, the first ever from an asteroid.
+st9hvh	Hayabusa2
+18u1ie7	It took samples of the asteroid Ryugu and dropped them off at the Earth in 2020. Then it flew on. In July 2026 it passed another asteroid.
+vhqj24	SLIM
+e5scef	This lander came down on the Moon less than 100 m from its target. It had lost a part of an engine on the way, and ended up on its nose. A tiny robot, shaped like a ball, took a picture of it.
+i90ktj	Shenzhou
+dnw4ed	Yang Liwei flew alone in 2003. Today three people at a time fly to the space station Tiangong and stay for about six months. The spacecraft resembles a Soyuz, but is larger.
+6zp03o	Chang’e
+1jm1nq	Named after the goddess of the Moon. Chang’e 4 landed on the far side in 2019, where the Earth never rises. In 2024 Chang’e 6 brought almost 2 kg of soil from there.
+m8n5d5	Tianwen
+kttyt1	Tianwen-1 put a rover on Mars in 2021. Tianwen-2 reached a small asteroid in July 2026 and took its first samples there in December.
+1wbopq4	Tiangong
+qttccs	The name means heavenly palace. The first of its three main parts went up in April 2021, and the last one in October 2022. Three people live there, and six when one crew takes over from another.
+1qd70jp	Ariane
+jwox7d	Rockets from Ariane 1 to Ariane 6 have brought satellites and space probes on their way. They take off from French Guiana, close to the equator.
+1al1opx	Rosetta
+1u6rq0o	After a journey of ten years it reached a comet and flew along with it. Its lander Philae touched down in November 2014. Two days later its battery was empty.
+1gvo1hb	Chandrayaan
+867m9y	The first flight, in 2008, helped to find water in the soil of the Moon. The lander of the second one crashed in 2019. In 2023 the third one landed near the south pole.
+txho58	Mangalyaan
+18wgtk8	The first flight of India to another planet. It went into orbit around Mars in September 2014 and stayed in touch with the Earth until 2022.
+66bp3v	Apollo–Soyuz
+1eb3jqx	In July 1975, in the middle of the Cold War, an Apollo and a Soyuz met in orbit. Three Americans and two Soviet cosmonauts shook hands and worked together.
+1jq2gux	Interkosmos
+emll1o	The Soviet Union took guests along. Vladimír Remek from Czechoslovakia was the first, in 1978. Others followed, from Cuba, Mongolia, Vietnam, India, Syria and Afghanistan for example. The flights were also meant to show friendship with the Soviet Union.
+e8cvcx	International Space Station
+1yh44x4	Five agencies built it together and still run it. People have lived on board without a break since November 2000. Together with Tiangong it is one of the two stations in use today.
+1s076dz	Türkiye
+4farqb	Its first astronaut, Alper Gezeravcı, flew to the International Space Station in January 2024.
+psd8fv	Canada
+1ke9qzk	Known for robot arms: the first flew on a Space Shuttle in 1981, and a larger one works on the space station. In April 2026 Jeremy Hansen flew around the Moon.
+q2wr37	Older than ESA. France was the third country that launched its own satellite. Ariane takes off from its space centre in French Guiana.
+1837z7c	A research centre and the space agency of Germany in one. From Oberpfaffenhofen near Munich it looks after Columbus, the European laboratory on the space station.
+rxz7u3	Netherlands
+1308wkz	The country works above all through ESA, which has its technical centre in Noordwijk.
+1tccze6	In 1971 the country launched a satellite with its own rocket, Black Arrow, and then gave the rocket up. Today it works through ESA.
+163scdb	One of the youngest agencies. The Korean rocket Nuri had already reached orbit in 2022.
+1o6exq6	United Arab Emirates
+daqu9k	Its spacecraft Hope has circled Mars since February 2021. It was the first from an Arab country to get there.
+a9thnj	A small country that has launched satellites with its own rocket Shavit since 1988.
+zo0mt3	Brazil
+150a1a3	Its launch site Alcântara lies close to the equator. In 2003 a rocket caught fire there on the launch pad, and 21 people died.
 # glossary
 e7bk5a	The push of an engine. It is measured in newtons.
 em39dm	The pull of gravity on something. In daily life we give it in kilograms or tonnes; to compare it with thrust we use newtons.

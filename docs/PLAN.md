@@ -355,3 +355,12 @@ Asked for by Eren: better drawings in the history, with simple animations.
 - **Corrected:** Falcon 1 and Ariane fly by day, the first Shuttle at sunrise; the Falcon 9 stage lands without a nose; inside the space station nobody wears a spacewalk suit.
 - **Size:** 25 kB, right at the limit. Shades, stars, the Earth, palms and smoke are shared in `history-tones`. A new scene has to reuse them, or the file has to be split by era.
 - **Not checked:** a real phone.
+
+## Session 13: who flies to space? (29 December 2026)
+
+Asked for by Eren: the space agencies and their programmes.
+
+- **Page `#agencies`** (under History, no seventh tab): 28 programmes as bars on one timeline from 1957, a panel with a moving scene for the chosen one, seven groups (the Soviet programme and Roscosmos, NASA, JAXA, CNSA and CMSA, ESA, ISRO, and what they did together), and ten smaller agencies.
+- **Data:** `AGENCIES`, `PROGS` and `MORE` in the page. Sixteen new scenes in `tools/drawings/agencies.py`; programmes with a moment in the history show that picture.
+- **Rules:** no flags or emblems, a source for each entry, no ranking. The order is that of the first own orbit. Accidents are named for every country that had them.
+- **Goes out of date first:** Artemis, Starliner, Gaganyaan, Tianwen-2, the number of Artemis Accords and "still running".

@@ -10,7 +10,7 @@ const main = read('design/project/Main.dc.html'), logic = main.match(/<script[^>
 const ctx = { console, location: { hash: '' }, DCLogic: class { constructor() { this.state = {}; } setState(p) { Object.assign(this.state, typeof p === 'function' ? p(this.state) : p); } }, setInterval() {}, clearInterval() {} };
 ctx.window = ctx; vm.createContext(ctx);
 for (const l of ['tr', 'nl', 'de']) vm.runInContext(read(`lang/${l}.js`), ctx);
-vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, TICKS, lens, momentAt, CALM, WORLD, WALL, WSORT, WSHOW, WLAND, SEE, inYear, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
+vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, TICKS, lens, momentAt, CALM, WORLD, WALL, WSORT, WSHOW, WLAND, SEE, AGENCIES, PROGS, MORE, lanes, wone, inYear, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
 const K = ctx.K, P = K.PHYS, A = K.ASCENT, R = P.ROCKET, m0 = P.launchMass(R), q = P.flow(R.s1.T0, R.s1.isp0);
 const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
@@ -175,9 +175,9 @@ test('the quiz has ten questions with four or three different answers, one of th
 });
 
 test('every page can be worked out in every language, and links lead back to the same place', () => {
-  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#learn/fuels/4', '#learn/light/2', '#learn/heat/6', '#nozzle', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#rockets/world/falconh/starship', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
+  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#learn/fuels/4', '#learn/light/2', '#learn/heat/6', '#nozzle', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#agencies', ...K.AGENCIES.map((x) => '#agencies/' + x[0]), ...K.PROGS.map((x) => '#agencies/' + x[0]), '#rockets/world/falconh/starship', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
   for (const l of ['en', 'tr', 'nl', 'de']) { K.setLang(l); for (const h of places) { ctx.location.hash = h; const c = new K.Component(); c.renderVals(); assert.equal(K.hashOf(c.state), h); } }
-  for (const h of ['#rockets', '#rockets/world', '#rockets/world/x/y', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#space/nothing', '#space/own/a-b', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
+  for (const h of ['#rockets', '#rockets/world', '#rockets/world/x/y', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#agencies/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#space/nothing', '#space/own/a-b', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
   ctx.location.hash = ''; K.setLang('en');
 });
 
@@ -212,6 +212,17 @@ test('history: in order, with a picture, a source and a link that works', () => 
   for (const c of K.CALM) assert.ok(ids.includes(c), c); for (const r of K.ROCKETS) if (r.story) { assert.ok(ids.includes(r.story.split('/')[1])); assert.ok(r.sources.length >= 2); }
 });
 
+test('agencies: every picture, rocket, moment and link exists, and the bars never overlap', () => {
+  const box = { window: {} }; vm.runInNewContext((read('draw/history.js') + ';' + read('draw/agencies.js')).replaceAll('window.RK_DRAW', 'globalThis.RK_DRAW'), box); const D = box.RK_DRAW, css = read('design/project/Main.dc.html');
+  const page = (to) => { const [a, b, c, d] = to.split('/'); assert.ok(a === 'history' ? K.HISTORY.some((h) => h[0] === b) : b === 'world' ? K.wone(c) && K.wone(d) : K.ROCKETS.some((q) => q.id === b), to); };
+  const ids = [...K.AGENCIES, ...K.PROGS].map((x) => x[0]); assert.equal(new Set(ids).size, ids.length);
+  for (const [id, , , , , points, rockets, moments, first, src] of K.AGENCIES) { assert.ok(points.length >= 3 && src.length); for (const q of rockets.split(' ')) assert.ok(K.wone(q), q); for (const h of moments.split(' ')) page('history/' + h); assert.equal(K.PROGS.find((p) => p[0] === first)[1], id); for (const s of src) assert.match(s[1], /^https:\/\//); }
+  for (const [id, who, , from, to, , draw, text, more] of K.PROGS) { assert.ok(K.AGENCIES.some((a) => a[0] === who) && D[draw] && text, id); assert.ok(from >= 1957 && (!to || to >= from) && to <= 2026, id); if (more) page(more); }
+  for (const m of K.MORE) { assert.match(m[5][1], /^https:\/\//); if (m[4]) page(m[4]); }
+  for (const [k, v] of Object.entries(D)) if (k.startsWith('agencies-')) { assert.ok(K.PROGS.some((p) => p[6] === k), k + ' is never shown'); for (const i of v.matchAll(/(?:url\(#|href="#)(h[A-Z]\w*)/g)) assert.ok(D['history-tones'].includes(`id="${i[1]}"`), k + ' lacks ' + i[1]); for (const m of v.matchAll(/class="h-(\w+)"/g)) assert.ok(css.includes(`.shot .h-${m[1]}{`), m[1]); }
+  for (const l of ['en', 'tr', 'nl', 'de']) for (const k of [12, 14.8]) { K.setLang(l); for (const a of K.AGENCIES) { const R = K.lanes(a[0], k).rows; for (const p of R) for (const q of R) if (p !== q && p.r === q.r) assert.ok(p.x + p.b <= q.x || q.x + q.b <= p.x, p.p[0] + ' ' + q.p[0]); } } K.setLang('en');
+});
+
 test('history: every movement has a style, every shade exists, and the calm scenes stay calm', () => {
   const box = { window: {} }; vm.runInNewContext(read('draw/history.js').replaceAll('window.RK_DRAW', 'globalThis.RK_DRAW'), box); const D = box.RK_DRAW, css = read('design/project/Main.dc.html'), all = Object.entries(D), quiet = ['glow', 'tw', 'turn', 'wave', 'float'];
   const ids = new Set(all.flatMap(([, v]) => [...v.matchAll(/ id="(\w+)"/g)].map((m) => m[1]))), world = new Set([...read('draw/world.js').matchAll(/id=\\"(\w+)\\"/g)].map((m) => m[1]));
@@ -242,7 +253,7 @@ test('compressed sizes stay within the limits of the plan', () => {
   const first = kb('index.html', 'app.js', 'dc-runtime.js', 'draw/reusable.js') + ['fonts/archivo-latin.woff2', 'fonts/inter-latin.woff2', 'pics/hero.webp'].reduce((s, f) => s + fs.statSync(new URL(f, root)).size, 0) / 1024;
   console.log(`first visit ${first.toFixed(0)} kB; German ${kb('lang/de.js').toFixed(0)} kB; rockets ${K.ROCKETS.map((q) => kb(`draw/${q.id}.js`).toFixed(0)).join('/')} kB; history ${kb('draw/history.js').toFixed(0)} kB; lessons ${K.LESSONS.map((l) => kb(`draw/${l.id}.js`).toFixed(0)).join('/')} kB; 3D ${kb('models/core.js', 'models/rockets.js').toFixed(0)} + ${kb('models/classics.js').toFixed(0)} kB`);
   const small = (n) => fs.statSync(new URL(`pics/${n}.webp`, root)).size / 1024, cards = [...K.LESSONS.map((l) => 'lesson-' + l.id), ...K.EXERCISES.map((x) => 'fly-' + x[0]), 'page-build', 'page-nozzle', 'page-orbit', 'page-rockets']; let all = 0; for (const n of cards) { const z = small(n); all += z; assert.ok(z < 20, `${n} ${z}`); } assert.ok(all < 250, `all pictures ${all}`); // every card has its picture
-  assert.ok(first < 350); for (const l of ['tr', 'nl', 'de']) assert.ok(kb(`lang/${l}.js`) < 120); for (const f of [...K.ROCKETS.map((q) => q.id), 'history', 'world']) assert.ok(kb(`draw/${f}.js`) < 25, f); for (const l of K.LESSONS) assert.ok(kb(`draw/${l.id}.js`) < 35, l.id);
+  assert.ok(first < 350); for (const l of ['tr', 'nl', 'de']) assert.ok(kb(`lang/${l}.js`) < 120); for (const f of [...K.ROCKETS.map((q) => q.id), 'history', 'agencies', 'world']) assert.ok(kb(`draw/${f}.js`) < 25, f); for (const l of K.LESSONS) assert.ok(kb(`draw/${l.id}.js`) < 35, l.id);
 });
 
 test('bare numbers in the drawings follow the language', () => {

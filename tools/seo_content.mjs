@@ -17,7 +17,7 @@ const ctx = {
 ctx.window = ctx;
 vm.createContext(ctx);
 for (const l of ['tr', 'nl', 'de']) { const f = path.join(path.dirname(process.argv[2]), '../../lang', l + '.js'); if (fs.existsSync(f)) vm.runInContext(fs.readFileSync(f, 'utf8'), ctx); } // tools/i18n/embed.py
-vm.runInContext(logic + '\n;globalThis.__rk = { ROCKETS, GLOSS, LANGS, LESSONS, HISTORY, seoText, t, setLang: (l) => { LANG = l; } };', ctx);
+vm.runInContext(logic + '\n;globalThis.__rk = { ROCKETS, GLOSS, LANGS, LESSONS, HISTORY, AGENCIES, PROGS, seoText, t, setLang: (l) => { LANG = l; } };', ctx);
 const K = ctx.__rk;
 
 const out = {};
@@ -26,10 +26,11 @@ for (const [lang] of K.LANGS) {
   const t = K.t;
   out[lang] = {
     seo: K.seoText(),
-    h: { rockets: t('Rockets'), learn: t('How it works'), history: t('History'), gloss: t('Glossary'), quiz: t('Quiz'), site: t('Rocket Knowledge') },
+    h: { rockets: t('Rockets'), learn: t('How it works'), history: t('History'), agencies: t('Who flies to space?'), gloss: t('Glossary'), quiz: t('Quiz'), site: t('Rocket Knowledge') },
     rockets: K.ROCKETS.map((s) => ({ id: s.id, title: t(s.title), intro: t(s.intro), parts: s.list.map((p) => t(p)) })),
     lessons: K.LESSONS.map((l) => ({ id: l.id, title: t(l.title), steps: l.steps.map(([h, p]) => [t(h), t(p)]) })),
     history: K.HISTORY.map(([id, , year, , title, text]) => ({ id, year: t(year), title: t(title), text: t(text) })),
+    agencies: K.AGENCIES.map((a) => ({ id: a[0], title: `${t(a[1])}: ${t(a[2])}`, text: [t(a[4]), ...a[5].map((x) => t(x))].join(' '), progs: K.PROGS.filter((p) => p[1] === a[0]).map((p) => ({ id: p[0], name: t(p[2]), years: p[4] ? (p[4] === p[3] ? `${p[3]}` : `${p[3]}–${p[4]}`) : `${p[3]}–`, text: t(p[7]) })) })),
     gloss: K.GLOSS.map(([id, term, def]) => ({ id, term: t(term), def: t(def) })),
   };
 }
