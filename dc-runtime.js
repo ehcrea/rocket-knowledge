@@ -142,8 +142,8 @@
       if (!a) { parent.appendChild(adopt(b)); continue; }
       if (!same(a, b)) { parent.replaceChild(adopt(b), a); continue; }
       if (a.nodeType === 3) { if (a.nodeValue !== b.nodeValue) a.nodeValue = b.nodeValue; continue; }
+      if (a.localName.indexOf('rk-') === 0) continue; // it belongs to the game or the timeline, with all its attributes
       patchAttrs(a, b);
-      if (a.localName === 'rk-game') continue; // what is inside belongs to game/launch.js
       patchChildren(a, Array.prototype.slice.call(b.childNodes));
     }
     for (i = live.length - 1; i >= fresh.length; i--) parent.removeChild(live[i]);

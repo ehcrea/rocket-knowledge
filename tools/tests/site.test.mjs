@@ -10,7 +10,7 @@ const main = read('design/project/Main.dc.html'), logic = main.match(/<script[^>
 const ctx = { console, location: { hash: '' }, DCLogic: class { constructor() { this.state = {}; } setState(p) { Object.assign(this.state, typeof p === 'function' ? p(this.state) : p); } }, setInterval() {}, clearInterval() {} };
 ctx.window = ctx; vm.createContext(ctx);
 for (const l of ['tr', 'nl', 'de']) vm.runInContext(read(`lang/${l}.js`), ctx);
-vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, CALM, WORLD, WALL, WSORT, WSHOW, WLAND, SEE, inYear, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
+vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, TICKS, lens, momentAt, CALM, WORLD, WALL, WSORT, WSHOW, WLAND, SEE, inYear, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
 const K = ctx.K, P = K.PHYS, A = K.ASCENT, R = P.ROCKET, m0 = P.launchMass(R), q = P.flow(R.s1.T0, R.s1.isp0);
 const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
@@ -175,7 +175,7 @@ test('the quiz has ten questions with four or three different answers, one of th
 });
 
 test('every page can be worked out in every language, and links lead back to the same place', () => {
-  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#learn/fuels/4', '#learn/light/2', '#learn/heat/6', '#nozzle', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#rockets/world/falconh/starship', '#space', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
+  const places = ['', '#learn', '#learn/push/3', '#learn/engine/1', '#learn/nozzle/6', '#learn/equation/2', '#learn/stages/5', '#learn/climb/3', '#learn/fall/1', '#learn/orbits/4', '#learn/change/6', '#learn/fuels/4', '#learn/light/2', '#learn/heat/6', '#nozzle', '#orbit', '#orbit/push', '#build', '#build/20-1200-15-3-hydrogen-methane-steel', '#build/1-508-7-1-hydrogen-kerosene-carbon', '#history', '#rockets/world/falconh/starship', ...K.EXERCISES.map((x) => '#space/' + x[0]), '#space/own/20-1200-15-3-hydrogen-methane-steel', '#glossary', '#glossary/thrust', '#quiz', '#about', ...K.ROCKETS.flatMap((r) => K.viewsOf(r).map((v) => `#rockets/${r.id}/${v[0]}/5`)), ...K.HISTORY.map((h) => '#history/' + h[0])];
   for (const l of ['en', 'tr', 'nl', 'de']) { K.setLang(l); for (const h of places) { ctx.location.hash = h; const c = new K.Component(); c.renderVals(); assert.equal(K.hashOf(c.state), h); } }
   for (const h of ['#rockets', '#rockets/world', '#rockets/world/x/y', '#rockets/x/y/99', '#rockets/v2/apart/99', '#history/nothing', '#learn/nothing', '#learn/push/77', '#build/a-b', '#build/', '#space/nothing', '#space/own/a-b', '#<b>']) { ctx.location.hash = h; new K.Component().renderVals(); }
   ctx.location.hash = ''; K.setLang('en');
@@ -263,4 +263,23 @@ test('rockets of the world: every order and every filter gives a page', () => {
 test('timeline: the field shows the rockets of that year, and only those', () => {
   const at = (y) => K.inYear(y).map((w) => w.id);
   assert.equal(at(1232).length, 0); assert.ok(at(1969).includes('saturn') && !at(1969).includes('falcon9')); assert.ok(!at(1981).includes('saturn')); assert.ok(at(2026).includes('starship') && !at(2026).includes('shuttle') && !at(2026).includes('reusable'));
+});
+test('timeline: one bar for every moment and year, in order, and the lens keeps that order', () => {
+  const m = K.TICKS.filter((z) => z.m >= 0).map((z) => z.m); assert.deepEqual([...m], [...K.HISTORY.map((_, i) => i)]);
+  for (let y = 1900; y <= K.HISTORY.at(-1)[3]; y++) assert.ok(K.TICKS.some((z) => z.y === y), y + ' has no bar');
+  for (const z of K.TICKS) { assert.equal(z.n, K.inYear(z.y).length); if (z.m >= 0) assert.equal(z.y, K.HISTORY[z.m][3]); }
+  for (let i = 1; i < K.TICKS.length; i++) assert.ok(K.TICKS[i].x > K.TICKS[i - 1].x && K.TICKS[i].y >= K.TICKS[i - 1].y);
+  for (const W of [290, 1150]) for (const c of [0, 3, W * 0.4, W]) for (const k of [2.6, 4.5]) {
+    const X = K.TICKS.map((z) => K.lens(z.x * W, c, Math.max(110, W * 0.2), k, W)); let before = -1e-6; for (const [x, g] of X) { assert.ok(x >= before && x >= 0 && x <= W && g > 0); before = x; }
+    assert.ok(Math.abs(K.lens(c, c, 110, k, W)[0] - c) < 1e-9);
+  }
+});
+test('the game page opens on Lift off, and every "Why?" in a flight has its lesson', () => {
+  ctx.location.hash = '#space'; const s = K.parseHash(); assert.equal(s.view, 'fly'); assert.equal(s.ex, 'lift'); ctx.location.hash = '';
+  const src = read('tools/game/launch.js'), i = src.indexOf('NOTES = {'), body = src.slice(i, src.indexOf('\n  };', i)), found = [...body.matchAll(/, '(\w+)', (\d)\]/g)];
+  assert.ok(found.length >= 30); for (const [, id, n] of found) { const L = K.LESSONS.find((l) => l.id === id); assert.ok(L && L.steps[n - 1], id + ' ' + n); }
+  for (const [ex] of K.EXERCISES) assert.match(body, new RegExp(`\\n    ${ex}: \\[`));
+});
+test('the page leaves the timeline and the game alone when it draws itself again', () => {
+  const r = read('dc-runtime.js'), skip = r.indexOf("indexOf('rk-') === 0) continue"), patch = r.indexOf('patchAttrs(a, b);', r.indexOf('function patchChildren')); assert.ok(skip > 0 && skip < patch); // or the arrow keys stop working
 });

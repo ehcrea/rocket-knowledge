@@ -34,6 +34,7 @@ Do not edit the files on the right. Needs Python 3 and Node, no packages.
 - **A rocket** is drawn lying down, in metres above the nozzle ends, the same metres as its 3D model.
 - **A moment in the history** is one line in `HISTORY` (id, period, year shown, year for sorting, title, text, note, link, sources) and one picture in `tools/drawings/history.py`.
 - **A rocket in the line-up** is one row and one drawing in `tools/drawings/world.py`; the timeline uses the same rows.
+- **A "Why?" in a flight** is one entry in `NOTES` in `tools/game/launch.js`: when it appears, and which step of which lesson it shows.
 - **Limits:** principles and history only. No recipes, mixing ratios or building instructions.
 
 ## Licence

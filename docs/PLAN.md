@@ -334,3 +334,13 @@ Asked for: the SpaceX rockets, many more rockets of the world, and an interactiv
 - **History** is a timeline to drag, play or step through. The field shows the rockets in use in that year. Four new moments: Falcon 1, Falcon Heavy, Crew Dragon, and the first whole Starship that came back.
 - **Goes out of date first:** Starship, "Flying today" and last-flight years. All are written as of December 2026.
 - **Left out:** Voskhod, because no reliable height was found. Shavit's payload differs a lot between sources (160 to 800 kg); about 300 kg is used.
+
+## Session 11: result
+
+Asked for by Eren: the game page starts with Lift off, the lessons are part of the flight, and the history is a story that scrolls, with a timeline in the footer.
+
+- **Game page.** `#space` opens straight on exercise 1. The button at the top left of the picture lists all eight exercises; the same list with pictures is below the game. The page of eight cards is gone.
+- **"Why?"** 34 moments in the flights (`NOTES` in `tools/game/launch.js`) offer the matching lesson step: its moving picture and text appear over the flight, which waits. Key I. It uses the texts and drawings of the lessons, so nothing is written twice.
+- **History.** One section per moment. The picture, the year and the rockets of that year stay in view while the text scrolls; on a phone only the picture and the year. The address follows the reader.
+- **Timeline** (`TICKS`, `lens` and `TALE` in the page). A bar for every year since 1900 and for the four dates before; its height is the number of our rockets in use. A lens enlarges the bars around the reader's place, the pointer or the finger. Click, drag, arrow keys, or Play. A quiet year leads to the nearest moment.
+- `dc-runtime.js` leaves every `rk-…` element alone, attributes included: otherwise each redraw removes the timeline's keyboard settings.
