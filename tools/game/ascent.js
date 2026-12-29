@@ -35,8 +35,9 @@ const ASCENT = ((PHYS) => {
   const SAT = { payload: 7200, fairing: 0, m0: 8000, st: [{ dry: 0, prop: 800, Tv: 8000, ispv: 310 }] };
   function ring(h) { const S = start(SAT, 0); return Object.assign(S, { phase: 'push', y: RE + h, vx: Math.sqrt(MU / (RE + h)), ang: Math.PI / 2, turn: 0, hold: Math.PI / 2, fair: false, area: 10, seen: 1e-9, tipped: true, count: 3, byHand: true }); }
   // what the instruments show, from the state alone
-  function look(S) {
-    const r = Math.hypot(S.x, S.y), ux = S.x / r, uy = S.y / r, ex = uy, ey = -ux, vr = S.vx * ux + S.vy * uy, vh = S.vx * ex + S.vy * ey;
+  const EARTH = { MU, RE, OMP, air };
+  function look(S) { // S.world: another body than the Earth
+    const { MU, RE, OMP, air } = S.world || EARTH, r = Math.hypot(S.x, S.y), ux = S.x / r, uy = S.y / r, ex = uy, ey = -ux, vr = S.vx * ux + S.vy * uy, vh = S.vx * ex + S.vy * ey;
     const ax = S.vx - OMP * r * ex, ay = S.vy - OMP * r * ey, V = Math.hypot(ax, ay), a = air(r - RE), up = Math.atan2(S.x, S.y);
     const E = (S.vx ** 2 + S.vy ** 2) / 2 - MU / r, H = r * vh, sma = -MU / 2 / E, ecc = Math.sqrt(Math.max(0, 1 + 2 * E * H * H / MU / MU));
     return { r, h: r - RE, ux, uy, ex, ey, vr, vh, ax, ay, V, air: a, q: 0.5 * a.rho * V * V, up, tilt: wrap(S.ang - up), wind: V > 1 ? wrap(Math.atan2(ax, ay) - up) : 0,

@@ -1,7 +1,7 @@
 // The way back: the capsule that comes home and the first stage that lands on its ship. node --test tools/tests/*.mjs
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
 const read = (f) => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'), main = read('../design/project/Main.dc.html');
-const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
+const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/moon.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
 const B = L.back, near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 // fly(S, pilot, see): to the end; see is called before every step
 const fly = (S, pilot, see) => { const t0 = S.t; while (S.phase !== 'end' && S.t - t0 < 9000) { const l = A.look(S); if (see) see(S, l); pilot(S, l); B.step(S); } return S; };

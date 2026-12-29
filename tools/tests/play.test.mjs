@@ -1,8 +1,8 @@
 // The exercises as they run on the page: "Show me" from the first second to the end, with the page's own clock, steps and messages.
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
 const read = (f) => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
-const [A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/launch.js') + ';return [ASCENT, LAUNCH]')();
-const G = L.G, ROCKET = { r: 2.2, len: 57, aim: [28, 47], key: 'ours' }, SHIP = { higher: () => L.alone(), home: () => L.capsule(), dock: () => L.capsule() }; // our rocket's own model needs a browser
+const [A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/moon.js') + read('game/launch.js') + ';return [ASCENT, LAUNCH]')();
+const G = L.G, ROCKET = { r: 2.2, len: 57, aim: [28, 47], key: 'ours' }, SHIP = { higher: () => L.alone(), home: () => L.capsule(), dock: () => L.capsule(), moon: () => ({ r: 2, len: 9, aim: [25.4], key: 'lem', size: 0.16 }) }; // our rocket's own model needs a browser
 const start = (ex) => { G.ex = ex; G.ship = SHIP[ex] ? SHIP[ex]() : ROCKET; G.R = null; L.el.toast = null; L.reset(true); G.still = false; L.el.toast = { classList: { remove() {}, add() {} } }; };
 const watch = (ex, each) => { start(ex); G.auto = G.shown = true; let sec = 0; while (!G.wait && sec < 400) { const S = G.S, l = A.look(S); each(S, l, sec); L.move(1 / 30); sec += 1 / 30; } return sec; };
 

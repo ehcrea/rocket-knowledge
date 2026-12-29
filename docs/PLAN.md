@@ -80,7 +80,7 @@ A rocket is long and thin, and looks nearly the same from the side and from abov
 | **Fuels** | **Choosing a fuel** (kerosene, methane, hydrogen, storable, solid) · Solid rockets · Keeping it cold · Electric and nuclear engines |
 | **Design** | **The rocket equation** · **Why rockets have stages** · **The first eight minutes** (weight, air pressure, the turn) · Landing a booster |
 | **Materials** | **Light and strong** (aluminium-lithium, steel, carbon fibre) · **Surviving the heat** (nozzles, heat shields) |
-| **Orbit** | **Falling around the Earth** · **Which orbit for what?** · **Changing orbit** · **Coming home** · **Meeting and docking** · **Living in space** · To the Moon and Mars · Space junk · When things go wrong |
+| **Orbit** | **Falling around the Earth** · **Which orbit for what?** · **Changing orbit** · **Coming home** · **Meeting and docking** · **Living in space** · **To the Moon and Mars** · Space junk · When things go wrong |
 
 ### Three labs
 
@@ -161,7 +161,7 @@ the wind limits how far the nose can turn, but the rocket never breaks. The map 
 | 7 | Come home through the air | Coming home | Built in session 8 |
 | 8 | Land the first stage | Landing a booster | Built in session 8 |
 | 9 | Dock with a station | Meeting and docking | Done, session 15 |
-| 10 | Land on the Moon | To the Moon and Mars | Later |
+| 10 | Land on the Moon | To the Moon and Mars | Session 16 |
 
 ### Hard parts, tried first (session 2)
 
@@ -385,4 +385,16 @@ Chosen by Eren: exercise 9, its two lessons and a space station page.
 - **Lessons:** "Meeting and docking" (story: Soyuz T-13 and the dead Salyut 7) and "Living in space" (story: Valeri Polyakov). The numbers of the first are tested against the flight.
 - **Page `#rockets/station`:** the International Space Station in 2D and 3D, 17 parts. Simplified: some modules and the visiting ships are left out.
 - **Goes out of date first:** the crew of 7, the power, "Flying today" and the longest stay.
+- **Not checked:** a real phone, and the new Turkish, Dutch and German texts by a native speaker.
+
+## Session 16: landing on the Moon (29 December 2026)
+
+Chosen by Eren: exercise 10, its lesson and a page for the Moon lander. SLS is not part of it.
+
+- **Exercise 10, "Land on the Moon".** It starts 15 km up at 1.7 km/s, 500 km before the landing place. One button starts the engine; the computer brakes for about ten minutes (shown 30 times as fast), as it did for Apollo. At 160 m the visitor takes over: tilt left and right, sink slower and faster. Craters and rocks lie in the way; green ground is smooth enough. "Show me" takes under two minutes.
+- **Physics** in `tools/game/moon.js`: the Moon's gravity and size, no air, and the weight, thrust and fuel of the Apollo 11 lander. With help the computer keeps the sink rate asked for; without help the visitor sets the thrust.
+- **Limits:** contact below 3 m/s, under 1.2 m/s sideways, less than 10 degrees tilted, on smooth ground. The landing place is invented; it is not the real one of Apollo 11.
+- **Lesson:** "To the Moon and Mars" (story: Eagle and the field of rocks).
+- **Page `#rockets/lander`:** outside, cut open and 3D, 16 parts.
+- **Tests** in `moon.test.mjs`. One of them is a visitor who does only what the messages say, with a reaction of 0.3, 0.7 or 1.1 seconds; it found that nobody said "sink faster" to a lander that hovered.
 - **Not checked:** a real phone, and the new Turkish, Dutch and German texts by a native speaker.

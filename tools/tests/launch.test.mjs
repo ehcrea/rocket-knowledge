@@ -1,7 +1,7 @@
 // The launch: the physics, the pilots and the arithmetic of the picture. node --test tools/tests/*.mjs
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import { person } from '../game/people.mjs';
 const read = (f) => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
-const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
+const [P, A, L] = new Function(`const t = (x) => x, tf = (s, v) => s.replace(/\\{(\\w+)\\}/g, (_, k) => v[k]), nf = (v, d) => Number(v).toFixed(d || 0);` + read('phys.js') + read('game/ascent.js') + read('game/back.js') + read('game/moon.js') + read('game/launch.js') + ';return [PHYS, ASCENT, LAUNCH]')();
 const show = (stop = (S) => S.seen) => { const S = A.start(); while (!stop(S) && S.phase !== 'end' && S.t < 1500) { A.pilot(S); A.step(S); } return S; };
 
 test('the first stage: thrust, gas speed and flow agree at the ground and in space', () => {

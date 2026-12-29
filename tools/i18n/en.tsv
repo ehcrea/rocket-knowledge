@@ -229,6 +229,13 @@ tw5s7i	The way up takes {t} minutes. In that time the station covers {a}°
 nmj74s	Push when it is {k} km ahead.
 1rxofo0	It is closer than that already: too late for this turn.
 p8wab8	You reach that point after {t}.
+lp7byi	Worked example: fuel for the landing
+zy3zm9	Round the Moon, 15 km up: √(4,903 / 1,753) = {v} km/s
+xw5jyl	To lose that speed, the lander must become {r} times lighter
+19vljqr	So at least {p}% of its weight is fuel: {f} t of 15.1 t
+1ef9h6x	Braking takes about 11 minutes, and gravity pulls all that time. So in our exercise it takes about 7 t.
+18tov7	Scales would show {a} kg on the Moon and {b} kg on Mars.
+hch9v5	With the same swing the ball flies {a} m up on the Moon, and {b} m on Mars.
 n47vnj	Worked example: night on the space station
 w4syvw	Once around takes {t} minutes, so there are {n} sunrises in 24 hours
 8zse9i	arcsin({a} / {b}) = {c}°
@@ -399,6 +406,9 @@ clteou	The drawings, lessons and 3D model need JavaScript. The texts are below.
 # game
 ccmhen	Ship
 1ud1sf1	Space station
+i58jij	Green: smooth ground
+gu2mvj	Landing place
+1c9t4	{n} km to go
 ogc8d8	Dotted: your way up
 187y64h	Dotted: if you push now
 fan1az	Orbit: {a} to {b} km
@@ -422,11 +432,25 @@ l9zyyp	It carries {p} t and flies between {a} and {b} km up. {f}% of the fuel in
 9mdx3p	It touched down at {v} km/h, {m} m from the middle of the ship, with {f} t of fuel and oxygen left. Now it can fly again.
 b1r3ku	Docked!
 z69e7g	You touched the station at {v} centimetres per second, {m} cm from the middle of the port. Hooks now pull both together, and after a check for leaks the hatch can open. All your pushes together used {f} kg of fuel.
+jbx3z4	You are on the Moon!
+199t0jc	You touched down at {v} m/s. That is as gentle as a step down. The fuel left would have been enough for {s} more seconds. No air helped you: the engine alone took away all your speed.
+oditpi	Too hard
+isgts	You hit the ground at {v} m/s. The legs can take 3. Sink slower in time: on the Moon there is no air that brakes with you.
+1rdfk4	Out of fuel
+14gifnr	The engine stopped before you were down. Choose a place sooner, and do not wait too long above it.
+m07re8	It tipped over
+a88c44	You came down softly enough, but still flew sideways at {v} m/s. A foot catches on the ground, and the lander falls over. Stop above the place first, and then sink.
+1y9r1mg	The lander was tilted when it touched the ground. Let go of the arrows before you touch down, and it stands upright by itself.
+fofba5	Not a good place
+5q3d97	Here the ground is steep or full of rocks, and the lander cannot stand. Fly on until the ring on the ground is green.
+usn4ku	You flew past
+8782ef	You started the engine too late. It needs about 500 km to brake, and the landing place is now too close. Start it as soon as the orange button lights up.
+1ewl6n6	Too far away
+l58xc9	You left the landing place. Stay close to it, and look for the green ground on the map.
 124s2br	It came back down
 1egpksn	The rocket tipped over too far and fell back to the ground. Fly straight up at first, then tip over only a little.
 1ccw1s9	It fell back into the air
 1cxpfm4	It was not fast enough sideways to stay up. Tip over a little less at the start, drop empty stages at once, and keep the nose on the green gate.
-1rdfk4	Out of fuel
 5j07kb	It got to {v} km/s, but a low orbit needs 7.8. This rocket cannot do it, not even with a perfect flight. Change it in the Rocket builder.
 16sbhdc	It is fast enough, but its path still dips into the air. Keep the nose closer to the green gate next time.
 7rkqi4	At {v} km/s it is too slow to stay up. Keep the nose closer to the green gate next time, so that no fuel is wasted.
@@ -471,7 +495,6 @@ qzcosj	You passed each other
 14d98cj	Too late for the first push
 1amaj1o	Down here you are faster than the station. If you rise now, you come out in front of it. Start the first push when it is about 47 km ahead.
 5xfnxs	That was too much. Two short pushes forwards are enough.
-oditpi	Too hard
 1e2ubtu	You hit the port at {v} m/s. A real station weighs 420 t and is thin-walled: more than about 0.3 m/s can break something. Brake earlier.
 uku8ln	Beside the port
 xcv545	You were {m} m too {x}. The rings must meet within half a metre. Get onto the green line first, and only then come closer.
@@ -481,13 +504,30 @@ m0aa9t	low
 sqzm27	Without help the orbit moves you too: push forwards and you rise, push up and you fall behind. Correct early, with small pushes.
 1f3dcd0	Short pushes are enough. Without help, stop the engine yourself when your orbit reaches 400 km.
 1sylom7	The satellite cannot change its orbit any more. Two short pushes are enough: one now, and one half a turn later.
+1u0b0xi	You fly round the Moon, 15 km up, at 1.7 km/s. Get ready to brake.
+v5doyx	Now! Start the engine.
+d46s53	You are late. Start the engine now.
+1k3ccp1	There is no air here that could brake you. Only the engine can.
+w5luzm	The computer still flies, as it did for Apollo.
+fxdatr	Get ready: you fly the last part yourself.
+1yflnug	Tilt to the right, to the green ground.
+mvrt2n	Tilt to the left, to the green ground.
+arrw9q	Out of fuel.
+caf11a	Too fast down. Sink slower.
+zt0j94	Still too fast sideways. Tilt to the left, and sink slower.
+1h9bv7p	Still too fast sideways. Tilt to the right, and sink slower.
+1qefwvy	A good place. Now sink faster.
+1a2r639	Good. Straight down, gently.
+1etd4e3	A good place. Let it sink straight down.
+51lm1y	Not here. Sink slower, and fly on to the green ground.
+1oixfa6	Below you are a crater and rocks. Fly on to the green ground.
+1mhbynd	Now stop above the green ground: tilt to the left.
+fv89s8	Now stop above the green ground: tilt to the right.
 18zrn18	Your orbit rises on the other side of the Earth. At 400 km the engine stops by itself.
 m6mwis	Your orbit rises on the other side of the Earth. Stop at 400 km.
 1hlk03g	Now you become as fast as the station.
 1nbceua	You fly lower than the station, and so you are faster. You gain 34 m every second.
 17atvr8	Get ready for the first push.
-v5doyx	Now! Start the engine.
-d46s53	You are late. Start the engine now.
 1fxg393	As high and as fast as the station.
 p1zi0	As high as the station, but still too slow to stay here. Push once more.
 171d9ev	Now you rise for half a turn, and you become slower on the way.
@@ -534,7 +574,6 @@ ydl46y	Engines on. The clamps hold until they push at full strength.
 1gcd68r	Press Launch.
 14tvbfr	Press Launch. After 12 seconds, tip over a little to the right.
 1mzli7w	Your aim: 200 km up, and 7.8 km every second sideways.
-arrw9q	Out of fuel.
 14tjm71	The first stage is empty.
 8w6xdz	The first stage is empty: drop it.
 42dn0c	The engines push harder than the rocket weighs, so it goes up.
@@ -566,10 +605,13 @@ fhbsli	Launch
 1dkji4n	First push
 lr1l1m	Half a turn
 13lrnjn	Second push
+16ri9pi	Start the engine
+tgexn4	Brake
+jwh93q	Find a place
+dipoyc	Touch down
 86gbd5	Catch up
 1ak19dm	Dock
 5dm79f	Turn around
-tgexn4	Brake
 khaqj1	Drop the module
 11l0lkh	Through the air
 uan8gt	Parachutes
@@ -577,6 +619,8 @@ uan8gt	Parachutes
 1u26zek	Land
 37unls	Reach orbit
 12c5830	Stop the engine
+xvtlya	160 m up: now you fly
+1kpc73g	Dust!
 1fcu8ge	Some small pushes later: 150 m behind the station
 1olgrcj	Lift-off!
 1u11f78	Faster than sound
@@ -595,6 +639,7 @@ ck2fkk	{x} × weight
 nb3zzf	Braking
 1bicsne	off
 1if49dz	At most
+bga0w8	Falling
 xq0xcg	Shield
 112axt9	Fuel
 m8i9we	Open the parachutes
@@ -604,11 +649,16 @@ lnjw38	Drop the service module
 1qlzg5p	Stop the engines
 15b8d04	Start three engines
 1cpqd7f	Start the landing engine
-16ri9pi	Start the engine
 15r9tz	Time ×{n}
 fy80v3	Tilt left
 np2t7v	Forwards
 144ndlc	Tilt right
+ikr0w0	Up
+q308s4	Sink slower
+jlpvt6	More thrust
+19o4rhx	Down
+16ojhmj	Sink faster
+1415f0i	Less thrust
 68aeum	Flying by itself, time ×{n}
 1wqz5gu	Flying by itself
 16h1g4p	Help: on
@@ -623,12 +673,9 @@ mjgdzs	Small again
 42v1eh	Map of the flight
 i3zeah	Instruments
 1q4eyv8	Time
-ikr0w0	Up
-19o4rhx	Down
 h68n7x	Let me fly
 1engc7w	Go on
 3ywr4q	Show me
-1gdsyl2	With help on, the green gate shows where the nose should point.
 rddd41	Lesson
 14r4vcm	Back to the flight
 zgf6ox	The whole lesson
@@ -636,6 +683,10 @@ zgf6ox	The whole lesson
 1lg92qt	No 3D here
 cq45zp	This browser cannot draw in 3D, and the launch needs that.
 30xvgf	Start
+vjy3gk	With help on, the computer keeps the speed of the fall that you choose, and stops small drifts.
+1gdsyl2	With help on, the green gate shows where the nose should point.
+1h205nm	First the orange button. Then the arrows: left and right tilt the lander, up means sink slower, down means sink faster.
+1km1mua	First the space bar. Then the arrow keys: ← and → tilt the lander, ↑ means sink slower, ↓ means sink faster.
 agx00l	First the orange button, twice. Then the arrows: forwards, brake, up and down.
 1ptohos	First the space bar, twice. Then the arrow keys: → forwards, ← brake, ↑ up, ↓ down.
 1tweuky	With help on, the fins steer by themselves. You only start and stop the engines.
@@ -703,7 +754,7 @@ j73m8c	Whole spacecraft
 1me42xw	Whole rocket
 12o2e2e	Whole engine
 1yncpjm	Fly it home
-axgkbd	More than fifty rockets to one scale. Seven of them you can open, and a capsule and a space station too, with every part explained.
+1lzgu3t	More than fifty rockets to one scale. Seven of them you can open, and a capsule, a space station and a Moon lander too, with every part explained.
 6656rv	Lessons with moving pictures, questions and sources.
 1wmjxkg	A timeline to drag through, from fire arrows to today, with the rockets of every year.
 n2y3bk	Let's go to space!
@@ -725,6 +776,8 @@ sylfb3	Land the first stage
 xou4fx	The first stage of our rocket falls back from space, with a little fuel left. Brake with three engines, then with one, and set it down on a ship at sea.
 15xthnh	Dock with the station
 od4sy5	A space station flies 125 km ahead of you. Catch up on a lower orbit, rise to it with two pushes, and then touch its port very gently.
+r4by7n	Land on the Moon
+2sciy9	You fly round the Moon, 15 km up. Brake with the engine, find a smooth place between craters and rocks, and set the lander down gently.
 # rocket reusable
 11tzz4s	Reusable rocket
 zfkin9	Our own design
@@ -1136,6 +1189,53 @@ p97rqf	Nauka
 4celbe	A Russian laboratory, docked in July 2021. Soon after, its engines fired by mistake and turned the whole station.
 14kdj52	Swivel joints
 1ttdlch	They turn the outer truss with its solar wings once in every orbit, so that the wings keep facing the Sun.
+# rocket lander
+1x6s1zb	Apollo Moon lander
+tyvlpv	United States, 1969 to 1972
+vc8075	The first craft for people that was made only for space. It never had to fly through air, so it could look like this: thin walls, crooked and on four legs. Six of them brought two people each to the Moon and back up again. In the exercise “Land on the Moon” you fly it.
+jej8kd	7 m
+6rbleq	Width, from foot to foot
+1l7h3fp	9.4 m
+1plr6n5	Weight with fuel
+142as0u	15.1 t
+1ile6vq	Weight on the Moon, tanks almost empty
+ifjbbh	like 1.2 t on the Earth
+pkgwjo	2 people
+4ljecx	Descent engine
+1mibeij	45 kN
+qh9gqj	Ascent engine
+1ypvobb	16 kN
+18wotnm	First landing
+1lptcqu	20 July 1969
+147m599	Landings
+e5x215	6
+1khtsx	Room for two, not much larger than a telephone box for each. Its metal walls were made thinner wherever that was possible, to save weight. They could be thin because in space no wind presses on them.
+6zo305	Two small triangles that look forwards and down, and a small one above for docking. Marks on the glass showed the commander where the computer wanted to land.
+1a9s81	Hatch
+fcaarp	The door to the Moon. The crew let the air out of the cabin and crawled out backwards, on hands and knees.
+jjqtah	Ladder
+ur14eo	Nine rungs on the front leg. The lowest is about 80 cm above the foot, so the last step down was a jump.
+16l0jzg	Legs
+g778m2	Folded for the launch. Inside is a honeycomb of aluminium that is crushed at touchdown and so softens the blow. It works only once, but once is enough.
+apjj2w	Feet and feelers
+8c10yg	Wide plates that keep the lander from sinking into the dust. Thin rods, 1.7 m long, hang below three of them. When one touches the ground, a blue light in the cabin says: engine off.
+1ymy2oz	Pushes with up to 45 kN. It was one of the first large rocket engines that could be turned down, to a tenth of its thrust. Without that nobody could land softly.
+1cb6rwg	Descent tanks
+cwc4hn	Four tanks with 8.2 t of fuel and oxidiser, more than half the weight of the lander. The two burn as soon as they meet, so the engine needs no spark.
+f8hmpe	The way home. It has no pump and hardly any moving parts, because it had to start: there was no second one.
+1nyjrri	Ascent tanks
+1jc1b7k	Two tanks with 2.4 t for the flight back up. The fuel is lighter than the oxidiser, so its tank sits further out. That keeps the balance, and gives the lander its crooked face.
+1pqdr2v	Sixteen, in groups of four. They turn the lander and keep it upright.
+o0f9g0	Docking hatch
+sp6bj3	Here the lander was joined to the main ship. Through this opening the crew moved over, and back again after the landing.
+ymbo55	Antennas
+1xahf1l	The dish at the side talks to the Earth. The one in front is a radar that finds the main ship again on the way back.
+1p1lxwz	Gold foil
+1kdnn71	Many thin layers of plastic with a trace of metal on them. They keep out the heat of the Sun and the cold of the shadow.
+nkto7v	Luggage
+1ypgoqp	Tools and measuring instruments, to be unpacked on the Moon. On the last three flights a small electric car was folded up on the side.
+14oldxx	The crew
+nzh6xg	They stood, held by straps. Seats would have been heavy, and standing they were closer to the windows and could see more.
 # rocket motor
 11pbzpt	Rocket engine
 1xsvuao	One of the seven engines of our first stage. It is not much taller than a person, and yet it could lift 110 tonnes: almost three full trucks. Follow the fuel from the pipe to the flame.
@@ -1848,6 +1948,54 @@ qyvp0l	How strong gravity still is at a height.
 8rodhn	gravity, in m/s²
 5hqwzu	radius of the Earth, 6,371 km
 m72ivg	time in the shadow
+# lesson moon
+v0fee6	To the Moon and Mars
+12mpkhj	Twelve people have walked on the Moon. How do you get there, how do you land without air, and why is Mars so much harder?
+1k9fs6o	Thirty Earths away
+101rnys	The Moon is 384,400 km away. Thirty Earths would fit in between. The space station flies only about 400 km up, so the Moon is almost a thousand times as far.
+1mmnbjx	Three days without an engine
+abpu6x	First the rocket goes into orbit. Then it pushes once more and becomes about 3 km/s faster. After that the engine can stay off. The Earth pulls the craft back and makes it slower and slower, until it comes so close that the Moon pulls harder. The Apollo crews were on the way for about three days.
+1mm78p0	No air to brake with
+ucxsoi	On the way home to the Earth, the air takes away almost all the speed. The Moon has no air. Parachutes, wings and heat shields are useless there. The engine must do everything. That is why more than half the weight of the lander was fuel for the way down.
+1ldwoz1	Find a good place
+si63rg	From far above, the ground looks smooth. Only close up do you see craters and rocks. So at the end a person took over. If you tilt the lander, its engine also pushes it sideways. To stop, you must tilt it the other way, because no air slows you down.
+ivxhn0	Up again
+8taz1a	The lower part stays behind, with the legs, the large engine and its empty tanks. Only the upper part flies up with the two people and docks with the main ship, which waits in orbit. A small engine is enough, because on the Moon everything weighs only a sixth.
+1mldi8k	And Mars?
+nq44e4	The way to Mars takes seven to nine months, and the two planets stand right for it only every 26 months. Mars has a little air, less than a hundredth of ours. That is enough to make a craft hot, but too thin for a parachute alone. So a heavy lander needs all three: a shield, a parachute and engines.
+1qa1zr7	A field of rocks
+kf36tu	On 20 July 1969 the lander Eagle came down with Neil Armstrong and Buzz Aldrin. The computer reported errors several times, because it had too much to do, but people on the Earth said: go on. Then Armstrong looked out of the window. The computer was steering them into a field of rocks next to a large crater. He took over, flew on over the crater and looked for a smooth place, while Aldrin read out the height and the speed. Dust flew up and hid the ground, and the fuel was running low. Then a blue light went on: one of the feelers under the feet had touched the Moon.
+1y8w2pk	How many Earths would fit between the Earth and the Moon?
+u9cwqz	About 3
+1b3bo69	About 30
+hodx37	About 300
+1mdxjt	The Earth is 12,700 km wide, and the Moon is 384,400 km away.
+p7svy2	How do you brake when you land on the Moon?
+eqz2x5	With a parachute
+go3at1	With wings
+1ald2r4	With the engine
+h5ea4a	There is no air that a parachute or a wing could use.
+1q4i8ej	The lander flies sideways, and you let go of everything. What happens?
+1nm5i3h	It flies on sideways
+bwizeh	It stops by itself
+1tf2vxh	It turns around
+1tvmwfu	Without air nothing brakes it. You must tilt it the other way to stop.
+vnthaq	Why is a parachute alone not enough on Mars?
+ohnqki	It is too cold there
+1lodye5	The air is too thin
+d6e008	There is no gravity
+egy3di	The air of Mars has less than a hundredth of the pressure of ours.
+49w7l2	How strong gravity is on the ground of a moon or a planet.
+rg79uk	How fast something flies just above the ground, all the way round. A lander must get rid of that speed.
+dyemuk	The rocket equation: how much fuel that takes.
+11g6b20	strength of gravity: Moon 4,903, Mars 42,828, Earth 398,600 km³/s²
+1gc9sq1	radius: Moon 1,737, Mars 3,390, Earth 6,371 km
+y9my68	speed
+1s2ikgh	change of speed
+esy50e	speed of the exhaust, here 3.05 km/s
+j2kjzz	weight before and after
+1pws7eg	You weigh
+awzhb2	On Earth you throw a ball up
 # lesson home
 dzrryx	Coming home
 w1os09	It takes a huge rocket to reach orbit. To come back, a tiny push is enough.
@@ -2218,6 +2366,10 @@ a9thnj	A small country that has launched satellites with its own rocket Shavit s
 zo0mt3	Brazil
 150a1a3	Its launch site Alcântara lies close to the equator. In 2003 a rocket caught fire there on the launch pad, and 21 people died.
 # glossary
+1ta7wsr	Lander
+174lyzh	A craft that sets down on a moon or a planet. Where there is no air, only its engine can brake it.
+ul882e	Crater
+17bvs9a	A round hole that a stone from space has made. The Moon has craters of every size, because no wind and no rain wears them away.
 e7bk5a	The push of an engine. It is measured in newtons.
 em39dm	The pull of gravity on something. In daily life we give it in kilograms or tonnes; to compare it with thrust we use newtons.
 14ysnyf	Newton (N)
@@ -2639,6 +2791,9 @@ evv4ml	pushes with 434 kN
 swwb0c	303 kN: it cannot hover
 1lgmhq7	9 t of fuel
 dyz9wl	and oxygen are left
+# drawing lander
+1jofna0	This part flies up again
+ogkcem	This part stays there
 # drawing light
 12fgokt	A drinks can
 1rsphzq	wall 0.1 mm
@@ -2691,6 +2846,39 @@ dxciab	Experiments
 i6r7rp	after months without it
 vsx93c	92 minutes, about 16 times a day
 vq5lly	Sleeping bag
+# drawing moon
+1wsiulz	Earth
+oix468	Moon
+yepz42	384,400 km
+1h0baoo	Thirty Earths fit in between
+4q3px4	Sizes and distance are to scale
+ee5h9b	The space station would almost touch the Earth
+w3rx0c	One more push
+mi0hxv	3 km/s faster than in orbit
+arfqtx	three days, slower and slower
+wbfizx	Not to scale
+1bzh8m8	The air brakes
+cuismq	Only the engine brakes
+xkwhlc	Not here
+18s8a97	Here
+1dkj96a	Tilt back to stop
+14up391	No air slows you down
+r54u0c	The lower part stays
+v9ohim	Two people fly up
+pe2ify	The main ship waits in orbit
+861uey	1. The shield
+1dw0qzp	in thin air
+7q244x	2. The parachute
+1g28foj	It is not enough
+1bhice8	3. The engines
+nacepa	Thirty Earths
+n6xbzn	fit in between
+r872kr	Sizes and distance
+azoyh0	are to scale
+r3cxqx	3 km/s faster
+9wu9mm	three days,
+chcwiw	slower and slower
+1p0k1gj	The main ship waits
 # drawing motor
 gquxqz	1 m
 j3k1yh	Hot gas

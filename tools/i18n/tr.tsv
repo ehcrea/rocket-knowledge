@@ -739,7 +739,7 @@ u8zb2z	Kendi başına küçük bir roket. Acil bir durumda mürettebatın kabini
 1pno9np	Üç astronotun kabini ve koca roketten Dünya’ya geri dönen tek parça.
 12yxzwk	Servis modülü
 yb89s6	Ay’a gidiş ve dönüş için hava, su, elektrik ve bir motor taşırdı.
-15lymuu	Ay aracı
+15lymuu	Ay iniş aracı
 wvo6so	Adaptörün panellerinin arkasında katlanmış dururdu. Üç astronotun ikisi bununla Ay’a indi. Hiç havada uçmadığı için pürüzsüz bir biçime ihtiyacı yoktu.
 7h27g4	Adaptör
 war0dz	Geniş roketi daha dar uzay aracına bağlayan ve Ay aracını koruyan bir koni. Ay yolunda dört paneli atılırdı.
@@ -2783,3 +2783,190 @@ vsx93c	92 dakika, günde yaklaşık 16 kez
 vq5lly	Uyku tulumu
 eqdaz0	Bu yöne uçuyor
 1bx2cx9	Dünya aşağıda
+lp7byi	Örnek hesap: iniş için yakıt
+zy3zm9	Ay’ın çevresinde, 15 km yukarıda: √(4.903 / 1.753) = {v} km/s
+xw5jyl	Bu hızı kaybetmek için iniş aracı {r} kat hafiflemeli
+19vljqr	Yani ağırlığının en az %{p} kadarı yakıt: 15,1 tonun {f} tonu
+1ef9h6x	Fren yaklaşık 11 dakika sürer ve yer çekimi hep çeker. Bu yüzden bizim alıştırmamızda yaklaşık 7 t gerekir.
+18tov7	Tartı Ay’da {a} kg, Mars’ta {b} kg gösterirdi.
+hch9v5	Aynı atışla top Ay’da {a} m, Mars’ta {b} m yükselir.
+i58jij	Yeşil: düz zemin
+gu2mvj	İniş yeri
+1c9t4	{n} km kaldı
+jbx3z4	Ay’dasın!
+199t0jc	{v} m/s hızla kondun. Bir basamaktan inmek kadar yumuşak. Kalan yakıt {s} saniye daha yeterdi. Hava sana yardım etmedi: bütün hızını tek başına motor aldı.
+isgts	Yere {v} m/s hızla çarptın. Bacaklar en çok 3 m/s kaldırır. Zamanında daha yavaş alçal: Ay’da seninle birlikte fren yapan hava yok.
+14gifnr	Sen inmeden motor durdu. Yeri daha erken seç ve üstünde çok bekleme.
+m07re8	Devrildi
+a88c44	Yeterince yumuşak indin ama hâlâ yana doğru {v} m/s hızla uçuyordun. Bir ayak yere takılır ve araç devrilir. Önce yerin üstünde dur, sonra alçal.
+1y9r1mg	Araç yere değdiğinde eğikti. Konmadan önce okları bırak, o zaman kendiliğinden dik durur.
+fofba5	İyi bir yer değil
+5q3d97	Burada zemin eğimli ya da kayalarla dolu; araç ayakta duramaz. Yerdeki halka yeşil olana kadar uçmaya devam et.
+usn4ku	Geçip gittin
+8782ef	Motoru çok geç çalıştırdın. Fren için yaklaşık 500 km gerekir ve iniş yeri artık çok yakın. Turuncu düğme parlar parlamaz çalıştır.
+1ewl6n6	Çok uzakta
+l58xc9	İniş yerinden uzaklaştın. Yakınında kal ve haritada yeşil zemini ara.
+1u0b0xi	Ay’ın çevresinde, 15 km yukarıda, 1,7 km/s hızla uçuyorsun. Fren için hazırlan.
+1k3ccp1	Burada seni yavaşlatacak hava yok. Bunu yalnızca motor yapabilir.
+w5luzm	Aracı hâlâ bilgisayar uçuruyor, Apollo’da olduğu gibi.
+fxdatr	Hazırlan: son bölümü sen uçuracaksın.
+1yflnug	Sağa eğ, yeşil zemine doğru.
+mvrt2n	Sola eğ, yeşil zemine doğru.
+caf11a	Çok hızlı iniyorsun. Daha yavaş alçal.
+zt0j94	Yana doğru hâlâ çok hızlısın. Sola eğ ve daha yavaş alçal.
+1h9bv7p	Yana doğru hâlâ çok hızlısın. Sağa eğ ve daha yavaş alçal.
+1a2r639	Güzel. Dümdüz aşağı, yavaşça.
+1etd4e3	İyi bir yer. Bırak, dümdüz alçalsın.
+51lm1y	Burası olmaz. Daha yavaş alçal ve yeşil zemine doğru uçmaya devam et.
+1oixfa6	Altında bir krater ve kayalar var. Yeşil zemine doğru uçmaya devam et.
+1mhbynd	Şimdi yeşil zeminin üstünde dur: sola eğ.
+fv89s8	Şimdi yeşil zeminin üstünde dur: sağa eğ.
+jwh93q	Yer bul
+dipoyc	Kon
+xvtlya	160 m yukarıdasın: şimdi sen uçuruyorsun
+1kpc73g	Toz!
+bga0w8	Alçalma
+q308s4	Daha yavaş alçal
+jlpvt6	Daha çok itki
+16ojhmj	Daha hızlı alçal
+1415f0i	Daha az itki
+vjy3gk	Yardım açıkken bilgisayar, seçtiğin alçalma hızını korur ve küçük kaymaları durdurur.
+1h205nm	Önce turuncu düğme. Sonra oklar: sol ve sağ aracı eğer, yukarı daha yavaş, aşağı daha hızlı alçalma demektir.
+1km1mua	Önce boşluk tuşu. Sonra ok tuşları: ← ve → aracı eğer, ↑ daha yavaş, ↓ daha hızlı alçalma demektir.
+r4by7n	Ay’a in
+2sciy9	Ay’ın çevresinde, 15 km yukarıda uçuyorsun. Motorla fren yap, kraterlerin ve kayaların arasında düz bir yer bul ve aracı yavaşça yere indir.
+1x6s1zb	Apollo Ay iniş aracı
+tyvlpv	Amerika Birleşik Devletleri, 1969–1972
+jej8kd	7 m
+6rbleq	Genişlik, ayaktan ayağa
+1l7h3fp	9,4 m
+1plr6n5	Yakıtla ağırlık
+142as0u	15,1 t
+1ile6vq	Ay’daki ağırlık, depolar neredeyse boşken
+ifjbbh	Dünya’daki 1,2 t gibi
+pkgwjo	2 kişi
+4ljecx	İniş motoru
+1mibeij	45 kN
+qh9gqj	Kalkış motoru
+1ypvobb	16 kN
+18wotnm	İlk iniş
+1lptcqu	20 Temmuz 1969
+147m599	İnişler
+e5x215	6
+1oi81kj	İki kişilik yer; kişi başına bir telefon kulübesinden pek büyük değil. Duvarı bazı yerlerde yalnızca 0,3 mm kalın. Daha kalını çok ağır olurdu, uzayda da ona bastıran rüzgâr yok.
+6zo305	Öne ve aşağı bakan iki küçük üçgen, üstte de kenetlenme için küçük bir pencere. Camdaki çizgiler, bilgisayarın nereye inmek istediğini komutana gösterirdi.
+1a9s81	Kapak
+fcaarp	Ay’a açılan kapı. Mürettebat kabindeki havayı boşaltır, elleri ve dizleri üzerinde geri geri dışarı çıkardı.
+jjqtah	Merdiven
+1g50lyk	Ön bacakta dokuz basamak. En alttaki, ayağın yaklaşık 75 cm üstünde; bu yüzden son adım bir atlayıştı.
+16l0jzg	Bacaklar
+g778m2	Fırlatma için katlanır. İçinde, konarken ezilip darbeyi yumuşatan alüminyum bir petek var. Yalnızca bir kez işe yarar ama bir kez yeter.
+apjj2w	Ayaklar ve duyargalar
+8c10yg	Aracın toza batmasını önleyen geniş tabaklar. Üçünün altında 1,7 m uzunluğunda ince çubuklar sarkar. Biri yere değince kabinde mavi bir ışık yanar: motoru kapat.
+1ymy2oz	45 kN’a kadar iter. Gücü onda bire kadar kısılabilen ilk büyük roket motorlarından biriydi. Bu olmadan kimse yumuşak inemezdi.
+1cb6rwg	İniş depoları
+cwc4hn	8,2 t yakıt ve oksitleyici taşıyan dört depo; aracın ağırlığının yarısından fazlası. İkisi birbirine değer değmez yanar, bu yüzden motora kıvılcım gerekmez.
+f8hmpe	Eve dönüş yolu. Pompası yok, hareketli parçası da neredeyse yok; çünkü çalışmak zorundaydı: ikincisi yoktu.
+1nyjrri	Kalkış depoları
+1jc1b7k	Yukarı dönüş uçuşu için 2,4 t taşıyan iki depo. Yakıt oksitleyiciden hafif olduğu için deposu daha dışarıda durur. Bu dengeyi korur ve araca çarpık yüzünü verir.
+1pqdr2v	Dörderli gruplar hâlinde on altı tane. Aracı döndürür ve dik tutarlar.
+o0f9g0	Kenetlenme kapağı
+sp6bj3	İniş aracı ana gemiye buradan bağlanırdı. Mürettebat bu açıklıktan araca geçer, inişten sonra yine buradan dönerdi.
+ymbo55	Antenler
+1xahf1l	Yandaki çanak Dünya ile konuşur. Öndeki, dönüş yolunda ana gemiyi yeniden bulan bir radardır.
+1p1lxwz	Altın renkli folyo
+1kdnn71	Üzerinde çok az metal olan, kat kat ince plastik. Güneş’in sıcağını ve gölgenin soğuğunu dışarıda tutar.
+nkto7v	Bagaj
+1ypgoqp	Ay’da açılacak aletler ve ölçüm cihazları. Son üç uçuşta yanda katlanmış küçük bir elektrikli araba da vardı.
+14oldxx	Mürettebat
+nzh6xg	Kayışlarla tutulup ayakta dururlardı. Koltuklar ağır olurdu; ayaktayken pencerelere daha yakındılar ve daha çok şey görebilirlerdi.
+v0fee6	Ay’a ve Mars’a
+12mpkhj	Ay’da on iki kişi yürüdü. Oraya nasıl gidilir, hava olmadan nasıl inilir ve Mars neden çok daha zor?
+1k9fs6o	Otuz Dünya uzakta
+101rnys	Ay 384.400 km uzakta. Araya otuz Dünya sığardı. Uzay istasyonu yalnızca yaklaşık 400 km yukarıda uçar; yani Ay neredeyse bin kat daha uzak.
+1mmnbjx	Motorsuz üç gün
+abpu6x	Roket önce yörüngeye girer. Sonra bir kez daha iter ve yaklaşık 3 km/s hızlanır. Bundan sonra motor kapalı kalabilir. Dünya aracı geri çeker ve gitgide yavaşlatır; ta ki araç, Ay’ın daha güçlü çektiği yere gelene kadar. Apollo mürettebatları yaklaşık üç gün yoldaydı.
+1mm78p0	Fren yapacak hava yok
+ucxsoi	Dünya’ya dönerken hava neredeyse bütün hızı alır. Ay’da hava yok. Paraşütler, kanatlar ve ısı kalkanları orada işe yaramaz. Her şeyi motor yapmak zorunda. Bu yüzden iniş aracının ağırlığının yarısından fazlası, aşağı inmek için gereken yakıttı.
+1ldwoz1	İyi bir yer bul
+si63rg	Çok yukarıdan zemin düz görünür. Kraterleri ve kayaları ancak yakından görürsün. Bu yüzden sonunda kumandayı bir insan alırdı. Aracı eğersen motoru onu yana doğru da iter. Durmak için ters yöne eğmen gerekir, çünkü seni yavaşlatan hava yok.
+ivxhn0	Yeniden yukarı
+8taz1a	Alt bölüm bacakları, büyük motoru ve boş depolarıyla orada kalır. Yalnızca üst bölüm iki kişiyle yukarı uçar ve yörüngede bekleyen ana gemiye kenetlenir. Küçük bir motor yeter, çünkü Ay’da her şeyin ağırlığı altıda birdir.
+1mldi8k	Peki ya Mars?
+nq44e4	Mars yolu yedi ile dokuz ay sürer ve iki gezegen bunun için yalnızca 26 ayda bir uygun durur. Mars’ta biraz hava var, bizimkinin yüzde birinden az. Bu, bir aracı ısıtmaya yeter ama tek başına paraşüt için çok incedir. Bu yüzden ağır bir iniş aracına üçü birden gerekir: kalkan, paraşüt ve motorlar.
+1qa1zr7	Kayalarla dolu bir alan
+kf36tu	20 Temmuz 1969’da iniş aracı Eagle, Neil Armstrong ve Buzz Aldrin ile alçalıyordu. Bilgisayar birkaç kez hata bildirdi, çünkü yapacak çok işi vardı; ama Dünya’dakiler “devam” dedi. Sonra Armstrong pencereden baktı. Bilgisayar onları büyük bir kraterin yanındaki kayalık bir alana götürüyordu. Kumandayı aldı, kraterin üzerinden uçup düz bir yer aradı; Aldrin de yüksekliği ve hızı okuyordu. Toz kalkıp zemini gizledi ve yakıt azalıyordu. Derken mavi bir ışık yandı: Ayakların altındaki duyargalardan biri Ay’a değmişti.
+1y8w2pk	Dünya ile Ay arasına kaç Dünya sığar?
+u9cwqz	Yaklaşık 3
+1b3bo69	Yaklaşık 30
+hodx37	Yaklaşık 300
+1mdxjt	Dünya’nın genişliği 12.700 km, Ay ise 384.400 km uzakta.
+p7svy2	Ay’a inerken nasıl fren yaparsın?
+eqz2x5	Paraşütle
+go3at1	Kanatlarla
+1ald2r4	Motorla
+h5ea4a	Orada bir paraşütün ya da kanadın kullanabileceği hava yok.
+1q4i8ej	İniş aracı yana doğru uçuyor ve sen her şeyi bırakıyorsun. Ne olur?
+1nm5i3h	Yana doğru uçmaya devam eder
+bwizeh	Kendiliğinden durur
+1tf2vxh	Geri döner
+1tvmwfu	Hava olmayınca onu hiçbir şey yavaşlatmaz. Durmak için ters yöne eğmen gerekir.
+vnthaq	Mars’ta neden yalnızca paraşüt yetmez?
+ohnqki	Orası çok soğuk
+1lodye5	Hava çok ince
+d6e008	Yer çekimi yok
+egy3di	Mars’taki havanın basıncı bizimkinin yüzde birinden azdır.
+49w7l2	Bir uydunun ya da gezegenin yüzeyinde yer çekiminin gücü.
+rg79uk	Bir şeyin yüzeyin hemen üstünde, tam tur atarken uçtuğu hız. İniş aracı bu hızdan kurtulmalı.
+dyemuk	Roket denklemi: bunun için ne kadar yakıt gerektiği.
+11g6b20	yer çekiminin gücü: Ay 4.903, Mars 42.828, Dünya 398.600 km³/s²
+1gc9sq1	yarıçap: Ay 1.737, Mars 3.390, Dünya 6.371 km
+y9my68	hız
+1s2ikgh	hız değişimi
+esy50e	egzoz hızı, burada 3,05 km/s
+j2kjzz	önceki ve sonraki ağırlık
+1pws7eg	Senin ağırlığın
+awzhb2	Dünya’da bir topu yukarı atarsın
+1ta7wsr	İniş aracı
+174lyzh	Bir uyduya ya da gezegene konan araç. Hava olmayan yerde onu yalnızca motoru yavaşlatabilir.
+ul882e	Krater
+17bvs9a	Uzaydan gelen bir taşın açtığı yuvarlak çukur. Ay’da her boyda krater vardır, çünkü orada onları aşındıracak rüzgâr ve yağmur yok.
+1jofna0	Bu bölüm yeniden yukarı uçar
+ogkcem	Bu bölüm orada kalır
+1wsiulz	Dünya
+oix468	Ay
+yepz42	384.400 km
+1h0baoo	Araya otuz Dünya sığar
+4q3px4	Boyutlar ve uzaklık ölçekli
+ee5h9b	Uzay istasyonu Dünya’ya neredeyse değerdi
+w3rx0c	Bir itiş daha
+mi0hxv	yörüngedekinden 3 km/s daha hızlı
+arfqtx	üç gün, gitgide yavaşlar
+wbfizx	Ölçekli değil
+1bzh8m8	Hava frenler
+cuismq	Yalnızca motor frenler
+xkwhlc	Burası değil
+18s8a97	Burası
+1dkj96a	Durmak için geri eğ
+14up391	Seni yavaşlatan hava yok
+r54u0c	Alt bölüm kalır
+v9ohim	İki kişi yukarı uçar
+pe2ify	Ana gemi yörüngede bekler
+861uey	1. Kalkan
+1dw0qzp	ince havada
+7q244x	2. Paraşüt
+1g28foj	Tek başına yetmez
+1bhice8	3. Motorlar
+nacepa	Araya
+n6xbzn	otuz Dünya sığar
+r872kr	Boyutlar ve uzaklık
+azoyh0	ölçekli
+r3cxqx	3 km/s daha hızlı
+9wu9mm	üç gün,
+chcwiw	gitgide yavaşlar
+1p0k1gj	Ana gemi bekler
+vc8075	Yalnızca uzay için yapılmış ilk insanlı araç. Hiç havada uçması gerekmedi, bu yüzden böyle görünebildi: ince duvarlı, çarpık ve dört bacaklı. Altısı Ay’a ikişer kişi götürdü ve yeniden yukarı çıkardı. “Ay’a in” alıştırmasında onu sen uçurursun.
+1lzgu3t	Tek ölçekte elliden fazla roket. Yedisini, ayrıca bir kapsülü, bir uzay istasyonunu ve bir Ay iniş aracını açabilirsin; her parça açıklanır.
+1qefwvy	İyi bir yer. Şimdi daha hızlı alçal.
+1khtsx	İki kişilik yer; kişi başına bir telefon kulübesinden pek büyük değil. Ağırlık kazanmamak için metal duvarları mümkün olan her yerde inceltildi. İnce olabildiler, çünkü uzayda onlara bastıran rüzgâr yok.
+ur14eo	Ön bacakta dokuz basamak. En alttaki, ayağın yaklaşık 80 cm üstünde; bu yüzden son adım bir atlayıştı.
