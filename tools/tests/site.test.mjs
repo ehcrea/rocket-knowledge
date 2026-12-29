@@ -212,6 +212,15 @@ test('history: in order, with a picture, a source and a link that works', () => 
   for (const c of K.CALM) assert.ok(ids.includes(c), c); for (const r of K.ROCKETS) if (r.story) { assert.ok(ids.includes(r.story.split('/')[1])); assert.ok(r.sources.length >= 2); }
 });
 
+test('history: every movement has a style, every shade exists, and the calm scenes stay calm', () => {
+  const box = { window: {} }; vm.runInNewContext(read('draw/history.js').replaceAll('window.RK_DRAW', 'globalThis.RK_DRAW'), box); const D = box.RK_DRAW, css = read('design/project/Main.dc.html'), all = Object.entries(D), quiet = ['glow', 'tw', 'turn', 'wave', 'float'];
+  const ids = new Set(all.flatMap(([, v]) => [...v.matchAll(/ id="(\w+)"/g)].map((m) => m[1]))), world = new Set([...read('draw/world.js').matchAll(/id=\\"(\w+)\\"/g)].map((m) => m[1]));
+  assert.ok(css.includes('<sc-draw name="history-tones">') && css.includes('prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important'));
+  for (const [k, v] of all) {
+    for (const m of v.matchAll(/(?:url\(#|href="#)(\w+)/g)) assert.ok(ids.has(m[1]) || world.has(m[1]), k + ' misses ' + m[1]);
+    for (const m of v.matchAll(/class="h-(\w+)"/g)) { assert.ok(css.includes(`.shot .h-${m[1]}{`) || css.includes(`.shot .h-${m[1]},`), k + ': no style for h-' + m[1]); if (K.CALM.includes(k.slice(8)) && k !== 'history-lagari') assert.ok(quiet.includes(m[1]), k + ' should be calm'); }
+  }
+});
 test('the V-2 is named as a weapon built by prisoners, on its page and in the history', () => {
   for (const x of [K.ROCKETS.find((r) => r.id === 'v2').intro, K.HISTORY.find((h) => h[0] === 'v2').slice(4, 6).join(' ')]) assert.match(x, /weapon[\s\S]*Prisoners/);
 });

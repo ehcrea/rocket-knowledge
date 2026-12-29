@@ -344,3 +344,14 @@ Asked for by Eren: the game page starts with Lift off, the lessons are part of t
 - **History.** One section per moment. The picture, the year and the rockets of that year stay in view while the text scrolls; on a phone only the picture and the year. The address follows the reader.
 - **Timeline** (`TICKS`, `lens` and `TALE` in the page). A bar for every year since 1900 and for the four dates before; its height is the number of our rockets in use. A lens enlarges the bars around the reader's place, the pointer or the finger. Click, drag, arrow keys, or Play. A quiet year leads to the nearest moment.
 - `dc-runtime.js` leaves every `rk-…` element alone, attributes included: otherwise each redraw removes the timeline's keyboard settings.
+
+### Session 12: moving pictures for the history (29 December 2026)
+
+Asked for by Eren: better drawings in the history, with simple animations.
+
+- **All 32 scenes are new,** with light, depth and a real place: a city wall, the Bosphorus at night, a snowy farm, a launch from the jungle. The rockets are the ones from "Rockets of the world", to their real shape.
+- **Movement is CSS only** (classes `h-…`, only inside `.shot`). Every scene is complete when it stands still, for visitors who ask for less movement. The preview on the timeline stands still.
+- **Calm scenes** (V-2, Laika, 1967, Salyut, Challenger, Columbia) move only with light, water and the turning Earth. `history.py` and a test guard this.
+- **Corrected:** Falcon 1 and Ariane fly by day, the first Shuttle at sunrise; the Falcon 9 stage lands without a nose; inside the space station nobody wears a spacewalk suit.
+- **Size:** 25 kB, right at the limit. Shades, stars, the Earth, palms and smoke are shared in `history-tones`. A new scene has to reuse them, or the file has to be split by era.
+- **Not checked:** a real phone.
