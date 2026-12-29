@@ -364,3 +364,4 @@ Asked for by Eren: the space agencies and their programmes.
 - **Data:** `AGENCIES`, `PROGS` and `MORE` in the page. Sixteen new scenes in `tools/drawings/agencies.py`; programmes with a moment in the history show that picture.
 - **Rules:** no flags or emblems, a source for each entry, no ranking. The order is that of the first own orbit. Accidents are named for every country that had them.
 - **Goes out of date first:** Artemis, Starliner, Gaganyaan, Tianwen-2, the number of Artemis Accords and "still running".
+- **Mir in the history** (asked for by Eren, 29 December 2026): moment 33, in 1986 after Challenger. It uses the scene `agencies-mir`; `shotOf` knows that, so the history drawings stay under 25 kB.

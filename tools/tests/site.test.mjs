@@ -10,7 +10,7 @@ const main = read('design/project/Main.dc.html'), logic = main.match(/<script[^>
 const ctx = { console, location: { hash: '' }, DCLogic: class { constructor() { this.state = {}; } setState(p) { Object.assign(this.state, typeof p === 'function' ? p(this.state) : p); } }, setInterval() {}, clearInterval() {} };
 ctx.window = ctx; vm.createContext(ctx);
 for (const l of ['tr', 'nl', 'de']) vm.runInContext(read(`lang/${l}.js`), ctx);
-vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, TICKS, lens, momentAt, CALM, WORLD, WALL, WSORT, WSHOW, WLAND, SEE, AGENCIES, PROGS, MORE, lanes, wone, inYear, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
+vm.runInContext(logic + ';globalThis.K = { PHYS, ASCENT, EXERCISES, ROCKETS, LESSONS, GLOSS, DEEP, VIEWS, PEEL, TABS, Component, H3D, PICKS, SLIDES, GOALS, ORB_GOALS, NOZ_GOALS, PATH, LABS, newOrb, buildShapes, readBuild, buildHash, makeQuiz, tells, HISTORY, ERAS, TICKS, lens, momentAt, CALM, WORLD, WALL, WSORT, WSHOW, WLAND, SEE, AGENCIES, PROGS, MORE, lanes, wone, shotOf, inYear, viewsOf, parseHash, hashOf, setLang: (l) => { LANG = l; } };', ctx);
 const K = ctx.K, P = K.PHYS, A = K.ASCENT, R = P.ROCKET, m0 = P.launchMass(R), q = P.flow(R.s1.T0, R.s1.isp0);
 const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 
@@ -202,10 +202,10 @@ test('3D model: size, triangles, numbers', () => {
 });
 
 test('history: in order, with a picture, a source and a link that works', () => {
-  const d = read('draw/history.js'), ids = K.HISTORY.map((h) => h[0]), year = K.HISTORY.map((h) => h[3]); assert.ok(ids.length >= 25); assert.equal(new Set(ids).size, ids.length); assert.deepEqual([...year], [...year].sort((a, b) => a - b));
+  const d = read('draw/history.js') + read('draw/agencies.js'), ids = K.HISTORY.map((h) => h[0]), year = K.HISTORY.map((h) => h[3]); assert.ok(ids.length >= 25); assert.equal(new Set(ids).size, ids.length); assert.deepEqual([...year], [...year].sort((a, b) => a - b));
   assert.deepEqual([...new Set(K.HISTORY.map((h) => h[1]))], [...K.ERAS.map((e) => e[0])]);
   for (const [id, , shown, y, title, text, , to, src] of K.HISTORY) {
-    assert.ok(d.includes(`"history-${id}"`), id + ' has no picture'); assert.ok(title && text && src.length); for (const s of src) assert.match(s[1], /^https:\/\//);
+    assert.ok(d.includes(`"${K.shotOf(id)}"`), id + ' has no picture'); assert.ok(title && text && src.length); for (const s of src) assert.match(s[1], /^https:\/\//);
     if (/^\d+$/.test(shown)) assert.equal(+shown, y); for (const m of text.matchAll(/\bOn \d+ \w+ (\d{4})/g)) assert.equal(+m[1], y, id);
     if (to) { const [kind, x] = to.split('/'); assert.ok((kind === 'learn' ? K.LESSONS : K.ROCKETS).some((q) => q.id === x), to); }
   }
