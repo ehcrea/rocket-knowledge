@@ -365,3 +365,12 @@ Asked for by Eren: the space agencies and their programmes.
 - **Rules:** no flags or emblems, a source for each entry, no ranking. The order is that of the first own orbit. Accidents are named for every country that had them.
 - **Goes out of date first:** Artemis, Starliner, Gaganyaan, Tianwen-2, the number of Artemis Accords and "still running".
 - **Mir in the history** (asked for by Eren, 29 December 2026): moment 33, in 1986 after Challenger. It uses the scene `agencies-mir`; `shotOf` knows that, so the history drawings stay under 25 kB.
+
+## Session 14: the history reads itself aloud (29 December 2026)
+
+Asked for by Eren, like on the aircraft site, with the same four voices (`tools/voice.json`).
+
+- **Button "Read to me"** at every moment. It reads the year and title, the story and the note, then stops. With Play on, Play waits for the voice and the story reads on to the end. Scrolling to another moment, leaving the page or pressing Stop ends it.
+- **Recordings** are made beforehand and live in `voice/`; the site never contacts the voice service. If a recording can't be loaded, a voice that lives on the visitor's device takes over; a remote voice is never used. The page says that a computer made the voice.
+- **One take per moment and language**, cut at the long pauses by `tools/voice.mjs`. A changed text has a new key, so the test fails until that moment is recorded again.
+- **Not checked by ear.** Eren listens; names and dates are the likeliest mistakes.

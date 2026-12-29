@@ -13,6 +13,7 @@ Sister sites: [Ship Knowledge](https://ship.ehcrea.com/) and [Aircraft Knowledge
 | `tools/m3d/`: the 3D viewer and the models | `models/*.js`, fetched when a model is opened |
 | `tools/game/`: the flight up (`ascent.js`), the way back (`back.js`) and the exercises (`launch.js`, `launch.css`) | a block in the page, and `game/launch.js`, fetched when an exercise is opened |
 | `tools/pics.mjs`: takes the small pictures on the cards from the site itself (server on port 8767, Google Chrome) | `pics/*.webp` |
+| `tools/voice.mjs`, `tools/voice.json`: the recordings for “Read to me” in the History, made with ElevenLabs. After changing a text of a moment, record that moment again (the file explains how) | `voice/<language>/*.mp3` |
 | `tools/i18n/*.tsv`: the translations | `lang/*.js`; a page loads only its own language |
 
 Do not edit the files on the right. Needs Python 3 and Node, no packages.

@@ -212,6 +212,28 @@ test('history: in order, with a picture, a source and a link that works', () => 
   for (const c of K.CALM) assert.ok(ids.includes(c), c); for (const r of K.ROCKETS) if (r.story) { assert.ok(ids.includes(r.story.split('/')[1])); assert.ok(r.sources.length >= 2); }
 });
 
+test('read to me: every moment is recorded in every language, and no text leaves the device', () => {
+  const run = (code) => vm.runInContext(code, ctx), was = run('LANG'); let size = 0;
+  for (const l of ['en', 'tr', 'nl', 'de']) {
+    run(`LANG = '${l}'`); const used = new Set();
+    for (const h of K.HISTORY) { const L = run(`READ.clips(talk(HISTORY.find((x) => x[0] === '${h[0]}'), t), LANG)`); assert.ok(L && L.length === (h[6] ? 3 : 2), `${h[0]} is not recorded in ${l}: tools/voice.mjs`); for (const f of L) { const g = f.slice(f.indexOf('voice/')), n = fs.statSync(new URL(g, root)).size; assert.ok(n > 15e3, g); size += n; used.add(g.split('/')[2]); } }
+    assert.deepEqual(fs.readdirSync(new URL(`voice/${l}/`, root)).filter((f) => !used.has(f) && f[0] !== '.'), [], 'recordings of texts that are gone');
+  }
+  run(`LANG = '${was}'`); console.log(`recordings ${(size / 1e6).toFixed(0)} MB`);
+  const pick = (list, l) => { ctx.vs = list; return run(`READ.pick(vs, '${l}')`); }, far = { name: 'Far', lang: 'tr-TR', localService: false, default: true }, near2 = { name: 'Near', lang: 'tr-TR', localService: true };
+  assert.equal(pick([far], 'tr'), null); assert.equal(pick([far, near2], 'tr'), near2); assert.equal(pick([near2], 'de'), null);
+  assert.ok(read('sw.js').includes("/voice/")); assert.ok(!/elevenlabs/i.test(logic));
+});
+
+test('read to me: reads the parts in order, and stops when told to', () => {
+  const run = (code) => vm.runInContext(code, ctx), T0 = ctx.setTimeout, C0 = ctx.clearTimeout; let el, ends = [];
+  ctx.Audio = class { constructor() { el = this; this.log = []; } play() { this.log.push(this.src); return Promise.resolve(); } pause() { this.off = true; } }; ctx.setTimeout = (f) => { f(); return 1; }; ctx.clearTimeout = () => {}; ctx.told = (bad) => ends.push(bad);
+  run('READ.el = null; READ.play(talk(HISTORY.find((x) => x[6]), t), told)'); el.onended(); el.onended(); assert.deepEqual(ends, []); el.onended(); assert.deepEqual(ends, [false]); assert.equal(new Set(el.log).size, 3);
+  run('READ.play(talk(HISTORY[0], t), told); READ.stop()'); const n = el.log.length; el.onended(); assert.ok(el.off); assert.equal(el.log.length, n); assert.deepEqual(ends, [false]);
+  run('READ.play(talk(HISTORY[0], t), told)'); el.onerror(); assert.deepEqual(ends, [false, true]);   // no file and no voice on the device: it says so, and Play stops
+  run('READ.el = null'); delete ctx.Audio; ctx.setTimeout = T0; ctx.clearTimeout = C0;
+});
+
 test('agencies: every picture, rocket, moment and link exists, and the bars never overlap', () => {
   const box = { window: {} }; vm.runInNewContext((read('draw/history.js') + ';' + read('draw/agencies.js')).replaceAll('window.RK_DRAW', 'globalThis.RK_DRAW'), box); const D = box.RK_DRAW, css = read('design/project/Main.dc.html');
   const page = (to) => { const [a, b, c, d] = to.split('/'); assert.ok(a === 'history' ? K.HISTORY.some((h) => h[0] === b) : b === 'world' ? K.wone(c) && K.wone(d) : K.ROCKETS.some((q) => q.id === b), to); };

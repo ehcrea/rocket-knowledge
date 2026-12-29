@@ -1,0 +1,6 @@
+{
+  "service": "ElevenLabs",
+  "model": "eleven_v4",
+  "settings": "the service's defaults",
+  "voices": { "en": "NoOVOzCQFLOvtsMoNcdT", "tr": "SBqwqJrrVooSHZ6ofGmf", "nl": "jHohq0kt5W8MRWuIdNJ4", "de": "I592VybgtSQDGgm2P1db" }
+}
